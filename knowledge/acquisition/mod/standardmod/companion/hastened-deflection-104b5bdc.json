@@ -10,14 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastmod",
+        "shieldrechargemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Sentinel/Kubrow/KubrowShieldRechargeRateMod",
     "maxRank": 5,
     "effectDetails": [
-      "+90% 护盾恢复",
-      "-45% 护盾恢复延迟"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "rarity": "Uncommon",
     "polarity": "vazarin",
@@ -265,6 +267,20 @@
     "effectDetailsEn": [
       "+90% Shield Recharge",
       "-45% Shield Recharge Delay"
+    ],
+    "effects": [
+      {
+        "stat": "shield-recharge",
+        "displayName": "护盾恢复",
+        "value": 90,
+        "unit": "%"
+      },
+      {
+        "stat": "shield-recharge-delay",
+        "displayName": "护盾恢复延迟",
+        "value": -45,
+        "unit": "%"
+      }
     ]
   }
 ]

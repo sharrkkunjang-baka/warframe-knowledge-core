@@ -10,14 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastclawmod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Sentinel/Kubrow/BeastWeapon/BeastBruteConditioningMod",
     "maxRank": 10,
     "effectDetails": [
-      "+385% 近战伤害",
-      "将所有基础物理伤害转换为 冲击伤害"
+      "{effects.0}",
+      "将面板内的3种物理伤害转为 {冲击伤害图标}伤害"
     ],
     "rarity": "Uncommon",
     "polarity": "madurai",
@@ -171,6 +173,14 @@
     "effectDetailsEn": [
       "+385% Melee Damage",
       "Convert all base Physical Damage to 冲击Impact Damage"
+    ],
+    "effects": [
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 385,
+        "unit": "%"
+      }
     ]
   }
 ]

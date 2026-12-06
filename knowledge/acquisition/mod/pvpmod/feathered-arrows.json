@@ -14,7 +14,9 @@
       "categoryRefs": [
         "pvpmod",
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "projectilespeedmod",
+        "damagemod"
       ]
     },
     "maxRank": 3,
@@ -23,8 +25,8 @@
     "pvpSlot": "Bow",
     "tradable": true,
     "effectDetails": [
-      "+60% 投射物速度",
-      "-20% 伤害"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -54,14 +56,14 @@
     ],
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "+60% 投射物速度",
+        "stat": "projectile-speed",
+        "displayName": "投射物速度",
         "value": 60,
         "unit": "%"
       },
       {
-        "stat": "effect-2",
-        "displayName": "-20% 伤害",
+        "stat": "damage",
+        "displayName": "基伤",
         "value": -20,
         "unit": "%"
       }

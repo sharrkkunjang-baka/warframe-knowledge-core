@@ -14,7 +14,10 @@
       "categoryRefs": [
         "setmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "armormod",
+        "trackingmod",
+        "statusapplicationmod"
       ]
     },
     "maxRank": 3,
@@ -22,7 +25,7 @@
     "setFamily": "Mecha Set",
     "tradable": true,
     "effectDetails": [
-      "击杀被标记的敌人时，30 米内每有一名敌人，可使你获得+60% 护甲 持续 20 秒"
+      "击杀被标记的敌人后 {effects.1-displayname}内每有一名敌人，可使你获得{effects.0} 持续 {effects.2-displayname}"
     ],
     "preferredSource": "Venus/Orb Vallis (Level 100 - 100 Orb Vallis Bounty), Rotation B",
     "prerequisites": [],
@@ -54,9 +57,23 @@
     "effects": [
       {
         "stat": "armor",
-        "displayName": "击杀被标记的敌人时，30 米内每有一名敌人，可使你获得+60% 护甲 持续 20 秒",
+        "displayName": "护甲",
         "value": 60,
         "unit": "%"
+      },
+      {
+        "stat": "check-range",
+        "displayName": "检测范围",
+        "value": 30,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 20,
+        "unit": "秒",
+        "mode": "none"
       }
     ],
     "tips": [],
@@ -367,18 +384,9 @@
         ]
       }
     },
-    "setBonusDetails": [
-      "每隔 60 秒同伴将会标记一名目标 持续 3 秒 击杀被标记的目标会将其身上所受的状态作用于 7.5 米范围内的所有敌人 "
-    ],
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Upgrades/MechaModSetBonus",
-      "representativeCanonical": "Mecha Empowered"
-    },
     "effectDetailsEn": [
       "Killing a Marked Enemy grants +60% Armor for 20s for each enemy within 30m."
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/mecha-set.json"
   }
 ]

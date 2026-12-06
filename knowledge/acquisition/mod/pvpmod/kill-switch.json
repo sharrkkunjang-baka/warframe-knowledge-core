@@ -14,7 +14,8 @@
       "categoryRefs": [
         "pvpmod",
         "shotgunmod",
-        "standardmod"
+        "standardmod",
+        "reloadspeedmod"
       ]
     },
     "maxRank": 3,
@@ -23,7 +24,7 @@
     "pvpSlot": "Shotgun",
     "tradable": true,
     "effectDetails": [
-      "击杀后：；+50% 装填速度 持续 3 秒"
+      "击杀后：；{effects.0} 持续 {effects.1-displayname}"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -53,10 +54,17 @@
     ],
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "击杀后：；+50% 装填速度 持续 3 秒",
+        "stat": "reload-speed",
+        "displayName": "装填速度",
         "value": 50,
         "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 3,
+        "unit": "秒",
+        "mode": "none"
       }
     ],
     "tips": [],

@@ -14,7 +14,9 @@
       "categoryRefs": [
         "pvpmod",
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "fireratemod",
+        "recoilcontrolmod"
       ]
     },
     "maxRank": 3,
@@ -23,8 +25,8 @@
     "pvpSlot": "Sniper",
     "tradable": true,
     "effectDetails": [
-      "下蹲时，+20% 射速",
-      "+100% 后坐力"
+      "下蹲时，{effects.0}",
+      "{effects.1}"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -54,14 +56,14 @@
     "conclaveTier": "Whirlwind",
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "下蹲时，+20% 射速",
+        "stat": "fire-rate",
+        "displayName": "射速",
         "value": 20,
         "unit": "%"
       },
       {
-        "stat": "effect-2",
-        "displayName": "+100% 后坐力",
+        "stat": "recoil",
+        "displayName": "后坐力",
         "value": 100,
         "unit": "%"
       }

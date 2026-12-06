@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "plexusmod",
-        "standardmod"
+        "standardmod",
+        "cooldownmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Railjack/Tactical/CrewShipBattleCraftingAbilityCard",
     "maxRank": 5,
     "effectDetails": [
-      "减少 120 秒锻造冷却 冷却 480 秒"
+      "{effects.0-displayname}锻造冷却 冷却 {effects.1-displayname}"
     ],
     "rarity": "Uncommon",
     "polarity": "universal",
@@ -404,6 +405,22 @@
     },
     "effectDetailsEn": [
       "Reduce Forge Cooldown by 120s\nCooldown: 480s"
+    ],
+    "effects": [
+      {
+        "stat": "craft-cooldown",
+        "displayName": "锻造冷却",
+        "value": 120,
+        "unit": "秒",
+        "mode": "remove"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 480,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

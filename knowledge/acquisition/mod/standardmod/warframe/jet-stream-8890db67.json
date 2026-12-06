@@ -11,13 +11,17 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "movementspeedmod",
+        "projectilespeedmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Tengu/TurbulenceAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "疾风湍流强化：自身与范围内队友增加 40% 移动速度，以及加快 100% 投射物飞行速度 "
+      "疾风湍流强化：自身与范围内队友增加 {effects.0}，以及加快 {effects.1-displayname} 投射物飞行速度"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -211,6 +215,22 @@
     },
     "effectDetailsEn": [
       "Turbulence Augment: Turbulence increases Movement Speed by 40% and Projectile Speed by 100% for Zephyr and her allies."
+    ],
+    "effects": [
+      {
+        "stat": "movement-speed",
+        "displayName": "移速",
+        "value": 40,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "flight-speed",
+        "displayName": "飞行速度",
+        "value": 100,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

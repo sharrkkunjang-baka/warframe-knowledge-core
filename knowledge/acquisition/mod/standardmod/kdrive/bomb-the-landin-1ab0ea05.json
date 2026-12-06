@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "kdrivemod",
-        "standardmod"
+        "standardmod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Hoverboard/HBGrindSlamMod",
     "maxRank": 3,
     "effectDetails": [
-      "在空中点击并按住卡杆，来放出一道 20 米范围的震地冲击波造成 300 伤害"
+      "在空中点击并按住卡杆，来放出一道 {effects.0-displayname}范围的震地冲击波造成 {effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -191,6 +192,22 @@
     },
     "effectDetailsEn": [
       "Tap and hold Grind in the air to execute a 20m radius Slam Shockwave that deals 300 damage."
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 20,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 300,
+        "unit": "",
+        "mode": "none"
+      }
     ]
   }
 ]

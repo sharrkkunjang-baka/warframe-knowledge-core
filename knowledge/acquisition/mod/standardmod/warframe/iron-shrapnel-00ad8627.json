@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "healthmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Rhino/IronSkinAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "钢化皮肤强化：再次施放此技能可引爆钢化皮肤，对敌方造成钢化皮肤剩余生命 100% 的穿刺伤害并击倒敌人 "
+      "钢化皮肤强化：再次施放此技能可引爆钢化皮肤，对敌方造成钢化皮肤剩余生命 {effects.0-displayname} 的{穿刺伤害图标}伤害并击倒敌人"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -270,6 +273,15 @@
     },
     "effectDetailsEn": [
       "Iron Skin Augment: Recasting Iron Skin will cause it to detonate, dealing 100% of its remaining Health as 穿刺Puncture Damage, and knocking down enemies."
+    ],
+    "effects": [
+      {
+        "stat": "health",
+        "displayName": "最大生命",
+        "value": 100,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

@@ -10,14 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "shotgunmod",
-        "standardmod"
+        "standardmod",
+        "magazinemod",
+        "statusdamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Shotgun/ShotgunStatusDamageDuoMod",
     "maxRank": 5,
     "effectDetails": [
-      "+90% 异况伤害",
-      "+60% 弹匣容量"
+      "{effects.1}",
+      "{effects.0}"
     ],
     "rarity": "Uncommon",
     "polarity": "vazarin",
@@ -157,6 +159,20 @@
     "effectDetailsEn": [
       "+90% Status Damage",
       "+60% Magazine Capacity"
+    ],
+    "effects": [
+      {
+        "stat": "magazine",
+        "displayName": "弹匣",
+        "value": 60,
+        "unit": "%"
+      },
+      {
+        "stat": "status-damage",
+        "displayName": "异况伤害",
+        "value": 90,
+        "unit": "%"
+      }
     ]
   }
 ]

@@ -11,13 +11,15 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Infestation/InfestTendrilsAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "幼体强化：再次激活幼体可将其引爆，并造成半径 8 米的 600 毒素伤害每有一名敌人被幼体捕获，该毒素伤害则叠加一次 "
+      "幼体强化：再次激活幼体可将其引爆，并造成半径 {effects.0-displayname}的 {effects.1-displayname} {毒素伤害图标}伤害每有一名敌人被幼体捕获，该{毒素伤害图标}伤害则叠加一次"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -310,6 +312,22 @@
     },
     "effectDetailsEn": [
       "Larva Augment: Reactivate Larva to detonate and deal 600 Toxin Damage in a 8m radius. This damage stacks for every enemy grabbed by the Larva."
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 8,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "target-count",
+        "displayName": "目标数量",
+        "value": 600,
+        "unit": "",
+        "mode": "none"
+      }
     ]
   }
 ]

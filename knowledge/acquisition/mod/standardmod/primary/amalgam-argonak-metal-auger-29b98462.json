@@ -10,14 +10,17 @@
       "category": "mod",
       "categoryRefs": [
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "punchthroughmod",
+        "armormod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/DualSource/Rifle/ArgonakDaggerMod",
     "maxRank": 5,
     "effectDetails": [
-      "+3 穿透",
-      "匕首造成的伤害将减少 6 护甲  敌人可通过穿透效果来显示 "
+      "{effects.0}",
+      "匕首武器出伤时减少敌人 {effects.1} 这包括异况造成的伤害"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -108,6 +111,21 @@
     "effectDetailsEn": [
       "+3 Punch Through",
       "Damage from Daggers reduces Armor by 6.\n\nEnemies are revealed by Punch Through."
+    ],
+    "effects": [
+      {
+        "stat": "punch-through",
+        "displayName": "穿透",
+        "value": 3,
+        "unit": "米"
+      },
+      {
+        "stat": "armor",
+        "displayName": "护甲",
+        "value": 6,
+        "unit": "点基础护甲",
+        "mode": "none"
+      }
     ]
   }
 ]

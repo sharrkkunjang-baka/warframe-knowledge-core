@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "durationmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Pacifist/PacifistWaveAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "镇静强化：处决或击杀一名沉睡中的敌人将重新触发镇静 持续时间为剩余持续时间的 100%  被动：+50% 镇静持续时间 "
+      "镇静强化：处决或击杀一名沉睡中的敌人将重新触发镇静 持续时间为剩余持续时间的 {effects.0-displayname}  被动：{effects.1.amount} 镇静持续时间"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -255,6 +258,21 @@
     },
     "effectDetailsEn": [
       "Lull Augment: Performing a finisher on or killing a sleeping enemy will retrigger Lull for 100% of the remaining duration.\nPassive: +50% Lull Duration."
+    ],
+    "effects": [
+      {
+        "stat": "ability-duration",
+        "displayName": "持续",
+        "value": 100,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "ability-duration",
+        "displayName": "持续",
+        "value": 50,
+        "unit": "%"
+      }
     ]
   }
 ]

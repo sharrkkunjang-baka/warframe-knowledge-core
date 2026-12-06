@@ -14,7 +14,11 @@
       "categoryRefs": [
         "pvpmod",
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "trackingmod",
+        "damagemod",
+        "meleedamagemod",
+        "blockingmod"
       ]
     },
     "maxRank": 3,
@@ -23,8 +27,8 @@
     "pvpSlot": "Daggers",
     "tradable": true,
     "effectDetails": [
-      "锁定 1 米内的目标，但减少格挡效率 ",
-      "-50% 伤害格挡"
+      "锁定 {effects.0-displayname}内的目标，但减少格挡效率 ",
+      "{effects.1}格挡"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -54,14 +58,15 @@
     "conclaveTier": "Whirlwind",
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "锁定 1 米内的目标，但减少格挡效率 ",
+        "stat": "targeting-range",
+        "displayName": "索敌范围",
         "value": 1,
-        "unit": ""
+        "unit": "米",
+        "mode": "none"
       },
       {
-        "stat": "effect-2",
-        "displayName": "-50% 伤害格挡",
+        "stat": "damage",
+        "displayName": "基伤",
         "value": -50,
         "unit": "%"
       }

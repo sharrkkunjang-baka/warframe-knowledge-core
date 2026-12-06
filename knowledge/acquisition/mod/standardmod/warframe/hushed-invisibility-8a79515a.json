@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "stealthmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Loki/InvisibilityAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "隐形强化：隐形状态中，武器噪音减少 100% "
+      "隐形强化：隐形状态中，武器噪音减少 {effects.0-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -201,6 +204,15 @@
     },
     "effectDetailsEn": [
       "Invisibility Augment: Weapon noise is reduced by 100% while invisible."
+    ],
+    "effects": [
+      {
+        "stat": "noise-reduction",
+        "displayName": "武器噪音降低",
+        "value": 100,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

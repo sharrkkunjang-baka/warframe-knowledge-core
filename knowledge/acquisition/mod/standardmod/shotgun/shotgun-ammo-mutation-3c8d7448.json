@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "shotgunmod",
-        "standardmod"
+        "standardmod",
+        "ammopickupmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Shotgun/WeaponShotgunConvertAmmoMod",
     "maxRank": 5,
     "effectDetails": [
-      "将拾取的次要武器弹药转换为 50% 弹药拾取 "
+      "拾取副手弹药时：将其转为一半的霰弹"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -1064,6 +1065,15 @@
     },
     "effectDetailsEn": [
       "Converts Secondary ammo pickups to 50% of Ammo Pick Up."
+    ],
+    "effects": [
+      {
+        "stat": "ammo-pickup",
+        "displayName": "弹药拾取",
+        "value": 50,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

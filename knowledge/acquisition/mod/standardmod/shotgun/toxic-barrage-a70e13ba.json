@@ -6,18 +6,21 @@
     "title": "毒素弹幕",
     "subject": {
       "canonical": "Toxic Barrage",
-      "displayName": "毒素弹幕",
+      "displayName": "{{毒素伤害图标}伤害图标}弹幕",
       "category": "mod",
       "categoryRefs": [
         "shotgunmod",
-        "standardmod"
+        "standardmod",
+        "elementaldamagemod",
+        "toxindamagemod",
+        "statuschancemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Shotgun/DualStat/PoisonEventShotgunMod",
     "maxRank": 3,
     "effectDetails": [
-      "+60% 毒素伤害",
-      "+60% 触率"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -58,7 +61,7 @@
         "identity": {
           "officialUniqueName": "/Lotus/Upgrades/Mods/Shotgun/DualStat/PoisonEventShotgunMod",
           "canonical": "Toxic Barrage",
-          "displayName": "毒素弹幕",
+          "displayName": "{{毒素伤害图标}伤害图标}弹幕",
           "maxRank": 3,
           "variant": "standard",
           "typeFolder": "shotgun"
@@ -194,6 +197,20 @@
     "effectDetailsEn": [
       "+60% Toxin",
       "+60% Status Chance"
+    ],
+    "effects": [
+      {
+        "stat": "toxin",
+        "displayName": "{毒素伤害图标}伤害",
+        "value": 60,
+        "unit": "%"
+      },
+      {
+        "stat": "status-chance",
+        "displayName": "触率",
+        "value": 60,
+        "unit": "%"
+      }
     ]
   }
 ]

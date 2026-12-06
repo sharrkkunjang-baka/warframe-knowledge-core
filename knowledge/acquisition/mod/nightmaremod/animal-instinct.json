@@ -11,7 +11,9 @@
       "categoryRefs": [
         "nightmaremod",
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "lootradarmod",
+        "enemyradarmod"
       ]
     },
     "maxRank": 5,
@@ -21,13 +23,13 @@
         "stat": "loot-radar",
         "value": 30,
         "unit": "米",
-        "displayName": "寻物雷达"
+        "displayName": "物品雷达"
       },
       {
         "stat": "enemy-radar",
         "value": 18,
         "unit": "米",
-        "displayName": "侦敌雷达"
+        "displayName": "敌人雷达"
       }
     ],
     "prerequisites": [],
@@ -103,8 +105,9 @@
       }
     },
     "effectDetails": [
-      "+30 米寻物雷达",
-      "+18 米侦敌雷达"
+      "{effects.0}",
+      "{effects.1}",
+      "野兽死亡后仍生效"
     ],
     "effectDetailsEn": [
       "+30m Loot Radar",

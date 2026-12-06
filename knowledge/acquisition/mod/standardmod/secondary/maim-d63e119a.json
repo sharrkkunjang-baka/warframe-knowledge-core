@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "physicaldamagemod",
+        "slashdamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Pistol/WeaponEventSlashDamageMod",
     "maxRank": 5,
     "effectDetails": [
-      "+120% 切割伤害"
+      "{effects.0}"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -274,6 +276,14 @@
     },
     "effectDetailsEn": [
       "+120% 切割Slash"
+    ],
+    "effects": [
+      {
+        "stat": "slash",
+        "displayName": "{切割伤害图标}伤害",
+        "value": 120,
+        "unit": "%"
+      }
     ]
   }
 ]

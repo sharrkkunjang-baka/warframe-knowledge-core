@@ -170,7 +170,7 @@ async function prepareImage(spec, writer) {
 function resourceEntryFile(spec) { return path.join(ENTRY_DIR, `${slugify(spec.canonical)}.json`); }
 
 function buildResourceEntry(spec) {
-  const aliases = spec.aliases || [];
+  const aliases = []; // Authored aliases belong to source/slang only.
   const sourceText = spec.source?.text || null;
   const methods = sourceText
     ? [{
@@ -403,7 +403,7 @@ function upsertRichIcon(spec, image, writer) {
       canonical: spec.canonical,
       displayName: spec.displayName,
       // 注册表自身会把 id/canonical/displayName 一起并入可匹配名，这里只放别称，避免重复
-      aliases: spec.aliases || [],
+      aliases: [],
       imageName: image.imageName,
       assetRole: 'inventory-resource-icon',
       presentation: 'icon',
@@ -422,7 +422,7 @@ function upsertRichIcon(spec, image, writer) {
 function upsertDictionaries(spec, writer) {
   const zhToEn = readJson(DICT_ZH_TO_EN);
   const enToZh = readJson(DICT_EN_TO_ZH);
-  const names = [spec.displayName, ...(spec.aliases || [])];
+  const names = [spec.displayName];
   if (spec.remove) {
     delete enToZh[spec.canonical];
     for (const name of names) delete zhToEn[name];
@@ -444,19 +444,8 @@ function aliasSection(kind) {
   return 'terms';
 }
 function upsertAliases(spec, writer) {
-  const doc = readJson(ALIASES_PATH);
-  const section = aliasSection(spec.kind);
-  if (section === 'terms') {
-    // terms 是「中文 → 规范名」映射
-    if (spec.remove) for (const name of [spec.displayName, ...(spec.aliases || [])]) delete doc.terms[name];
-    else for (const name of [spec.displayName, ...(spec.aliases || [])]) doc.terms[name] = spec.canonical;
-  } else {
-    doc[section] = doc[section] && typeof doc[section] === 'object' ? doc[section] : {};
-    if (spec.remove) delete doc[section][spec.canonical];
-    else doc[section][spec.canonical] = [spec.displayName, ...(spec.aliases || []).filter(alias => alias !== spec.displayName)];
-  }
-  writer.writeJson(ALIASES_PATH, doc, `aliases:${section}`);
-  return `aliases:${section}`;
+  // Derived aliases.json is exported by slang-alias-store after upsertSlang.
+  return 'aliases:derived-from-slang';
 }
 
 function upsertSlang(spec, writer) {

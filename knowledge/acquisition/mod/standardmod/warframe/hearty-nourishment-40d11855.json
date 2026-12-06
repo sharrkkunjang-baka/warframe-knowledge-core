@@ -11,13 +11,15 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Devourer/DevourerConsumeAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "消化滋养强化：清除异况，并基于 Grendel 腹中的受害者数量获得每个受害者 5 秒的异况免疫效果 "
+      "消化滋养强化：清除异况，并基于 Grendel 腹中的受害者数量获得每个受害者 {effects.0-displayname}的异况免疫效果"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -189,6 +191,15 @@
     },
     "effectDetailsEn": [
       "Nourish Augment: Clear Status Effects and gain 5s of Status Immunity for each victim in Grendel's stomach."
+    ],
+    "effects": [
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 5,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

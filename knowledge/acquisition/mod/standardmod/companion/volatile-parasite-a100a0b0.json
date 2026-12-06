@@ -10,13 +10,21 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastmod",
+        "kubrowmod",
+        "predasitemod",
+        "elementaldamagemod",
+        "viraldamagemod",
+        "damagemultipliermod",
+        "crowdcontrolmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/CreaturePets/CreaturePrecepts/InfestedPredatorMaggotSummonerPrecept",
     "maxRank": 3,
     "effectDetails": [
-      "每隔 15 秒吐出一条蛆虫 蛆虫会吸附在最近的敌人身上，吸引 40 米内的其他敌人对其进行攻击 蛆虫死亡时会爆炸，在 10 米范围内造成等于其积累伤害 100% 的 100 病毒伤害（如果敌人在被吸附期间死亡则 +40 伤害） "
+      "每 {effects.0-displayname}秒召唤1只蛆虫 蛆虫会吸附在最近的敌人身上，嘲讽 {effects.1-displayname}内的其他敌人对其攻击",
+      "蛆虫死亡会对 {effects.2-displayname}内的敌人造成所累积伤害的 {effects.4}（若宿主死亡则自身也死亡 但伤害总量 {effects.5-displayname}）"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -155,7 +163,43 @@
       }
     },
     "effectDetailsEn": [
-      "Every 15s spits out a maggot that latches onto the nearest enemy, drawing fire from those within 40m. On death, the maggot bursts, dealing 100% of accumulated damage 病毒Viral Damage (+40% damage if the enemy dies while latched) to those within 10m."
+      "Every 15s spits out a maggot that latches onto the nearest enemy, drawing fire from those within 40m. On death, the maggot bursts, dealing 100% of accumulated damage Viral Damage (+40% damage if the enemy dies while latched) to those within 10m."
+    ],
+    "effects": [
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 15,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 40,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 10,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "viral",
+        "displayName": "{病毒伤害图标}伤害",
+        "value": 100,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "great-damage",
+        "displayName": "伤害（独立乘区）",
+        "value": 40,
+        "unit": "%"
+      }
     ]
   }
 ]

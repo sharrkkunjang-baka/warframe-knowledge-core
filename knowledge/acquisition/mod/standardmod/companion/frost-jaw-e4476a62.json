@@ -6,18 +6,22 @@
     "title": "冰冻双颚",
     "subject": {
       "canonical": "Frost Jaw",
-      "displayName": "冰冻双颚",
+      "displayName": "{冰冻伤害图标}双颚",
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastclawmod",
+        "elementaldamagemod",
+        "colddamagemod",
+        "statuschancemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Sentinel/Kubrow/DualStat/KubrowIceEventMeleeMod",
     "maxRank": 3,
     "effectDetails": [
-      "+60% 冰冻伤害",
-      "+60% 触率"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -58,7 +62,7 @@
         "identity": {
           "officialUniqueName": "/Lotus/Upgrades/Mods/Sentinel/Kubrow/DualStat/KubrowIceEventMeleeMod",
           "canonical": "Frost Jaw",
-          "displayName": "冰冻双颚",
+          "displayName": "{冰冻伤害图标}双颚",
           "maxRank": 3,
           "variant": "standard",
           "typeFolder": "companion"
@@ -350,6 +354,20 @@
     "effectDetailsEn": [
       "+60% Cold",
       "+60% Status Chance"
+    ],
+    "effects": [
+      {
+        "stat": "cold",
+        "displayName": "{冰冻伤害图标}伤害",
+        "value": 60,
+        "unit": "%"
+      },
+      {
+        "stat": "status-chance",
+        "displayName": "触率",
+        "value": 60,
+        "unit": "%"
+      }
     ]
   }
 ]

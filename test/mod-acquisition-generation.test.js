@@ -60,3 +60,17 @@ test('已编译效果文本归现有条目所有且不会被占位符覆盖', ()
   generated.effectDetails = ['+|几率|% 暴击几率']
   assert.deepEqual(mergeModEntry(generated, oldEntry).effectDetails, ['+200% 暴击几率'])
 })
+
+test('双重连击只发布已审核的午夜电波轮换兑换，同时保留上游掉落证据', () => {
+  const core = createKnowledgeCore({ approvedOnly: false })
+  const result = core.getAcquisition('Double Tap')
+  assert.equal(result.entry.modAcquisition.generated.wiki.methods.length, 4)
+  assert.deepEqual(result.structuredMethods.map(method => method.type), ['nightwave-offering'])
+  assert.equal(result.structuredMethods[0].availability, 'weekly-rotation')
+  assert.deepEqual(result.sourceOptions, [])
+  const card = core.getAcquisitionCard('双重连击')
+  assert.deepEqual(card.sectionItems.exchange.map(method => method.text), [
+    '午夜电波 → 货币兑换（每周轮换，上架时用 20 枚当季午夜电波代币兑换）'
+  ])
+  assert.deepEqual(card.sectionItems.acquisition, [])
+})

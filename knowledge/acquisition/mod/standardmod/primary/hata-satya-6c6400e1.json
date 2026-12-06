@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "criticalchancemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/Event/SomaCritChanceOnHitMod",
     "maxRank": 5,
     "effectDetails": [
-      "每发命中提高 1.2% 的暴率 在装填或切换武器后重置 "
+      "命中后： {effects.0-displayname} 装填或切换武器后重置"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -223,6 +225,15 @@
     },
     "effectDetailsEn": [
       "Each hit increases Critical Chance by 1.2%. Resets upon reloading or holstering."
+    ],
+    "effects": [
+      {
+        "stat": "critical-chance",
+        "displayName": "暴率",
+        "value": 1.2,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

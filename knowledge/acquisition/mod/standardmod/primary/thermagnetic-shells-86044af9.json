@@ -10,13 +10,17 @@
       "category": "mod",
       "categoryRefs": [
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "elementaldamagemod",
+        "magneticdamagemod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/Event/CorpusArena/SupraCorpusArenaMod",
     "maxRank": 3,
     "effectDetails": [
-      "敌人死亡时爆炸，在半径 6 米内造成 80 磁力伤害（+40% 敌人最大生命） "
+      "击杀时：对尸体周围 {effects.0-displayname}内的敌人造成 {effects.1}（{effects.2.amount} 所击杀敌人最的大生命）"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -664,7 +668,28 @@
       }
     },
     "effectDetailsEn": [
-      "Enemies explode on death, dealing 80 磁力Magnetic Damage (+40% Enemy Max Health) in a 6m radius."
+      "Enemies explode on death, dealing 80 Magnetic Damage (+40% Enemy Max Health) in a 6m radius."
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 6,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "magnetic",
+        "displayName": "{磁力伤害图标}伤害",
+        "value": 80,
+        "unit": "点"
+      },
+      {
+        "stat": "percent",
+        "displayName": "百分比",
+        "value": 40,
+        "unit": "%"
+      }
     ]
   }
 ]

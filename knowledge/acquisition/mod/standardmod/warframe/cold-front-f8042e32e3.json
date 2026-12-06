@@ -10,7 +10,9 @@
     "categoryRefs": [
       "syndicatemod",
       "warframemod",
-      "standardmod"
+      "standardmod",
+      "exclusivemod",
+      "abilityaugmentmod"
     ]
   },
   "officialUniqueName": "/Lotus/Powersuits/Frost/SnowGlobeAugmentCard",
@@ -105,9 +107,25 @@
     }
   },
   "effectDetails": [
-    "冰雪护罩强化：冰雪护罩范围缩小并附着在Frost身上，同时提高跑酷  每击杀一名被冻结的敌人，护罩生命值提高4% "
+    "{冰雪护罩图标}：罩子可跟着自己移动但范围减半 罩子期间 {effects.1}",
+    "击杀后：修复 {effects.0}"
   ],
   "effectDetailsEn": [
     "Snow Globe Augment: Snow Globe is now attached to Frost with a smaller radius while increasing your mobility. Kills on frozen enemies increase the Globe health by 4% per kill."
+  ],
+  "effects": [
+    {
+      "stat": "ability-health",
+      "displayName": "罩子",
+      "value": 4,
+      "unit": "%",
+      "mode": "none"
+    },{
+      "stat": "damage-interval",
+      "displayName": "伤害频率",
+      "value": 4,
+      "unit": "秒",
+      "mode": "none"
+    }
   ]
 }

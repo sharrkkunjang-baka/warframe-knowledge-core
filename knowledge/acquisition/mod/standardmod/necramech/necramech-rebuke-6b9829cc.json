@@ -10,13 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "necramechmod",
-        "standardmod"
+        "standardmod",
+        "elementaldamagemod",
+        "electricitydamagemod",
+        "cooldownmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Necromech/NecromechReflectOnShieldBreakMod",
     "maxRank": 3,
     "effectDetails": [
-      "当护盾耗尽后，给 20 米内的敌人施加持续 3 秒的电击，并且造成 300电击伤害 冷却 10 秒"
+      "护盾耗尽后：{effects.1-displayname}内对{effects.0-displayname}内的敌人造成 {effects.2} 冷却 {effects.3-displayname}"
     ],
     "rarity": "Uncommon",
     "polarity": "madurai",
@@ -157,6 +160,36 @@
     },
     "effectDetailsEn": [
       "Electrifies enemies within 20m for 3s and dealing 300 Electricity Damage when shields are depleted.\n10s cooldown."
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 20,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "damage-duration",
+        "displayName": "伤害持续",
+        "value": 3,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "electricity-damage",
+        "displayName": "{电击伤害图标}伤害",
+        "value": 300,
+        "unit": "点",
+        "mode": "none"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 10,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

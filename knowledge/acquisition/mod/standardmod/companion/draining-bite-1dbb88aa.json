@@ -10,13 +10,23 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastmod",
+        "kavatmod",
+        "vascakavatmod",
+        "exclusivemod",
+        "damagemod",
+        "healingmod",
+        "cooldownmod",
+        "statusapplicationmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/CatbrowPetPrecepts/CatbrowVampireBitePrecept",
     "maxRank": 3,
     "effectDetails": [
-      "噬血型库娃会造成 5 层等于其近战伤害 150% 的 切割，并恢复自身 10% 的生命值 "
+      "命中后恢复恢复自身{effects.2.displayname}的 {effects.2.value}{effects.2.unit}",
+      "并额外造成{effects.0.value}次必定触发{切割伤害图标}异况 且 {effects.1-displayname} 的伤害",
+      "额外伤害享受所有利爪Mod 冷却 {effects.3-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -89,6 +99,10 @@
                 "revisionId": 2772210,
                 "section": "Acquisition",
                 "excerpt": "Draining Bite is automatically acquired upon obtaining a Vasca Kavat ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Vasca Kavat"
               }
             }
           ],
@@ -237,6 +251,35 @@
     },
     "effectDetailsEn": [
       "Vasca Kavat inflicts 5 stacks of 切割Slash at 150% of its melee damage and restores 10% Health to itself."
+    ],
+    "effects": [
+      {
+        "stat": "stack-count",
+        "displayName": "异况层数",
+        "value": 5,
+        "unit": "层",
+        "mode": "none"
+      },
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 50,
+        "unit": "%"
+      },
+      {
+        "stat": "heal-percent",
+        "displayName": "最大生命",
+        "value": 10,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 20,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Nezha/NezhaTrailAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "风火飞轮强化：累积风火轮输出伤害的250%，并可释放形成一条持续 10秒的火焰之道 "
+      "风火飞轮强化：累积风火轮输出伤害的{effects.0-displayname}，并可释放形成一条持续 {effects.1-displayname}的火焰之道"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -255,6 +258,22 @@
     },
     "effectDetailsEn": [
       "Fire Walker Augment: Accumulate 250% of the damage Fire Walker deals, unleashing it in a trail of fire that lasts 10s."
+    ],
+    "effects": [
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 250,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 10,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

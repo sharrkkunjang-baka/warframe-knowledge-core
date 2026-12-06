@@ -11,14 +11,17 @@
       "categoryRefs": [
         "syndicatemod",
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "damagemod",
+        "meleedamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Syndicate/JawSwordMod",
     "maxRank": 3,
     "effectDetails": [
-      "+100% 近战伤害",
-      "+1 '真相'"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -137,6 +140,20 @@
     "effectDetailsEn": [
       "+100% Melee Damage",
       "+1 'Truth'"
+    ],
+    "effects": [
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 100,
+        "unit": "%"
+      },
+      {
+        "stat": "syndicate-effect",
+        "displayName": "'真相'",
+        "value": 1,
+        "unit": ""
+      }
     ]
   }
 ]

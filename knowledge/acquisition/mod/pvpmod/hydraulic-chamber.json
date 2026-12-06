@@ -14,7 +14,9 @@
       "categoryRefs": [
         "pvpmod",
         "shotgunmod",
-        "standardmod"
+        "standardmod",
+        "recoilcontrolmod",
+        "magazinemod"
       ]
     },
     "maxRank": 3,
@@ -23,8 +25,8 @@
     "pvpSlot": "Shotgun",
     "tradable": true,
     "effectDetails": [
-      "-60% 后坐力",
-      "-10% 弹匣容量"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -54,14 +56,14 @@
     ],
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "-60% 后坐力",
+        "stat": "recoil",
+        "displayName": "后坐力",
         "value": -60,
         "unit": "%"
       },
       {
-        "stat": "effect-2",
-        "displayName": "-10% 弹匣容量",
+        "stat": "magazine",
+        "displayName": "弹匣容量",
         "value": -10,
         "unit": "%"
       }

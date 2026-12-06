@@ -10,13 +10,22 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastmod",
+        "vulpaphylamod",
+        "crescentvulpaphylamod",
+        "exclusivemod",
+        "trackingmod",
+        "damagemultipliermod",
+        "physicaldamagemod",
+        "puncturedamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/CreaturePets/CreaturePrecepts/InfestedCatbrowGoreTossPrecept",
     "maxRank": 3,
     "effectDetails": [
-      "冲向 25 米内的敌人，造成 穿刺伤害并使其浮空 浮空的敌人会被抛向附近的敌人，额外造成相当于被抛敌人生命值 20% 的伤害，并使 5 米范围内的敌人增加 5 穿刺触率 "
+      "冲向 {effects.0-displayname}内的敌人，造成 {穿刺伤害图标}伤害并将敌人撞飞向其它敌人",
+      "被撞飞的敌人撞到其它敌人会对{effects.2-displayname}内的敌人造成 被撞飞敌人最大生命 {effects.1-displayname} 伤害，并施加 {effects.3-displayname}层{穿刺伤害图标}异况"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -89,6 +98,10 @@
                 "revisionId": 2696218,
                 "section": "Acquisition",
                 "excerpt": "Crescent Charge is automatically acquired upon obtaining a Crescent Vulpaphyla ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Crescent Vulpaphyla"
               }
             }
           ],
@@ -138,6 +151,36 @@
     },
     "effectDetailsEn": [
       "Charges an enemy within 25m dealing 穿刺Puncture Damage and lifting them. While lifted, enemy is flung at nearby foes dealing an additional 20% of the thrown enemy's health and adding 5 穿刺Puncture Status to enemies within 5m."
+    ],
+    "effects": [
+      {
+        "stat": "check-range",
+        "displayName": "检测范围",
+        "value": 25,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "damage-percent",
+        "displayName": "最大生命百分比",
+        "value": 20,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 5,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "puncture-damage",
+        "displayName": "{穿刺伤害图标}伤害",
+        "value": 5,
+        "unit": "",
+        "mode": "none"
+      }
     ]
   }
 ]

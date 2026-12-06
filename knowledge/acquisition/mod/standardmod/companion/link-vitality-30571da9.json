@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "linkmod",
+        "healthmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Sentinel/Kubrow/KubrowLinkHealthMaxMod",
     "maxRank": 10,
     "effectDetails": [
-      "生命值增加战甲最大生命值的 +125%"
+      "野兽获得战甲最大生命的 {effects.0}"
     ],
     "rarity": "Uncommon",
     "polarity": "vazarin",
@@ -319,6 +321,14 @@
     },
     "effectDetailsEn": [
       "Increase Health by +125% of Warframe's Max Health"
+    ],
+    "effects": [
+      {
+        "stat": "health-percentage",
+        "displayName": "点最大生命",
+        "value": 125,
+        "unit": "%"
+      }
     ]
   }
 ]

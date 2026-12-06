@@ -10,14 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "combomod",
+        "combodurationmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/WeaponGlaiveSecondaryHeadshotKillMod",
     "maxRank": 5,
     "effectDetails": [
-      " +5 秒连击时间",
-      "副手击杀会刷新连击倒计时"
+      "{effects.0}",
+      "副手击杀刷新连击倒计时"
     ],
     "rarity": "Uncommon",
     "polarity": "naramon",
@@ -163,6 +165,14 @@
     "effectDetailsEn": [
       "+5s Combo Duration",
       "On Kill with Secondary Weapon:\nReset Melee Combo Timer"
+    ],
+    "effects": [
+      {
+        "stat": "combo-duration",
+        "displayName": "连击时间",
+        "value": 5,
+        "unit": "秒"
+      }
     ]
   }
 ]

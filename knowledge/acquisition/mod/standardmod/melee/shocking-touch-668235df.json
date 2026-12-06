@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "elementaldamagemod",
+        "electricitydamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/WeaponElectricityDamageMod",
     "maxRank": 5,
     "effectDetails": [
-      "+90% 电击伤害"
+      "{effects.0}"
     ],
     "rarity": "Uncommon",
     "polarity": "naramon",
@@ -57,7 +59,7 @@
         "identity": {
           "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/WeaponElectricityDamageMod",
           "canonical": "Shocking Touch",
-          "displayName": "电击触点",
+          "displayName": "{电击伤害图标}触点",
           "maxRank": 5,
           "variant": "standard",
           "typeFolder": "melee"
@@ -1966,6 +1968,14 @@
     },
     "effectDetailsEn": [
       "+90% Electricity"
+    ],
+    "effects": [
+      {
+        "stat": "electricity",
+        "displayName": "{电击伤害图标}伤害",
+        "value": 90,
+        "unit": "%"
+      }
     ]
   }
 ]

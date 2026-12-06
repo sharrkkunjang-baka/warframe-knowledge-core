@@ -14,7 +14,8 @@
       "categoryRefs": [
         "pvpmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "shieldrechargemod"
       ]
     },
     "maxRank": 5,
@@ -23,7 +24,7 @@
     "pvpSlot": "WARFRAME",
     "tradable": true,
     "effectDetails": [
-      "以 100% 的比率转化至多 50 能量为过载护盾 "
+      "以 {effects.0-displayname} 的比率转化至多 {effects.1-displayname} 能量为过载护盾"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -53,10 +54,18 @@
     "conclaveTier": "Hurricane",
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "以 100% 的比率转化至多 50 能量为过载护盾 ",
+        "stat": "energy-to-overshields",
+        "displayName": "能量转化护盾比例",
         "value": 100,
-        "unit": "%"
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "energy-conversion-cap",
+        "displayName": "能量转化上限",
+        "value": 50,
+        "unit": "",
+        "mode": "none"
       }
     ],
     "tips": [],

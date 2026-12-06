@@ -10,13 +10,15 @@
       "category": "mod",
       "officialUniqueName": "/Lotus/Upgrades/Mods/Nightwave/NightwaveCephPrimaryAugmentMod",
       "categoryRefs": [
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Nightwave/NightwaveCephPrimaryAugmentMod",
     "maxRank": 5,
     "effectDetails": [
-      "命中目标的球体会立即爆炸，造成 90% 额外伤害，并有 18% 概率产生奇点，将更多目标吸入 球体不再弹跳或融合 "
+      "命中目标的球体会立即爆炸，造成 {effects.0-displayname} 额外伤害，并有 {effects.1-displayname} 概率产生奇点，将更多目标吸入 球体不再弹跳或融合"
     ],
     "rarity": "rare",
     "polarity": "madurai",
@@ -168,6 +170,22 @@
     "generator": {
       "name": "sync-current-wiki-supplements",
       "version": 1
-    }
+    },
+    "effects": [
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 90,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 18,
+        "unit": "%",
+        "mode": "none"
+      }
+    ]
   }
 ]

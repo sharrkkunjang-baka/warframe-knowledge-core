@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "energymaxmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/MonkeyKing/MonkeyPokeAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "天圣双身强化：长按来控制分身进行震地攻击，消耗 25 能量将周围 20 米内的敌人滞空 "
+      "{天圣双身图标}分身存在时：长按技能以消耗 {effects.0}令分身周围 {effects.1-displayname}内的敌人浮空 {effects.2-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -255,6 +258,29 @@
     },
     "effectDetailsEn": [
       "Celestial Twin Augment: Hold to command the twin to perform a slam attack suspending enemies in the air within 20m for 25 Energy."
+    ],
+    "effects": [
+      {
+        "stat": "energy",
+        "displayName": "能量",
+        "value": 25,
+        "unit": "点",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 20,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-duration",
+        "displayName": "滞空秒数",
+        "value": 6,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

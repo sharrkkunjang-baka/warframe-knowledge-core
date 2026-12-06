@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "criticalchancemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Berserker/LastStandAugmentTwoCard",
     "maxRank": 3,
     "effectDetails": [
-      "狂化爆发强化：伤害增加 200%，暴率增加 200% 「狂化爆发」持续时间 15 秒，并有相应的冷却 "
+      "狂化爆发强化：伤害增加 {effects.0-displayname}，暴率增加 {effects.0-displayname} 「狂化爆发」持续时间 {effects.1-displayname}，并有相应的冷却"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -222,6 +225,22 @@
     },
     "effectDetailsEn": [
       "Hysteria Augment: Damage increased by 200%, Critical Chance increased by 200%. Hysteria lasts for 15s, and receives a matching cooldown."
+    ],
+    "effects": [
+      {
+        "stat": "critical-chance",
+        "displayName": "暴率",
+        "value": 200,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 15,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

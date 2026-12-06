@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "parazonmod",
-        "standardmod"
+        "standardmod",
+        "lootmod",
+        "hackingmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/DataSpike/Cipher/OnHackLockersMod",
     "maxRank": 0,
     "effectDetails": [
-      "入侵后在 20 米范围内解锁 5 个储物柜"
+      "破解后解锁 {effects.0-displayname}内的 {effects.1-displayname}储物柜"
     ],
     "rarity": "Common",
     "polarity": "universal",
@@ -267,6 +269,22 @@
     },
     "effectDetailsEn": [
       "Unlock 5 lockers within 20m after Hacking"
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 20,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "target-count",
+        "displayName": "目标数量",
+        "value": 5,
+        "unit": "个",
+        "mode": "none"
+      }
     ]
   }
 ]

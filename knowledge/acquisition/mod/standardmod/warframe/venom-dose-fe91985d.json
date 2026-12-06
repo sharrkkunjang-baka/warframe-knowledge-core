@@ -11,13 +11,17 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "elementaldamagemod",
+        "corrosivedamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Saryn/PoisonAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "毒性孢子强化：对 15 米范围内队友施放可在 40 秒内增加 100% 的腐蚀伤害至其攻击 "
+      "毒性孢子强化：对 {effects.0-displayname}范围内队友施放可在 {effects.1-displayname}内增加 {effects.2}至其攻击"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -300,6 +304,28 @@
     },
     "effectDetailsEn": [
       "Spores Augment: Hold to cast will grant all allies within 15m an additional 100% 腐蚀Corrosive Damage to their attacks for 40s."
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 15,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 40,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "corrosive",
+        "displayName": "{腐蚀伤害图标}伤害",
+        "value": 100,
+        "unit": "%"
+      }
     ]
   }
 ]

@@ -10,13 +10,21 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "roboticmod",
+        "sentinelmod",
+        "heliosmod",
+        "exclusivemod",
+        "trackingmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/ThrowGlaivePrecept",
     "maxRank": 3,
     "effectDetails": [
-      "让赫利俄斯守护以 3 个机体组件来攻击 10 米距离内的敌人 "
+      "守护会攻击 {effects.0-displayname}内的敌人",
+      "配备分离时则可额外攻击 {effects.1-displayname}敌人 但每多攻击1名敌人就会多消耗1发弹匣",
+      "与突击模式冲突 且配备远程武器时仅射程差距",
+      "未配备任何攻击指令Mod时 无法攻击"
     ],
     "rarity": "Common",
     "polarity": "penjaga",
@@ -89,6 +97,10 @@
                 "revisionId": 2696115,
                 "section": "Acquisition",
                 "excerpt": "Targeting Receptor is automatically acquired upon obtaining Helios or Helios Prime ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Helios or Helios Prime"
               }
             }
           ],
@@ -215,6 +227,22 @@
     },
     "effectDetailsEn": [
       "Causes the Helios Sentinel to attack targets within 10m with 3 glaives."
+    ],
+    "effects": [
+      {
+        "stat": "enemy-count",
+        "displayName": "敌人数量",
+        "value": 3,
+        "unit": "个",
+        "mode": "none"
+      },
+      {
+        "stat": "check-range",
+        "displayName": "检测范围",
+        "value": 10,
+        "unit": "米",
+        "mode": "none"
+      }
     ]
   }
 ]

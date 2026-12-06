@@ -11,13 +11,15 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Priest/PriestCondemnAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "责难束缚强化：其他玩家在攻击被束缚住的敌人时，将触发100%「苦行加护」和「聚能焚炉」的技能效果 "
+      "责难束缚强化：其他玩家在攻击被束缚住的敌人时，将触发{effects.0-displayname}「苦行加护」和「聚能焚炉」的技能效果"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -200,6 +202,15 @@
     },
     "effectDetailsEn": [
       "Condemn Augment: Other players will trigger 100% of the effects of Penance and Thurible when attacking chained enemies."
+    ],
+    "effects": [
+      {
+        "stat": "buff-effectiveness",
+        "displayName": "技能效果比例",
+        "value": 100,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

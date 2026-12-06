@@ -11,13 +11,15 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Devourer/DevourerRegurgitateAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "剧烈反刍强化：被反刍的敌人最多弹跳 3 次，形成持续 8 秒的毒气云，并对附近的敌人造成 毒气异况"
+      "剧烈反刍强化：被反刍的敌人最多弹跳 {effects.0-displayname}，形成持续 {effects.1-displayname}的毒气云，并对附近的敌人造成 毒气异况"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -288,6 +290,22 @@
     },
     "effectDetailsEn": [
       "Regurgitate Augment: Regurgitated enemies bounce up to 3 times, creating gas clouds that last 8s and inflict nearby enemies with 毒气 Gas Status Effect."
+    ],
+    "effects": [
+      {
+        "stat": "target-count",
+        "displayName": "目标数量",
+        "value": 3,
+        "unit": "次",
+        "mode": "none"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 8,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

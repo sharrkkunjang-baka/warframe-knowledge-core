@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "healingmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Glass/GlassShatterAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "玻片风暴强化：每有一个目标受到影响，玻片风暴每秒恢复 15 血量 "
+      "玻片风暴强化：每有一个目标受到影响，玻片风暴每秒恢复 {effects.0-displayname} 血量"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -233,6 +236,15 @@
     },
     "effectDetailsEn": [
       "Splinter Storm Augment: For each target affected, Splinter Storm heals 15 Health/s."
+    ],
+    "effects": [
+      {
+        "stat": "health-restoration",
+        "displayName": "生命恢复比例",
+        "value": 15,
+        "unit": "",
+        "mode": "none"
+      }
     ]
   }
 ]

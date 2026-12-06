@@ -10,13 +10,19 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "healthmod",
+        "invulnerabilitymod",
+        "damagereductionmod",
+        "cooldownmod",
+        "crowdcontrolmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Sentinel/Kubrow/KubrowMasterBleedoutMod",
     "maxRank": 5,
     "effectDetails": [
-      "当你的生命值低于 35% 时，获得 10 秒的 75% 伤害减免，同时你的同伴变得无敌，并在 10 秒内吸引敌人火力 冷却 60 秒"
+      "战甲剩余生命低于 {effects.0-displayname} 时",
+      "战甲获得 {effects.1-displayname}的 {effects.2-displayname} 同伴进入{effects.3-displayname}无敌且不断嘲讽敌人 冷却 {effects.4-displayname}"
     ],
     "rarity": "Common",
     "polarity": "vazarin",
@@ -234,6 +240,43 @@
     },
     "effectDetailsEn": [
       "When your Health falls below 35%, gain 75% Damage Reduction for 10s while your Companion becomes invincible and draws fire to itself for 10s. 60s cooldown."
+    ],
+    "effects": [
+      {
+        "stat": "health",
+        "displayName": "最大生命",
+        "value": 35,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "invulnerability-duration",
+        "displayName": "无敌时间",
+        "value": 10,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "damage-reduction",
+        "displayName": "减伤",
+        "value": 75,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 10,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 60,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

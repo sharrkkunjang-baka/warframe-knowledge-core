@@ -10,14 +10,17 @@
       "category": "mod",
       "categoryRefs": [
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "combomod",
+        "initialcombomod",
+        "finisherdamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/WeaponMeleeStealthLethalMod",
     "maxRank": 3,
     "effectDetails": [
-      "+16 初始连击",
-      "+100% 处决伤害"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -560,6 +563,20 @@
     "effectDetailsEn": [
       "+16 Initial Combo",
       "+100% Finisher Damage"
+    ],
+    "effects": [
+      {
+        "stat": "initial-combo",
+        "displayName": "初始连击",
+        "value": 16,
+        "unit": "点"
+      },
+      {
+        "stat": "finisher-damage",
+        "displayName": "处决伤害",
+        "value": 100,
+        "unit": "%"
+      }
     ]
   }
 ]

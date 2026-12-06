@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "parazonmod",
-        "standardmod"
+        "standardmod",
+        "scanningmod",
+        "kdrivetrickmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/DataSpike/Potency/GainAntivirusLargeOnSingleUseMod",
     "maxRank": 3,
     "effectDetails": [
-      "获得 15% 查杀进度并获得 10,000 霍币"
+      "处决I系玄骸时 {effects.0} {effects.1}"
     ],
     "rarity": "Common",
     "polarity": "universal",
@@ -176,6 +178,22 @@
     },
     "effectDetailsEn": [
       "Gain 15% Disinfection and gain 10,000 Höllars"
+    ],
+    "effects": [
+      {
+        "stat": "scan-progress",
+        "displayName": "查杀进度",
+        "value": 15,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "credit",
+        "displayName": "现金",
+        "value": 1,
+        "unit": "万",
+        "mode": "none"
+      }
     ]
   }
 ]

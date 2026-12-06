@@ -10,13 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "archgunmod",
-        "standardmod"
+        "standardmod",
+        "fireratemod",
+        "reloadspeedmod",
+        "chargeattackmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingHeadshotKillAmmoEfficiencyMod",
     "maxRank": 5,
     "effectDetails": [
-      "爆头击杀后： +50% 射速 / 蓄力速度 +100% 装填速度 持续 9 秒"
+      "爆头击杀后： {effects.0} / {effects.3} {effects.1} 持续 {effects.2-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -134,6 +137,33 @@
     },
     "effectDetailsEn": [
       "On Headshot Kill:\n+50% Fire/Charge Rate\n+100% Reload Speed for 9s"
+    ],
+    "effects": [
+      {
+        "stat": "fire-rate",
+        "displayName": "射速",
+        "value": 50,
+        "unit": "%"
+      },
+      {
+        "stat": "reload-speed",
+        "displayName": "装填速度",
+        "value": 100,
+        "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 9,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "charge-rate",
+        "displayName": "蓄力速度",
+        "value": 50,
+        "unit": "%"
+      }
     ]
   }
 ]

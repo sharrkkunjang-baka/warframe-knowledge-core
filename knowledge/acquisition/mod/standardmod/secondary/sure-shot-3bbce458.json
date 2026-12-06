@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "statuschancemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Pistol/WeaponStunChanceMod",
     "maxRank": 5,
     "effectDetails": [
-      "+90% 触率"
+      "{effects.0}"
     ],
     "rarity": "Uncommon",
     "polarity": "vazarin",
@@ -135,7 +136,7 @@
               },
               "sourceCanonical": "Electric Crawler",
               "sourceEntityId": "enemy.electric-crawler",
-              "sourceDisplayName": "电击爬行者"
+              "sourceDisplayName": "{电击伤害图标}爬行者"
             },
             {
               "type": "enemy-drop",
@@ -322,6 +323,14 @@
     },
     "effectDetailsEn": [
       "+90% Status Chance"
+    ],
+    "effects": [
+      {
+        "stat": "status-chance",
+        "displayName": "触率",
+        "value": 90,
+        "unit": "%"
+      }
     ]
   }
 ]

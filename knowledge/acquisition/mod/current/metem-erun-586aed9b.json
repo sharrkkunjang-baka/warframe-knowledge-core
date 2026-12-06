@@ -10,14 +10,16 @@
       "category": "mod",
       "officialUniqueName": "/Lotus/Upgrades/Mods/Antiques/SuperSpeedSchools",
       "categoryRefs": [
-        "standardmod"
+        "standardmod",
+        "movementspeedmod",
+        "operatormod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Antiques/SuperSpeedSchools",
     "maxRank": 5,
     "effectDetails": [
-      "增加指挥官冲刺速度 30%",
-      "每种独特学派的 Mod 可 +5% 的加成"
+      "增加指挥官冲刺速度 {effects.0-displayname}",
+      "每种独特学派的 Mod 可 {effects.1.amount} 的加成"
     ],
     "rarity": null,
     "polarity": null,
@@ -52,7 +54,7 @@
               "npcId": "npc.marie",
               "locationId": "hub.sanctum-anatomica",
               "sourceCanonical": "Marie at La Cathédrale, Sanctum Anatomica",
-              "sourceDisplayName": "始源星系解剖圣所拉卡瑟德拉勒的玛丽轮换商店",
+              "sourceDisplayName": "{Tau伤害图标}伤害抗性解剖圣所拉卡瑟德拉勒的玛丽轮换商店",
               "availability": "rotating",
               "requirements": {
                 "type": "currency",
@@ -458,6 +460,21 @@
     "generator": {
       "name": "sync-current-wiki-supplements",
       "version": 1
-    }
+    },
+    "effects": [
+      {
+        "stat": "utility-sprint-speed",
+        "displayName": "冲刺",
+        "value": 30,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "school-bonus",
+        "displayName": "学派加成",
+        "value": 5,
+        "unit": "%"
+      }
+    ]
   }
 ]

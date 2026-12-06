@@ -10,13 +10,22 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastmod",
+        "kubrowmod",
+        "predasitemod",
+        "medjaypredasitemod",
+        "exclusivemod",
+        "trackingmod",
+        "flatdamagemod",
+        "movementspeedmod",
+        "cooldownmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/CreaturePets/CreaturePrecepts/InfestedPredatorFinisherSporesPrecept",
     "maxRank": 3,
     "effectDetails": [
-      "冲向 30 米内的敌人，造成 160 点伤害这会释放出影响 15 米范围内敌人的孢子，使他们处于可处决状态，并使其减速 50% 持续 10 秒"
+      "战斗时：每 {effects.5-displaynmame} 便会冲向{effects.0-displayname}米内的1名敌人 造成 {effects.1} 并使{effects.2-displayname}内的敌人可被处决且降低 {effects.3} 持续 {effects.4-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -89,6 +98,10 @@
                 "revisionId": 2699552,
                 "section": "Acquisition",
                 "excerpt": "Paralytic Spores is automatically acquired upon obtaining a Medjay Predasite ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Medjay Predasite"
               }
             }
           ],
@@ -149,6 +162,50 @@
     },
     "effectDetailsEn": [
       "Charges at an enemy within 30m dealing 160 damage.  This releases spores that affect enemies within 15m, opening to them Melee Finishers, and slowing them by 50% for 10s"
+    ],
+    "effects": [
+      {
+        "stat": "check-range",
+        "displayName": "检测范围",
+        "value": 30,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "flat-damage",
+        "displayName": "伤害",
+        "value": 160,
+        "unit": "点",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 15,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "movespeed",
+        "displayName": "移速",
+        "value": 50,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "debuff-duration",
+        "displayName": "减益持续",
+        "value": 10,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 20,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

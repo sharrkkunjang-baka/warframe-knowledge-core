@@ -10,13 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "combomod",
+        "combocountmod",
+        "blockingmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Warframe/AvatarAutoParryMod",
     "maxRank": 10,
     "effectDetails": [
-      "格挡时 +100% 连击数几率"
+      "格挡时 {effects.0}"
     ],
     "rarity": "Rare",
     "polarity": "vazarin",
@@ -231,6 +234,14 @@
     },
     "effectDetailsEn": [
       "+100% Combo Count Chance while Blocking"
+    ],
+    "effects": [
+      {
+        "stat": "combo-count-chance",
+        "displayName": "连击数几率",
+        "value": 100,
+        "unit": "%"
+      }
     ]
   }
 ]

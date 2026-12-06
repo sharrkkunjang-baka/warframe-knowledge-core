@@ -14,7 +14,9 @@
       "categoryRefs": [
         "pvpmod",
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "damagemod",
+        "meleedamagemod"
       ]
     },
     "maxRank": 5,
@@ -23,7 +25,7 @@
     "pvpSlot": "Melee",
     "tradable": true,
     "effectDetails": [
-      "被击杀的敌人不久后会爆炸，造成 300 伤害"
+      "被击杀的敌人不久后会爆炸，造成 {effects.0}"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -53,10 +55,11 @@
     "conclaveTier": "Whirlwind",
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "被击杀的敌人不久后会爆炸，造成 300 伤害",
+        "stat": "damage",
+        "displayName": "基伤",
         "value": 300,
-        "unit": ""
+        "unit": "",
+        "mode": "none"
       }
     ],
     "tips": [],

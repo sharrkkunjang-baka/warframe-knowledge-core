@@ -10,13 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "posturemod",
-        "standardmod"
+        "standardmod",
+        "physicaldamagemod",
+        "impactdamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/BeastWeapons/Stances/BeastPersistentStance",
     "maxRank": 3,
     "effectDetails": [
-      "同伴会选择一个目标，然后无情地攻击它 +40% 冲击伤害"
+      "仇恨更加稳定但仍会因使用技能而变更",
+      "{effects.0}"
     ],
     "rarity": "Common",
     "polarity": "penjaga",
@@ -169,6 +172,14 @@
     },
     "effectDetailsEn": [
       "The companion will pick a target and then attack it relentlessly. +40% Impact Damage"
+    ],
+    "effects": [
+      {
+        "stat": "impact-damage",
+        "displayName": "{冲击伤害图标}伤害",
+        "value": 40,
+        "unit": "%"
+      }
     ]
   }
 ]

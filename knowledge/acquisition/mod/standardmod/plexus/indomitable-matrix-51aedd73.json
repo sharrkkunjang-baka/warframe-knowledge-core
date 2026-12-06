@@ -10,13 +10,17 @@
       "category": "mod",
       "categoryRefs": [
         "plexusmod",
-        "standardmod"
+        "standardmod",
+        "shieldmod",
+        "armormod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Railjack/Piloting/ZektiSiegeMatrixAura",
     "maxRank": 5,
     "effectDetails": [
-      "-18% 舰体缺口发生几率 +22% 舰体产生缺口时的护盾再生速度 当舰体低于 53% 时，+30% 护甲"
+      "{effects.0}",
+      "缺口发生时：{effects.1}",
+      "航道星舰剩余生命当低于 {effects.2-displayname} 时：{effects.3}"
     ],
     "rarity": "Uncommon",
     "polarity": "naramon",
@@ -438,6 +442,33 @@
     },
     "effectDetailsEn": [
       "-18% Breach Chance\n+22% Shield Regen during Breach\n+30% Armor when below 53% Hull"
+    ],
+    "effects": [
+      {
+        "stat": "breach-chance",
+        "displayName": "舰体缺口出现几率",
+        "value": -18,
+        "unit": "%"
+      },
+      {
+        "stat": "shields",
+        "displayName": "护盾恢复速度",
+        "value": 22,
+        "unit": "%"
+      },
+      {
+        "stat": "ship-health",
+        "displayName": "航道星舰剩余生命",
+        "value": 53,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "armor",
+        "displayName": "护甲",
+        "value": 30,
+        "unit": "%"
+      }
     ]
   }
 ]

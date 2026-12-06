@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "reloadspeedmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/Event/Nightwave/NightwaveTigrisAugmentMod",
     "maxRank": 5,
     "effectDetails": [
-      "如果 5 发弹片命中弱点，会提高 +120% 的装填速度 持续 3 秒"
+      "单发开火有 {effects.0-displayname}弹头命中弱点时：{effects.1} 持续 {effects.2-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -179,6 +181,28 @@
     },
     "effectDetailsEn": [
       "If 5 pellets are headshots, increase reload speed by +120% for 3s."
+    ],
+    "effects": [
+      {
+        "stat": "hit-count",
+        "displayName": "命中次数",
+        "value": 5,
+        "unit": "发",
+        "mode": "none"
+      },
+      {
+        "stat": "reload-speed",
+        "displayName": "装填速度",
+        "value": 120,
+        "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 3,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

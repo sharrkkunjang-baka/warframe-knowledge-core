@@ -10,13 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "necramechmod",
-        "standardmod"
+        "standardmod",
+        "healthmod",
+        "healingmod",
+        "cooldownmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Necromech/NecromechRegenOnLowHealthMod",
     "maxRank": 3,
     "effectDetails": [
-      "当生命值低于 20% 时，每秒恢复 10% 点生命 持续 3 秒 冷却 15 秒"
+      "剩余生命低于 {effects.0-displayname} 时：+最大生命的{effects.1} 持续 {effects.2-displayname} 冷却 {effects.3-displayname}"
     ],
     "rarity": "Uncommon",
     "polarity": "vazarin",
@@ -180,6 +183,35 @@
     },
     "effectDetailsEn": [
       "Restore 10% Health/s over 3s when Health drops below 20%. 15s Cooldown."
+    ],
+    "effects": [
+      {
+        "stat": "health-required",
+        "displayName": "触发血量",
+        "value": 20,
+        "unit": "%"
+      },
+      {
+        "stat": "heal-percent",
+        "displayName": "每秒回血",
+        "value": 10,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 3,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 15,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

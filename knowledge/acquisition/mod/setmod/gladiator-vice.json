@@ -14,7 +14,10 @@
       "categoryRefs": [
         "setmod",
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "attackspeedmod",
+        "combomod",
+        "criticalchancemod"
       ]
     },
     "maxRank": 5,
@@ -22,7 +25,7 @@
     "setFamily": "Gladiator Set",
     "tradable": true,
     "effectDetails": [
-      "++30% 攻击速度"
+      "{effects.0}"
     ],
     "preferredSource": "Earth/Cetus (Level 20 - 40 Cetus Bounty), Rotation C",
     "prerequisites": [],
@@ -54,7 +57,7 @@
     "effects": [
       {
         "stat": "attack-speed",
-        "displayName": "++30% 攻击速度",
+        "displayName": "攻速",
         "value": 30,
         "unit": "%"
       }
@@ -342,18 +345,9 @@
         ]
       }
     },
-    "setBonusDetails": [
-      "连击倍率可叠加 10% 近战暴率 "
-    ],
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Upgrades/WarframeGladiatorSetDesc",
-      "representativeCanonical": "Gladiator Aegis"
-    },
     "effectDetailsEn": [
       "+30% Attack Speed"
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/gladiator-set.json"
   }
 ]

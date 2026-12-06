@@ -11,13 +11,15 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Priest/PriestPactAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "庇佑圣约强化：爆头击杀可延长暴率加成时间 3 秒"
+      "庇佑圣约强化：爆头击杀可延长暴率加成时间 {effects.0-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -212,6 +214,15 @@
     },
     "effectDetailsEn": [
       "Covenant Augment: Headshot kills increase Critical Chance bonus duration by 3s."
+    ],
+    "effects": [
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 3,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

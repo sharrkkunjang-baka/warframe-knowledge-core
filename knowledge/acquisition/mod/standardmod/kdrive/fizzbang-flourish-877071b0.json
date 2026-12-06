@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "kdrivemod",
-        "standardmod"
+        "standardmod",
+        "kdrivetrickmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Hoverboard/HBFireWorksMod",
     "maxRank": 3,
     "effectDetails": [
-      "当完成一项超越 200 点的技巧便会烛发烟花 "
+      "当完成一项超越 {effects.0-displayname}的技巧便会烛发烟花"
     ],
     "rarity": "Common",
     "polarity": "vazarin",
@@ -88,6 +89,15 @@
         "reviewStatus": "draft",
         "reviewedBy": []
       }
-    }
+    },
+    "effects": [
+      {
+        "stat": "trick-score-threshold",
+        "displayName": "技巧分数门槛",
+        "value": 200,
+        "unit": "点",
+        "mode": "none"
+      }
+    ]
   }
 ]

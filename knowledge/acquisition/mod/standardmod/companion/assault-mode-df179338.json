@@ -10,13 +10,17 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "roboticmod",
+        "sentinelmod",
+        "trackingmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/SentinelAttack",
     "maxRank": 5,
     "effectDetails": [
-      "守护会攻击 30 米范围内的第一名可视敌人 "
+      "守护会攻击 {effects.0-displayname}内的敌人",
+      "未配备任何攻击指令Mod时 无法攻击"
     ],
     "rarity": "Common",
     "polarity": "penjaga",
@@ -75,6 +79,26 @@
             }
           },
           "methods": [
+            {
+              "type": "companion-included",
+              "sourceItemCanonical": "any Sentinel",
+              "chance": null,
+              "quantity": 1,
+              "availability": "guaranteed-when-requirements-met",
+              "reviewStatus": "approved",
+              "provenance": {
+                "source": "user-provided-wiki-screenshot",
+                "pageTitle": "Assault Mode",
+                "url": "https://wiki.warframe.com/w/Assault_Mode",
+                "section": "Acquisition",
+                "attachment": "codex-clipboard-5c8a5995-4fda-4e39-9acb-e3857018e54d.png",
+                "excerpt": "Assault Mode is automatically acquired upon obtaining any Sentinel."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "any Sentinel"
+              }
+            },
             {
               "type": "enemy-drop",
               "dropTableChance": 0.03,
@@ -710,6 +734,15 @@
     },
     "effectDetailsEn": [
       "Sentinel will attack the first visible enemy within 30m."
+    ],
+    "effects": [
+      {
+        "stat": "check-range",
+        "displayName": "范围",
+        "value": 30,
+        "unit": "米",
+        "mode": "none"
+      }
     ]
   }
 ]

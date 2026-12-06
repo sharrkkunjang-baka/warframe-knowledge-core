@@ -10,13 +10,38 @@
       "category": "mod",
       "categoryRefs": [
         "plexusmod",
-        "standardmod"
+        "standardmod",
+        "railjackbattlemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Railjack/Abilities/CrewShipBlackHoleAbilityCard",
     "maxRank": 10,
     "effectDetails": [
-      "一个能将敌人吸引进来造成伤害的黑洞 "
+      "发射投射物 在 {effects.0-displayname}内持续将 {effects.1-displayname}内的敌人拉向中央并缴械",
+      "每秒对它们造成 {effects.2}"
+    ],
+    "effects": [
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 20,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-range",
+        "displayName": "吸引范围",
+        "value": 100,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "flat-damage",
+        "displayName": "伤害",
+        "value": 200,
+        "unit": "点",
+        "mode": "none"
+      }
     ],
     "rarity": "Rare",
     "polarity": "universal",

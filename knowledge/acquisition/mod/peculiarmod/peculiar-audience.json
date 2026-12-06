@@ -12,7 +12,9 @@
         "peculiarmod",
         "exilusmod",
         "othermod",
-        "standardmod"
+        "standardmod",
+        "cooldownmod",
+        "cosmeticmod"
       ]
     },
     "maxRank": 5,
@@ -21,11 +23,19 @@
         "stat": "trigger-chance",
         "displayName": "击杀触率",
         "value": 60,
-        "unit": "%"
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 20,
+        "unit": "秒",
+        "mode": "none"
       }
     ],
     "effectDetails": [
-      "击杀敌人时60%几率播放扎里曼小女孩的笑声；冷却20秒"
+      "击杀敌人时{effects.0-displayname}几率播放扎里曼小女孩的笑声；冷却{effects.1-displayname}"
     ],
     "prerequisites": [
       "等待虚空商人的轮换库存出现该 Mod",

@@ -15,7 +15,9 @@
         "setmod",
         "exilusmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "parkourmod",
+        "slamdamagemod"
       ]
     },
     "maxRank": 5,
@@ -23,8 +25,8 @@
     "setFamily": "Nira's Set",
     "tradable": true,
     "effectDetails": [
-      "+15% 跑酷",
-      "+15% 空中瞄准/攀墙持续时间"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "preferredSource": "Earth/Cetus (Level 50 - 70 Cetus Bounty), Rotation C",
     "prerequisites": [],
@@ -56,13 +58,13 @@
     "effects": [
       {
         "stat": "parkour-velocity",
-        "displayName": "+15% 跑酷",
+        "displayName": "跑酷",
         "value": 15,
         "unit": "%"
       },
       {
         "stat": "aim-glide-duration",
-        "displayName": "+15% 空中瞄准/攀墙持续时间",
+        "displayName": "悬浮/攀墙时间",
         "value": 15,
         "unit": "%"
       }
@@ -353,19 +355,10 @@
         ]
       }
     },
-    "setBonusDetails": [
-      "增加 100% 震地攻击伤害"
-    ],
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Upgrades/NiraSetBonus",
-      "representativeCanonical": "Nira's Anguish"
-    },
     "effectDetailsEn": [
       "+15% to Parkour Velocity",
       "+15% Aim Glide/Wall Latch Duration"
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/niras-set.json"
   }
 ]

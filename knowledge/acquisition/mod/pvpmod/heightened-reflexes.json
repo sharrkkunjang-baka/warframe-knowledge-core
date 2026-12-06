@@ -14,7 +14,9 @@
       "categoryRefs": [
         "pvpmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "castingspeedmod",
+        "efficiencymod"
       ]
     },
     "maxRank": 3,
@@ -23,8 +25,8 @@
     "pvpSlot": "WARFRAME",
     "tradable": true,
     "effectDetails": [
-      "+20% 施放速度",
-      "-20% 效率"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -54,14 +56,14 @@
     ],
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "+20% 施放速度",
+        "stat": "casting-speed",
+        "displayName": "施放速度",
         "value": 20,
         "unit": "%"
       },
       {
-        "stat": "effect-2",
-        "displayName": "-20% 效率",
+        "stat": "ability-efficiency",
+        "displayName": "效率",
         "value": -20,
         "unit": "%"
       }

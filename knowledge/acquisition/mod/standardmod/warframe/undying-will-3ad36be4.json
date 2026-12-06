@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "revivemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Warframe/AvatarBleedoutDelayMod",
     "maxRank": 5,
     "effectDetails": [
-      "+42% 倒地出血减慢率"
+      "{effects.0}"
     ],
     "rarity": "Rare",
     "polarity": "vazarin",
@@ -275,7 +276,7 @@
               },
               "sourceCanonical": "Shock Draga",
               "sourceEntityId": "enemy.shock-draga",
-              "sourceDisplayName": "电击疏浚兵"
+              "sourceDisplayName": "{电击伤害图标}疏浚兵"
             },
             {
               "type": "enemy-drop",
@@ -446,6 +447,14 @@
     },
     "effectDetailsEn": [
       "+42% Bleedout Reduction"
+    ],
+    "effects": [
+      {
+        "stat": "bleedout-duration",
+        "displayName": "倒地出血减慢率",
+        "value": 42,
+        "unit": "%"
+      }
     ]
   }
 ]

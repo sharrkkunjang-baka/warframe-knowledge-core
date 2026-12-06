@@ -91,7 +91,13 @@ function textScore(query, candidate) {
   if (q === c) return 300;
   const qPinyin = mixedPinyin(query), cPinyin = compactPinyin(candidate);
   if (qPinyin && cPinyin && qPinyin === cPinyin) return 290;
-  if (qPinyin.length >= 3 && cPinyin.startsWith(qPinyin)) return 175 + qPinyin.length / cPinyin.length * 20;
+  // Chinese input must end on a syllable boundary: hu/jia is not hu/jiao.
+  if (qPinyin.length >= 3 && cPinyin.startsWith(qPinyin)) {
+    const candidateTokens = HAN_RE.test(query) ? pinyinTokens(candidate) : [];
+    if (!HAN_RE.test(query) || pinyinTokens(query).every((token, index) => token === candidateTokens[index])) {
+      return 175 + qPinyin.length / cPinyin.length * 20;
+    }
+  }
   if (c.startsWith(q)) return 180 + q.length / c.length * 20;
   if (q.startsWith(c) && c.length >= 2) return 160 + c.length / q.length * 20;
   const shared = [...new Set(q)].filter(char => c.includes(char)).length;
@@ -114,6 +120,10 @@ function phoneticScore(query, candidate) {
   if (!q.length || !c.length) return -Infinity;
   const matched = lcsLength(q, c);
   if (!matched) return -Infinity;
+  // Do not let fuzzy scoring re-admit the same split-syllable prefix rejected
+  // by textScore. Other fuzzy names (including extra descriptive words) stay valid.
+  if (HAN_RE.test(query) && compactPinyin(candidate).startsWith(mixedPinyin(query))
+    && q.some((token, index) => token !== c[index])) return -Infinity;
   let prefix = 0;
   while (prefix < Math.min(q.length, c.length) && q[prefix] === c[prefix]) prefix++;
   let longest = 0;

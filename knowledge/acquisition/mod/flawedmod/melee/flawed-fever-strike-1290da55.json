@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "flawedmod",
-        "meleemod"
+        "meleemod",
+        "elementaldamagemod",
+        "toxindamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/Beginner/WeaponToxinDamageModBeginner",
     "maxRank": 3,
     "effectDetails": [
-      "+60% 毒素伤害"
+      "{effects.0}"
     ],
     "rarity": "Uncommon",
     "polarity": "naramon",
@@ -91,6 +93,14 @@
     },
     "effectDetailsEn": [
       "+60% Toxin"
+    ],
+    "effects": [
+      {
+        "stat": "toxin",
+        "displayName": "{毒素伤害图标}伤害",
+        "value": 60,
+        "unit": "%"
+      }
     ]
   }
 ]

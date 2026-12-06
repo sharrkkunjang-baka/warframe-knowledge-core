@@ -14,7 +14,14 @@
       "categoryRefs": [
         "setmod",
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastmod",
+        "kubrowmod",
+        "helminthchargermod",
+        "exclusivemod",
+        "healthmod",
+        "statusapplicationmod",
+        "summonmod"
       ]
     },
     "maxRank": 3,
@@ -22,7 +29,9 @@
     "setFamily": "Strain Set",
     "tradable": true,
     "effectDetails": [
-      "蛆虫死亡时会爆裂，对 8 米内的敌人造成其中一名敌人当前生命值 4% 的腐蚀伤害"
+      "蛆虫死亡会对 {effects.1-displayname}内的敌人",
+      "造成其中随机一名敌人当前生命 {effects.0-displayname} 的{腐蚀伤害图标}伤害",
+      "但并非必定施加{腐蚀伤害图标}异况"
     ],
     "preferredSource": "Venus/Orb Vallis (Level 40 - 60 PROFIT-TAKER - PHASE 1), Rotation C",
     "prerequisites": [],
@@ -54,9 +63,17 @@
     "effects": [
       {
         "stat": "health",
-        "displayName": "蛆虫死亡时会爆裂，对 8 米内的敌人造成其中一名敌人当前生命值 4% 的腐蚀伤害",
+        "displayName": "最大生命",
         "value": 4,
-        "unit": "%"
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "target-count",
+        "displayName": "目标数量",
+        "value": 8,
+        "unit": "米",
+        "mode": "none"
       }
     ],
     "tips": [],
@@ -307,18 +324,9 @@
         ]
       }
     },
-    "setBonusDetails": [
-      "在 6 秒内生长至多 2 颗包囊，包囊每 25 秒会爆裂并生出一只蛆虫 "
-    ],
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Upgrades/StrainModSetBonus",
-      "representativeCanonical": "Strain Consume"
-    },
     "effectDetailsEn": [
       "Maggots explode on death, dealing 4% of an enemy's current Health as 腐蚀Corrosive Damage to any enemy within 8m."
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/strain-set.json"
   }
 ]

@@ -11,13 +11,17 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "combomod",
+        "combocountmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Excalibur/SlashDashAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "突斩强化：突斩时每击中一名敌人都会增加 8 的连击数 "
+      "突斩强化：突斩时每击中一名敌人都会增加 {effects.0-displayname} 的连击数"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -200,6 +204,15 @@
     },
     "effectDetailsEn": [
       "Slash Dash Augment: Each enemy hit during Slash Dash further increases your Melee Counter by 8."
+    ],
+    "effects": [
+      {
+        "stat": "combo-count",
+        "displayName": "连击数",
+        "value": 8,
+        "unit": "",
+        "mode": "none"
+      }
     ]
   }
 ]

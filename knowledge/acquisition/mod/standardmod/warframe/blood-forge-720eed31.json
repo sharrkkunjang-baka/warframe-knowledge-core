@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "reloadspeedmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Garuda/GarudaBloodAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "祭血仪式强化：Garuda 装备的武器被重新装填，最多可到 100% "
+      "{祭血仪式图标}：施放后立刻装填满手中武器"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -321,6 +324,15 @@
     },
     "effectDetailsEn": [
       "Bloodletting Augment: Garuda's equipped weapon is reloaded up to 100%."
+    ],
+    "effects": [
+      {
+        "stat": "reload",
+        "displayName": "装填比例",
+        "value": 100,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

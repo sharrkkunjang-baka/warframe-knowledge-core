@@ -14,7 +14,8 @@
       "categoryRefs": [
         "pvpmod",
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "crowdcontrolmod"
       ]
     },
     "maxRank": 3,
@@ -23,7 +24,7 @@
     "pvpSlot": "Melee",
     "tradable": true,
     "effectDetails": [
-      "当装备近战武器的时候，非导引模式下击中敌人会减缓敌人速度和禁止其跳跃持续 +2 秒"
+      "当装备近战武器的时候，非导引模式下击中敌人会减缓敌人速度和禁止其跳跃持续 {effects.0.amount}"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -52,10 +53,10 @@
     ],
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "当装备近战武器的时候，非导引模式下击中敌人会减缓敌人速度和禁止其跳跃持续 +2 秒",
+        "stat": "buff-duration",
+        "displayName": "效果持续",
         "value": 2,
-        "unit": ""
+        "unit": "秒"
       }
     ],
     "tips": [],

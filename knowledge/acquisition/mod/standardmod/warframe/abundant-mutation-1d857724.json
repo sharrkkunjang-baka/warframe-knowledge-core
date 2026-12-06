@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Infestation/InfestPassiveAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "被动强化：给 Nidus 增加最多 200 层突变适性  「不死」被动技能有 30 秒的冷却 "
+      "被动层数上限增加 {effects.0-displayname}",
+      "被动免死效果从无冷却变为 {effects.1-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -189,6 +192,22 @@
     },
     "effectDetailsEn": [
       "Passive Augment: Nidus gains an additional 200 max stacks of Mutation. Undying has a 30s cooldown."
+    ],
+    "effects": [
+      {
+        "stat": "stack-count",
+        "displayName": "层数",
+        "value": 200,
+        "unit": "层",
+        "mode": "none"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 30,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

@@ -10,13 +10,27 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastmod",
+        "kubrowmod",
+        "helminthchargermod",
+        "exclusivemod",
+        "elementaldamagemod",
+        "toxindamagemod",
+        "damagemod",
+        "healthmod",
+        "armormod",
+        "cooldownmod",
+        "statusapplicationmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/KubrowPetPrecepts/ChargerChargePrecept",
     "maxRank": 5,
     "effectDetails": [
-      "大嘴 疾冲者冲向敌人，对其行径路线上的所有敌人造成 160 伤害每击中一个敌人，它就会 +10% 近战伤害、最大生命值和护甲 持续 5 秒"
+      "每 {effects.3-displayname}向前冲刺 {effects.4-displayname} 期间碰撞会对对方造成 {effects.0}",
+      "技能每命中1名敌人便提升野兽 {effects.1} 持续 {effects.2-displayname}",
+      "不断碰撞敌人可对其造成多次伤害 造成伤害时施加{毒素伤害图标}异况",
+      "所造成伤害与异况仅受基伤Mod影响"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -89,6 +103,10 @@
                 "revisionId": 2696186,
                 "section": "Acquisition",
                 "excerpt": "Trample is automatically acquired upon obtaining a Helminth Charger ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Helminth Charger"
               }
             }
           ],
@@ -160,6 +178,42 @@
     },
     "effectDetailsEn": [
       "The Helminth Charger rushes an enemy, dealing 160 Damage to all in its path. It gains +10% Melee Damage, Max Health and Armor for every enemy hit for 5s."
+    ],
+    "effects": [
+      {
+        "stat": "toxin",
+        "displayName": "{毒素伤害图标}伤害",
+        "value": 160,
+        "unit": "点",
+        "mode": "none"
+      },
+      {
+        "stat": "buff",
+        "displayName": "基伤、最大生命与护甲",
+        "value": 10,
+        "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 5,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 8,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-duration",
+        "displayName": "冲刺持续",
+        "value": 2.5,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

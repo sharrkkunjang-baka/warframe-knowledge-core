@@ -11,13 +11,17 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "damagemod",
+        "efficiencymod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Yareli/YareliDisksAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "水形之刃强化：在施放中或冷却期间激活水形之刃以投掷单个刀刃 任意水形之刃击中的敌人都会增加投掷水形之刃 10% 的伤害在激活浪漪珊瑚时投掷不消耗能量 "
+      "水形之刃强化：在施放中或冷却期间激活水形之刃以投掷单个刀刃 任意水形之刃击中的敌人都会增加投掷水形之刃 {effects.0-displayname} 的伤害在激活浪漪珊瑚时投掷不消耗能量"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -332,6 +336,15 @@
     },
     "effectDetailsEn": [
       "Aquablades Augment: Activate Aquablades when the ability is in use or cooldown to throw one blade. Blades gain 10% damage when any Aquablade hits an enemy. No cost to throw with Merulina."
+    ],
+    "effects": [
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 10,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

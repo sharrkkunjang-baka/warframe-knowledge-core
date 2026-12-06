@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Tengu/DiveBombAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "顺风强化：施放顺风会重置 Zephyr 的旋身飞跃 每一个被击中的敌人将增加 100% 顺风的伤害落地后于地面两秒后伤害会被重置 "
+      "顺风强化：施放顺风会重置 Zephyr 的子弹跳 每一个被击中的敌人将增加 {effects.0-displayname} 顺风的伤害落地后于地面两秒后伤害会被重置"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -266,6 +269,15 @@
     },
     "effectDetailsEn": [
       "Tail Wind Augment: Casting Tail Wind resets Zephyr’s bullet jump. Each enemy hit increases Tail Wind Damage by 100%. Damage resets upon being on the ground for 2s."
+    ],
+    "effects": [
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 100,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

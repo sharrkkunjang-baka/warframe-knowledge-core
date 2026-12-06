@@ -15,7 +15,9 @@
         "setmod",
         "auramod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "damagemultipliermod",
+        "statusapplicationmod"
       ]
     },
     "maxRank": 5,
@@ -23,7 +25,8 @@
     "setFamily": "Mecha Set",
     "tradable": true,
     "effectDetails": [
-      "对被标记敌人造成 +150% 额外伤害"
+      "+{effects.0.value}{effects.0.unit} 对被标记敌人的伤害（独立乘区）",
+      "对战甲与武器起效 但野兽无效"
     ],
     "preferredSource": "Venus/Orb Vallis (Level 30 - 50 Orb Vallis Bounty), Rotation B",
     "prerequisites": [],
@@ -54,8 +57,8 @@
     ],
     "effects": [
       {
-        "stat": "damage",
-        "displayName": "对被标记敌人造成 +150% 额外伤害",
+        "stat": "great-damage",
+        "displayName": "伤害",
         "value": 150,
         "unit": "%"
       }
@@ -264,18 +267,9 @@
         ]
       }
     },
-    "setBonusDetails": [
-      "每隔 60 秒同伴将会标记一名目标 持续 3 秒 击杀被标记的目标会将其身上所受的状态作用于 7.5 米范围内的所有敌人 "
-    ],
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Upgrades/MechaModSetBonus",
-      "representativeCanonical": "Mecha Empowered"
-    },
     "effectDetailsEn": [
       "Squad deals +150% extra Damage against a Marked Enemy"
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/mecha-set.json"
   }
 ]

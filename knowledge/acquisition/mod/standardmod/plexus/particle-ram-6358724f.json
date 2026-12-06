@@ -10,13 +10,30 @@
       "category": "mod",
       "categoryRefs": [
         "plexusmod",
-        "standardmod"
+        "standardmod",
+        "railjackbattlemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Railjack/Abilities/CrewShipRamAbilityCard",
     "maxRank": 10,
     "effectDetails": [
-      "航道星舰的撞击装置在前进时会对所接触的任何东西造成伤害"
+      "进入导引状态持续耗蓝 移动时对周围敌人造成 {effects.0} 助推时额外造成 {effects.1-displayname}",
+      "再次施放以结束导引"
+    ],
+    "effects": [
+      {
+        "stat": "radiation",
+        "displayName": "{辐射伤害图标}伤害",
+        "value": 1000,
+        "unit": "点"
+      },
+      {
+        "stat": "effect",
+        "displayName": "伤害加成",
+        "value": 50,
+        "unit": "%",
+        "mode": "none"
+      }
     ],
     "rarity": "Rare",
     "polarity": "universal",

@@ -3,20 +3,22 @@
     "id": "knowledge.acquisition.mod.primed-bane-of-corpus-37e05f39",
     "kind": "knowledge",
     "module": "acquisition",
-    "title": "灭亡 科普斯 Prime",
+    "title": "灭亡 Corpus Prime",
     "subject": {
       "canonical": "Primed Bane Of Corpus",
-      "displayName": "灭亡 科普斯 Prime",
+      "displayName": "灭亡 Corpus Prime",
       "category": "mod",
       "categoryRefs": [
         "primemod",
-        "primarymod"
+        "primarymod",
+        "factiondamagemod",
+        "damagetocorpusmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/Expert/PrimedWeaponFactionDamageCorpus",
     "maxRank": 10,
     "effectDetails": [
-      "x1.55 对 科普斯 的伤害"
+      "{effects.0}"
     ],
     "rarity": "Legendary",
     "polarity": "madurai",
@@ -60,7 +62,7 @@
         "identity": {
           "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/Expert/PrimedWeaponFactionDamageCorpus",
           "canonical": "Primed Bane Of Corpus",
-          "displayName": "灭亡 科普斯 Prime",
+          "displayName": "灭亡 Corpus Prime",
           "maxRank": 10,
           "variant": "prime",
           "typeFolder": "primary"
@@ -194,6 +196,14 @@
     },
     "effectDetailsEn": [
       "x1.55 Damage to Corpus"
+    ],
+    "effects": [
+      {
+        "stat": "damage-to-corpus",
+        "displayName": "对 Corpus伤害",
+        "value": 1.55,
+        "unit": "x"
+      }
     ]
   }
 ]

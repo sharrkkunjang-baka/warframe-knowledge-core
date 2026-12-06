@@ -10,13 +10,17 @@
       "category": "mod",
       "categoryRefs": [
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "blastareamod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/Event/ProjectNightwatch/OgrisNightwatchMod",
     "maxRank": 5,
     "effectDetails": [
-      "火箭扩散为拥有 90% 爆炸范围的燃烧弹，造成 30% 伤害并持续 6 秒"
+      "命中产生 {effects.0-displayname}的燃烧弹 不断造成 {effects.1} 持续 {effects.2-displayname}",
+      "持续受触发时间影响 范围受爆炸范围 伤害仅受基伤Mod与外围乘区"
     ],
     "rarity": "Uncommon",
     "polarity": "madurai",
@@ -254,6 +258,29 @@
     },
     "effectDetailsEn": [
       "Rockets disperse napalm, inflicting 30% damage over 6s across 90% of the explosion area."
+    ],
+    "effects": [
+      {
+        "stat": "blast-radius",
+        "displayName": "爆炸半径",
+        "value": 90,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "damage",
+        "displayName": "伤害",
+        "value": 30,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 6,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

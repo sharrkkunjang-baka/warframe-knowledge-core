@@ -14,7 +14,8 @@
       "categoryRefs": [
         "pvpmod",
         "shotgunmod",
-        "standardmod"
+        "standardmod",
+        "damageconversionmod"
       ]
     },
     "maxRank": 3,
@@ -23,7 +24,7 @@
     "pvpSlot": "Shotgun",
     "tradable": true,
     "effectDetails": [
-      "将 20% 的伤害转换为切割伤害"
+      "将 {effects.0-displayname} 的伤害转换为切割伤害"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -53,10 +54,11 @@
     "conclaveTier": "Mistral",
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "将 20% 的伤害转换为切割伤害",
+        "stat": "damage-conversion-slash",
+        "displayName": "伤害转化比例",
         "value": 20,
-        "unit": "%"
+        "unit": "%",
+        "mode": "none"
       }
     ],
     "tips": [],

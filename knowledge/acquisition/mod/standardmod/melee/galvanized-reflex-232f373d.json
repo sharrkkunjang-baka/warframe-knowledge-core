@@ -10,14 +10,18 @@
       "category": "mod",
       "categoryRefs": [
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "heavyattackefficiencymod",
+        "combomod",
+        "initialcombomod",
+        "heavyattackmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/Expert/WeaponHeavyAttackEfficiencySPMod",
     "maxRank": 10,
     "effectDetails": [
-      "+50% 重击效率",
-      "击杀后 +20 初始连击 至多80 持续 20 秒"
+      "{effects.0}",
+      "击杀后 {effects.1} 至多{effects.2} {effects.3-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -141,6 +145,34 @@
     "effectDetailsEn": [
       "+50% Heavy Attack Efficiency",
       "On Melee Kill:\n+20 Initial Combo for 20s. Stacks up to 4x."
+    ],
+    "effects": [
+      {
+        "stat": "heavy-attack-efficiency",
+        "displayName": "重击效率",
+        "value": 50,
+        "unit": "%"
+      },
+      {
+        "stat": "initial-combo",
+        "displayName": "初始连击",
+        "value": 20,
+        "unit": "点"
+      },
+      {
+        "stat": "max-initial-combo",
+        "displayName": "最大初始连击",
+        "value": 80,
+        "unit": "点",
+        "mode": "none"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 20,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

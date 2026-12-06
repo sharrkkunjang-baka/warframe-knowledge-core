@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "shieldmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Warframe/AvatarShieldMaxMod",
     "maxRank": 10,
     "effectDetails": [
-      "+100% 护盾容量"
+      "{effects.0}"
     ],
     "rarity": "Common",
     "polarity": "vazarin",
@@ -469,7 +470,7 @@
               },
               "sourceCanonical": "Shock Draga",
               "sourceEntityId": "enemy.shock-draga",
-              "sourceDisplayName": "电击疏浚兵"
+              "sourceDisplayName": "{电击伤害图标}疏浚兵"
             },
             {
               "type": "enemy-drop",
@@ -827,6 +828,14 @@
     },
     "effectDetailsEn": [
       "+100% Shield Capacity"
+    ],
+    "effects": [
+      {
+        "stat": "shields",
+        "displayName": "最大护盾",
+        "value": 100,
+        "unit": "%"
+      }
     ]
   }
 ]

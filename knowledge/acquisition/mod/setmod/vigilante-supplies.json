@@ -15,7 +15,9 @@
         "setmod",
         "exilusmod",
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "ammopickupmod",
+        "criticaltiermod"
       ]
     },
     "maxRank": 5,
@@ -23,7 +25,7 @@
     "setFamily": "Vigilante Set",
     "tradable": true,
     "effectDetails": [
-      "将拾取的次要武器弹药转换为 30% 弹药拾取 "
+      "拾取副手弹药时：将其转为{effects.0-displayname}的主手弹药"
     ],
     "preferredSource": "Earth/Cetus (Level 20 - 40 Cetus Bounty), Rotation A",
     "prerequisites": [],
@@ -54,10 +56,11 @@
     ],
     "effects": [
       {
-        "stat": "vigilante-supplies-effect-1",
-        "displayName": "将拾取的次要武器弹药转换为 30% 弹药拾取 ",
+        "stat": "ammo-pickup",
+        "displayName": "弹药拾取",
         "value": 30,
-        "unit": "%"
+        "unit": "%",
+        "mode": "none"
       }
     ],
     "tips": [],
@@ -287,18 +290,9 @@
         ]
       }
     },
-    "setBonusDetails": [
-      "5% 的几率强化主要武器的暴击 "
-    ],
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Upgrades/WarframeVigilanteSetDesc",
-      "representativeCanonical": "Vigilante Armaments"
-    },
     "effectDetailsEn": [
       "Converts Secondary ammo pickups to 30% of Ammo Pick Up."
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/vigilante-set.json"
   }
 ]

@@ -10,13 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "roboticmod",
+        "houndmod",
+        "overguardmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/ZanukaPets/ZanukaPetPrecepts/ZanukaPetStealEximusPrecept",
     "maxRank": 5,
     "effectDetails": [
-      "猎犬可在 60 秒内施放与卓越者敌人相同的光环和技能，同时消减其超宏防护 50% "
+      "锁定1名卓越 攻击剥离其 {effects.1}并复制其卓越者能力给自己 持续 {effects.0-displayname} 无冷却"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -89,6 +92,10 @@
                 "revisionId": 2696138,
                 "section": "Acquisition",
                 "excerpt": "Null Audit is automatically acquired upon obtaining a Hound built with the Bhaira Model ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#hound-model",
+              "variables": {
+                "companionCanonical": "Bhaira Hound"
               }
             }
           ],
@@ -270,6 +277,22 @@
     },
     "effectDetailsEn": [
       "The Hound utilizes the same Aura and Abilities as an Eximus enemy for 60s, while stripping its Overguard by 50%."
+    ],
+    "effects": [
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 60,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "overguard",
+        "displayName": "超宏防护",
+        "value": 50,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

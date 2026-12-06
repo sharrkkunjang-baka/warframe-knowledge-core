@@ -10,13 +10,19 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastmod",
+        "kavatmod",
+        "damagemod",
+        "crowdcontrolmod",
+        "cooldownmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/CatbrowPetPrecepts/CatbrowPouncePrecept",
     "maxRank": 3,
     "effectDetails": [
-      "库娃扑向一名敌人，造成 90% 伤害及短暂晕眩 "
+      "拍打目标 造成常规攻击 {effects.0.amount}的伤害 与 {effects.1}",
+      "晕眩期间可被处决 冷却 {effects.2-displayname}"
     ],
     "rarity": "Uncommon",
     "polarity": "madurai",
@@ -177,6 +183,29 @@
     },
     "effectDetailsEn": [
       "The Kavat pounces at an enemy, dealing 90% Damage and stunning them for a short duration."
+    ],
+    "effects": [
+      {
+        "stat": "base-damage",
+        "displayName": "武器伤害",
+        "value": 90,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "stun-duration",
+        "displayName": "晕眩",
+        "value": 3.5,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 8,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "posturemod",
-        "standardmod"
+        "standardmod",
+        "statusdurationmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/BeastWeapons/Stances/BeastSpreadAttacksStance",
     "maxRank": 3,
     "effectDetails": [
-      "同伴喜欢在每次攻击后更换目标 +80% 异况持续时间"
+      "近战攻击后更换目标",
+      "{effects.0}"
     ],
     "rarity": "Common",
     "polarity": "penjaga",
@@ -169,6 +171,14 @@
     },
     "effectDetailsEn": [
       "The companion prefers to change its target after each attack. +80% Status Duration"
+    ],
+    "effects": [
+      {
+        "stat": "status-duration",
+        "displayName": "异况持续",
+        "value": 80,
+        "unit": "%"
+      }
     ]
   }
 ]

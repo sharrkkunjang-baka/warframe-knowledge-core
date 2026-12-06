@@ -14,7 +14,10 @@
       "categoryRefs": [
         "pvpmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "crowdcontrolmod"
       ]
     },
     "maxRank": 3,
@@ -23,7 +26,7 @@
     "pvpSlot": "Ash",
     "tradable": true,
     "effectDetails": [
-      "烟雾强化：致盲 4 米内的敌人 持续 3 秒"
+      "烟雾强化：致盲 {effects.0-displayname}内的敌人 持续 {effects.1-displayname}"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -53,10 +56,18 @@
     "conclaveTier": "Tempest",
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "烟雾强化：致盲 4 米内的敌人 持续 3 秒",
+        "stat": "effect-range",
+        "displayName": "效果范围",
         "value": 4,
-        "unit": ""
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 3,
+        "unit": "秒",
+        "mode": "none"
       }
     ],
     "tips": [],

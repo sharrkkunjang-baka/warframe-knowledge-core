@@ -10,13 +10,20 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "bondmod",
+        "elementaldamagemod",
+        "voiddamagemod",
+        "damagemod",
+        "operatormod",
+        "energymaxmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/VoidBond/VoidVinculum",
     "maxRank": 5,
     "effectDetails": [
-      "当指挥官或漂泊者造成伤害时，给同伴的攻击带来 60% 伤害和 30% 虚空伤害 持续 10 秒 此外，同伴的虚空伤害还能为指挥官或漂泊者增加 +30% 增幅器和能量效率 持续 5 秒"
+      "增幅器命中后： {effects.0}与{effects.1} 持续 {effects.2-displayname}",
+      "同伴造成{虚空伤害图标}伤害后：{effects.3} 持续 {effects.4-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -182,6 +189,41 @@
     },
     "effectDetailsEn": [
       "Damage dealt by Operator or Drifter grants 60% damage and 30% Void Damage to your Companion's attacks for 10s. Companion Void Damage adds +30% Amp and Energy Efficiency to Operator or Drifter for 5s."
+    ],
+    "effects": [
+      {
+        "stat": "void",
+        "displayName": "{虚空伤害图标}伤害",
+        "value": 30,
+        "unit": "%"
+      },
+      {
+        "stat": "companion-damage",
+        "displayName": "基伤",
+        "value": 60,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "operator-buff-duration",
+        "displayName": "同伴增益持续",
+        "value": 10,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "operator-energy-and-weapon",
+        "displayName": "指挥官与增幅器能量",
+        "value": 30,
+        "unit": "%"
+      },
+      {
+        "stat": "operator-buff-duration",
+        "displayName": "指挥官增益持续",
+        "value": 5,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

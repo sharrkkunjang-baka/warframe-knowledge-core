@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "attackspeedmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/WeaponCritFireRateBonusMod",
     "maxRank": 5,
     "effectDetails": [
-      "击杀后提升35%攻速，至多70% 持续10秒"
+      "击杀后：{effects.0} 至多 {effects.1-displayname} 持续 {effects.2-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -306,6 +307,29 @@
     },
     "effectDetailsEn": [
       "On Melee Kill:\n+35% Attack Speed for 10s. Stacks up to 2x."
+    ],
+    "effects": [
+      {
+        "stat": "attack-speed",
+        "displayName": "攻速",
+        "value": 35,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "maxinum-attack-speed",
+        "displayName": "最大攻速",
+        "value": 70,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 10,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "strengthmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Revenant/RevenantSentientAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "催眠外表强化：Revenant  +50% 催眠外表强度，给予经验分享范围内的友军最多 5 个充能 "
+      "催眠外表强化：Revenant  {effects.0.amount} 催眠外表强度，给予经验分享范围内的友军最多 {effects.1-displayname}充能"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -178,6 +181,21 @@
     },
     "effectDetailsEn": [
       "Mesmer Skin Augment: Revenant receives +50% Mesmer Skin Strength and allies within Affinity Range are granted a maximum of 5 charges."
+    ],
+    "effects": [
+      {
+        "stat": "ability-strength",
+        "displayName": "强度",
+        "value": 50,
+        "unit": "%"
+      },
+      {
+        "stat": "target-count",
+        "displayName": "目标数量",
+        "value": 5,
+        "unit": "个",
+        "mode": "none"
+      }
     ]
   }
 ]

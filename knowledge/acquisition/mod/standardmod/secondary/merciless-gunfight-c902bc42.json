@@ -10,14 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "criticaldamagemod",
+        "punchthroughmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Pistol/DualStat/CriticalDamagePunchThroughMod",
     "maxRank": 5,
     "effectDetails": [
-      "+45% 暴伤",
-      "+1.2 穿透"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -168,6 +170,20 @@
     "effectDetailsEn": [
       "+45% Critical Damage",
       "+1.2 Punch Through"
+    ],
+    "effects": [
+      {
+        "stat": "critical-damage",
+        "displayName": "暴伤",
+        "value": 45,
+        "unit": "%"
+      },
+      {
+        "stat": "punch-through",
+        "displayName": "穿透",
+        "value": 1.2,
+        "unit": ""
+      }
     ]
   }
 ]

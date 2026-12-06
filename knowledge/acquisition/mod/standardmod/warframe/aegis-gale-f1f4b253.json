@@ -11,13 +11,17 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "shieldmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/IronFrame/IronFrameEruptionAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "神盾风暴强化：在神盾风暴期间，野火燎原具有次要射击模式 该爆炸造成的额外伤害等于 Hildryn 最大护盾的 15% "
+      "{神盾风暴图标}：显赫武器按下次要射击键以立刻射出4发投射物",
+      "次要射击基础伤害会附加上 {effects.0} 其投射物为满蓄时的面板"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -128,6 +132,15 @@
     },
     "effectDetailsEn": [
       "Aegis Storm Augment: Balefire has an Alternate Fire during Aegis Storm. The blast deals 15% of Hildryn's Max Shield as additional damage."
+    ],
+    "effects": [
+      {
+        "stat": "shield-to-base-damage",
+        "displayName": "最大护盾",
+        "value": 15,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

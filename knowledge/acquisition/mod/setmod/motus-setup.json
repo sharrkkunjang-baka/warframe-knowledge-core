@@ -14,7 +14,11 @@
       "categoryRefs": [
         "setmod",
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "criticalchancemod",
+        "statuschancemod",
+        "parkourmod",
+        "knockdownresistancemod"
       ]
     },
     "maxRank": 3,
@@ -22,7 +26,7 @@
     "setFamily": "Motus Set",
     "tradable": true,
     "effectDetails": [
-      "二段跳或旋身飞跃落地后获得 100% 暴击和触率 持续 4 秒"
+      "二段跳或子弹跳落地后 {effects.0} 持续 {effects.1-displayname}"
     ],
     "preferredSource": "Jupiter/Ganymede (Disruption), Rotation C",
     "prerequisites": [],
@@ -53,10 +57,17 @@
     ],
     "effects": [
       {
-        "stat": "status-chance",
-        "displayName": "二段跳或旋身飞跃落地后获得 100% 暴击和触率 持续 4 秒",
+        "stat": "status-and-crit-chance",
+        "displayName": "暴率与触率",
         "value": 100,
         "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 4,
+        "unit": "秒",
+        "mode": "none"
       }
     ],
     "tips": [],
@@ -554,18 +565,9 @@
         ]
       }
     },
-    "setBonusDetails": [
-      "在空中时 33% 几率免疫击倒效果 "
-    ],
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Mods/RaptorSetModPassiveDesc",
-      "representativeCanonical": "Motus Impact"
-    },
     "effectDetailsEn": [
       "100% Critical and Status Chance for 4s after landing from a Double or Bullet Jump."
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/motus-set.json"
   }
 ]

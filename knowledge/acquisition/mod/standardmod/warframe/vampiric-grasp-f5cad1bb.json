@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "healingmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/BrokenFrame/GraspAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "虚空之握强化：当偷取的武器对受到「失落之技：凝视」或「超维炼狱」影响的敌人造成伤害时，Xaku 恢复 25 点生命 "
+      "虚空之握强化：当偷取的武器对受到「失落之技：凝视」或「超维炼狱」影响的敌人造成伤害时，Xaku 恢复 {effects.0-displayname}生命"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -167,6 +170,15 @@
     },
     "effectDetailsEn": [
       "Grasp of Lohk Augment: When a stolen weapon deals damage to an enemy affected by The Lost: Gaze or The Vast Untime, Xaku heals by 25."
+    ],
+    "effects": [
+      {
+        "stat": "health-restoration",
+        "displayName": "生命恢复比例",
+        "value": 25,
+        "unit": "点",
+        "mode": "none"
+      }
     ]
   }
 ]

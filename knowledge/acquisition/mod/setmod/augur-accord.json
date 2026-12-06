@@ -14,18 +14,17 @@
       "categoryRefs": [
         "setmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "shieldmod",
+        "shieldrechargemod"
       ]
     },
     "maxRank": 5,
     "officialUniqueName": "/Lotus/Upgrades/Mods/Sets/Augur/WarframeAugurAccordMod",
     "setFamily": "Augur Set",
-    "setBonusDetails": [
-      "40% 用在技能上的能量将转化成护盾 "
-    ],
     "tradable": true,
     "effectDetails": [
-      "+70% 护盾容量"
+      "{effects.0}"
     ],
     "preferredSource": "Earth/Cetus (Level 20 - 40 Cetus Bounty), Rotation A",
     "prerequisites": [],
@@ -57,7 +56,7 @@
     "effects": [
       {
         "stat": "shield-capacity",
-        "displayName": "+70% 护盾容量",
+        "displayName": "最大护盾",
         "value": 70,
         "unit": "%"
       }
@@ -211,15 +210,9 @@
         ]
       }
     },
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Upgrades/WarframeAugurSetDesc",
-      "representativeCanonical": "Augur Accord"
-    },
     "effectDetailsEn": [
       "+70% Shield Capacity"
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/augur-set.json"
   }
 ]

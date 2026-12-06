@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "criticalchancemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Nightwave/MagnusNightwaveMod",
     "maxRank": 3,
     "effectDetails": [
-      "进行闪避动作时，你接下来的 2 次射击在爆头时 400% 的暴率 "
+      "翻滚后：接下来的 {effects.0-displayname}射击在 {effects.1-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -235,6 +237,22 @@
     },
     "effectDetailsEn": [
       "On Dodge, gain 400% Headshot Critical Chance for your next 2 shots."
+    ],
+    "effects": [
+      {
+        "stat": "count",
+        "displayName": "开火次数",
+        "value": 2,
+        "unit": "次",
+        "mode": "none"
+      },
+      {
+        "stat": "headshot-critical-chance",
+        "displayName": "爆头时暴率",
+        "value": 400,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

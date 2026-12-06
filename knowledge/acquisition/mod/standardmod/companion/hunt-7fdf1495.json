@@ -10,13 +10,18 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastmod",
+        "kubrowmod",
+        "huraskubrowmod",
+        "exclusivemod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/KubrowPetPrecepts/KubrowChargePrecept",
     "maxRank": 5,
     "effectDetails": [
-      "库狛朝前冲去攻击一名敌人，拉住对方并对行径路线中的敌人造成 120% 伤害"
+      "库狛朝前冲去攻击一名敌人，拉住对方并对行径路线中的敌人造成 {effects.0}"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -89,6 +94,10 @@
                 "revisionId": 2696187,
                 "section": "Acquisition",
                 "excerpt": "Hunt is automatically acquired upon obtaining a Huras Kubrow ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Huras Kubrow"
               }
             }
           ],
@@ -220,6 +229,15 @@
     },
     "effectDetailsEn": [
       "The kubrow charges at a target, dragging them and dealing 120% damage to all in its path."
+    ],
+    "effects": [
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 120,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

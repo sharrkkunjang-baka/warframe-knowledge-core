@@ -15,7 +15,8 @@
         "setmod",
         "criticaldamagemod",
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "summonmod"
       ]
     },
     "maxRank": 3,
@@ -23,7 +24,7 @@
     "setFamily": "Strain Set",
     "tradable": true,
     "effectDetails": [
-      "每颗包囊都能让近战攻击 +20% 暴伤 "
+      "每颗包囊 {effects.0}"
     ],
     "preferredSource": "Venus/Orb Vallis (Level 40 - 60 PROFIT-TAKER - PHASE 3), Rotation C",
     "prerequisites": [],
@@ -54,8 +55,8 @@
     ],
     "effects": [
       {
-        "stat": "critical-damage",
-        "displayName": "每颗包囊都能让近战攻击 +20% 暴伤 ",
+        "stat": "melee-critical-damage",
+        "displayName": "近战暴伤",
         "value": 20,
         "unit": "%"
       }
@@ -352,18 +353,9 @@
         ]
       }
     },
-    "setBonusDetails": [
-      "在 6 秒内生长至多 2 颗包囊，包囊每 25 秒会爆裂并生出一只蛆虫 "
-    ],
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Upgrades/StrainModSetBonus",
-      "representativeCanonical": "Strain Consume"
-    },
     "effectDetailsEn": [
       "Melee Attacks gain +20% Critical Damage per Cyst."
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/strain-set.json"
   }
 ]

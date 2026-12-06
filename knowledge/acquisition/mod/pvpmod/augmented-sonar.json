@@ -14,7 +14,9 @@
       "categoryRefs": [
         "pvpmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod"
       ]
     },
     "maxRank": 3,
@@ -23,7 +25,7 @@
     "pvpSlot": "Banshee",
     "tradable": true,
     "effectDetails": [
-      "声纳强化：受到影响的敌人在 10 秒内可被隔墙看透 "
+      "声纳强化：受到影响的敌人在 {effects.0-displayname}内可被隔墙看透"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -52,10 +54,11 @@
     ],
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "声纳强化：受到影响的敌人在 10 秒内可被隔墙看透 ",
+        "stat": "effect-duration",
+        "displayName": "效果时间",
         "value": 10,
-        "unit": ""
+        "unit": "秒",
+        "mode": "none"
       }
     ],
     "tips": [],

@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "parazonmod",
-        "standardmod"
+        "standardmod",
+        "scanningmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/DataSpike/Potency/GainAntivirusSmallOnSingleUseMod",
     "maxRank": 3,
     "effectDetails": [
-      "获得 10% 查杀进度和 10% 几率掉落活体心肌细胞"
+      "处决I系玄骸时 {effects.0} 且有 {effects.1}掉落1颗活体心肌细胞"
     ],
     "rarity": "Rare",
     "polarity": "universal",
@@ -162,6 +163,22 @@
     },
     "effectDetailsEn": [
       "Gain 10% Disinfection and 10% chance to drop a Live Heartcell"
+    ],
+    "effects": [
+      {
+        "stat": "scan-progress",
+        "displayName": "查杀进度",
+        "value": 10,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "chance",
+        "displayName": "几率",
+        "value": 10,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

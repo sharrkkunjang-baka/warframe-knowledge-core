@@ -11,13 +11,15 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Tengu/TornadoAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "龙卷云风强化：额外制造 8 个龙卷云风，所有的龙卷云风大小变为原先的 50% ，并且不会卷起敌人 "
+      "龙卷云风强化：额外制造 {effects.0-displayname}龙卷云风，所有的龙卷云风大小变为原先的 {effects.1-displayname} ，并且不会卷起敌人"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -244,6 +246,22 @@
     },
     "effectDetailsEn": [
       "Tornado Augment: Creates 8 additional tornadoes. All tornadoes are 50% their original size and won't pick up enemies."
+    ],
+    "effects": [
+      {
+        "stat": "target-count",
+        "displayName": "目标数量",
+        "value": 8,
+        "unit": "个",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-scale",
+        "displayName": "效果大小",
+        "value": 50,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

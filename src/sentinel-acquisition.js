@@ -62,14 +62,14 @@ const SENTINELS = Object.freeze([
     id: 'sentinel.diriga',
     canonical: 'Diriga',
     displayName: '电气浮囊',
-    uniqueName: '/Lotus/Types/Sentinels/SentinelPowersuits/DirigaPowerSuit',
+    uniqueName: '/Lotus/Types/Sentinels/SentinelPowersuits/ArcDronePowerSuit',
     methods: [{ ...MARKET_BLUEPRINT, variables: { text: MARKET_BLUEPRINT.getText('电气浮囊') } }]
   },
   {
     id: 'sentinel.djinn',
     canonical: 'Djinn',
     displayName: '引灵',
-    uniqueName: '/Lotus/Types/Sentinels/SentinelPowersuits/DjinnPowerSuit',
+    uniqueName: '/Lotus/Types/Sentinels/SentinelPowersuits/GubberPowerSuit',
     methods: [{
       ...DOJO_RESEARCH,
       variables: { text: '在氏族道场生物研究室研究并复制蓝图后在铸造厂制造。' }
@@ -79,7 +79,7 @@ const SENTINELS = Object.freeze([
     id: 'sentinel.helios',
     canonical: 'Helios',
     displayName: '赫利俄斯',
-    uniqueName: '/Lotus/Types/Sentinels/SentinelPowersuits/HeliosPowerSuit',
+    uniqueName: '/Lotus/Types/Sentinels/SentinelPowersuits/MeleePetPowerSuit',
     methods: [{
       ...DOJO_RESEARCH,
       variables: { text: '在氏族道场能源研究室研究并复制蓝图后在铸造厂制造。' }
@@ -117,7 +117,7 @@ const SENTINELS = Object.freeze([
     id: 'sentinel.oxylus',
     canonical: 'Oxylus',
     displayName: '奥克绪罗斯',
-    uniqueName: '/Lotus/Types/Sentinels/SentinelPowersuits/OxylusPowerSuit',
+    uniqueName: '/Lotus/Types/Sentinels/SentinelPowersuits/RadarPowerSuit',
     methods: [{
       type: 'vendor-exchange',
       scope: 'blueprint',
@@ -174,7 +174,7 @@ const SENTINELS = Object.freeze([
     id: 'sentinel.taxon',
     canonical: 'Taxon',
     displayName: '塔克桑',
-    uniqueName: '/Lotus/Types/Sentinels/SentinelPowersuits/TaxonPowerSuit',
+    uniqueName: '/Lotus/Types/Sentinels/SentinelPowersuits/TnSentinelCrossPowerSuit',
     methods: [
       {
         type: 'quest-reward',

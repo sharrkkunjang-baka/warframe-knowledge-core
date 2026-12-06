@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "strengthmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Glass/GlassShankAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "琉璃碎击强化：当 Gara 施放琉璃碎击打碎广域玻璃化的玻璃环时，被玻璃击中的敌人受到 100% 强度的玻片风暴伤害"
+      "琉璃碎击强化：当 Gara 施放琉璃碎击打碎广域玻璃化的玻璃环时，被玻璃击中的敌人受到 {effects.0}的玻片风暴伤害"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -211,6 +214,15 @@
     },
     "effectDetailsEn": [
       "Shattered Lash Augment: When Gara breaks her Mass Vitrify ring with Shattered Lash, enemies struck by the glass suffer Splinter Storm at 100% Strength."
+    ],
+    "effects": [
+      {
+        "stat": "ability-strength",
+        "displayName": "强度",
+        "value": 100,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

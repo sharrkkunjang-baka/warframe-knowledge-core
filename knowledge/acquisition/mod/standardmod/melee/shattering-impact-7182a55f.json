@@ -10,13 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "armormod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/WeaponMeleeArmorShatterMod",
     "maxRank": 5,
     "effectDetails": [
-      "冲击伤害将减少敌人 6 点护甲 "
+      "{冲击伤害图标}占面板伤害达 5% 时：近战每次出伤都会减少敌人 {effects.0}",
+      "减的是基础护甲值而非成长后的护甲",
+      "拿救赎者举例 其开火无法触发 因投射物面板无{冲击伤害图标}"
     ],
     "rarity": "Common",
     "polarity": "vazarin",
@@ -196,7 +199,7 @@
                   "pageId": 775238,
                   "revisionId": 2719902,
                   "section": "Notes",
-                  "excerpt": "Shattering Impact is not considered a status effect and hence is able to affect status effect-immune enemies, such as bosses."
+                  "excerpt": "Shattering Impact is not considered a status effect and hence is able to affect status effect-invulnerability enemies, such as bosses."
                 }
               },
               {
@@ -254,6 +257,15 @@
     },
     "effectDetailsEn": [
       "冲击Impact Damage reduces enemy Armor by 6."
+    ],
+    "effects": [
+      {
+        "stat": "armor",
+        "displayName": "基础护甲",
+        "value": 6,
+        "unit": "点",
+        "mode": "none"
+      }
     ]
   }
 ]

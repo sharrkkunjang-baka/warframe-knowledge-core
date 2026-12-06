@@ -10,13 +10,17 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastmod",
+        "vulpaphylamod",
+        "healthmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/CreaturePets/CreaturePrecepts/InfestedCatbrowVampireShieldPrecept",
     "maxRank": 3,
     "effectDetails": [
-      "从 25 米内的尸体处，吸取并存储 20 点生命，上限为其主人最大生命值的 40% 如果主人的生命值低于 10%，那么它会自行倒地并治愈主人 "
+      "{effects.0-displayname}内的敌人死亡时 储存敌人生命 上限为战甲最大生命的 {effects.1-displayname}",
+      "战甲剩余生命低于{effects.2-displayname}或致死时：野兽自尽以恢复主人血量乃至免除死亡"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -167,6 +171,29 @@
     },
     "effectDetailsEn": [
       "Drains and stores 20 health from corpses within 25m up to 40% of your health. If your health falls below 10%, Companion downs itself to heal you."
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 25,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "health",
+        "displayName": "战甲最大生命",
+        "value": 40,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "health-percent-requires",
+        "displayName": "战甲剩余生命",
+        "value": 10,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

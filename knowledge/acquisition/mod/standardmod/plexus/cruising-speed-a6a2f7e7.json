@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "plexusmod",
-        "standardmod"
+        "standardmod",
+        "vehiclemobilitymod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Railjack/Piloting/ZektiNonCombatSpeed",
     "maxRank": 10,
     "effectDetails": [
-      "当 3000 米范围内没有敌人时，速度提高 110%"
+      "{effects.0-displayname}内无敌人时{effects.1-displayname}"
     ],
     "rarity": "Uncommon",
     "polarity": "naramon",
@@ -234,6 +235,22 @@
     },
     "effectDetailsEn": [
       "+110% Speed when no enemies within 3000m"
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 3000,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "ship-speed",
+        "displayName": "航道星舰移速",
+        "value": 110,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

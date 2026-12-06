@@ -14,7 +14,9 @@
       "categoryRefs": [
         "pvpmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod"
       ]
     },
     "maxRank": 3,
@@ -23,7 +25,7 @@
     "pvpSlot": "Volt",
     "tradable": true,
     "effectDetails": [
-      "加速强化：每撞击到一名敌人可延长加速持续时间 4 秒"
+      "加速强化：每撞击到一名敌人可延长加速持续时间 {effects.0-displayname}"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -53,10 +55,11 @@
     "conclaveTier": "Tempest",
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "加速强化：每撞击到一名敌人可延长加速持续时间 4 秒",
+        "stat": "effect-duration",
+        "displayName": "效果时间",
         "value": 4,
-        "unit": ""
+        "unit": "秒",
+        "mode": "none"
       }
     ],
     "tips": [],

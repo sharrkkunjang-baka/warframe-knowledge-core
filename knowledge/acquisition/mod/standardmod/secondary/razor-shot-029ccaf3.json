@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "physicaldamagemod",
+        "slashdamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Pistol/WeaponSlashDamageMod",
     "maxRank": 5,
     "effectDetails": [
-      "+90% 切割伤害"
+      "{effects.0}"
     ],
     "rarity": "Uncommon",
     "polarity": "naramon",
@@ -375,7 +377,7 @@
               },
               "sourceCanonical": "Shock Draga",
               "sourceEntityId": "enemy.shock-draga",
-              "sourceDisplayName": "电击疏浚兵"
+              "sourceDisplayName": "{电击伤害图标}疏浚兵"
             },
             {
               "type": "enemy-drop",
@@ -672,6 +674,14 @@
     },
     "effectDetailsEn": [
       "+90% 切割Slash"
+    ],
+    "effects": [
+      {
+        "stat": "slash",
+        "displayName": "{切割伤害图标}伤害",
+        "value": 90,
+        "unit": "%"
+      }
     ]
   }
 ]

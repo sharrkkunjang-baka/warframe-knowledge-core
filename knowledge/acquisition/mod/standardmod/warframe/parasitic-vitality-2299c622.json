@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "healthmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Infestation/InfestLinkAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "寄生链接强化：寄生链接期间每次突变都会为 Nidus 和他链接的友军增加 4% 最大生命值 "
+      "寄生链接强化：寄生链接期间每次突变都会为 Nidus 和他链接的友军增加 {effects.0}值"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -299,6 +302,15 @@
     },
     "effectDetailsEn": [
       "Parasitic Link Augment: Nidus and any ally he's bound to gain 4% Max Health per Mutation during Parasitic Link."
+    ],
+    "effects": [
+      {
+        "stat": "health",
+        "displayName": "最大生命",
+        "value": 4,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

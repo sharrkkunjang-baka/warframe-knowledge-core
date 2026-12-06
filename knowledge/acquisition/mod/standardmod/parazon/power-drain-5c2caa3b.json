@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "parazonmod",
-        "standardmod"
+        "standardmod",
+        "strengthmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/DataSpike/Assassin/OnExecutionDrainPowerMod",
     "maxRank": 0,
     "effectDetails": [
-      "灭骸之刃处决后的下一次技能施放 +50% 强度"
+      "灭骸之刃处决后：下次技能 {effects.0}"
     ],
     "rarity": "Uncommon",
     "polarity": "universal",
@@ -269,6 +270,14 @@
     },
     "effectDetailsEn": [
       "Next ability cast after Mercy Kill gains +50% Ability Strength"
+    ],
+    "effects": [
+      {
+        "stat": "ability-strength",
+        "displayName": "强度",
+        "value": 50,
+        "unit": "%"
+      }
     ]
   }
 ]

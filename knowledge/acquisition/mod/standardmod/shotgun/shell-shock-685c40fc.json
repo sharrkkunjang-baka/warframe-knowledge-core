@@ -10,14 +10,17 @@
       "category": "mod",
       "categoryRefs": [
         "shotgunmod",
-        "standardmod"
+        "standardmod",
+        "elementaldamagemod",
+        "electricitydamagemod",
+        "statuschancemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Shotgun/DualStat/ElectEventShotgunMod",
     "maxRank": 3,
     "effectDetails": [
-      "+60% 电击伤害",
-      "+60% 触率"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -222,6 +225,20 @@
     "effectDetailsEn": [
       "+60% Electricity",
       "+60% Status Chance"
+    ],
+    "effects": [
+      {
+        "stat": "electricity",
+        "displayName": "{电击伤害图标}伤害",
+        "value": 60,
+        "unit": "%"
+      },
+      {
+        "stat": "status-chance",
+        "displayName": "触率",
+        "value": 60,
+        "unit": "%"
+      }
     ]
   }
 ]

@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "plexusmod",
-        "standardmod"
+        "standardmod",
+        "shieldbypassmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Railjack/Gunnery/LavanBypassShieldOrdnance",
     "maxRank": 5,
     "effectDetails": [
-      "火炮有 +76.5% 的几率无视敌方护盾"
+      "火炮有 {effects.0.amount} 的几率无视敌方护盾"
     ],
     "rarity": "Uncommon",
     "polarity": "madurai",
@@ -438,6 +439,14 @@
     },
     "effectDetailsEn": [
       "+76.5% chance for Ordnance to ignore enemy Shields"
+    ],
+    "effects": [
+      {
+        "stat": "trigger-chance",
+        "displayName": "触发几率",
+        "value": 76.5,
+        "unit": "%"
+      }
     ]
   }
 ]

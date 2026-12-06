@@ -14,7 +14,9 @@
       "categoryRefs": [
         "pvpmod",
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "damagereductionmod",
+        "blockingmod"
       ]
     },
     "maxRank": 5,
@@ -23,7 +25,7 @@
     "pvpSlot": "Melee",
     "tradable": true,
     "effectDetails": [
-      "格挡减少 60% 敌人技能伤害"
+      "格挡减少 {effects.0-displayname} 敌人技能伤害"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -53,10 +55,11 @@
     "conclaveTier": "Hurricane",
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "格挡减少 60% 敌人技能伤害",
+        "stat": "damage-block",
+        "displayName": "格挡减伤",
         "value": 60,
-        "unit": "%"
+        "unit": "%",
+        "mode": "none"
       }
     ],
     "tips": [],

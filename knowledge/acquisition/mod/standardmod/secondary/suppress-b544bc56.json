@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "stealthmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Pistol/WeaponNoiseReductionMod",
     "maxRank": 3,
     "effectDetails": [
-      "降低 100% 敌人听见枪声的几率"
+      "降低 {effects.0-displayname} 敌人听见枪声的几率"
     ],
     "rarity": "Common",
     "polarity": "naramon",
@@ -211,6 +212,15 @@
     },
     "effectDetailsEn": [
       "Reduces the chance an enemy will hear gunfire by 100%."
+    ],
+    "effects": [
+      {
+        "stat": "trigger-chance",
+        "displayName": "触发几率",
+        "value": 100,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

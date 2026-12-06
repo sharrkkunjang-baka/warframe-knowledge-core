@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "plexusmod",
-        "standardmod"
+        "standardmod",
+        "durationmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Railjack/Engineering/LavanMaxShieldOnKill",
     "maxRank": 5,
     "effectDetails": [
-      "每击落一个敌方单位，最大护盾增加 13.5% 持续 10 秒（最多叠加 10 次）"
+      "航道星舰击杀时：{effects.0} 至多 {effects.2-displayname} 持续 {effects.1-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "vazarin",
@@ -268,6 +269,27 @@
     },
     "effectDetailsEn": [
       "+13.5% Maximum Shields per enemy killed for 10s (Maximum 10 stacks)"
+    ],
+    "effects": [
+      {
+        "stat": "ship-shield",
+        "displayName": "航道星舰最大护盾",
+        "value": 13.5,
+        "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "增益持续",
+        "value": 10,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "max-ship-shield",
+        "displayName": "航道星舰最大护盾",
+        "value": 67.5,
+        "unit": "%"
+      }
     ]
   }
 ]

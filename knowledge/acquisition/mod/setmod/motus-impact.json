@@ -14,7 +14,9 @@
       "categoryRefs": [
         "setmod",
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "meleerangemod",
+        "knockdownresistancemod"
       ]
     },
     "maxRank": 3,
@@ -22,7 +24,7 @@
     "setFamily": "Motus Set",
     "tradable": true,
     "effectDetails": [
-      "++2 米空中近战攻击的范围 "
+      "在空中时 {effects.0}"
     ],
     "preferredSource": "Jupiter/Ganymede (Disruption), Rotation B",
     "prerequisites": [],
@@ -53,8 +55,8 @@
     ],
     "effects": [
       {
-        "stat": "motus-impact-effect-1",
-        "displayName": "++2 米空中近战攻击的范围 ",
+        "stat": "melee-range",
+        "displayName": "攻击范围",
         "value": 2,
         "unit": "米"
       }
@@ -532,18 +534,9 @@
         ]
       }
     },
-    "setBonusDetails": [
-      "在空中时 33% 几率免疫击倒效果 "
-    ],
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Mods/RaptorSetModPassiveDesc",
-      "representativeCanonical": "Motus Impact"
-    },
     "effectDetailsEn": [
       "Increase range of aerial melee attacks by +2m."
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/motus-set.json"
   }
 ]

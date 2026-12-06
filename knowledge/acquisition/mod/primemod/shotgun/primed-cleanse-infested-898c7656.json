@@ -3,20 +3,22 @@
     "id": "knowledge.acquisition.mod.primed-cleanse-infested-898c7656",
     "kind": "knowledge",
     "module": "acquisition",
-    "title": "净化 感染者 Prime",
+    "title": "净化 Infested Prime",
     "subject": {
       "canonical": "Primed Cleanse Infested",
-      "displayName": "净化 感染者 Prime",
+      "displayName": "净化 Infested Prime",
       "category": "mod",
       "categoryRefs": [
         "primemod",
-        "shotgunmod"
+        "shotgunmod",
+        "factiondamagemod",
+        "damagetoinfestedmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Shotgun/Expert/WeaponShotgunFactionDamageInfestedExpert",
     "maxRank": 10,
     "effectDetails": [
-      "x1.55 对 感染者 的伤害"
+      "{effects.0}"
     ],
     "rarity": "Legendary",
     "polarity": "madurai",
@@ -60,7 +62,7 @@
         "identity": {
           "officialUniqueName": "/Lotus/Upgrades/Mods/Shotgun/Expert/WeaponShotgunFactionDamageInfestedExpert",
           "canonical": "Primed Cleanse Infested",
-          "displayName": "净化 感染者 Prime",
+          "displayName": "净化 Infested Prime",
           "maxRank": 10,
           "variant": "prime",
           "typeFolder": "shotgun"
@@ -183,6 +185,14 @@
     },
     "effectDetailsEn": [
       "x1.55 Damage to Infested"
+    ],
+    "effects": [
+      {
+        "stat": "damage-to-infested",
+        "displayName": "对 Infested伤害",
+        "value": 1.55,
+        "unit": "x"
+      }
     ]
   }
 ]

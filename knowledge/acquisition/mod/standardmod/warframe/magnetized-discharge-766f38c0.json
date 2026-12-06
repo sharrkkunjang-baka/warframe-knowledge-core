@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "rangemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Mag/BulletAttractorAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "磁吸力场强化：对目标再次施放磁吸力场，将主动引爆 被击中的敌人有 50% 的几率被卸除装备  被动：+45% 磁吸力场范围 "
+      "磁吸力场强化：对目标再次施放磁吸力场，将主动引爆 被击中的敌人有 {effects.0-displayname} 的几率被卸除装备  被动：{effects.1.amount} 磁吸力场范围"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -222,6 +225,21 @@
     },
     "effectDetailsEn": [
       "Magnetize Augment: Recast on the target to detonate. Enemies hit have a 50% chance to be disarmed.\nPassive: +45% Magnetize Range."
+    ],
+    "effects": [
+      {
+        "stat": "trigger-chance",
+        "displayName": "触发几率",
+        "value": 50,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "ability-range",
+        "displayName": "范围",
+        "value": 45,
+        "unit": "%"
+      }
     ]
   }
 ]

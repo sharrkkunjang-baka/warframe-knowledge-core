@@ -2,6 +2,7 @@
 
 const crypto = require('node:crypto')
 const path = require('node:path')
+const { enrichModStats } = require('./mod-stat-coverage')
 const {
   getCanonical,
   getDisplayName,
@@ -38,6 +39,7 @@ const OFFICIAL_SYNDICATE_METHODS = (() => {
   return methods
 })()
 const LOCAL_CROSS_PAGE_METHODS = Object.freeze({
+  "Assault Mode": [{"type":"companion-included","sourceItemCanonical":"any Sentinel","chance":null,"quantity":1,"availability":"guaranteed-when-requirements-met","reviewStatus":"approved","provenance":{"source":"user-provided-wiki-screenshot","pageTitle":"Assault Mode","url":"https://wiki.warframe.com/w/Assault_Mode","section":"Acquisition","attachment":"codex-clipboard-5c8a5995-4fda-4e39-9acb-e3857018e54d.png","excerpt":"Assault Mode is automatically acquired upon obtaining any Sentinel."}}],
   'Primed Counterbalance': [{ type: 'vendor-or-syndicate-exchange', sourceEntityId: 'npc.baro-ki-teer', locationId: 'hub.any-relay', currency: [{ currencyId: 'currency.credits', amount: 220000 }, { currencyId: 'currency.orokin-ducats', amount: 300 }], chance: null, quantity: 1, availability: 'rotating', reviewStatus: 'approved', provenance: { source: 'current-wiki-online', pageTitle: 'Primed Counterbalance', pageId: 1597542, revisionId: 2772049, section: 'Acquisition', excerpt: "This mod can be purchased unranked from the Void Trader Baro Ki'Teer for 220,000 and 300." } }],
   'Primed Vigor': [{ type: 'daily-tribute', sourceEntityId: 'acquisition-source.daily-tribute', chance: null, quantity: 1, availability: 'milestone-choice', reviewStatus: 'approved', provenance: { source: 'local-wiki-sqlite', pageTitle: 'Primed Vigor', section: 'Acquisition', excerpt: 'This mod is exclusive to the Daily Tribute system. It will become available at day 200, 400, 600 and 900, until chosen as the Milestone reward.' } }],
   'Primed Shred': [{ type: 'daily-tribute', sourceEntityId: 'acquisition-source.daily-tribute', chance: null, quantity: 1, availability: 'milestone-choice', reviewStatus: 'approved', provenance: { source: 'local-wiki-sqlite', pageTitle: 'Primed Shred', section: 'Acquisition', excerpt: 'This mod is exclusive to the Daily Tribute system. It will become available at day 200, 400, 600 and 900, until chosen as the Milestone reward.' } }],
@@ -137,6 +139,9 @@ function getGeneratedIdentity(item) {
 }
 
 function getCategoryRefs(item) {
+  return require('./companion-mod-categories').normalizeCompanionCategoryRefs(getBaseCategoryRefs(item), item)
+}
+function getBaseCategoryRefs(item) {
   const variant = getModVariant(item)
   const typeCategory = getTypeCategory(item)
   if (variant === 'prime') return ['primemod', typeCategory]
@@ -168,7 +173,7 @@ function getSyndicateMethods(item) {
     .map(name => ({ type: 'syndicate-exchange', factionId: SYNDICATE_IDS[name], rankRequirement: 'max', currencyType: 'standing', reviewStatus: 'draft', provenance: { source: 'warframe-items', canonical: name } }))
 }
 function localCrossPageMethods(item) {
-  return (LOCAL_CROSS_PAGE_METHODS[getCanonical(item)] || []).map(method => JSON.parse(JSON.stringify(method)))
+  return (LOCAL_CROSS_PAGE_METHODS[getCanonical(item)] || []).map(method => require('./companion-included-presentation').bindCompanionIncludedMethod(JSON.parse(JSON.stringify(method))))
 }
 function standingExchangeMethod(drop, item) {
   if (Number(drop.chance) !== 1) return null
@@ -265,7 +270,9 @@ function buildModEntry(item, localized = {}, options = {}) {
       version: GENERATOR_VERSION
     }
   }
-  return entry
+  const enriched = enrichModStats(entry).entry
+  enriched.subject.categoryRefs = require('./mod-effect-categories').normalizeEffectCategoryRefs(enriched, item)
+  return enriched
 }
 
 function isGeneratedModEntry(entry) {
@@ -370,7 +377,10 @@ function mergeModEntry(generatedEntry, oldEntry) {
       next.reviewedBy = (next.reviewedBy || []).filter(value => !/^category-default:|^official-sync:syndicate-exchange$/.test(value))
     }
   }
-  return next
+  const enriched = enrichModStats(next).entry
+  enriched.subject.categoryRefs = require('./mod-effect-categories').normalizeEffectCategoryRefs({ ...enriched, subject: { ...enriched.subject, categoryRefs: [...new Set([...(oldEntry.subject?.categoryRefs || []), ...enriched.subject.categoryRefs])] } }, { uniqueName: enriched.officialUniqueName, compatName: generatedEntry.compatName })
+  enriched.subject.categoryRefs = require('./companion-mod-categories').normalizeCompanionCategoryRefs(enriched.subject.categoryRefs, enriched)
+  return enriched
 }
 
 module.exports = {

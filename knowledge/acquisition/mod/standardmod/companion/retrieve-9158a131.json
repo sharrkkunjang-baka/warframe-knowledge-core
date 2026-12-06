@@ -10,13 +10,19 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastmod",
+        "kubrowmod",
+        "chesakubrowmod",
+        "exclusivemod",
+        "cooldownmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/KubrowPetPrecepts/KubrowLootPrecept",
     "maxRank": 5,
     "effectDetails": [
-      "库狛有 45% 的几率在30米之内倒地的敌人或容器中挖掘出额外的战利品，每 10 秒冷却 "
+      "每 {effects.2-displayname}分解 {effects.1-displayname}内的1具尸体 有 {effects.0-displayname}几率产出额外掉落",
+      "与Nekros亵渎的机制一致"
     ],
     "rarity": "Common",
     "polarity": "penjaga",
@@ -89,6 +95,10 @@
                 "revisionId": 2759434,
                 "section": "Acquisition",
                 "excerpt": "Retrieve is automatically acquired upon obtaining a Chesa Kubrow ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Chesa Kubrow"
               }
             }
           ],
@@ -160,6 +170,29 @@
     },
     "effectDetailsEn": [
       "Kubrow has 45% chance to scavenge additional loot from a fallen enemy or containers within 30m, every 10s."
+    ],
+    "effects": [
+      {
+        "stat": "chance",
+        "displayName": "成功几率",
+        "value": 45,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 30,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 10,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

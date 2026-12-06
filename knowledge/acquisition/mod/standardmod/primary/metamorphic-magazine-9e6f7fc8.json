@@ -10,15 +10,17 @@
       "category": "mod",
       "categoryRefs": [
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "magazinemod",
+        "ammomaxmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/Event/Nightwave/NightwaveGorgonAugmentMod",
     "maxRank": 5,
     "effectDetails": [
-      "+90% 弹匣容量",
-      "+90% 弹药最大值",
-      "对敌人造成累积 20 次攻击会使他们石化 5 秒"
+      "{effects.0}",
+      "敌人被命中 {effects.2-displayname}后：石化 {effects.3-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -217,6 +219,28 @@
       "+90% Magazine Capacity",
       "+90% Ammo Maximum",
       "Inflicting 20 cumulative attacks on an enemy will petrify them for 5s."
+    ],
+    "effects": [
+      {
+        "stat": "magazine-and-max-ammo",
+        "displayName": "弹匣与备弹",
+        "value": 90,
+        "unit": "%"
+      },
+      {
+        "stat": "hit-count",
+        "displayName": "命中数量",
+        "value": 20,
+        "unit": "次",
+        "mode": "none"
+      },
+      {
+        "stat": "debuff-duration",
+        "displayName": "石化持续",
+        "value": 5,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

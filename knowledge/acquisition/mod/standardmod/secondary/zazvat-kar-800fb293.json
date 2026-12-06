@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "ammoefficiencymod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Pistol/Event/AkstilettoEfficiencyWhileAirborneMod",
     "maxRank": 5,
     "effectDetails": [
-      "在空中时 +75% 弹药效率"
+      "在空中时： {effects.0}"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -179,6 +181,14 @@
     },
     "effectDetailsEn": [
       "+75% Ammo Efficiency while Airborne"
+    ],
+    "effects": [
+      {
+        "stat": "ammo-efficiency",
+        "displayName": "弹药效率",
+        "value": 75,
+        "unit": "%"
+      }
     ]
   }
 ]

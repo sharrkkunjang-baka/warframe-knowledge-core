@@ -14,7 +14,12 @@
       "categoryRefs": [
         "setmod",
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "kubrowclawmod",
+        "linkmod",
+        "beastclawmod",
+        "statusdurationmod",
+        "statusapplicationmod"
       ]
     },
     "maxRank": 5,
@@ -22,8 +27,8 @@
     "setFamily": "Mecha Set",
     "tradable": true,
     "effectDetails": [
-      "为同伴附加 +60% 主要武器的触率",
-      "+90% 触发时间"
+      "将主手武器触率的 {effects.0-displayname} 施加给利爪",
+      "{effects.1}"
     ],
     "preferredSource": "Venus/Orb Vallis (Level 10 - 30 Orb Vallis Bounty), Rotation B",
     "prerequisites": [],
@@ -54,14 +59,15 @@
     ],
     "effects": [
       {
-        "stat": "status-chance",
-        "displayName": "为同伴附加 +60% 主要武器的触率",
+        "stat": "multiplier",
+        "displayName": "转换比例",
         "value": 60,
-        "unit": "%"
+        "unit": "%",
+        "mode": "none"
       },
       {
         "stat": "status-duration",
-        "displayName": "+90% 触发时间",
+        "displayName": "利爪异况持续",
         "value": 90,
         "unit": "%"
       }
@@ -207,19 +213,10 @@
         ]
       }
     },
-    "setBonusDetails": [
-      "每隔 60 秒同伴将会标记一名目标 持续 3 秒 击杀被标记的目标会将其身上所受的状态作用于 7.5 米范围内的所有敌人 "
-    ],
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Upgrades/MechaModSetBonus",
-      "representativeCanonical": "Mecha Empowered"
-    },
     "effectDetailsEn": [
       "+60% Primary Weapon Status Chance added to Companion",
       "+90% Status Duration"
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/mecha-set.json"
   }
 ]

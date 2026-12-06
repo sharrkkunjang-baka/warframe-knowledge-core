@@ -10,14 +10,17 @@
       "category": "mod",
       "categoryRefs": [
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "statusdamagemod",
+        "statuschancemod",
+        "durationmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/Expert/WeaponMeleeStatusChanceSPMod",
     "maxRank": 10,
     "effectDetails": [
-      "+80% 异况伤害",
-      "击杀后 +30% 触率 至多120% 持续 20 秒"
+      "{effects.0}",
+      "击杀后 {effects.1} 至多{effects.2} {effects.3-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "vazarin",
@@ -141,6 +144,34 @@
     "effectDetailsEn": [
       "+80% Status Damage",
       "On Melee Kill:\n+30% Status Chance for 20s. Stacks up to 4x."
+    ],
+    "effects": [
+      {
+        "stat": "status-damage",
+        "displayName": "异况伤害",
+        "value": 80,
+        "unit": "%"
+      },
+      {
+        "stat": "status-chance",
+        "displayName": "触率",
+        "value": 30,
+        "unit": "%"
+      },
+      {
+        "stat": "ability-duration",
+        "displayName": "持续",
+        "value": 120,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 20,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

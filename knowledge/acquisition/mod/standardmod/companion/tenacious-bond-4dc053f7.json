@@ -10,13 +10,17 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "bondmod",
+        "revivemod",
+        "criticaldamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/VoidBond/TenaciousPartner",
     "maxRank": 5,
     "effectDetails": [
-      "爆头击杀会使同伴恢复倒计时减少 3 秒 如果同伴的暴率超过 50%，那么主人将 +1.2x 最终暴伤倍率 "
+      "同伴武器暴率超过 {effects.1-displayname}时：{effects.2}",
+      "爆头击杀 {effects.0} 不包括弱点击杀"
     ],
     "rarity": "Rare",
     "polarity": "vazarin",
@@ -3518,6 +3522,29 @@
     },
     "effectDetailsEn": [
       "Headshot kills reduce Companion Recovery timer by 3s. If the Companion’s Critical Chance is over 50% then you gain +1.2x Final Critical Damage Multiplier."
+    ],
+    "effects": [
+      {
+        "stat": "revive-time",
+        "displayName": "同伴恢复时间",
+        "value": 3,
+        "unit": "秒",
+        "mode": "remove"
+      },
+      {
+        "stat": "critical-chance-required",
+        "displayName": "所需暴率",
+        "value": 50,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "great-critical-damage",
+        "displayName": "最终暴伤",
+        "value": 1.2,
+        "unit": "×",
+        "mode": "add"
+      }
     ]
   }
 ]

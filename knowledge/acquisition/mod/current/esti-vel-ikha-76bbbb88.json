@@ -10,13 +10,14 @@
       "category": "mod",
       "officialUniqueName": "/Lotus/Upgrades/Mods/Antiques/DashDistanceSchools",
       "categoryRefs": [
-        "standardmod"
+        "standardmod",
+        "operatormod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Antiques/DashDistanceSchools",
     "maxRank": 5,
     "effectDetails": [
-      "每种独特学派的 Mod 增加 30% 虚空弹射范围"
+      "每种独特学派的 Mod 增加 {effects.0}"
     ],
     "rarity": null,
     "polarity": null,
@@ -51,7 +52,7 @@
               "npcId": "npc.marie",
               "locationId": "hub.sanctum-anatomica",
               "sourceCanonical": "Marie at La Cathédrale, Sanctum Anatomica",
-              "sourceDisplayName": "始源星系解剖圣所拉卡瑟德拉勒的玛丽轮换商店",
+              "sourceDisplayName": "{Tau伤害图标}伤害抗性解剖圣所拉卡瑟德拉勒的玛丽轮换商店",
               "availability": "rotating",
               "requirements": {
                 "type": "currency",
@@ -457,6 +458,15 @@
     "generator": {
       "name": "sync-current-wiki-supplements",
       "version": 1
-    }
+    },
+    "effects": [
+      {
+        "stat": "void-sling-range",
+        "displayName": "虚空弹射范围",
+        "value": 30,
+        "unit": "%",
+        "mode": "none"
+      }
+    ]
   }
 ]

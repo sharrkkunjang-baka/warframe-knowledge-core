@@ -127,3 +127,15 @@ test('卡瓦莱罗五把灵化武器统一保留扎里曼声望总图来源',()=
 test('当前71项武器兑换方法全部由共享证据链补齐要求',()=>{const methods=core.weapons.flatMap(weapon=>weapon.acquisition.routes.flatMap(route=>(route.methods||[]).map(method=>({weapon:weapon.subject.canonical,...method})))).filter(method=>['syndicate-exchange','vendor-exchange'].includes(method.type)&&['npc.cavalero','npc.cephalon-simaris','npc.eleanor','npc.ergo-glast'].includes(method.npcId)||method.type==='syndicate-exchange'&&method.scope==='component'&&method.factionId&&method.requirements.amount>0);assert.ok(methods.length>=71);for(const method of methods){assert.equal(method.reviewStatus,'approved',method.weapon);if(method.requirements.type==='standing')assert.ok(method.requirements.amount>0,method.weapon);if(method.factionId&&method.requirements.rank>0)assert.ok(method.requirements.rankName&&!/[A-Za-z]/.test(method.requirements.rankName),method.weapon)}const coda=methods.filter(method=>method.npcId==='npc.eleanor');assert.equal(coda.length,14);assert.ok(coda.every(method=>method.requirements.currency[0].currencyId==='currency.live-heartcell'&&method.requirements.currency[0].amount===10));const ergo=methods.filter(method=>method.npcId==='npc.ergo-glast');assert.equal(ergo.length,5);assert.ok(ergo.every(method=>method.requirements.currency[0].currencyId==='currency.corrupted-holokey'&&method.requirements.currency[0].amount===40))})
 test('武器审计逐把检查真实输出并拒绝内部字段',()=>{const audit=require('../scripts/audit-weapon-coverage'),built=audit.build('test');assert.equal(built.counts.weapons,core.weapons.length);assert.equal(built.counts.publishable+built.counts.failed,built.counts.weapons);assert.deepEqual(audit.outputIssues('正常中文说明。'),[]);assert.ok(audit.outputIssues('尚未由 DE 官方结构闭环：总图来源。').includes('internal-or-review-text-exposed'))})
 test('所有武器 route 与已装配 method 只使用共享 requirements 且不泄漏未本地化来源',()=>{for(const entry of core.weapons){for(const route of entry.acquisition.routes){assert.ok(route.requirements);assert.ok(['none','currency','standing','quest','item'].includes(route.requirements.type));for(const method of route.methods||[])if(method.reviewStatus==='approved'&&method.sourceCanonical)assert.ok(method.sourceDisplayName||method.locationId||method.sourceEntityId||method.npcId||method.questId||method.factionId||method.factionIds?.length)}const result=core.getAcquisition(entry.subject.canonical);assert.ok(result);assert.ok(result.structuredMethods.every(m=>m.requirements&&Array.isArray(m.requirementLines)))}})
+
+test('合成短句按每个目标配方保留所需武器数量', () => {
+  const cases = [
+    ['锡斯特', ['2把锡斯特可合成为 锡斯特双枪']],
+    ['螺钉手枪', ['2把螺钉手枪可合成为 螺钉双枪', '1把螺钉手枪可合成为 豪猪']],
+  ]
+  for (const [weapon, expected] of cases) {
+    const command = core.renderWeaponCraftingCommand(`合成 ${weapon}`)
+    assert.deepEqual(command.split('\n').sort(), expected.sort())
+    assert.equal(core.renderWeaponCraftingUses([weapon, weapon]), command)
+  }
+})

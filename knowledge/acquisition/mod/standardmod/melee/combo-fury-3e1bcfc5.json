@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "reloadspeedmod",
+        "magazinemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/WeaponGlaiveOnKillBuffSecondary",
     "maxRank": 5,
     "effectDetails": [
-      "击杀提升副手+100% 装填速度与弹匣容量 持续 12秒"
+      "近战击杀后： {effects.0} 持续 {effects.1-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -205,6 +207,21 @@
     },
     "effectDetailsEn": [
       "On Melee Kill:\n+100% Reload Speed\n+100% Magazine Capacity for 12s on Secondary Weapon"
+    ],
+    "effects": [
+      {
+        "stat": "reload-speed-and-magazine",
+        "displayName": "装填速度与弹匣",
+        "value": 100,
+        "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 12,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

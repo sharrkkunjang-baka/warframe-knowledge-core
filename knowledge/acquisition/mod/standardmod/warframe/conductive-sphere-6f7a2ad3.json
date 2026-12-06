@@ -11,14 +11,19 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "elementaldamagemod",
+        "electricitydamagemod"
       ],
       "officialUniqueName": "/Lotus/Powersuits/Gyre/GyrePulseAugmentCard"
     },
     "officialUniqueName": "/Lotus/Powersuits/Gyre/GyrePulseAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "电弧球强化：穿过电弧球的投射物必定造成 电击异况和增加 75% 电击伤害"
+      "{电弧球图标}：从球内射出的子弹与投射物 {effects.0}且额外触发{电击伤害图标}异况",
+      "处在多个球内时可叠加"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -269,6 +274,14 @@
     },
     "effectDetailsEn": [
       "Arcsphere Augment: Projectiles that pass through Arcsphere have guaranteed Electricity Status Effect and +75% Electricity Damage."
+    ],
+    "effects": [
+      {
+        "stat": "electricity",
+        "displayName": "{电击伤害图标}伤害",
+        "value": 75,
+        "unit": "%"
+      }
     ]
   }
 ]

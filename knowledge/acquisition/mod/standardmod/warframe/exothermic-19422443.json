@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "lootmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Ember/WorldOnFireAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "地狱烈焰强化：受地狱烈焰影响的敌人在被击杀后，有 15% 的几率掉落一个能量球 "
+      "地狱烈焰强化：受地狱烈焰影响的敌人在被击杀后，有 {effects.0-displayname} 的几率掉落一个能量球"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -179,6 +182,15 @@
     },
     "effectDetailsEn": [
       "Inferno Augment: Enemies killed while under the effect of Inferno have a 15% chance to drop an energy orb."
+    ],
+    "effects": [
+      {
+        "stat": "trigger-chance",
+        "displayName": "触发几率",
+        "value": 15,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

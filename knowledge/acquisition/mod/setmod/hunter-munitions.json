@@ -14,7 +14,10 @@
       "categoryRefs": [
         "setmod",
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "statuschancemod",
+        "statusapplicationmod",
+        "damagemod"
       ]
     },
     "maxRank": 5,
@@ -22,7 +25,7 @@
     "setFamily": "Hunter Set",
     "tradable": true,
     "effectDetails": [
-      "+30% 几率在暴击时造成"
+      "暴击有 {effects.0-displayname} 几率施加1层{切割伤害图标}异况"
     ],
     "preferredSource": "Earth/Cetus (Level 15 - 25 Ghoul Bounty), Rotation A",
     "prerequisites": [],
@@ -53,10 +56,11 @@
     ],
     "effects": [
       {
-        "stat": "slash-damage",
-        "displayName": "+30% 几率在暴击时造成",
+        "stat": "status-chance",
+        "displayName": "施加几率",
         "value": 30,
-        "unit": "%"
+        "unit": "%",
+        "mode": "none"
       }
     ],
     "tips": [],
@@ -323,18 +327,9 @@
         ]
       }
     },
-    "setBonusDetails": [
-      "同伴对有切割异况的敌人额外造成的伤害中，基础伤害额外提升150% "
-    ],
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Upgrades/WarframeHunterSetDesc",
-      "representativeCanonical": "Hunter Adrenaline"
-    },
     "effectDetailsEn": [
       "+30% chance to apply 切割 on Critical"
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/hunter-set.json"
   }
 ]

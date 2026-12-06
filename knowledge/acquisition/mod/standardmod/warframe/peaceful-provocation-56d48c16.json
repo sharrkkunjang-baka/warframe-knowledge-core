@@ -11,13 +11,17 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "crowdcontrolmod",
+        "strengthmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/YinYang/YinYangAuraAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "轻抚－激怒技能强化：轻抚将友军受到的伤害转化为减速 40% 的光环 而激怒则将对敌人造成的伤害转化为 15% 的额外强度 "
+      "轻抚－激怒技能强化：轻抚将友军受到的伤害转化为减速 {effects.0-displayname} 的光环 而激怒则将对敌人造成的伤害转化为 {effects.1-displayname} 的额外强度"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -288,6 +292,22 @@
     },
     "effectDetailsEn": [
       "Pacify & Provoke Augment: Pacify converts damage done to allies into an aura that slows enemies by 40%. Provoke converts damage done to enemies into 15% extra Ability Strength."
+    ],
+    "effects": [
+      {
+        "stat": "slow",
+        "displayName": "减速",
+        "value": 40,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "ability-strength",
+        "displayName": "强度",
+        "value": 15,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

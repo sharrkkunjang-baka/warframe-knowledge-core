@@ -59,7 +59,14 @@ function loadData(root = path.join(__dirname, '..'), options = {}) {
   const knowledge = [
     ...readObjectDirectory(knowledgeDirectory).filter(entry => entry.layer !== 'generated'),
     ...generatedGameplay
-  ].filter(entry => entry.kind === 'knowledge').filter(keep).map(require('./mod-effect-template').hydrateModEntry);
+  ].filter(entry => entry.kind === 'knowledge').filter(keep).map(entry => {
+    try { return require('./mod-effect-template').hydrateModEntry(entry, { root }); }
+    catch (error) {
+      if (entry.subject?.category !== 'mod') throw error;
+      // 身份索引仍须可用；该 Mod 的文案只在实际查询时重新读取并返回具体错误。
+      return { ...entry, modContentError: {code:error.code || 'WF_MOD_DATA_INVALID',field:error.modField || null,message:error.message} };
+    }
+  });
   const categoriesDirectory = path.join(knowledgeDirectory, 'categories');
   const categories = readCategoryDirectory(categoriesDirectory);
   const officialPath = path.join(categoriesDirectory, 'official.json');
@@ -127,7 +134,7 @@ function loadData(root = path.join(__dirname, '..'), options = {}) {
   const officialItemSourcesPath = path.join(root, 'generated', 'official-item-sources.json');
   const officialItemSources = fs.existsSync(officialItemSourcesPath) ? deepFreeze(readJson(officialItemSourcesPath)) : null;
   const aliasesPath = path.join(knowledgeDirectory, 'facts', 'aliases.json');
-  const aliases = fs.existsSync(aliasesPath) ? normalizeAliasFacts(readJson(aliasesPath)) : { frames: {}, frameMainlandNames: {}, terms: {}, normalization: {} };
+  const aliases = require('./slang-alias-store').loadAliasFacts({ coreRoot: root, contentRoot: options.contentRoot });
   const acquisitionVariantFamiliesPath = path.join(knowledgeDirectory, 'families', 'acquisition-variants.json');
   const acquisitionVariantFamilies = fs.existsSync(acquisitionVariantFamiliesPath) ? deepFreeze(readJson(acquisitionVariantFamiliesPath)) : { schemaVersion: 1, families: [] };
   const frameDirectory = path.join(knowledgeDirectory, 'acquisition', 'warframe');

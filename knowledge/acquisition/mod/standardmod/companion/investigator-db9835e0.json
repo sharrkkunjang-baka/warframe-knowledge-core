@@ -10,13 +10,20 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "roboticmod",
+        "sentinelmod",
+        "heliosmod",
+        "exclusivemod",
+        "scanningmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/CodexScannerPrecept",
     "maxRank": 5,
     "effectDetails": [
-      "赫利俄斯守护会消耗资料库扫描器，来扫描 50 米范围内的物件及敌人，耗时 2.0 秒"
+      "消耗任意扫描器扫描 {effects.0-displayname}内的物件及敌人 耗时 {effects.1-displayname}",
+      "配有结合扫描器的 太阳能充能 模块时",
+      "扫描无消耗 但仍需在轮盘配备结合扫描器"
     ],
     "rarity": "Common",
     "polarity": "penjaga",
@@ -89,6 +96,10 @@
                 "revisionId": 2782287,
                 "section": "Acquisition",
                 "excerpt": "Investigator is automatically acquired upon obtaining Helios or Helios Prime ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Helios or Helios Prime"
               }
             }
           ],
@@ -193,6 +204,22 @@
     },
     "effectDetailsEn": [
       "Helios Sentinel will scan objects and enemies within 50m over 2.0s. This consumes Codex Scanner charges."
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 50,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 2,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

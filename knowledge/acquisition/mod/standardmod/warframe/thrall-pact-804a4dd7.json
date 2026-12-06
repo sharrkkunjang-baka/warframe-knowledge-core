@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Revenant/RevenantMarkAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "奴役意志强化：从每个当前存在的奴仆那里获取 +25% 主要武器伤害"
+      "奴役意志强化：从每个当前存在的奴仆那里获取 {effects.0.amount} 主要武器伤害"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -234,6 +237,14 @@
     },
     "effectDetailsEn": [
       "Enthrall Augment: Gain +25% Primary Weapon Damage for each active Thrall."
+    ],
+    "effects": [
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 25,
+        "unit": "%"
+      }
     ]
   }
 ]

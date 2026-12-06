@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "fireratemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Pistol/Event/FireRateWhileAimingPistolMod",
     "maxRank": 5,
     "effectDetails": [
-      "装弹时： 瞄准时增加 +90% 射速 持续 9 秒"
+      "装填后：{effects.0} 持续 {effects.1-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -276,6 +277,21 @@
     },
     "effectDetailsEn": [
       "On Reload:\n+90% Fire Rate when Aiming for 9s"
+    ],
+    "effects": [
+      {
+        "stat": "fire-rate",
+        "displayName": "射速",
+        "value": 90,
+        "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 9,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

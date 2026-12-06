@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Khora/KhoraCrackAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "长鞭利爪强化：击中 3 名敌人后会给予 35% 叠加的伤害加成到之后的鞭击 加成会在 10 秒后衰减 "
+      "{长鞭利爪图标}：单次击中至少 {effects.0-displayname}敌人以提升此技能 {effects.1-displayname} 至多叠加至 {effects.3-displayname} 效果在 {effects.2-displayname}后衰减"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -126,6 +129,36 @@
     },
     "effectDetailsEn": [
       "Whipclaw Augment: Hitting 3 enemies will grant a 35% stacking Damage Bonus to subsequent Whipclaws. Bonus will decay after 10s."
+    ],
+    "effects": [
+      {
+        "stat": "enemy-count",
+        "displayName": "敌人数量",
+        "value": 3,
+        "unit": "名",
+        "mode": "none"
+      },
+      {
+        "stat": "ability-strength",
+        "displayName": "强度",
+        "value": 35,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 10,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "max-ability-strength",
+        "displayName": "最大强度",
+        "value": 350,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

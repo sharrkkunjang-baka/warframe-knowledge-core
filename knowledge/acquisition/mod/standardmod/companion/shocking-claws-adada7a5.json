@@ -6,18 +6,22 @@
     "title": "电击之爪",
     "subject": {
       "canonical": "Shocking Claws",
-      "displayName": "电击之爪",
+      "displayName": "{电击伤害图标}之爪",
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastclawmod",
+        "elementaldamagemod",
+        "electricitydamagemod",
+        "statuschancemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Sentinel/Kubrow/BeastWeapon/KubrowElectricConversionMod",
     "maxRank": 10,
     "effectDetails": [
-      "+330% 电击伤害",
-      "+330% 触率",
+      "{effects.0}",
+      "{effects.1}",
       "将这些利爪造成的所有元素伤害转换为 电击伤害"
     ],
     "rarity": "Rare",
@@ -59,7 +63,7 @@
         "identity": {
           "officialUniqueName": "/Lotus/Upgrades/Mods/Sentinel/Kubrow/BeastWeapon/KubrowElectricConversionMod",
           "canonical": "Shocking Claws",
-          "displayName": "电击之爪",
+          "displayName": "{电击伤害图标}之爪",
           "maxRank": 10,
           "variant": "standard",
           "typeFolder": "companion"
@@ -195,6 +199,20 @@
       "+330% Electricity",
       "+330% Status Chance",
       "Converts all elemental damage from these claws to Electricity damage"
+    ],
+    "effects": [
+      {
+        "stat": "electricity",
+        "displayName": "{电击伤害图标}伤害",
+        "value": 330,
+        "unit": "%"
+      },
+      {
+        "stat": "status-chance",
+        "displayName": "触率",
+        "value": 330,
+        "unit": "%"
+      }
     ]
   }
 ]

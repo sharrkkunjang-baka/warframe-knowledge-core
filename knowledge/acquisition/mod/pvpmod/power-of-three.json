@@ -14,7 +14,10 @@
       "categoryRefs": [
         "pvpmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "energymaxmod"
       ]
     },
     "maxRank": 3,
@@ -23,7 +26,7 @@
     "pvpSlot": "Ivara",
     "tradable": true,
     "effectDetails": [
-      "战术箭袋强化：战术箭袋将射出三支箭矢并消耗 20 额外能量 "
+      "战术箭袋强化：战术箭袋将射出三支箭矢并消耗 {effects.0-displayname} 额外能量"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -53,10 +56,11 @@
     "conclaveTier": "Tempest",
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "战术箭袋强化：战术箭袋将射出三支箭矢并消耗 20 额外能量 ",
+        "stat": "energy",
+        "displayName": "能量",
         "value": 20,
-        "unit": ""
+        "unit": "",
+        "mode": "none"
       }
     ],
     "tips": [],

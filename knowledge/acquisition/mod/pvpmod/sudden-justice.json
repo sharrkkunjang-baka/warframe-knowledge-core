@@ -14,7 +14,9 @@
       "categoryRefs": [
         "pvpmod",
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "fireratemod"
       ]
     },
     "maxRank": 3,
@@ -23,7 +25,7 @@
     "pvpSlot": "Sybaris",
     "tradable": true,
     "effectDetails": [
-      "在0.2秒内击中2次：；+30% 射速 持续 2 秒"
+      "在{effects.0-displayname}内击中{effects.1-displayname}：；{effects.2} 持续 {effects.3-displayname}"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -53,10 +55,31 @@
     ],
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "在0.2秒内击中2次：；+30% 射速 持续 2 秒",
+        "stat": "trigger-window",
+        "displayName": "触发时间窗口",
         "value": 0.2,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "target-count",
+        "displayName": "目标数量",
+        "value": 2,
+        "unit": "次",
+        "mode": "none"
+      },
+      {
+        "stat": "fire-rate",
+        "displayName": "射速",
+        "value": 30,
         "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 2,
+        "unit": "秒",
+        "mode": "none"
       }
     ],
     "tips": [],

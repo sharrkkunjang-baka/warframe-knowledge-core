@@ -11,13 +11,15 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Magician/TearInSpaceAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "灾变强化：每击杀一名敌人 持续时间延长 1 秒"
+      "{灾变图标}：击杀空间内的敌人以延续 {effects.0}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -222,6 +224,15 @@
     },
     "effectDetailsEn": [
       "Cataclysm Augment: Duration increased by 1s for each enemy killed."
+    ],
+    "effects": [
+      {
+        "stat": "effect-duration",
+        "displayName": "技能效果",
+        "value": 1,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

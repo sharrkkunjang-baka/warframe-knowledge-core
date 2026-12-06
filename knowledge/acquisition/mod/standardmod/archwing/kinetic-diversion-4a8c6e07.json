@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "archwingmod",
-        "standardmod"
+        "standardmod",
+        "energyrecoverymod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Archwing/Suit/ArchwingDamageToEnergyMod",
     "maxRank": 3,
     "effectDetails": [
-      "将生命值所受伤害的 +40% 转换为能量 在没有护盾的情况下，友方超宏防护将充当生命值 "
+      "掉血后恢复所掉血量的 {effects.0-displayname} 能量"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -280,6 +281,15 @@
     },
     "effectDetailsEn": [
       "Convert +40% of Damage on Health to Energy. Without Shields, ally Overguard imitates Health."
+    ],
+    "effects": [
+      {
+        "stat": "health-damage-to-energy",
+        "displayName": "转换比例",
+        "value": 40,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

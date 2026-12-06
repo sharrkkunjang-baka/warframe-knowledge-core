@@ -10,13 +10,18 @@
       "category": "mod",
       "categoryRefs": [
         "archwingmod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "elementaldamagemod",
+        "heatdamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Archwing/DemolitionJetPack/ExhaustTrailAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "核心通气强化:爆炸伤害会将废气点燃 12 秒，穿过其中的敌人会受到 500 火焰伤害"
+      "{核心通气产出的气体遭到{爆炸伤害图标}伤害后",
+      "敌人进入气体将受到 {effects.1} 持续 {effects.0-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -100,7 +105,23 @@
       }
     },
     "effectDetailsEn": [
-      "Core Vent Augment: 爆炸Blast Damage ignites exhaust fumes for 12s. Enemies passing through the flames take 500 Heat Damage."
+      "Core Vent Augment: Blast Damage ignites exhaust fumes for 12s. Enemies passing through the flames take 500 Heat Damage."
+    ],
+    "effects": [
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 12,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "heat",
+        "displayName": "{火焰伤害图标}伤害",
+        "value": 500,
+        "unit": "点",
+        "mode": "none"
+      }
     ]
   }
 ]

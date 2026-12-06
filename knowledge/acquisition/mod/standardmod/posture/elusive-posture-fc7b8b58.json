@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "posturemod",
-        "standardmod"
+        "standardmod",
+        "evasionmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/BeastWeapons/Stances/BeastPacifistStance",
     "maxRank": 3,
     "effectDetails": [
-      "同伴将避开攻击 +50% 回避"
+      "不再攻击敌人且敌人仇恨自己时 {effects.0}"
     ],
     "rarity": "Common",
     "polarity": "penjaga",
@@ -169,6 +170,14 @@
     },
     "effectDetailsEn": [
       "The companion will avoid attacking. +50% Evasion"
+    ],
+    "effects": [
+      {
+        "stat": "evasion",
+        "displayName": "精准",
+        "value": -50,
+        "unit": "%"
+      }
     ]
   }
 ]

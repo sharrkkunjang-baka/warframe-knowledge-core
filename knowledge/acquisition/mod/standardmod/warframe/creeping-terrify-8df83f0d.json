@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "movementspeedmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Necro/TerrorTotemAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "惊骇强化：受影响的敌人会减少 60% 的移动速度 "
+      "惊骇强化：受影响的敌人会减少 {effects.0-displayname} 的移动速度"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -200,6 +203,15 @@
     },
     "effectDetailsEn": [
       "Terrify Augment: Affected enemies have 60% reduced Movement Speed."
+    ],
+    "effects": [
+      {
+        "stat": "movement-speed",
+        "displayName": "移速",
+        "value": 60,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

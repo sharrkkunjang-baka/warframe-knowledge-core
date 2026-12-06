@@ -14,7 +14,8 @@
       "categoryRefs": [
         "pvpmod",
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "energyrecoverymod"
       ]
     },
     "maxRank": 3,
@@ -23,7 +24,7 @@
     "pvpSlot": "Melee",
     "tradable": true,
     "effectDetails": [
-      "击杀后：；+2 每秒回蓝 持续 4 秒"
+      "击杀后：；{effects.0} 持续 {effects.1-displayname}"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -53,10 +54,17 @@
     "conclaveTier": "Whirlwind",
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "击杀后：；+2 每秒回蓝 持续 4 秒",
+        "stat": "energy-regeneration",
+        "displayName": "每秒回蓝",
         "value": 2,
         "unit": ""
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 4,
+        "unit": "秒",
+        "mode": "none"
       }
     ],
     "tips": [],

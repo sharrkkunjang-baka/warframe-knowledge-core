@@ -14,7 +14,10 @@
       "categoryRefs": [
         "pvpmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "shieldrechargemod"
       ]
     },
     "maxRank": 3,
@@ -23,7 +26,7 @@
     "pvpSlot": "Volt",
     "tradable": true,
     "effectDetails": [
-      "电力屏障强化：当友军穿过电力屏障时可恢复 35% 的护盾值 "
+      "电力屏障强化：当友军穿过电力屏障时可恢复 {effects.0-displayname} 的护盾值"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -53,10 +56,11 @@
     "conclaveTier": "Tempest",
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "电力屏障强化：当友军穿过电力屏障时可恢复 35% 的护盾值 ",
+        "stat": "shield-restoration",
+        "displayName": "护盾恢复比例",
         "value": 35,
-        "unit": "%"
+        "unit": "%",
+        "mode": "none"
       }
     ],
     "tips": [],

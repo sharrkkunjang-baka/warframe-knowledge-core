@@ -11,13 +11,14 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "abilityaugmentmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Pagemaster/PagemasterBookAugment1Card",
     "maxRank": 3,
     "effectDetails": [
-      "夜枭强化：次要射击会释放幽幽鹰，它们会在瞄准点周围 8 米聚集 持续 15 秒，使敌人沉默并为友军窃取敌人的能量 "
+      "夜枭强化：次要射击会释放幽幽鹰，它们会在瞄准点周围 {effects.0-displayname}聚集 持续 {effects.1-displayname}，使敌人沉默并为友军窃取敌人的能量"
     ],
     "rarity": "rare",
     "polarity": "zenurik",
@@ -296,7 +297,23 @@
       "version": 1
     },
     "effectDetailsEn": [
-      "官方效果模板包含随等级或技能变化的动态数值，当前公开导出未提供可验证的最终数值；具体数值以游戏内 Mod 界面为准 "
+      "官方效果模板包含随等级或技能变化的动态数值，当前公开导出未提供可验证的最终数值；具体数值以游戏内 Mod 界面为准"
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 8,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 15,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

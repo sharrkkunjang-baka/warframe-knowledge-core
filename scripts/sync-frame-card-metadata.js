@@ -109,7 +109,8 @@ async function sync(options = {}) {
         imageName: abilityImageName(ability.uniqueName, canonical),
         renderStyle: 'dark-alpha-mask',
         description: chinese[ability.description] || frameSupplement.abilities?.[canonical]?.description || '',
-        helminthSubsumable: isHelminth
+        helminthSubsumable: isHelminth,
+        ...require('../src/ability-channeling').abilityChannelingFields({nameKey:ability.name, uniqueName:ability.uniqueName})
       };
     });
     const matchedHelminth = abilities.filter(ability => ability.helminthSubsumable).map(ability => ability.canonical);

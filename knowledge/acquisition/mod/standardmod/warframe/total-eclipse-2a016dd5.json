@@ -11,13 +11,15 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Harlequin/LightAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "黯然失色强化：施放技能时，15 米内的队友能得到黯然失色的增益效果 "
+      "黯然失色强化：施放技能时，{effects.0-displayname}内的队友能得到黯然失色的增益效果"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -234,6 +236,15 @@
     },
     "effectDetailsEn": [
       "Eclipse Augment: While active, allies within 15m benefit from Eclipse."
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 15,
+        "unit": "米",
+        "mode": "none"
+      }
     ]
   }
 ]

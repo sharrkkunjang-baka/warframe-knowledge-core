@@ -14,7 +14,8 @@
       "categoryRefs": [
         "pvpmod",
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "healingmod"
       ]
     },
     "maxRank": 3,
@@ -23,8 +24,8 @@
     "pvpSlot": "Pistol",
     "tradable": true,
     "effectDetails": [
-      "击杀后：；+15 治愈率 持续 10 秒",
-      "从生命球获得 -25%"
+      "击杀后：；{effects.0} 持续 {effects.1-displayname}",
+      "从生命球获得 {effects.2.amount}"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -54,14 +55,21 @@
     "conclaveTier": "Hurricane",
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "击杀后：；+15 治愈率 持续 10 秒",
+        "stat": "heal-rate",
+        "displayName": "治愈率",
         "value": 15,
         "unit": ""
       },
       {
-        "stat": "effect-2",
-        "displayName": "从生命球获得 -25%",
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 10,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "health-orb-effectiveness",
+        "displayName": "生命球恢复量",
         "value": -25,
         "unit": "%"
       }

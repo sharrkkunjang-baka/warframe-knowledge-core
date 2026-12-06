@@ -14,7 +14,8 @@
       "categoryRefs": [
         "pvpmod",
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "damageconversionmod"
       ]
     },
     "maxRank": 3,
@@ -23,7 +24,7 @@
     "pvpSlot": "Melee",
     "tradable": true,
     "effectDetails": [
-      "20％的伤害转换为穿刺"
+      "{effects.0-displayname}的伤害转换为穿刺"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -53,10 +54,11 @@
     "conclaveTier": "Mistral",
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "20％的伤害转换为穿刺",
+        "stat": "damage-conversion-puncture",
+        "displayName": "伤害转化比例",
         "value": 20,
-        "unit": ""
+        "unit": "%",
+        "mode": "none"
       }
     ],
     "tips": [],

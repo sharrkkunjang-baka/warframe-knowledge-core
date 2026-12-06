@@ -10,13 +10,19 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "roboticmod",
+        "sentinelmod",
+        "dirigamod",
+        "exclusivemod",
+        "trackingmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/TaserStun",
     "maxRank": 5,
     "effectDetails": [
-      "每 5 秒，守护会持续电击 15 米内的单名敌人以达到牵制效果 "
+      "每 {effects.0-displayname} 对 {effects.1-displayname} 内的敌人造成{电击伤害图标}异况",
+      "可触发执刑官延伸与近战侵染"
     ],
     "rarity": "Common",
     "polarity": "penjaga",
@@ -89,6 +95,10 @@
                 "revisionId": 2696109,
                 "section": "Acquisition",
                 "excerpt": "Electro Pulse is automatically acquired upon obtaining Diriga ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Diriga"
               }
             }
           ],
@@ -171,6 +181,22 @@
     },
     "effectDetailsEn": [
       "Every 5s, Sentinel will continually zap an enemy within 15m, trapping them in a stunned state."
+    ],
+    "effects": [
+      {
+        "stat": "trigger-interval",
+        "displayName": "触发间隔",
+        "value": 5,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "check-range",
+        "displayName": "攻击范围",
+        "value": 15,
+        "unit": "米",
+        "mode": "none"
+      }
     ]
   }
 ]

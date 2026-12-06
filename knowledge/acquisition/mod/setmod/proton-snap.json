@@ -14,7 +14,11 @@
       "categoryRefs": [
         "setmod",
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "elementaldamagemod",
+        "toxindamagemod",
+        "statuschancemod",
+        "damagereductionmod"
       ]
     },
     "maxRank": 3,
@@ -22,8 +26,8 @@
     "setFamily": "Proton Set",
     "tradable": true,
     "effectDetails": [
-      "维持攀墙 2 秒来 + 100% 的毒素伤害",
-      "并且 +50% 触率 持续 20 秒"
+      "攀墙 {effects.2-displayname} 后",
+      "{effect.0} {effects.1} 持续 {effects.3-displayname}"
     ],
     "preferredSource": "Jupiter/Ganymede (Disruption), Rotation C",
     "prerequisites": [],
@@ -55,15 +59,29 @@
     "effects": [
       {
         "stat": "toxin-damage",
-        "displayName": "维持攀墙 2 秒来 + 100% 的毒素伤害",
+        "displayName": "{毒素伤害图标}伤害",
         "value": 100,
         "unit": "%"
       },
       {
         "stat": "status-chance",
-        "displayName": "并且 +50% 触率 持续 20 秒",
+        "displayName": "触率",
         "value": 50,
         "unit": "%"
+      },
+      {
+        "stat": "effect-duration",
+        "displayName": "触发所需时间",
+        "value": 2,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 20,
+        "unit": "秒",
+        "mode": "none"
       }
     ],
     "tips": [],
@@ -660,19 +678,10 @@
         ]
       }
     },
-    "setBonusDetails": [
-      "攀墙期间获得 17% 伤害减免 "
-    ],
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Mods/SpiderSetModPassiveDesc",
-      "representativeCanonical": "Proton Jet"
-    },
     "effectDetailsEn": [
       "Hold Wall Latch for 2s to gain +100% Toxin Damage",
       "and +50% Status Chance for 20s."
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/proton-set.json"
   }
 ]

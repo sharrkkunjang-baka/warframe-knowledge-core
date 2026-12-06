@@ -210,6 +210,12 @@ test('钢铁精华与堕落全息密钥使用结构化审核来源', () => {
   assert.match(holokey.text, /无尽任务的轮次结算不会重复发放保底密钥，生存最终撤离仍可结算/)
   assert.match(holokey.text, /不建议专门从 Corpus（C 系）九重天虚空风暴刷取/)
   assert.doesNotMatch(holokey.text, /效果：A|的Mod|Strongly desired|corrupted decryption key|概率：.*(?<!约)1\/3/)
+  const holokeyCard = core.getAcquisitionCard('堕落全息密钥')
+  assert.deepEqual(holokeyCard.sections.acquisition, [
+    '击杀帕尔沃斯的姐妹掉落1个（保底，满队最多4个）',
+    '虚空风暴结算保底：面纱2个、土星/地球1个（保底）',
+    '虚空风暴（九重天开核桃）结算奖励：面纱10个、土星5个、地球3个（概率）'
+  ])
 })
 
 test('全量已发布资源最终文本无原始字段和混合 lore 泄漏', () => {

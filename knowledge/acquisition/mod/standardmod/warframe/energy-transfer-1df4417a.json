@@ -11,13 +11,15 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/YinYang/YinYangBurstAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "补愈－致残强化：转换形态时，100% 的储能将被保留 "
+      "补愈－致残强化：转换形态时，{effects.0-displayname} 的储能将被保留"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -155,6 +157,15 @@
     },
     "effectDetailsEn": [
       "Mend & Maim Augment: 100% of charge is conserved when switching between forms."
+    ],
+    "effects": [
+      {
+        "stat": "stored-energy-retention",
+        "displayName": "储能保留比例",
+        "value": 100,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

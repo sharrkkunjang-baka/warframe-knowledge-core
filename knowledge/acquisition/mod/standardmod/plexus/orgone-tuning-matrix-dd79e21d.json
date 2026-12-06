@@ -10,16 +10,20 @@
       "category": "mod",
       "categoryRefs": [
         "plexusmod",
-        "standardmod"
+        "standardmod",
+        "railjacksupportmod",
+        "cooldownmod",
+        "resistancemod",
+        "railjackweaponmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Railjack/Engineering/LavanEngineerMatrix",
     "maxRank": 5,
     "effectDetails": [
-      "+33.75% 锻造容量",
-      "-22.5% 锻造冷却",
-      "+22.5% 元素抗性",
-      "+27% 炮台热容量"
+      "{effects.0}",
+      "{effects.1}",
+      "{effects.2}",
+      "{effects.3}"
     ],
     "rarity": "Uncommon",
     "polarity": "naramon",
@@ -376,6 +380,32 @@
       "-22.5% Forge Cooldown",
       "+22.5% Elemental Resistance",
       "+27% Turret Heat Capacity"
+    ],
+    "effects": [
+      {
+        "stat": "forge-capacity",
+        "displayName": "锻造容量",
+        "value": 33.75,
+        "unit": "%"
+      },
+      {
+        "stat": "forge-cooldown",
+        "displayName": "锻造冷却",
+        "value": -22.5,
+        "unit": "%"
+      },
+      {
+        "stat": "elemental-resistance",
+        "displayName": "元素抗性",
+        "value": 22.5,
+        "unit": "%"
+      },
+      {
+        "stat": "turret-heat-capacity",
+        "displayName": "炮台热容量",
+        "value": 27,
+        "unit": "%"
+      }
     ]
   }
 ]

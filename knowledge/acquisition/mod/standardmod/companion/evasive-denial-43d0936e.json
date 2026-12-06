@@ -10,13 +10,18 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "roboticmod",
+        "houndmod",
+        "invulnerabilitymod",
+        "cooldownmod",
+        "teleportmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/ZanukaPets/ZanukaPetPrecepts/ZanukaPetEvasionPrecept",
     "maxRank": 5,
     "effectDetails": [
-      "传送到安全距离外并部署一个位移场，获得 75% 的几率来躲避敌人的射击 持续 8 秒"
+      "战斗且仅剩{effects.3}时：瞬移以远离敌人并在 {effects.1-displayname} 内有 {effects.0-displayname} 几率免疫枪械伤害 冷却 {effects.2-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -89,6 +94,10 @@
                 "revisionId": 2696136,
                 "section": "Acquisition",
                 "excerpt": "Evasive Denial is automatically acquired upon obtaining a Hound built with the Zubb Bracket ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#hound-component",
+              "variables": {
+                "partCanonical": "Zubb Bracket"
               }
             }
           ],
@@ -171,6 +180,36 @@
     },
     "effectDetailsEn": [
       "Teleports a safe distance away and engages a displacement field gaining 75% chance to dodge enemy fire for 8s."
+    ],
+    "effects": [
+      {
+        "stat": "invulnerability-chance",
+        "displayName": "免疫几率",
+        "value": 75,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 8,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 20,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "health-percent-conditin",
+        "displayName": "生命",
+        "value": 25,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

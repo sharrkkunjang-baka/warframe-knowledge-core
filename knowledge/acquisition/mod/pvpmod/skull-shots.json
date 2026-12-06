@@ -14,7 +14,9 @@
       "categoryRefs": [
         "pvpmod",
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "ammoefficiencymod"
       ]
     },
     "maxRank": 3,
@@ -23,7 +25,7 @@
     "pvpSlot": "Viper",
     "tradable": true,
     "effectDetails": [
-      "命中弱点后：；+100% 弹药效率 持续 2 秒"
+      "命中弱点后：；{effects.0} 持续 {effects.1-displayname}"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -53,10 +55,17 @@
     ],
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "命中弱点后：；+100% 弹药效率 持续 2 秒",
+        "stat": "ammo-efficiency",
+        "displayName": "弹药效率",
         "value": 100,
         "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 2,
+        "unit": "秒",
+        "mode": "none"
       }
     ],
     "tips": [],

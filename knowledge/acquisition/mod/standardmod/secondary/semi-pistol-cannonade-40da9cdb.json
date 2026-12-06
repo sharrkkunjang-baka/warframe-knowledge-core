@@ -10,14 +10,17 @@
       "category": "mod",
       "categoryRefs": [
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "damagemod",
+        "punchthroughmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Pistol/PistolSemiAutoFantasyMod",
     "maxRank": 5,
     "effectDetails": [
-      "+300% 伤害",
-      "+1.5 穿透"
+      "{effects.0}",
+      "{effects.1}",
+      "射速无法改变"
     ],
     "rarity": "Uncommon",
     "polarity": "vazarin",
@@ -179,6 +182,20 @@
     "effectDetailsEn": [
       "+300% Damage",
       "+1.5 Punch Through"
+    ],
+    "effects": [
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 300,
+        "unit": "%"
+      },
+      {
+        "stat": "punch-through",
+        "displayName": "穿透",
+        "value": 1.5,
+        "unit": ""
+      }
     ]
   }
 ]

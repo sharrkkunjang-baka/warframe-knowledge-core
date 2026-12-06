@@ -14,7 +14,10 @@
       "categoryRefs": [
         "setmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "armormod",
+        "combomod",
+        "criticalchancemod"
       ]
     },
     "maxRank": 5,
@@ -22,7 +25,7 @@
     "setFamily": "Gladiator Set",
     "tradable": true,
     "effectDetails": [
-      "+40% 护甲"
+      "{effects.0}"
     ],
     "preferredSource": "Earth/Cetus (Level 20 - 40 Cetus Bounty), Rotation A",
     "prerequisites": [],
@@ -54,7 +57,7 @@
     "effects": [
       {
         "stat": "armor",
-        "displayName": "+40% 护甲",
+        "displayName": "护甲",
         "value": 40,
         "unit": "%"
       }
@@ -219,18 +222,9 @@
         ]
       }
     },
-    "setBonusDetails": [
-      "连击倍率可叠加 10% 近战暴率 "
-    ],
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Upgrades/WarframeGladiatorSetDesc",
-      "representativeCanonical": "Gladiator Aegis"
-    },
     "effectDetailsEn": [
       "+40% Armor"
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/gladiator-set.json"
   }
 ]

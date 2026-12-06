@@ -10,13 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "bondmod",
+        "revivemod",
+        "rangemod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/VoidBond/Copilot",
     "maxRank": 5,
     "effectDetails": [
-      "空中击杀会使同伴恢复倒计时减少 3 秒，爆头击杀减少 9 秒 当战甲在空中时，同伴会创造一个最大增加至 35% 并拥有 10 米范围的冰冻区域，落地后持续 3 秒"
+      "在空中时击杀 {effects.0} 爆头击杀则 {effects.1-displayname} 当战甲在空中时，同伴会创造一个最大增加至 {effects.2-displayname} 并拥有 {effects.3-displayname}范围的冰冻区域，落地后持续 {effects.4-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "vazarin",
@@ -116,6 +119,42 @@
     },
     "effectDetailsEn": [
       "Airborne kills decrease Companion Recovery timer by 3s and 9s for headshot kills. Companion creates a field of cold that increases up to 35% and 10m radius while Warframe is airborne, lasting for 3s after returning to ground."
+    ],
+    "effects": [
+      {
+        "stat": "revive-duration",
+        "displayName": "倒地恢复倒计时",
+        "value": 3,
+        "unit": "秒"
+      },
+      {
+        "stat": "headshot-revive-duration",
+        "displayName": "倒地恢复时间",
+        "value": 9,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "ability-range",
+        "displayName": "范围",
+        "value": 35,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 10,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 3,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

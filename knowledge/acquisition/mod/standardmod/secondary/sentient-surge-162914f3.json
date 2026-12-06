@@ -10,13 +10,17 @@
       "category": "mod",
       "categoryRefs": [
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "statuschancemod",
+        "criticalchancemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Pistol/Event/Nightwave/NightwaveOcucorAugmentMod",
     "maxRank": 5,
     "effectDetails": [
-      "每个被消灭的目标都会补充 20% 的视使之触弹匣 对于每一个激活状态的卷须，触率和暴率提高 60% "
+      "击杀后：从备弹补充 {effects.0-displayname} 弹匣",
+      "每激活1卷须 {effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -184,6 +188,21 @@
     },
     "effectDetailsEn": [
       "Each target eliminated refills 20% of Ocucor's magazine. Status Chance and Critical Chance are increased by 60% for each Tendril active."
+    ],
+    "effects": [
+      {
+        "stat": "reload",
+        "displayName": "装填比例",
+        "value": 20,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "status-and-critical-chance",
+        "displayName": "触率与暴率",
+        "value": 60,
+        "unit": "%"
+      }
     ]
   }
 ]

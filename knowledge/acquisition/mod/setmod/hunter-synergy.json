@@ -15,7 +15,10 @@
         "setmod",
         "criticalchancemod",
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastclawmod",
+        "linkmod",
+        "damagemod"
       ]
     },
     "maxRank": 5,
@@ -23,7 +26,7 @@
     "setFamily": "Hunter Set",
     "tradable": true,
     "effectDetails": [
-      "为同伴增加 +30% 主要武器的暴率"
+      "主手武器暴率的 {effects.0-displayname} 施加给野兽利爪"
     ],
     "preferredSource": "Earth/Cetus (Level 40 - 50 Ghoul Bounty), Rotation A",
     "prerequisites": [],
@@ -54,10 +57,11 @@
     ],
     "effects": [
       {
-        "stat": "critical-chance",
-        "displayName": "为同伴增加 +30% 主要武器的暴率",
+        "stat": "multiplier",
+        "displayName": "转换比例",
         "value": 30,
-        "unit": "%"
+        "unit": "%",
+        "mode": "none"
       }
     ],
     "tips": [],
@@ -291,18 +295,9 @@
         ]
       }
     },
-    "setBonusDetails": [
-      "同伴对有切割异况的敌人额外造成的伤害中，基础伤害额外提升150% "
-    ],
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Upgrades/WarframeHunterSetDesc",
-      "representativeCanonical": "Hunter Adrenaline"
-    },
     "effectDetailsEn": [
       "+30% Primary Weapon Critical Chance added to Companion"
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/hunter-set.json"
   }
 ]

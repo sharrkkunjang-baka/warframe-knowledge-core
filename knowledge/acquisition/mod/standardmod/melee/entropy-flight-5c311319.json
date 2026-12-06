@@ -11,14 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "projectilespeedmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Syndicate/KestrelMod",
     "maxRank": 3,
     "effectDetails": [
-      "+140% 投射物速度",
-      "+1 '熵数'"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -149,6 +151,20 @@
     "effectDetailsEn": [
       "+140% Projectile Speed",
       "+1 'Entropy'"
+    ],
+    "effects": [
+      {
+        "stat": "projectile-speed",
+        "displayName": "投射物速度",
+        "value": 140,
+        "unit": "%"
+      },
+      {
+        "stat": "syndicate-effect",
+        "displayName": "'熵数'",
+        "value": 1,
+        "unit": ""
+      }
     ]
   }
 ]

@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "plexusmod",
-        "standardmod"
+        "standardmod",
+        "shieldmod",
+        "turretdamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Railjack/Gunnery/LavanProtectiveShots",
     "maxRank": 5,
     "effectDetails": [
-      "当护盾高于 75% 时，炮台伤害 +30%"
+      "剩余护盾高于 {effects.0-displayname}时：{effects.1.amount}"
     ],
     "rarity": "Uncommon",
     "polarity": "madurai",
@@ -302,6 +304,21 @@
     },
     "effectDetailsEn": [
       "+30% Turret Damage when Shields are above 75%"
+    ],
+    "effects": [
+      {
+        "stat": "shield-required",
+        "displayName": "剩余护盾要求",
+        "value": 75,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "turret-damage",
+        "displayName": "炮台伤害",
+        "value": 30,
+        "unit": "%"
+      }
     ]
   }
 ]

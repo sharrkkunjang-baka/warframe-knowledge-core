@@ -11,13 +11,15 @@
       "categoryRefs": [
         "syndicatemod",
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "roboticmod",
+        "cooldownmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/Guardian",
     "maxRank": 5,
     "effectDetails": [
-      "在主人护盾耗尽后为其补充100% 护盾 "
+      "战甲护盾耗尽后立刻回满盾 冷却 {effects.0-displayname}"
     ],
     "rarity": "Common",
     "polarity": "penjaga",
@@ -283,6 +285,15 @@
     },
     "effectDetailsEn": [
       "Boosts owner's shield by 100% when it runs out."
+    ],
+    "effects": [
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 30,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

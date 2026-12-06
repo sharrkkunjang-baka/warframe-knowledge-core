@@ -11,13 +11,19 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "elementaldamagemod",
+        "heatdamagemod",
+        "shieldmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/IronFrame/IronFrameStripAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "掠夺强化：受「和平之地」影响的敌人将被点燃且受到 200 火焰伤害，并为 Hildryn 回复 50 额外 护盾 "
+      "{掠夺图标}：脉冲会对被{和平之地图标}影响的敌人造成 {effects.0}与异况",
+      "并在脉冲收回后额外恢复 {effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -201,6 +207,22 @@
     },
     "effectDetailsEn": [
       "Pillage Augment: Enemies affected by Haven will be set ablaze for 200 Heat Damage and restore 50 additional Shields to Hildryn."
+    ],
+    "effects": [
+      {
+        "stat": "heat",
+        "displayName": "{火焰伤害图标}伤害",
+        "value": 200,
+        "unit": "点",
+        "mode": "none"
+      },
+      {
+        "stat": "shields",
+        "displayName": "护盾",
+        "value": 50,
+        "unit": "点",
+        "mode": "none"
+      }
     ]
   }
 ]

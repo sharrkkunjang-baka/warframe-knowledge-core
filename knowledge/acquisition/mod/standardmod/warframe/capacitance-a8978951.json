@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Volt/OverloadAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "电能释放强化：将 3% 造成的伤害转为 Volt 和附近队友的护盾 "
+      "{电能释放图标}：造成伤害会为自己和范围内队友恢复伤害值的 {}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -211,6 +214,15 @@
     },
     "effectDetailsEn": [
       "Discharge Augment: Converts 3% of Damage dealt into Shields split between Volt and Squadmates."
+    ],
+    "effects": [
+      {
+        "stat": "damage-to-shield",
+        "displayName": "护盾",
+        "value": 3,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

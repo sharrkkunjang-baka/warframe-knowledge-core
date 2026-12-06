@@ -14,7 +14,8 @@
       "categoryRefs": [
         "pvpmod",
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "fireratemod"
       ]
     },
     "maxRank": 3,
@@ -23,7 +24,7 @@
     "pvpSlot": "Bow",
     "tradable": true,
     "effectDetails": [
-      "空中状态时，+50% 射击速度"
+      "空中状态时，{effects.0.amount} 射击速度"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -53,8 +54,8 @@
     ],
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "空中状态时，+50% 射击速度",
+        "stat": "fire-rate",
+        "displayName": "射速",
         "value": 50,
         "unit": "%"
       }

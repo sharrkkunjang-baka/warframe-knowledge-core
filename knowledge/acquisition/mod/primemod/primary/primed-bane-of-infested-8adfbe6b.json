@@ -3,20 +3,22 @@
     "id": "knowledge.acquisition.mod.primed-bane-of-infested-8adfbe6b",
     "kind": "knowledge",
     "module": "acquisition",
-    "title": "灭亡 感染者 Prime",
+    "title": "灭亡 Infested Prime",
     "subject": {
       "canonical": "Primed Bane Of Infested",
-      "displayName": "灭亡 感染者 Prime",
+      "displayName": "灭亡 Infested Prime",
       "category": "mod",
       "categoryRefs": [
         "primemod",
-        "primarymod"
+        "primarymod",
+        "factiondamagemod",
+        "damagetoinfestedmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/Expert/PrimedWeaponFactionDamageInfested",
     "maxRank": 10,
     "effectDetails": [
-      "x1.55 对 感染者 的伤害"
+      "{effects.0}"
     ],
     "rarity": "Legendary",
     "polarity": "madurai",
@@ -60,7 +62,7 @@
         "identity": {
           "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/Expert/PrimedWeaponFactionDamageInfested",
           "canonical": "Primed Bane Of Infested",
-          "displayName": "灭亡 感染者 Prime",
+          "displayName": "灭亡 Infested Prime",
           "maxRank": 10,
           "variant": "prime",
           "typeFolder": "primary"
@@ -194,6 +196,14 @@
     },
     "effectDetailsEn": [
       "x1.55 Damage to Infested"
+    ],
+    "effects": [
+      {
+        "stat": "damage-to-infested",
+        "displayName": "对 Infested伤害",
+        "value": 1.55,
+        "unit": "x"
+      }
     ]
   }
 ]

@@ -15,7 +15,9 @@
         "setmod",
         "exilusmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "parkourmod",
+        "damagereductionmod"
       ]
     },
     "maxRank": 3,
@@ -23,7 +25,7 @@
     "setFamily": "Proton Set",
     "tradable": true,
     "effectDetails": [
-      "+100% 攀墙后旋身飞跃的速度 "
+      "攀墙时 {effects.0}"
     ],
     "preferredSource": "Jupiter/Ganymede (Disruption), Rotation A",
     "prerequisites": [],
@@ -55,7 +57,7 @@
     "effects": [
       {
         "stat": "bullet-jump",
-        "displayName": "+100% 攀墙后旋身飞跃的速度 ",
+        "displayName": "子弹跳速度",
         "value": 100,
         "unit": "%"
       }
@@ -566,18 +568,9 @@
         ]
       }
     },
-    "setBonusDetails": [
-      "攀墙期间获得 17% 伤害减免 "
-    ],
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Mods/SpiderSetModPassiveDesc",
-      "representativeCanonical": "Proton Jet"
-    },
     "effectDetailsEn": [
       "Wall Dashing grants +100% Bullet Jump Speed."
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/proton-set.json"
   }
 ]

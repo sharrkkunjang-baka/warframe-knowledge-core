@@ -10,14 +10,17 @@
       "category": "mod",
       "categoryRefs": [
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "elementaldamagemod",
+        "colddamagemod",
+        "statuschancemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/DualStat/IceEventRifleMod",
     "maxRank": 3,
     "effectDetails": [
-      "+60% 冰冻伤害",
-      "+60% 触率"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -436,6 +439,20 @@
     "effectDetailsEn": [
       "+60% Cold",
       "+60% Status Chance"
+    ],
+    "effects": [
+      {
+        "stat": "cold",
+        "displayName": "{冰冻伤害图标}伤害",
+        "value": 60,
+        "unit": "%"
+      },
+      {
+        "stat": "status-chance",
+        "displayName": "触率",
+        "value": 60,
+        "unit": "%"
+      }
     ]
   }
 ]

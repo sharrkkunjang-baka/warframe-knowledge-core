@@ -3,20 +3,22 @@
     "id": "knowledge.acquisition.mod.primed-bane-of-grineer-64148934",
     "kind": "knowledge",
     "module": "acquisition",
-    "title": "灭亡 克隆尼 Prime",
+    "title": "灭亡 Grineer Prime",
     "subject": {
       "canonical": "Primed Bane Of Grineer",
-      "displayName": "灭亡 克隆尼 Prime",
+      "displayName": "灭亡 Grineer Prime",
       "category": "mod",
       "categoryRefs": [
         "primemod",
-        "primarymod"
+        "primarymod",
+        "factiondamagemod",
+        "damagetogrineermod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/Expert/PrimedWeaponFactionDamageGrineer",
     "maxRank": 10,
     "effectDetails": [
-      "x1.55 对 克隆尼 的伤害"
+      "{effects.0}"
     ],
     "rarity": "Legendary",
     "polarity": "madurai",
@@ -60,7 +62,7 @@
         "identity": {
           "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/Expert/PrimedWeaponFactionDamageGrineer",
           "canonical": "Primed Bane Of Grineer",
-          "displayName": "灭亡 克隆尼 Prime",
+          "displayName": "灭亡 Grineer Prime",
           "maxRank": 10,
           "variant": "prime",
           "typeFolder": "primary"
@@ -194,6 +196,14 @@
     },
     "effectDetailsEn": [
       "x1.55 Damage to Grineer"
+    ],
+    "effects": [
+      {
+        "stat": "damage-to-grineer",
+        "displayName": "对 Grineer伤害",
+        "value": 1.55,
+        "unit": "x"
+      }
     ]
   }
 ]

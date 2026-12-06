@@ -13,14 +13,16 @@
         "magazinemod",
         "damagemod",
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "elementaldamagemod",
+        "heatdamagemod"
       ]
     },
     "maxRank": 3,
     "rewardTier": "A",
     "effects": [
       {
-        "stat": "magazine-capacity",
+        "stat": "magazine",
         "value": 20,
         "unit": "%",
         "displayName": "弹匣"
@@ -29,7 +31,7 @@
         "stat": "heat-damage",
         "value": 60,
         "unit": "%",
-        "displayName": "火焰伤害"
+        "displayName": "{火焰伤害图标}伤害"
       }
     ],
     "prerequisites": [],
@@ -176,8 +178,8 @@
       }
     },
     "effectDetails": [
-      "+20% 弹匣容量",
-      "+60% 火焰伤害"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "effectDetailsEn": [
       "+20% Magazine Capacity",

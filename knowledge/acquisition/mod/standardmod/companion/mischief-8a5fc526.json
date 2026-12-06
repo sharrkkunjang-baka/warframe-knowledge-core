@@ -10,13 +10,25 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastmod",
+        "kavatmod",
+        "smeetakavatmod",
+        "exclusivemod",
+        "cooldownmod",
+        "invulnerabilitymod",
+        "crowdcontrolmod",
+        "healthmod",
+        "stealthmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/CatbrowPetPrecepts/CatbrowDistractPrecept",
     "maxRank": 3,
     "effectDetails": [
-      "笑面型库娃每过 7 秒，便能进入隐身状态 9 秒，同时放出拥有 15% 回避几率的诱饵库娃来吸引火力并在死亡时致盲附近的敌人 "
+      "每 {effects.0-displayname} 便隐身且无敌 {effects.1-displayname}并召唤 {effects.2-displayname} 免伤几率的诱饵分身来嘲讽敌人",
+      "分身死亡后致盲{effects.3-displayname}的敌人同时解除自身增益",
+      "分身继承本体 {effects.4} 攻击享受利爪Mod",
+      "冷却于分身死亡后起算"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -89,6 +101,10 @@
                 "revisionId": 2696205,
                 "section": "Acquisition",
                 "excerpt": "Mischief is automatically acquired upon obtaining a Smeeta Kavat ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Smeeta Kavat"
               }
             }
           ],
@@ -197,6 +213,43 @@
     },
     "effectDetailsEn": [
       "Smeeta Kavat becomes invisible for 9s every 7s while a decoy kavat draws fire. Decoy has a 15% chance to evade damage and blinds nearby enemies on death."
+    ],
+    "effects": [
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 7,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "增益持续",
+        "value": 9,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "invulnerability-chance",
+        "displayName": "免伤几率",
+        "value": 15,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "blind-range",
+        "displayName": "致盲范围",
+        "value": 8,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "health",
+        "displayName": "最大生命",
+        "value": 50,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

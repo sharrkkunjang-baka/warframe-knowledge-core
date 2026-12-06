@@ -87,3 +87,13 @@ test('刷命令解析保持 query 原样供上层路由', () => {
   assert.equal(core.resolveAcquisitionCommand('刷 蘑菇集团3').resolution.canonical, 'Reroot Rampage');
   assert.equal(core.resolveAcquisitionCommand('刷 摸尸').query, '摸尸');
 });
+
+test('重做技能以官方效果标签匹配，不依赖旧资源名', () => {
+  for (const query of ['猴子集团1', 'wukong集团一', '猴哥集团1']) {
+    const resolved = core.resolveSyndicateGroupMod(query);
+    assert.equal(resolved?.canonical, 'Celestial Stomp', query);
+    assert.equal(resolved?.slot, 1, query);
+    assert.equal(core.resolveItem(query).item.canonical, 'Celestial Stomp', query);
+    assert.equal(core.getAcquisitionCard(resolved.canonical).identity.displayName, '天圣践踏', query);
+  }
+});

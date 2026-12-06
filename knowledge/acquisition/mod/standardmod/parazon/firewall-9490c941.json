@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "parazonmod",
-        "standardmod"
+        "standardmod",
+        "damagemod",
+        "hackingmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/DataSpike/Cipher/DamageReductionOnHackMod",
     "maxRank": 0,
     "effectDetails": [
-      "入侵时，受到的伤害减少 75%"
+      "入侵时，{effects.0}"
     ],
     "rarity": "Uncommon",
     "polarity": "universal",
@@ -281,6 +283,14 @@
     },
     "effectDetailsEn": [
       "Reduces damage by 75% while hacking"
+    ],
+    "effects": [
+      {
+        "stat": "resistance",
+        "displayName": "减伤",
+        "value": 75,
+        "unit": "%"
+      }
     ]
   }
 ]

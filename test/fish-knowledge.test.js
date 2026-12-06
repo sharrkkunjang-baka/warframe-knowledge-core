@@ -2,6 +2,7 @@
 const test = require('node:test')
 const assert = require('node:assert/strict')
 const { createKnowledgeCore } = require('../src')
+const { parseProfile } = require('../scripts/sync-fish-knowledge')
 
 test('鱼类名称优先解析为鱼而不是同名鱼饵', () => {
   const core = createKnowledgeCore()
@@ -27,20 +28,25 @@ test('Fish.json 47种捕获物分出44条真实鱼类与3个非鱼捕获物', ()
   assert.ok(catches.filter(item => item.semanticKinds?.includes('fish-catch-junk')).every(item => item.fishInfo === null))
 })
 
-test('鱼类信息契约保留字段级证据和鱼饵未知语义', () => {
+test('鱼类信息契约保留字段级证据与已核实的鱼饵状态', () => {
   const core = createKnowledgeCore()
   const amniophysi = core.resolveItem('针刺长鳄').item
   assert.equal(amniophysi.fishInfo.biome.value, 'Cave')
   assert.equal(amniophysi.fishInfo.biome.displayName, '洞穴')
   assert.match(amniophysi.fishInfo.activity.displayName, /Fass\/Vome 主宰期/)
-  assert.equal(amniophysi.fishInfo.bait.status, 'review-required')
+  assert.equal(amniophysi.fishInfo.bait.status, 'not-required')
   assert.equal(amniophysi.fishInfo.bait.displayName, null)
+  assert.equal(amniophysi.fishInfo.bait.provenance.url, 'https://wiki.warframe.com/w/Fishing#Bait')
   assert.equal(amniophysi.fishInfo.biome.provenance.source, 'wiki.warframe.com')
   assert.match(amniophysi.fishInfo.biome.provenance.url, /\/Amniophysi$/)
   const glappid = core.resolveItem('盖拉佩德').item
   assert.equal(glappid.fishInfo.bait.status, 'required')
   assert.match(glappid.fishInfo.bait.canonical, /Glappid Bait$/)
-  assert.ok(['approved', 'review-required'].includes(amniophysi.fishInfo.reviewStatus))
+  assert.equal(amniophysi.fishInfo.reviewStatus, 'approved')
+  const ostimyr = core.resolveItem('奥斯蒂剑鱼').item
+  assert.equal(ostimyr.fishInfo.bait.status, 'recommended')
+  assert.equal(ostimyr.fishInfo.bait.displayName, '“混乱”残留物')
+  assert.match(ostimyr.fishInfo.bait.provenance.url, /\/Ostimyr$/)
   const card = core.getAcquisitionCard('针刺长鳄')
   assert.equal(card.kind, 'resource')
   assert.equal(card.fishInfo.canonical, 'Amniophysi')
@@ -58,11 +64,18 @@ test('鱼类信息契约保留字段级证据和鱼饵未知语义', () => {
   assert.deepEqual(glappidCard.ecologyInfo.effectiveSpears.displayNames, ['佩拉姆鱼叉'])
 })
 
+test('同步识别推荐及必需残留物，不把时段混进鱼饵名', () => {
+  assert.deepEqual(parseProfile('Activity: Fass Fass Residue recommended. Maximum Points: 8').bait, { status: 'recommended', name: 'Fass Residue' })
+  assert.deepEqual(parseProfile('Activity: Vome Processed Vome Residue required Maximum Points: 8').bait, { status: 'required', name: 'Processed Vome Residue' })
+  assert.deepEqual(parseProfile('Activity: Vome').bait, { status: 'review-required', name: null })
+})
+
 test('钓鱼总表、单鱼详情与材料反查共享结构化分解数据', () => {
   const core = createKnowledgeCore({ approvedOnly: false })
   const table = core.getFishingCard('钓鱼')
   assert.deepEqual(table.regions.map(region => region.displayName), ['夜灵平野', '奥布山谷', '魔胎之境'])
   assert.deepEqual(table.regions.map(region => region.groups.flatMap(group => group.fish).length), [13, 13, 13])
+  assert.ok(table.regions.flatMap(region => region.groups.flatMap(group => group.fish)).every(fish => fish.bait.status !== 'review-required'))
   assert.ok(table.regions[1].groups.some(group => group.activity === '无限制'))
   assert.deepEqual(table.regions[2].groups.map(group => group.activity), ['无限制', 'Vome', 'Fass'])
   const fish = core.getFishingCard('钓鱼 盖拉佩德')
@@ -72,6 +85,11 @@ test('钓鱼总表、单鱼详情与材料反查共享结构化分解数据', ()
   assert.equal(material.kind, 'fishing-material-detail')
   assert.equal(material.material.sources.length, 13)
   assert.equal(material.material.sources.every(row => row.fish && row.quantities.length === 3), true)
+  assert.deepEqual(fish.fish.processingOutputs.find(row => row.displayName === '鱼油').image, material.material.image)
+  const ostimyr = core.getFishingCard('钓鱼 奥斯蒂剑鱼').fish
+  assert.equal(ostimyr.bait.displayName, 'Fass残留物')
+  assert.equal(ostimyr.processingOutputs.length, 4)
+  assert.ok(ostimyr.processingOutputs.every(row => row.image.uniqueName && row.image.expectedMediaFilename))
 })
 
 test('保育标签使用共享生态 DTO 且关系接口为空时可双向查询', () => {

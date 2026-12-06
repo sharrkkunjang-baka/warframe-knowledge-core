@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/YinYang/YinYangSwitchAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "昼夜交替强化：Equinox 的另一半身将解放 10 秒，并造成 300% 的伤害"
+      "昼夜交替强化：Equinox 的另一半身将解放 {effects.0-displayname}，并造成 {effects.1-displayname} 的伤害"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -783,6 +786,22 @@
     },
     "effectDetailsEn": [
       "Metamorphosis Augment: Equinox's other half breaks free for 10s, dealing 300% Damage."
+    ],
+    "effects": [
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 10,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 300,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

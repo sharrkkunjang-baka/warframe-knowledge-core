@@ -11,13 +11,15 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Banshee/PushAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "音爆强化：音爆每击中一个敌人后获得护甲 持续20秒"
+      "音爆强化：音爆每击中一个敌人后获得护甲 持续{effects.0-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -208,6 +210,15 @@
     },
     "effectDetailsEn": [
       "Sonic Boom Augment: Banshee gains 50 Armor for each enemy hit for 20 seconds, up to 1500 Armor."
+    ],
+    "effects": [
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 20,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

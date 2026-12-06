@@ -3,20 +3,22 @@
     "id": "knowledge.acquisition.mod.primed-smite-infested-655011e3",
     "kind": "knowledge",
     "module": "acquisition",
-    "title": "毁灭 感染者 Prime",
+    "title": "毁灭 Infested Prime",
     "subject": {
       "canonical": "Primed Smite Infested",
-      "displayName": "毁灭 感染者 Prime",
+      "displayName": "毁灭 Infested Prime",
       "category": "mod",
       "categoryRefs": [
         "primemod",
-        "meleemod"
+        "meleemod",
+        "factiondamagemod",
+        "damagetoinfestedmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/Expert/WeaponMeleeFactionDamageInfestedExpert",
     "maxRank": 10,
     "effectDetails": [
-      "x1.55 对 感染者 的伤害"
+      "{effects.0}"
     ],
     "rarity": "Legendary",
     "polarity": "madurai",
@@ -60,7 +62,7 @@
         "identity": {
           "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/Expert/WeaponMeleeFactionDamageInfestedExpert",
           "canonical": "Primed Smite Infested",
-          "displayName": "毁灭 感染者 Prime",
+          "displayName": "毁灭 Infested Prime",
           "maxRank": 10,
           "variant": "prime",
           "typeFolder": "melee"
@@ -183,6 +185,14 @@
     },
     "effectDetailsEn": [
       "x1.55 Damage to Infested"
+    ],
+    "effects": [
+      {
+        "stat": "damage-to-infested",
+        "displayName": "对 Infested伤害",
+        "value": 1.55,
+        "unit": "x"
+      }
     ]
   }
 ]

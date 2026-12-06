@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "criticaldamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/Event/CritDamageWhileAimingRifleMod",
     "maxRank": 5,
     "effectDetails": [
-      "击杀后： 瞄准时增加 +120% 暴伤 持续 9 秒"
+      "击杀后：{effects.0} 持续 {effects.1-displayname}"
     ],
     "rarity": "Uncommon",
     "polarity": "madurai",
@@ -309,6 +310,21 @@
     },
     "effectDetailsEn": [
       "On Kill:\n+120% Critical Damage when Aiming for 9s"
+    ],
+    "effects": [
+      {
+        "stat": "aim-critical-damage",
+        "displayName": "瞄准开火时的暴伤",
+        "value": 120,
+        "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 9,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

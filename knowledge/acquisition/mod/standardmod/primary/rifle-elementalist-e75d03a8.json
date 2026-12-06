@@ -10,14 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "statusdamagemod",
+        "punchthroughmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/RifleStatusDamageDuoMod",
     "maxRank": 5,
     "effectDetails": [
-      "+90% 异况伤害",
-      "+0.6 穿透"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "rarity": "Uncommon",
     "polarity": "vazarin",
@@ -157,6 +159,20 @@
     "effectDetailsEn": [
       "+90% Status Damage",
       "+0.6 Punch Through"
+    ],
+    "effects": [
+      {
+        "stat": "status-damage",
+        "displayName": "异况伤害",
+        "value": 90,
+        "unit": "%"
+      },
+      {
+        "stat": "punch-through",
+        "displayName": "穿透",
+        "value": 0.6,
+        "unit": ""
+      }
     ]
   }
 ]

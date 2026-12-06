@@ -10,14 +10,18 @@
       "category": "mod",
       "categoryRefs": [
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "combomod",
+        "combocountmod",
+        "crowdcontrolmod",
+        "blockingmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/WeaponBlockingTauntMod",
     "maxRank": 5,
     "effectDetails": [
-      "格挡会嘲讽 15 米内的敌人，使你代替队友成为被攻击目标 ",
-      "格挡时 +30% 连击数几率"
+      "格挡会嘲讽 {effects.0-displayname}内的敌人，使你代替队友成为被攻击目标 ",
+      "格挡时 {effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "vazarin",
@@ -907,6 +911,21 @@
     "effectDetailsEn": [
       "Blocking taunts enemies within 15 meters to target you instead of allies.",
       "+30% Combo Count Chance while Blocking"
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 15,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "combo-count-chance",
+        "displayName": "连击数几率",
+        "value": 30,
+        "unit": "%"
+      }
     ]
   }
 ]

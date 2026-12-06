@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "fireratemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Grimoire/LohkAuraMod",
     "maxRank": 3,
     "effectDetails": [
-      "击杀敌人会使经验共享范围内的队友增加 +30% 射速 持续 15 秒"
+      "击杀后：为自身与经验共享范围内的队友 {effects.0} 持续 {effects.1-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -178,6 +179,21 @@
     },
     "effectDetailsEn": [
       "Killing enemies grants Allies within Affinity Range +30% Fire Rate for 15s."
+    ],
+    "effects": [
+      {
+        "stat": "fire-rate",
+        "displayName": "射速",
+        "value": 30,
+        "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 15,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

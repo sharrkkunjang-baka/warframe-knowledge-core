@@ -10,14 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "weakpointdamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/Event/Arbitration/GrnSniperRifleArbitrationMod",
     "maxRank": 5,
     "effectDetails": [
-      "+105% 爆头伤害",
-      "-45% 击身伤害"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -242,6 +244,20 @@
     "effectDetailsEn": [
       "+105% Headshot Damage",
       "-45% Bodyshot Damage"
+    ],
+    "effects": [
+      {
+        "stat": "headshot-damage",
+        "displayName": "爆头伤害",
+        "value": 105,
+        "unit": "%"
+      },
+      {
+        "stat": "bodyshot-damage",
+        "displayName": "非爆头伤害",
+        "value": -45,
+        "unit": "%"
+      }
     ]
   }
 ]

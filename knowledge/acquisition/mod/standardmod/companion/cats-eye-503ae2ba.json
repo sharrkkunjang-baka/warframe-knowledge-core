@@ -10,13 +10,20 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastmod",
+        "kavatmod",
+        "adarzakavatmod",
+        "exclusivemod",
+        "cooldownmod",
+        "trackingmod",
+        "criticalchancemod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/CatbrowPetPrecepts/CatbrowCatsEyePrecept",
     "maxRank": 3,
     "effectDetails": [
-      "镜像型库娃每过 20 秒，便能为邻近 25 米范围内的友军+60% 暴率 10 秒"
+      "每 {effects.0-displayname} 有 {effects.4-displayname} 几率为 {effects.1-displayname}内的友军 {effects.2} 持续 {effects.3-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -89,6 +96,10 @@
                 "revisionId": 2793263,
                 "section": "Acquisition",
                 "excerpt": "Cat's Eye is automatically acquired upon obtaining a Adarza Kavat ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Adarza Kavat"
               }
             },
             {
@@ -261,6 +272,42 @@
     },
     "effectDetailsEn": [
       "Adarza Kavat grants 60% increased critical chance for 10s to allies within 25m every 20s."
+    ],
+    "effects": [
+      {
+        "stat": "cooldown",
+        "displayName": "检测冷却",
+        "value": 20,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "check-range",
+        "displayName": "检测范围",
+        "value": 25,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "flat-critical-chance",
+        "displayName": "最终暴率",
+        "value": 60,
+        "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "增益持续",
+        "value": 10,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "activate-chance",
+        "displayName": "生效几率",
+        "value": 60,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

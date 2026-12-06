@@ -10,7 +10,9 @@ const GENERATED_KNOWLEDGE_ROOT = path.join(KNOWLEDGE_ROOT, 'generated');
 const WARFRAMES = require(path.join(ITEMS_ROOT, 'data', 'json', 'Warframes.json'));
 const RELICS = require(path.join(ITEMS_ROOT, 'data', 'json', 'Relics.json'));
 const I18N = require(path.join(ITEMS_ROOT, 'data', 'json', 'i18n.json'));
-const ALIASES = require(path.join(KNOWLEDGE_ROOT, 'facts', 'aliases.json'));
+const { getAliasSnapshot } = require('./slang-alias-store');
+let aliasSnapshot = getAliasSnapshot();
+let ALIASES = aliasSnapshot.facts;
 const ACQUISITION_TEXT = require(path.join(KNOWLEDGE_ROOT, 'locales', 'zh-CN', 'acquisition.json'));
 const OFFICIAL_FRAMES = require(path.join(GENERATED_KNOWLEDGE_ROOT, 'official-warframes.json'));
 const OFFICIAL_QUESTS = require(path.join(GENERATED_KNOWLEDGE_ROOT, 'official-quests.json'));
@@ -178,6 +180,11 @@ function addFrameAlias(key, frame) {
   if (!FRAME_INDEX.has(normalized)) FRAME_INDEX.set(normalized, frame);
   FRAME_ALIASES.push({ text: String(key), normalized, frame });
 }
+function refreshFrameAliases() {
+  const next = getAliasSnapshot();
+  if (FRAME_ALIASES.length && next === aliasSnapshot) return;
+  aliasSnapshot = next; ALIASES = next.facts;
+  FRAME_INDEX.clear(); FRAME_ALIASES.length = 0;
 for (const frame of ALL_WARFRAMES) {
   addFrameAlias(frame.name, frame);
   addFrameAlias(frame.zhName || I18N[frame.uniqueName]?.zh?.name, frame);
@@ -206,6 +213,8 @@ for (const base of ALL_WARFRAMES.filter(frame => !frame.isPrime && !frame.overri
 addFrameAlias('Sirius & Orion', SIRIUS_ORION);
 addFrameAlias('Sirus & Orion', SIRIUS_ORION);
 FRAME_ALIASES.sort((a, b) => b.text.length - a.text.length);
+}
+refreshFrameAliases();
 
 // 官方导出（warframe-items）只给部分战甲写了 bpCost（总图可在商店用现金购买的价格），
 // 缺字段的战甲会因此渲染不出「总图」行、也拿不到现金图标。这里按**已核实数据**补齐，
@@ -219,8 +228,9 @@ function frameWithBlueprintCost(frame) {
   const cost = Number(FRAME_BLUEPRINT_COST_OVERRIDES[frame.name]);
   return Number.isFinite(cost) && cost > 0 ? { ...frame, bpCost: cost } : frame;
 }
-function resolveWarframe(input) { return frameWithBlueprintCost(FRAME_INDEX.get(normalize(input)) || null); }
+function resolveWarframe(input) { refreshFrameAliases(); return frameWithBlueprintCost(FRAME_INDEX.get(normalize(input)) || null); }
 function resolveWarframeMention(input) {
+  refreshFrameAliases();
   const raw = String(input || '').normalize('NFKC').trim();
   if (!raw) return null;
   // 先剥离意图词，再做完整实体匹配；这些词只描述用户要问什么，不属于战甲名称。
@@ -591,6 +601,7 @@ function getFrameAbilities(frameOrName) {
 }
 
 function resolveWarframeAbilityQueries(input) {
+  refreshFrameAliases();
   const raw = String(input || '').normalize('NFKC').trim();
   if (!raw) return [];
   const mentions = [];
@@ -625,6 +636,7 @@ function resolveWarframeAbilityQueries(input) {
 }
 
 function resolveWarframeAbilityQuery(input) {
+  refreshFrameAliases();
   const multiple = resolveWarframeAbilityQueries(input);
   if (multiple.length) return multiple[0];
   const raw = String(input || '').trim();

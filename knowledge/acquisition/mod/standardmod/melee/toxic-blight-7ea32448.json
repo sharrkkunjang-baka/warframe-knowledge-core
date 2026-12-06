@@ -11,14 +11,17 @@
       "categoryRefs": [
         "syndicatemod",
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "elementaldamagemod",
+        "toxindamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Syndicate/MireMod",
     "maxRank": 3,
     "effectDetails": [
-      "+100% 毒素伤害",
-      "+1 '毁坏'"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -160,6 +163,20 @@
     "effectDetailsEn": [
       "+100% Toxin",
       "+1 'Blight'"
+    ],
+    "effects": [
+      {
+        "stat": "toxin",
+        "displayName": "{毒素伤害图标}伤害",
+        "value": 100,
+        "unit": "%"
+      },
+      {
+        "stat": "syndicate-effect",
+        "displayName": "'毁坏'",
+        "value": 1,
+        "unit": ""
+      }
     ]
   }
 ]

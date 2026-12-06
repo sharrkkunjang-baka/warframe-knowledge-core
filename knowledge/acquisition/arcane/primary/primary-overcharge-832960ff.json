@@ -99,20 +99,41 @@
           },
           {
             "type": "reward-or-drop",
+            "sourceKind": "mission-reward",
             "sourceCanonical": "Steel Path The Descendia weekly reward",
+            "sourceDisplayName": "钢铁沉沦之地每周轮换奖励",
+            "locationId": "activity.the-descendia",
+            "missionTypeId": "mission-type.the-descendia",
             "probability": null,
-            "chancePercent": null,
-            "quantity": 1,
-            "sourceEntityId": "arcane-source.33dc5253ea3c",
-            "sourceDisplayName": "钢铁之路沉沦之地每周轮换奖励",
+            "availability": "weekly-rotation",
+            "prerequisite": "steel-path",
+            "variables": {
+              "weeklyRewardMode": "steel-path",
+              "rewardStages": [
+                {
+                  "stage": 6,
+                  "quantity": 1
+                },
+                {
+                  "stage": 13,
+                  "quantity": 1
+                },
+                {
+                  "stage": 20,
+                  "quantity": 3
+                }
+              ]
+            },
             "requirements": {
               "type": "none"
             },
+            "reviewStatus": "approved",
             "provenance": {
-              "source": "official-wiki-supplement",
-              "pageTitle": "Primary Overcharge",
-              "revisionId": 2793350,
-              "patchNotesUrl": "https://www.warframe.com/zh-hans/patch-notes/pc/41-0-0"
+              "source": "de-official-drop-tables",
+              "url": "https://www.warframe.com/droptables#thedescendia:infernum6and13arcanerewards(steelpath)",
+              "patchNotesUrl": "https://www.warframe.com/zh-hans/patch-notes/pc/41-0-0",
+              "wikiUrl": "https://wiki.warframe.com/w/The_Descendia#Rewards",
+              "reviewedAt": "2026-11-26"
             }
           }
         ]

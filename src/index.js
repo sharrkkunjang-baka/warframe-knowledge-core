@@ -33,6 +33,7 @@ const { createCraftingGraph, renderCraftingUses, renderCrafting } = require('./w
 const { parseWeaponCraftingCommand } = require('./weapon-command');
 const { expandKnowledgeReferences } = require('./knowledge-reference-expander');
 const { createRivenWeaponResolver } = require('./riven-weapon-resolver');
+const { effectiveRivenDisposition } = require('./riven-disposition-policy');
 const { createModRelationQueries } = require('./mod-relation-queries');
 const { getLichPasswordModUsageLines } = require('./requiem-mod-usage');
 const { createSyndicateGroupModResolver, isSyndicateGroupModQuery } = require('./syndicate-group-mod-resolver');
@@ -63,27 +64,7 @@ const {
 // Reviewed Chinese shorthand for complete Set Mod families.  These aliases
 // intentionally resolve to a candidate collection (rather than one Mod) so
 // `wk 猎人`/`刷 空飞` can enumerate the whole family safely.
-const SET_MOD_FAMILY_ALIASES = Object.freeze({
-  'Aero Set': ['空飞', '空飞套', 'Aero', 'Aero Set'],
-  "Amar's Set": ['欺谋狼主', '欺谋', 'Amar', "Amar's Set"],
-  'Augur Set': ['预言', '预言套', 'Augur', 'Augur Set'],
-  "Boreal's Set": ['诡文枭主', '诡文', 'Boreal', "Boreal's Set"],
-  'Carnis Set': ['肉碾虫', '肉碾', 'Carnis', 'Carnis Set'],
-  'Gladiator Set': ['角斗士', '角斗士套', 'Gladiator', 'Gladiator Set'],
-  'Hunter Set': ['猎人', '猎人套', 'Hunter', 'Hunter Set'],
-  'Jugulus Set': ['喉骨刃者', '喉骨', 'Jugulus', 'Jugulus Set'],
-  'Mecha Set': ['机甲', '机甲套', 'Mecha', 'Mecha Set'],
-  'Motus Set': ['动能', '动能套', 'Motus', 'Motus Set'],
-  "Nira's Set": ['混沌蛇主', '混沌蛇', 'Nira', "Nira's Set"],
-  'Proton Set': ['质子', '质子套', 'Proton', 'Proton Set'],
-  'Sacrificial Set': ['牺牲', '牺牲套', 'Sacrificial', 'Sacrificial Set'],
-  'Saxum Set': ['重岩者', '重岩', 'Saxum', 'Saxum Set'],
-  'Strain Set': ['菌株', '菌株套', 'Strain', 'Strain Set'],
-  'Synth Set': ['合成', '合成套', 'Synth', 'Synth Set'],
-  'Tek Set': ['泰克', '泰克套', 'Tek', 'Tek Set'],
-  'Umbral Set': ['暗影', '暗影套', 'Umbral', 'Umbral Set'],
-  'Vigilante Set': ['私法', '私法套', 'Vigilante', 'Vigilante Set']
-});
+
 
 function scoreEntry(query, entry) {
   const q = normalize(query);
@@ -187,25 +168,12 @@ function arcaneFusionMetadata(maxRank, rule = {}) {
   };
 }
 
-function modDescriptionLines(entry, officialMod) {
-  const lichPasswordLines = getLichPasswordModUsageLines(entry);
-  if (lichPasswordLines.length) return lichPasswordLines;
-  const direct = (entry.effectDetails || []).map(renderGameText).filter(Boolean);
-  const official = (officialMod?.maxRankEffectsZh || []).map(renderGameText).filter(Boolean);
-  const structured = (entry.effects || []).map(effect => {
-    if (effect?.displayName && /[+\-\d%]/.test(effect.displayName)) return renderGameText(effect.displayName);
-    if (!effect?.displayName) return '';
-    const value = effect.value == null ? '' : `：${effect.value}${effect.unit || ''}`;
-    return `${effect.displayName}${value}`;
-  }).filter(Boolean);
-  const effects = direct.length ? direct : official.length ? official : structured;
-  const setBonus = (entry.setBonusDetails || []).map(renderGameText).filter(Boolean).map(text => `套装效果：${text}`);
-  return [...effects, ...setBonus];
-}
+const { modDescriptionLines } = require('./mod-description');
 
 function createKnowledgeCore(options = {}) {
+  const SET_MOD_FAMILY_ALIASES = require('./slang-alias-store').loadAliasFacts({ coreRoot: options.root, contentRoot: options.contentRoot })['mod-families'] || {};
   const root = options.root || path.join(__dirname, '..');
-  const data = loadData(root, { approvedOnly: options.approvedOnly !== false });
+  const data = loadData(root, { approvedOnly: options.approvedOnly !== false, contentRoot: options.contentRoot });
   const fishingQueries = require('./fishing').createFishingQueries(root);
   const miningQueries = require('./mining').createMiningQueries(root);
   const allKnowledge = options.approvedOnly === false ? data.knowledge : loadData(root, { approvedOnly: false }).knowledge;
@@ -300,7 +268,17 @@ function createKnowledgeCore(options = {}) {
     if (/^(?:Dual\s+)?Coda\s/i.test(name)) return 'coda';
     return 'base';
   };
-  const weaponFamilyKey = canonical => {
+  // Reviewed stable-identity relations take precedence over name-derived grouping.
+  // Names remain a compatibility fallback for families not yet curated.
+  const reviewedWeaponFamilyByMember = new Map();
+  for (const family of data.acquisitionVariantFamilies?.families || []) {
+    if (family.kind !== 'weapon') continue;
+    for (const member of family.members || []) reviewedWeaponFamilyByMember.set(member, family.id);
+  }
+  const weaponFamilyKey = weapon => {
+    const reviewed = reviewedWeaponFamilyByMember.get(weapon.uniqueName);
+    if (reviewed) return reviewed;
+    const canonical = weapon.canonical;
     let value = String(canonical || '').trim(), previous = '';
     while (value && value !== previous) {
       previous = value;
@@ -314,7 +292,7 @@ function createKnowledgeCore(options = {}) {
   const officialWeaponByCanonical = new Map(officialWeapons.map(weapon => [normalize(weapon.canonical), weapon]));
   const officialWeaponFamilies = new Map();
   for (const weapon of officialWeapons) {
-    const key = weaponFamilyKey(weapon.canonical);
+    const key = weaponFamilyKey(weapon);
     if (!key) continue;
     const family = officialWeaponFamilies.get(key) || [];
     family.push({ ...weapon, variantKind: weaponVariantKind(weapon.canonical) });
@@ -406,9 +384,9 @@ function createKnowledgeCore(options = {}) {
   const acquisitionIdentityByUniqueName = new Map(acquisitionIdentityEntries.map(entry => [entry.officialUniqueName || entry.subject?.officialUniqueName, entry]).filter(([id]) => id));
   const acquisitionVariantFamilyByMember = new Map();
   for (const family of data.acquisitionVariantFamilies?.families || []) for (const member of family.members || []) acquisitionVariantFamilyByMember.set(member, family);
-  const consumableNameCandidates = (data.consumables || []).flatMap(item => [item.subject?.canonical, item.subject?.displayName, ...(item.consumableAcquisition?.manual?.aliases || [])]
+  const consumableNameCandidates = (data.consumables || []).flatMap(item => [item.subject?.canonical, item.subject?.displayName, ...(data.aliases.consumables?.[item.subject?.canonical] || [])]
     .filter(Boolean).map(alias => ({ alias, canonical: item.subject.canonical, category: 'consumable', priority: 32 })));
-  const arcaneNameCandidates = (data.arcanes || []).flatMap(arcane => [arcane.subject?.canonical, arcane.subject?.displayName, ...(arcane.arcaneAcquisition?.manual?.aliases || [])]
+  const arcaneNameCandidates = (data.arcanes || []).flatMap(arcane => [arcane.subject?.canonical, arcane.subject?.displayName, ...(data.aliases.arcanes?.[arcane.subject?.canonical] || [])]
     .filter(Boolean).map(alias => ({ alias, canonical: arcane.subject.canonical, category: 'arcane', priority: 30 })));
   const fishNameCandidates = officialItems.filter(item => item.semanticKinds?.includes('fish')).flatMap(item => [item.canonical, item.displayName, ...(item.aliases || [])].filter(Boolean).map(alias => ({ alias, canonical: item.canonical, category: 'fish', priority: 40 })));
   const knowledgeItemCandidates = allKnowledge.filter(entry => ['resource', 'item'].includes(entry.subject?.category))
@@ -740,6 +718,9 @@ function createKnowledgeCore(options = {}) {
     && (normalize(entry.subject?.canonical) === normalize(item.canonical)
       || normalize(entry.subject?.displayName) === normalize(query)
       || (entry.subject?.aliases || []).some(alias => normalize(alias) === normalize(query))));
+  const hasReviewedConsumableEntry = (item, query) => Boolean(item) && Boolean(
+    getConsumable(item.uniqueName) || getConsumable(item.canonical) || getConsumable(query)
+  );
   const pickPreferredOfficialMod = mods => {
     if (!mods?.length) return null;
     if (mods.length === 1) return mods[0];
@@ -758,8 +739,14 @@ function createKnowledgeCore(options = {}) {
   };
   const refreshOfficialModContent = mod => {
     if (!mod?.contentRef) return mod;
-    const entry = require('./mod-content').resolveModContent(mod.contentRef, root);
-    return { ...mod, maxRankEffectsZh: entry.effectDetails || [], maxRankEffects: entry.effectDetailsEn || [] };
+    try {
+      const entry = require('./mod-content').resolveModContent(mod.contentRef, root);
+      return { ...mod, maxRankEffectsZh: entry.effectDetails || [], maxRankEffects: entry.effectDetailsEn || [] };
+    } catch (error) {
+      // 市场/路由只需要身份。单张 Mod 的文案错误不能中断全目录或 Runtime 启动。
+      // 实际查询卡片时仍由 resolveModContent 校验并返回字段与源文件错误，不使用旧描述兜底。
+      return { ...mod, maxRankEffectsZh: [], maxRankEffects: [], modContentError: {code:error.code || 'WF_MOD_DATA_INVALID',field:error.modField || null,message:error.message,source:error.modSource || mod.contentRef} };
+    }
   };
   const getOfficialMod = query => {
     const q = normalize(query);
@@ -926,7 +913,7 @@ function createKnowledgeCore(options = {}) {
     if (exalted) return exalted.family;
     const identity = resolveOfficialWeaponIdentity(query);
     if (!identity) return null;
-    const members = officialWeaponFamilies.get(weaponFamilyKey(identity.canonical)) || [identity];
+    const members = officialWeaponFamilies.get(weaponFamilyKey(identity)) || [identity];
     return {
       identity: { uniqueName: identity.uniqueName, canonical: identity.canonical, displayName: identity.displayName, variantKind: weaponVariantKind(identity.canonical) },
       members: members.map(member => ({ uniqueName: member.uniqueName, canonical: member.canonical, displayName: member.displayName, variantKind: member.variantKind }))
@@ -982,7 +969,7 @@ function createKnowledgeCore(options = {}) {
   const getConsumable = query => {
     const q = normalize(query);
     if (!q) return null;
-    return (data.consumables || []).find(entry => [entry.subject?.officialUniqueName, entry.subject?.canonical, entry.subject?.displayName, ...(entry.consumableAcquisition?.manual?.aliases || [])].some(value => normalize(value) === q)) || null;
+    return (data.consumables || []).find(entry => [entry.subject?.officialUniqueName, entry.subject?.canonical, entry.subject?.displayName, ...(data.aliases.consumables?.[entry.subject?.canonical] || [])].some(value => normalize(value) === q)) || null;
   };
   const resolveConsumable = (query, resolveOptions = {}) => {
     const exact = getConsumable(query);
@@ -1334,8 +1321,15 @@ function createKnowledgeCore(options = {}) {
       ? method
       : { ...method, requirements: entryRequirements });
   };
+  const usesReviewedModAcquisitionOnly = entry => {
+    const manual = entry.modAcquisition?.manual;
+    return manual?.overrides?.replaceGeneratedMethods === true
+      && manual.methods?.some(method => method.reviewStatus === 'approved');
+  };
   const mergeStructuredMethods = entry => {
     const methods = [...manualAcquisitionMethods(entry)];
+    // A reviewed publication choice must survive refreshes of Wiki and official drops.
+    if (usesReviewedModAcquisitionOnly(entry)) return methods.filter(method => method.reviewStatus === 'approved');
     const identities = new Set(methods.map(method => JSON.stringify({ type: method.type, sourceEntityId: method.sourceEntityId, sourceCanonical: method.sourceCanonical, factionId: method.factionId, rotation: method.rotation, chance: method.chance })));
     for (const method of generatedAcquisitionMethods(entry)) {
       const key = JSON.stringify({ type: method.type, sourceEntityId: method.sourceEntityId, sourceCanonical: method.sourceCanonical, factionId: method.factionId, rotation: method.rotation, chance: method.chance });
@@ -1442,7 +1436,7 @@ function createKnowledgeCore(options = {}) {
       const quest = data.quests.get(method.questCanonical);
       return { ...method, questId: quest?.id || null, questDisplayName: quest ? displayEntityName(quest) : null };
     }
-    if (method.type === 'companion-included') return method;
+    if (method.type === 'companion-included') return require('./companion-included-presentation').bindCompanionIncludedMethod(method);
     if (method.type === 'vendor-or-syndicate-exchange') {
       const npc = method.sourceEntityId ? (data.npcs.get(method.sourceEntityId) || data.arcaneSources.get(method.sourceEntityId) || data.locations.get(method.sourceEntityId)) : null;
       const location = data.locations.get(method.locationId || npc?.locationId || npc?.parentId);
@@ -1505,7 +1499,7 @@ function createKnowledgeCore(options = {}) {
   const expandMethodRefs = entry => {
     const explicitRefs = entry.modAcquisition?.manual?.methodRefs || entry.methodRefs || [];
     const hasApprovedSourceOverride = mergeStructuredMethods(entry).some(method => method.reviewStatus === 'approved' && method.type === 'daily-tribute');
-    const inheritedRefs = explicitRefs.length || hasApprovedSourceOverride
+    const inheritedRefs = explicitRefs.length || hasApprovedSourceOverride || usesReviewedModAcquisitionOnly(entry)
       ? []
       : (entry.subject?.categoryRefs || [])
         .flatMap(id => getCategory(id)?.defaultMethodRefs || []);
@@ -1656,13 +1650,40 @@ function createKnowledgeCore(options = {}) {
     }
     return createAcquisitionResult({ query, item: resolved.item, evidence: [createAcquisitionEvidence({ type: 'warframe', source: resolved.item.uniqueName || resolved.item.officialUniqueName || resolved.item.subject?.officialUniqueName || resolved.item.id || 'warframe-catalog' })], status: 'resolved' });
   };
+  // Full official names own their identity before any cross-domain nickname.
+  // Keep aliases out of this index; nickname-only queries retain layered routing.
+  const exactAcquisitionNames = new Map();
+  const exactNameKey = value => String(value || '').normalize('NFKC').trim().toLowerCase();
+  for (const row of [
+    ...officialMods.map(item => ({ ...item, category: 'mod' })),
+    ...officialWeapons.map(item => ({ ...item, category: 'weapon' })),
+    ...officialItems,
+    ...allKnowledge.filter(entry => entry.module === 'acquisition').map(entry => entry.subject),
+    ...(data.weapons || []).map(entry => entry.subject),
+    ...(data.arcanes || []).map(entry => entry.subject),
+    ...(data.consumables || []).map(entry => entry.subject),
+    ...equipmentIdentities
+  ]) {
+    if (!row?.canonical) continue;
+    for (const name of [row.canonical, row.displayName]) {
+      const key = exactNameKey(name);
+      if (!key) continue;
+      const matches = exactAcquisitionNames.get(key) || new Map();
+      matches.set(exactNameKey(row.canonical), { canonical: row.canonical, displayName: row.displayName || row.canonical, category: row.category });
+      exactAcquisitionNames.set(key, matches);
+    }
+  }
   const getAcquisition = (query, searchOptions = {}) => {
     // Acquisition accepts fuzzy official names, but never partial weapon aliases.
     searchOptions = { ...searchOptions, resolveOptions: { ...searchOptions.resolveOptions, weaponAliasesExactOnly: true } };
-    const raw = String(query || '').trim();
-    if (!raw) return null;
+    const inputRaw = String(query || '').trim();
+    if (!inputRaw) return null;
+    const exactMatches = [...(exactAcquisitionNames.get(exactNameKey(inputRaw))?.values() || [])];
+    if (exactMatches.length > 1) return { query: inputRaw, resolution: { ambiguous: exactMatches, match: 'official-name-exact' }, entry: null, methods: [], sourceOptions: [], alternatives: [] };
+    const exactIdentity = exactMatches[0] || null;
+    const raw = exactIdentity?.canonical || inputRaw;
     // Indexed skill augments are a typed Mod intent; resolve them before fuzzy frame names.
-    const syndicateGroup = syndicateGroupModResolver.inspect(raw);
+    const syndicateGroup = exactIdentity ? { status: 'not-syndicate-query' } : syndicateGroupModResolver.inspect(raw);
     if (syndicateGroup.status === 'resolved') return getAcquisition(syndicateGroup.canonical, searchOptions);
     if (syndicateGroup.status !== 'not-syndicate-query') return null;
     const resolverIntent = parseResolverIntent(raw);
@@ -1670,9 +1691,9 @@ function createKnowledgeCore(options = {}) {
     // resolve a hub/mission location and return its Wiki links even when it
     // has no item acquisition card of its own.
     const locationQuery = resolverIntent.query || resolverIntent.commandStripped || raw;
-    const location = data.locations?.get(raw)
+    const location = !exactIdentity && (data.locations?.get(raw)
       || data.locations?.get(locationQuery)
-      || data.locations?.get(resolverIntent.commandStripped);
+      || data.locations?.get(resolverIntent.commandStripped));
     if (location) {
       const displayName = displayEntityName(location) || location.canonical;
       return {
@@ -1689,11 +1710,11 @@ function createKnowledgeCore(options = {}) {
       };
     }
     // 1) 黑话优先（元素/派系伤害 mod 的常用黑话）
-    const elementModSlang = elementModSlangResolver.resolve(resolverIntent.query || resolverIntent.commandStripped);
+    const elementModSlang = exactIdentity ? {} : elementModSlangResolver.resolve(resolverIntent.query || resolverIntent.commandStripped);
     if (elementModSlang.status === 'resolved' && normalize(elementModSlang.relation.canonical) !== normalize(raw)) {
       return getAcquisition(elementModSlang.relation.canonical, searchOptions);
     }
-    const factionDamageModSlang = factionDamageModSlangResolver.resolve(resolverIntent.query || resolverIntent.commandStripped);
+    const factionDamageModSlang = exactIdentity ? {} : factionDamageModSlangResolver.resolve(resolverIntent.query || resolverIntent.commandStripped);
     if (factionDamageModSlang.status === 'resolved' && normalize(factionDamageModSlang.relation.canonical) !== normalize(raw)) {
       return getAcquisition(factionDamageModSlang.relation.canonical, searchOptions);
     }
@@ -1701,8 +1722,8 @@ function createKnowledgeCore(options = {}) {
     //    战甲 → 武器 → 赋能 → MOD → 挖矿 → 钓鱼。
     //    这样 `刷 水晶` 命中 Citrine（战甲层）、`刷 咖喱` 命中 Excalibur（战甲层），
     //    不会被「女侯爵赤色水晶」这类名字里含该串的物品、或被 MOD 的模糊命中抢先。
-    //    注意：这里不能再加 getOfficialMod 之类的"MOD 提前命中"短路，那正是 咖喱→Endurance Drift 的原因。
-    for (const domain of ['frames', 'weapons']) {
+    //    完整正式名已在上方锁定；其余输入仍保留原有别名层级，不让模糊 Mod 命中抢先。
+    for (const domain of exactIdentity ? [] : ['frames', 'weapons']) {
       const hit = resolveDomainAlias(data.aliases, domain, raw, { exactOnly: true });
       if (!hit?.canonical || normalize(hit.canonical) === normalize(raw)) continue;
       return getAcquisition(hit.canonical, searchOptions);
@@ -1716,7 +1737,7 @@ function createKnowledgeCore(options = {}) {
       && (rawArcaneHit.match === 'exact'
         || [rawArcaneHit.canonical, rawArcaneHit.displayName, ...(rawArcaneHit.aliases || [])]
           .some(name => String(name || '').trim() === raw)));
-    {
+    if (!exactIdentity) {
       if (rawArcaneExact && normalize(rawArcaneHit.canonical || '') !== normalize(raw)) {
         return getAcquisition(rawArcaneHit.canonical, searchOptions);
       }
@@ -1738,7 +1759,7 @@ function createKnowledgeCore(options = {}) {
     // 没有任何获取方法。这里若按 official-item 返回，entry 就是 null，getAcquisitionCard 直接返回
     // null，运行时只会回「X 暂时无法用于刷取查询」——整张赋能卡消失。精确命中的赋能放行到下面的赋能层。
     const officialItemHit = rawArcaneExact ? null : (getOfficialItem(raw) || officialItemByPartSuffix(raw));
-    if (officialItemHit?.canonical && !hasReviewedResourceEntry(officialItemHit, raw)) {
+    if (officialItemHit?.canonical && !hasReviewedResourceEntry(officialItemHit, raw) && !hasReviewedConsumableEntry(officialItemHit, raw)) {
       return {
         query: raw,
         resolution: {
@@ -1789,7 +1810,7 @@ function createKnowledgeCore(options = {}) {
       const description = [officialDescription, acquisitionText, tips.length ? `小技巧：\n${tips.map(tip => `- ${tip}`).join('\n')}` : ''].filter(Boolean).join('\n\n');
       return { query: raw, resolution: { canonical: consumableEntry.subject.canonical, exact: true }, entry: consumableEntry, description, categories: consumableEntry.subject.categoryRefs || [], methods: [], sourceOptions: [], structuredMethods, recipes: consumableEntry.recipes || [], alternatives: [] };
     }
-    const reviewedWeapon = resolveReviewedWeaponAlias(raw);
+    const reviewedWeapon = exactIdentity ? null : resolveReviewedWeaponAlias(raw);
     const weaponEntry = reviewedWeapon?.ambiguous ? null : getWeapon(reviewedWeapon?.canonical || raw);
     if (weaponEntry) {
       const { isFounderPrime } = require('./prime-acquisition');
@@ -1809,7 +1830,7 @@ function createKnowledgeCore(options = {}) {
       const sourceOptions = structuredMethods.some(method => /Sanctuary(?:\/|\s|.*\()|Sanctuary Onslaught/i.test(String(method.sourceCanonical || method.missionTypeCanonical || method.sourceDisplayName || '')))
         ? [{ id: 'gameplay.sanctuary-onslaught', title: '\u5723\u6bbf\u7a81\u88ad', query: '\u5723\u6bbf\u7a81\u88ad' }]
         : [];
-      return { query: raw, resolution: { canonical: weaponEntry.subject.canonical, exact: true }, entry: weaponEntry, description, categories: weaponEntry.subject.categoryRefs || [], methods: [], sourceOptions, structuredMethods, recipes: weaponEntry.recipes || [], disposition: weaponEntry.weaponIdentity?.omegaAttenuation ?? null, alternatives: [] };
+      return { query: raw, resolution: { canonical: weaponEntry.subject.canonical, exact: true }, entry: weaponEntry, description, categories: weaponEntry.subject.categoryRefs || [], methods: [], sourceOptions, structuredMethods, recipes: weaponEntry.recipes || [], disposition: effectiveRivenDisposition(rivenWeaponResolver.get(weaponEntry.officialUniqueName || weaponEntry.subject.canonical)?.omegaAttenuation ?? weaponEntry.weaponIdentity?.omegaAttenuation ?? null), alternatives: [] };
     }
     const arcaneEntry = explicitArcaneResolution
       ? (data.arcanes || []).find(entry => normalize(entry.subject?.canonical) === normalize(explicitArcaneResolution.canonical))
@@ -2012,7 +2033,7 @@ function createKnowledgeCore(options = {}) {
     if (hasSanctuaryMethods && !sourceOptions.some(source => source.id === 'gameplay.sanctuary-onslaught')) sourceOptions.push({ id: 'gameplay.sanctuary-onslaught', title: '\u5723\u6bbf\u7a81\u88ad', query: '\u5723\u6bbf\u7a81\u88ad' });
     const syndicateDescription = renderModAcquisition(entry);
     const defaultDescription = frameRoute?.lines?.join('\n') || syndicateDescription || getAcquisitionDescription(entry);
-    const structuredDescription = renderAcquisition(structuredMethods, { displayName: entry.subject?.displayName || entry.title, registries: data });
+    const structuredDescription = renderAcquisition(structuredMethods, { subjectCategory: entry.subject?.category, displayName: entry.subject?.displayName || entry.title, registries: data });
     const hasApprovedDailyTribute = structuredMethods.some(method => method.type === 'daily-tribute' && method.reviewStatus === 'approved');
     const syndicateHeader = hasSyndicateMethods && syndicateDescription ? syndicateDescription.split(/\n\n获取来源：/)[0] : null;
     const exchangeMethods = structuredMethods.filter(method => method.reviewStatus !== 'review-required' && (method.type === 'vendor-or-syndicate-exchange' || method.type === 'vendor-exchange'));
@@ -2034,7 +2055,7 @@ function createKnowledgeCore(options = {}) {
     const frameExchangeSupplement = isFrame && hasStructuredExchange && !hasVisibleExchangeEntry
       ? renderAcquisition(exchangeMethods, { registries: data }) : null;
     const frameCircuitSupplement = isFrame && circuit && !/普通无尽回廊/.test(framePrimaryDescription || '')
-      ? renderAcquisition(structuredMethods.filter(method => method.type === 'circuit-reward'), { registries: data }) : null;
+      ? renderAcquisition(structuredMethods.filter(method => method.type === 'circuit-reward'), { subjectCategory: entry.subject?.category, registries: data }) : null;
     const frameDescription = isFrame
       ? (() => {
           const lines = [frameMarketSupplement, framePrimaryDescription, frameExchangeSupplement, frameCircuitSupplement]
@@ -2213,7 +2234,7 @@ function createKnowledgeCore(options = {}) {
     }
     // 官方道具卡面：landing-craft 之外的官方道具（聚焦晶体一类）没有知识条目，卡面必须自己造，
     // 否则 getAcquisitionCard 返回 null，运行时守门会报「暂时无法用于刷取查询」。
-    if (resolvedItem?.kind === 'official-item' && resolvedItem.item && !hasReviewedResourceEntry(resolvedItem.item, query)) {
+    if (resolvedItem?.kind === 'official-item' && resolvedItem.item && !hasReviewedResourceEntry(resolvedItem.item, query) && !hasReviewedConsumableEntry(resolvedItem.item, query)) {
       const item = resolvedItem.item;
       const recipes = officialItemRecipes(item);
       const itemDescription = item.description?.display || item.description?.canonical || '';
@@ -2290,7 +2311,7 @@ function createKnowledgeCore(options = {}) {
           variants: exaltedIntent.family.members.map(item => ({ canonical: item.canonical, displayName: item.displayName || item.canonical, uniqueName: item.uniqueName, current: item.uniqueName === member.uniqueName })),
           sections: { exchange: [], enemy: [], acquisition: [`制作 ${frame.displayName || exaltedIntent.frameCanonical}`], other: [] },
           sectionNotes: {}, materials: [], detailOptions: [], credits: null,
-          weaponInfo: require('./weapon-wiki-attacks').buildWeaponInfo({ officialUniqueName: member.uniqueName, subject: { canonical: member.canonical, displayName: member.displayName } }),
+          weaponInfo: require('./weapon-wiki-attacks').buildWeaponInfo({ officialUniqueName: member.uniqueName, subject: { canonical: member.canonical, displayName: member.displayName } }, rivenWeaponResolver.get(member.uniqueName || member.canonical)),
           wikiUrl: null
         };
       }
@@ -2377,7 +2398,7 @@ function createKnowledgeCore(options = {}) {
     if (kind === 'companion' && entry.subject?.categoryRefs?.includes('companion.sentinel')) {
       return require('./sentinel-card').buildSentinelCard(result);
     }
-    if (!result || !['mod', 'arcane', 'weapon', 'resource', 'material', 'currency', 'item'].includes(kind)) return null;
+    if (!result || !['mod', 'arcane', 'weapon', 'resource', 'material', 'currency', 'item', 'consumable'].includes(kind)) return null;
     const uniqueName = entry.officialUniqueName || entry.subject?.officialUniqueName;
     const family = acquisitionVariantFamilyByMember.get(uniqueName);
     const acquisitionVariants = (family?.members || []).map(member => acquisitionIdentityByUniqueName.get(member)).filter(Boolean).map(variant => ({
@@ -2400,17 +2421,22 @@ function createKnowledgeCore(options = {}) {
         || String(a.canonical || '').localeCompare(String(b.canonical || ''), 'en'));
     const sections = acquisitionCardSections(result.structuredMethods || [], {
       registries: data,
+      subjectCategory: entry?.subject?.category || kind,
       canonical: kind === 'weapon' ? entry?.subject?.canonical : null,
       recipes: kind === 'weapon' ? (result.recipes || entry.recipes || []) : [],
       displayName: entry?.subject?.displayName || entry?.title || null,
-      presentation: entry?.arcaneAcquisition?.manual?.overrides?.presentation || null
+      presentation: entry?.arcaneAcquisition?.manual?.overrides?.presentation || entry?.modAcquisition?.manual?.overrides?.presentation || null
     });
     if (kind === 'weapon') {
       const { buildPrimeWeaponCardAcquisitionLines } = require('./prime-acquisition');
       const primeLines = buildPrimeWeaponCardAcquisitionLines(entry, result.structuredMethods || []);
       if (primeLines) sections.acquisition = primeLines.map(text => ({ text, method: null }));
     }
-    const recipes = kind === 'weapon' ? (result.recipes || entry.recipes || []) : [];
+    const customResourceCardLines = kind === 'resource' ? entry?.resourceAcquisition?.manual?.cardAcquisitionLines : null;
+    if (Array.isArray(customResourceCardLines) && customResourceCardLines.length) {
+      sections.acquisition = customResourceCardLines.map(text => ({ text: String(text), method: null }));
+    }
+    const recipes = ['weapon', 'consumable'].includes(kind) ? (result.recipes || entry.recipes || []) : [];
     const recipe = recipes[0] || null;
     const sectionItems = Object.fromEntries(Object.entries(sections).filter(([, items]) => Array.isArray(items)).map(([group, items]) => [group, items.map(item => {
       const methods = item.methods || [item.method].filter(Boolean);
@@ -2438,8 +2464,8 @@ function createKnowledgeCore(options = {}) {
       maxDepth: 4
     });
     return {
-      query: String(query), kind,
-      renderVersion: kind === 'weapon' ? JSON.stringify(recipes) : null,
+      query: String(query), kind: kind === 'consumable' ? 'item' : kind,
+      renderVersion: ['weapon', 'consumable'].includes(kind) ? JSON.stringify(recipes) : null,
       identity: { canonical: entry.subject?.canonical, displayName: entry.subject?.displayName || entry.title, uniqueName },
       assetIdentity: entry.subject?.assetIdentity || null,
       variants: variants.length > 1 ? variants : [],
@@ -2461,12 +2487,14 @@ function createKnowledgeCore(options = {}) {
           frameDisplayName: result.officialMod?.compatName && data.frames?.get?.(result.officialMod.compatName)?.displayName
         }),
         compatName: result.officialMod?.compatName || null,
-        descriptionLines: modDescriptionLines(entry, result.officialMod),
+        ...(entry.subject?.categoryRefs?.includes('stancemod')
+          ? { stance: require('./melee-stance-combos').findStance(root, uniqueName) } : {}),
+        descriptionLines: modDescriptionLines(result.officialMod?.contentRef ? require('./mod-content').resolveModContent(result.officialMod.contentRef, root) : entry, result.officialMod),
         fusionCost: modFusionCost(maxRank, rarity),
         transmutable: modTransmutable(entry, result.officialMod)
       } : null,
       arcaneInfo: kind === 'arcane' ? getArcaneMetadata(entry.subject?.canonical) : null,
-      weaponInfo: kind === 'weapon' ? require('./weapon-wiki-attacks').buildWeaponInfo(entry) : null,
+      weaponInfo: kind === 'weapon' ? require('./weapon-wiki-attacks').buildWeaponInfo(entry, rivenWeaponResolver.get(entry.officialUniqueName || entry.subject.canonical)) : null,
       ecologyInfo: kind === 'resource' && ecologyItem?.ecologyInfo ? ecologyItem.ecologyInfo : null,
       fishInfo: kind === 'resource' && fishItem?.fishInfo ? fishItem.fishInfo : null,
       materials: (recipe?.ingredients || []).map(item => ({ uniqueName: item.uniqueName, canonical: item.canonical, displayName: officialItemZhName(item.uniqueName) || officialItemZhName(item.canonical) || item.displayName || item.canonical, count: item.quantity })),
@@ -2688,6 +2716,19 @@ function createKnowledgeCore(options = {}) {
     listEquipmentIdentities: () => equipmentIdentities,
     knowledgeLoaderEquipmentRows: () => [
       ...knowledgeLoaderRowsFromIdentities(equipmentIdentities),
+      // Reviewed modular strikes/chambers are excluded from the assembled-weapon
+      // export, but their official names and reviewed aliases still own exact
+      // identities. Never let Balla/other components fall through to fuzzy guns.
+      ...rivenWeaponResolver.identities.filter(identity => identity.modularFamily).map(identity => ({
+        title: identity.displayName,
+        displayName: identity.displayName,
+        canonical: identity.canonical,
+        stableId: identity.officialUniqueName,
+        aliases: [...new Set([identity.canonical, identity.displayName,
+          ...weaponAliasForms(identity.canonical, data.aliases?.weapons?.[identity.canonical] || [])].filter(Boolean))],
+        type: 'weapon',
+        domain: 'acquisition'
+      })),
       // Identity lookup must cover official weapons even without an acquisition
       // document. Otherwise a full weapon name can fall through to frame slang.
       ...officialWeapons.map(weapon => ({

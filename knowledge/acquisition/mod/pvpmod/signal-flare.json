@@ -14,7 +14,11 @@
       "categoryRefs": [
         "pvpmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "enemyradarmod",
+        "crowdcontrolmod"
       ]
     },
     "maxRank": 3,
@@ -23,7 +27,7 @@
     "pvpSlot": "Excalibur",
     "tradable": true,
     "effectDetails": [
-      "广域致盲强化：受到致盲的敌人会被标记在小地图上 12 秒"
+      "广域致盲强化：受到致盲的敌人会被标记在小地图上 {effects.0-displayname}"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -53,10 +57,11 @@
     "conclaveTier": "Tempest",
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "广域致盲强化：受到致盲的敌人会被标记在小地图上 12 秒",
+        "stat": "reveal-duration",
+        "displayName": "目标揭示时间",
         "value": 12,
-        "unit": ""
+        "unit": "秒",
+        "mode": "none"
       }
     ],
     "tips": [],

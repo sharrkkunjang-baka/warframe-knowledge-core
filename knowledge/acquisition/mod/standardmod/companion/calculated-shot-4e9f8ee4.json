@@ -10,13 +10,20 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "roboticmod",
+        "sentinelmod",
+        "dirigamod",
+        "exclusivemod",
+        "trackingmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/HeadShot",
     "maxRank": 5,
     "effectDetails": [
-      "守护在蓄能后，朝 70 米范围内的第一名敌人击发强力射击 "
+      "守护会攻击 {effects.0-displayname}内的敌人",
+      "与突击模式仅射程差距",
+      "未配备任何攻击指令Mod时 无法攻击"
     ],
     "rarity": "Common",
     "polarity": "penjaga",
@@ -89,6 +96,10 @@
                 "revisionId": 2696108,
                 "section": "Acquisition",
                 "excerpt": "Calculated Shot is automatically acquired upon obtaining Diriga ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Diriga"
               }
             }
           ],
@@ -193,6 +204,15 @@
     },
     "effectDetailsEn": [
       "Sentinel charges a powerful shot and fires at the first enemy within 70m."
+    ],
+    "effects": [
+      {
+        "stat": "checik-range",
+        "displayName": "范围",
+        "value": 70,
+        "unit": "米",
+        "mode": "none"
+      }
     ]
   }
 ]

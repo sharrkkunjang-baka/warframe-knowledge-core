@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "plexusmod",
-        "standardmod"
+        "standardmod",
+        "cooldownmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Railjack/Tactical/CrewShipStasisAbilityCard",
     "maxRank": 5,
     "effectDetails": [
-      "冻结所有敌方登舰部队 持续 45 秒 冷却 300 秒"
+      "冻结所有敌人 持续 {effects.0-displayname} 冷却 {effects.1-displayname}"
     ],
     "rarity": "Uncommon",
     "polarity": "universal",
@@ -404,6 +405,22 @@
     },
     "effectDetailsEn": [
       "Freeze all Enemy Boarding Parties for 45s\nCooldown: 300s"
+    ],
+    "effects": [
+      {
+        "stat": "debuff-duration",
+        "displayName": "冻结持续",
+        "value": 45,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 300,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

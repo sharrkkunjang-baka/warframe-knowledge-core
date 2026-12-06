@@ -11,13 +11,17 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "criticalchancemod",
+        "stealthmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Ninja/SmokeScreenAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "烟幕强化：与 15 米范围内的队友一起进入隐身状态，并在此期间给予 150% 暴率 "
+      "烟幕强化：与 {effects.0-displayname}范围内的队友一起进入隐身状态，并在此期间给予 {effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -321,6 +325,22 @@
     },
     "effectDetailsEn": [
       "Smoke Screen Augment: Conceals allies within 15m and grants 150% Critical Chance while invisible."
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 15,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "critical-chance",
+        "displayName": "暴率",
+        "value": 150,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

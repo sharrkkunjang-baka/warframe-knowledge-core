@@ -137,8 +137,23 @@ function rivenWeaponIdentities(officialWeapons, rivenMarketWeapons) {
   }])).values()].map(applyRivenDispositionPolicy);
 }
 
-function createRivenWeaponResolver(officialWeapons, reviewedAliases = {}, rivenMarketWeapons = { entries: [] }) {
+function createRivenWeaponResolver(officialWeapons, reviewedAliases = {}, rivenMarketWeapons = { entries: [] }, options = {}) {
+  if (typeof options.getAliases === 'function') {
+    let last, resolver;
+    const current = () => {
+      const aliases = options.getAliases();
+      if (aliases !== last || !resolver) { resolver = createRivenWeaponResolver(officialWeapons, aliases, rivenMarketWeapons); last = aliases; }
+      return resolver;
+    };
+    return { resolve: (...args) => current().resolve(...args), resolvePrefix: (...args) => current().resolvePrefix(...args), get: (...args) => current().get(...args), get identities() { return current().identities; }, get dictionary() { return current().dictionary; } };
+  }
   const identities = rivenWeaponIdentities(officialWeapons, rivenMarketWeapons);
+  // Only Prime-only families gain suffix-free names. Ordinary weapons and
+  // reviewed aliases keep their existing precedence; real collisions stay ambiguous.
+  const officialCatalog = [...(officialWeapons?.weapons || []), ...(officialWeapons?.excludedWeapons || [])];
+  const nonPrimeWeapons = officialCatalog.filter(item => !/\sprime$/iu.test(item.canonical || ''));
+  const nonPrimeEnglishNames = new Set(nonPrimeWeapons.map(item => normalizeName(item.canonical)));
+  const nonPrimeLocalizedNames = new Set(nonPrimeWeapons.map(item => normalizeName(item.displayName)));
   const entries = [];
   const add = (identity, alias, source, exactScore, options = {}) => {
     const normalized = normalizeName(alias);
@@ -164,6 +179,18 @@ function createRivenWeaponResolver(officialWeapons, reviewedAliases = {}, rivenM
     add(identity, identity.canonical, 'official-en', 900);
     const baseDisplayName = identity.displayName.replace(VARIANT_PREFIX_RE, '');
     if (baseDisplayName !== identity.displayName) add(identity, baseDisplayName, 'official-variant-base', 875);
+    if (/\sprime$/iu.test(identity.canonical)
+      && !nonPrimeEnglishNames.has(normalizeName(identity.canonical.replace(/\s*prime$/iu, '')))
+      && !nonPrimeLocalizedNames.has(normalizeName(identity.displayName.replace(/\s*prime$/iu, '')))) {
+      const aliases = [identity.displayName, identity.canonical].map(name => name.replace(/\s*prime$/iu, '').trim());
+      const seen = new Set();
+      for (const alias of aliases) {
+        const key = normalizeName(alias);
+        if (!key || seen.has(key)) continue;
+        seen.add(key);
+        add(identity, alias, 'official-prime-only-base', 870);
+      }
+    }
   }
 
   const byUniqueName = new Map(identities.map(identity => [identity.officialUniqueName, identity]));
@@ -216,12 +243,38 @@ function createRivenWeaponResolver(officialWeapons, reviewedAliases = {}, rivenM
       return result({ identity, alias: identity.displayName, source: 'official-id' }, 'exact-id', 1100);
     }
 
-    for (const source of ['reviewed-alias', 'official-zh', 'official-en', 'official-variant-base']) {
+    for (const source of ['reviewed-alias', 'official-zh', 'official-en', 'official-variant-base', 'official-prime-only-base']) {
       const matches = exactGroups.get(`${source}:${normalized}`) || [];
       if (matches.length === 1) return result(matches[0], 'exact', matches[0].exactScore);
       if (matches.length > 1) return ambiguity(matches.map(entry => ({ entry, match: 'exact', score: entry.exactScore })), 'exact-collision', matches[0].exactScore);
     }
 
+    // Compose a reviewed base alias with a Prime suffix instead of maintaining
+    // a second list of aliases for every Prime. Literal complete names win above.
+    const primeSuffix = options.primeSuffix !== false && raw.match(/^(.+?)\s*(?:prime|p)$/iu);
+    if (primeSuffix) {
+      const base = resolve(primeSuffix[1], { ...options, primeSuffix: false });
+      if (base && !base.ambiguous && ['exact', 'exact-id', 'pinyin-exact', 'pinyin-initials-exact'].includes(base.match)) {
+        const family = rivenFamilyName(base.canonical);
+        const primes = identities.filter(identity => /\sprime$/iu.test(identity.canonical)
+          && rivenFamilyName(identity.canonical) === family);
+        if (primes.length === 1) return result({ identity: primes[0], alias: raw, source: 'reviewed-family-prime' }, 'exact', 1000);
+      }
+    }
+
+    // A Chinese typo can have the exact same pronunciation (爆/暴, 薙/剃).
+    // Resolve only a unique full pronunciation; keep collisions ambiguous.
+    if (HAN_RE.test(raw) && !/[a-z]/i.test(raw)) {
+      const chinesePhonetic = compactPinyin(raw);
+      const matches = [...new Map((pinyinGroups.get(chinesePhonetic) || []).map(entry => [entry.identity.officialUniqueName, entry])).values()];
+      if (matches.length === 1) return result(matches[0], 'pinyin-exact', 850);
+      if (matches.length > 1) {
+        const marketFamilies = new Set(matches.map(entry => entry.identity.marketSlug).filter(Boolean));
+        const familyBases = matches.filter(entry => entry.source === 'official-zh' && !entry.identity.sharedRivenFamily);
+        if (marketFamilies.size === 1 && familyBases.length === 1) return result(familyBases[0], 'pinyin-exact', 850);
+        return ambiguity(matches.map(entry => ({ entry, match: 'pinyin-exact', score: 850 })), 'pinyin-collision', 850);
+      }
+    }
     const phoneticQuery = normalized.replace(/[^a-z0-9]/g, '');
     const mixedHanLatin = HAN_RE.test(raw) && /[a-z]/i.test(raw);
     if (phoneticQuery && !mixedHanLatin) {

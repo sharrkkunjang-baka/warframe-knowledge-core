@@ -14,7 +14,10 @@
       "categoryRefs": [
         "setmod",
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastmod",
+        "healingmod",
+        "damagemod"
       ]
     },
     "maxRank": 5,
@@ -22,7 +25,7 @@
     "setFamily": "Hunter Set",
     "tradable": true,
     "effectDetails": [
-      "同伴造成的 +30% 伤害将治愈战甲"
+      "野兽造成伤害时恢复战甲 所造成伤害的{effects.0-displayname} 点生命"
     ],
     "preferredSource": "Earth/Cetus (Level 40 - 50 Ghoul Bounty), Rotation A",
     "prerequisites": [],
@@ -53,10 +56,11 @@
     ],
     "effects": [
       {
-        "stat": "damage",
-        "displayName": "同伴造成的 +30% 伤害将治愈战甲",
+        "stat": "heal",
+        "displayName": "治疗比例",
         "value": 30,
-        "unit": "%"
+        "unit": "%",
+        "mode": "none"
       }
     ],
     "tips": [],
@@ -235,18 +239,9 @@
         ]
       }
     },
-    "setBonusDetails": [
-      "同伴对有切割异况的敌人额外造成的伤害中，基础伤害额外提升150% "
-    ],
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Upgrades/WarframeHunterSetDesc",
-      "representativeCanonical": "Hunter Adrenaline"
-    },
     "effectDetailsEn": [
       "Warframe healed for +30% Companion Damage dealt"
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/hunter-set.json"
   }
 ]

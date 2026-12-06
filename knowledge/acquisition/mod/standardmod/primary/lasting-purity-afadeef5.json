@@ -11,14 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Syndicate/VulkarMod",
     "maxRank": 3,
     "effectDetails": [
-      "瞄准时 +60% 伤害",
-      "+1 '纯净'"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -171,6 +173,20 @@
     "effectDetailsEn": [
       "+60% Damage when Aiming",
       "+1 'Purity'"
+    ],
+    "effects": [
+      {
+        "stat": "aim-damage",
+        "displayName": "瞄准时基伤",
+        "value": 60,
+        "unit": "%"
+      },
+      {
+        "stat": "syndicate-effect",
+        "displayName": "'纯净'",
+        "value": 1,
+        "unit": ""
+      }
     ]
   }
 ]

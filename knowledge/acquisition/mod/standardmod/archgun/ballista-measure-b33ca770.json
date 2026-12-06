@@ -10,13 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "archgunmod",
-        "standardmod"
+        "standardmod",
+        "beamrangemod",
+        "damagefalloffmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingRifleRangeMod",
     "maxRank": 3,
     "effectDetails": [
-      "+20% 攻击范围"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "vazarin",
@@ -178,6 +181,20 @@
     },
     "effectDetailsEn": [
       "+20% Range"
+    ],
+    "effects": [
+      {
+        "stat": "beam-length",
+        "displayName": "光束长度",
+        "value": 20,
+        "unit": "%"
+      },
+      {
+        "stat": "damage-falloff",
+        "displayName": "衰减",
+        "value": -20,
+        "unit": "%"
+      }
     ]
   }
 ]

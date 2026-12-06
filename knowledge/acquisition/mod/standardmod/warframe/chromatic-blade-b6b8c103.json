@@ -11,13 +11,17 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "statuschancemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Excalibur/SwordOfDoomAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "显赫刀剑强化：显赫刀剑的伤害类型会根据 Excalibur 的放射色彩变化，并且触率也会+300% "
+      "{effects.0}",
+      "{显赫刀剑图标}：根据战甲放射色彩 改变显赫的面板属性触率"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -332,6 +336,14 @@
     },
     "effectDetailsEn": [
       "Exalted Blade Augment: Exalted Blade's Damage Type changes depending on Excalibur's Emissive Color, and Status Chance is increased by 300%."
+    ],
+    "effects": [
+      {
+        "stat": "exalted-status-chance",
+        "displayName": "显赫触率",
+        "value": 300,
+        "unit": "%"
+      }
     ]
   }
 ]

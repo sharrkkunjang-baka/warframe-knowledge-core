@@ -10,13 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "fireratemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/Event/Arbitration/GrnAssaultRifleArbitrationMod",
     "maxRank": 5,
     "effectDetails": [
-      "次要射击会以 +400% 射速发射直到弹匣空掉 击杀 2 名或更多敌人会退还 100% 的弹药 "
+      "次要射击会以 {effects.0}发射直到弹匣耗尽",
+      "次要射击累计击杀 {effects.1-displayname}会在结束时返还所耗弹药至备弹"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -268,6 +271,28 @@
     },
     "effectDetailsEn": [
       "Secondary Fire will shoot with +400% Fire Rate until the magazine is empty. Killing 2 or more enemies will refund 100% of the ammo."
+    ],
+    "effects": [
+      {
+        "stat": "fire-rate",
+        "displayName": "射速",
+        "value": 400,
+        "unit": "%"
+      },
+      {
+        "stat": "enemy-count",
+        "displayName": "敌人数量",
+        "value": 2,
+        "unit": "名",
+        "mode": "none"
+      },
+      {
+        "stat": "ammo-bak",
+        "displayName": "返还弹药",
+        "value": 100,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

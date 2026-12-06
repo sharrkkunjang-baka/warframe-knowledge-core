@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "stealthmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/MonkeyKing/MonkeyCloudAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "筋斗游云强化：在云层 4 米范围内的队友会隐身 14 秒"
+      "筋斗游云强化：在云层 {effects.0-displayname}范围内的队友会隐身 {effects.1-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -332,6 +335,22 @@
     },
     "effectDetailsEn": [
       "Cloud Walker Augment: Allies within 4m of the cloud become invisible to enemies for 14s."
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 4,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 14,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

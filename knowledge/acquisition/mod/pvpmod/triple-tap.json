@@ -14,7 +14,9 @@
       "categoryRefs": [
         "pvpmod",
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "damagemod"
       ]
     },
     "maxRank": 3,
@@ -23,7 +25,7 @@
     "pvpSlot": "Burston",
     "tradable": true,
     "effectDetails": [
-      "0.02 秒内命中 2 发：；+40% 伤害 持续 0.2 秒"
+      "{effects.0-displayname}内命中 {effects.1-displayname}：；{effects.2} 持续 {effects.3-displayname}"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -53,10 +55,31 @@
     ],
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "0.02 秒内命中 2 发：；+40% 伤害 持续 0.2 秒",
+        "stat": "trigger-window",
+        "displayName": "触发时间窗口",
         "value": 0.02,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "hit-count",
+        "displayName": "命中次数",
+        "value": 2,
+        "unit": "发",
+        "mode": "none"
+      },
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 40,
         "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 0.2,
+        "unit": "秒",
+        "mode": "none"
       }
     ],
     "tips": [],

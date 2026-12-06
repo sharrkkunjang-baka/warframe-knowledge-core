@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastmod",
+        "lootmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/BeastResourceDoublingMod",
     "maxRank": 5,
     "effectDetails": [
-      "18% 几率使资源拾取数量翻倍"
+      "拾起资源时有 {effects.0}将其翻倍"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -295,6 +297,15 @@
     },
     "effectDetailsEn": [
       "18% chance to double Resource pickups"
+    ],
+    "effects": [
+      {
+        "stat": "chance",
+        "displayName": "几率",
+        "value": 18,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

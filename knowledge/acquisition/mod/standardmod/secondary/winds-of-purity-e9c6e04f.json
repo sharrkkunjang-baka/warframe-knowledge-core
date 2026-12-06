@@ -11,14 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "healthmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Syndicate/FurisMod",
     "maxRank": 3,
     "effectDetails": [
-      "+20% 生命吸取",
-      "+1 '纯净'"
+      "命中后：恢复自身所造成伤害的 {effects.0-displayname} 生命",
+      "{effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "vazarin",
@@ -182,6 +184,20 @@
     "effectDetailsEn": [
       "+20% Life Steal",
       "+1 'Purity'"
+    ],
+    "effects": [
+      {
+        "stat": "life-steal",
+        "displayName": "吸血",
+        "value": 20,
+        "unit": "%"
+      },
+      {
+        "stat": "syndicate-effect",
+        "displayName": "'纯净'",
+        "value": 1,
+        "unit": ""
+      }
     ]
   }
 ]

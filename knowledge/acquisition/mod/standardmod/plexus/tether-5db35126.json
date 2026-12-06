@@ -10,14 +10,18 @@
       "category": "mod",
       "categoryRefs": [
         "plexusmod",
-        "standardmod"
+        "standardmod",
+        "railjackbattlemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Railjack/Abilities/CrewShipTetherAbilityCard",
     "maxRank": 5,
     "effectDetails": [
-      "困住敌人，使其更容易受到航道星舰武器的伤害"
+      "向前发射投射物 飞行期间捕捉 {effects.0-displayname}内的 {effects.1-displayname}敌人 持续 {effects.2-displayname}",
+      "被抓捕期间 敌人不断被拉向力场中央 且遭受 {effects.3}",
+      "期间死亡还会对其周围 {effests.4-displayname} 内的敌人造成 {effects.5}"
     ],
+    
     "rarity": "Uncommon",
     "polarity": "universal",
     "tradable": true,
@@ -29,6 +33,39 @@
       "加成层级",
       "与同类效果的叠加方式",
       "适用限制"
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "捕捉范围",
+        "value": 120,
+        "unit": "米"
+      },{
+        "stat": "enemy-amount",
+        "displayName": "敌人数量",
+        "value": 8,
+        "unit": "名"
+      },{
+        "stat": "effect-duration",
+        "displayName": "效果持续",
+        "value": 15,
+        "unit": "米"
+      },{
+        "stat": "damage-more",
+        "displayName": "易伤",
+        "value": 50,
+        "unit": "%"
+      },{
+        "stat": "damage-range",
+        "displayName": "伤害范围",
+        "value": 80,
+        "unit": "米"
+      },{
+        "stat": "blast",
+        "displayName": "{爆炸伤害图标}伤害",
+        "value": 2000,
+        "unit": "点"
+      }
     ],
     "methodRefs": [],
     "acquisitionStatus": "partial",

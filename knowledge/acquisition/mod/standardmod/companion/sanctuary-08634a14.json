@@ -10,13 +10,17 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "roboticmod",
+        "flatdamagemod",
+        "cooldownmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/Sanctuary",
     "maxRank": 10,
     "effectDetails": [
-      "在救助倒地同伴的玩家身边产生1层拥有生命值 1800 的护盾"
+      "同伴存活时救助倒地友军： 生成可抵挡{effects.0} 的 {effects.1-displayname}护罩 冷却 {effects.2-displayname}",
+      "救助自己的同伴不会起效 有违前置条件"
     ],
     "rarity": "Rare",
     "polarity": "vazarin",
@@ -167,6 +171,29 @@
     },
     "effectDetailsEn": [
       "Creates a shield with 1800 Health around the player when they are reviving fallen allies."
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "范围",
+        "value": 1,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "health",
+        "displayName": "伤害",
+        "value": 1800,
+        "unit": "点",
+        "mode": "none"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 10,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

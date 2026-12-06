@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "parazonmod",
-        "standardmod"
+        "standardmod",
+        "stealthmod",
+        "hackingmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/DataSpike/Cipher/OnHackInvisMod",
     "maxRank": 0,
     "effectDetails": [
-      "入侵后隐身 15 秒"
+      "入侵后隐身 {effects.0-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "universal",
@@ -175,6 +177,15 @@
     },
     "effectDetailsEn": [
       "Invisible for 15s after Hacking"
+    ],
+    "effects": [
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 15,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

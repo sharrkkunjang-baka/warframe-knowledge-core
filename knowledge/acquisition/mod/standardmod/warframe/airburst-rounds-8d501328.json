@@ -11,13 +11,17 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Tengu/TenguBurstAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "空爆强化：每一个被空爆击中的敌人都会为次要武器+40% 伤害 持续 14 秒"
+      "{空爆图标} 单次每命中1名敌人便 {effects.0} 持续 {effects.1-displayname}",
+      "再次施放时 旧加成会在命中后被新加成覆盖 无论高低"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -126,6 +130,21 @@
     },
     "effectDetailsEn": [
       "Airburst Augment: Each enemy hit by Airburst increases secondary damage by 40% for 14s."
+    ],
+    "effects": [
+      {
+        "stat": "secondary-damage",
+        "displayName": "副手基伤",
+        "value": 40,
+        "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 14,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

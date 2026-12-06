@@ -14,7 +14,9 @@
       "categoryRefs": [
         "pvpmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "parkourmod",
+        "energyrecoverymod"
       ]
     },
     "maxRank": 3,
@@ -23,8 +25,8 @@
     "pvpSlot": "WARFRAME",
     "tradable": true,
     "effectDetails": [
-      "+10% 移动力加成",
-      "0 每秒回蓝"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -54,14 +56,14 @@
     "conclaveTier": "Mistral",
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "+10% 移动力加成",
+        "stat": "mobility",
+        "displayName": "移动力加成",
         "value": 10,
         "unit": "%"
       },
       {
-        "stat": "effect-2",
-        "displayName": "0 每秒回蓝",
+        "stat": "energy-regeneration",
+        "displayName": "每秒回蓝",
         "value": 0,
         "unit": ""
       }

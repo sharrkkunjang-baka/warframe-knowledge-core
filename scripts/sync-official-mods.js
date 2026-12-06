@@ -208,6 +208,7 @@ function syncSupplementalEntries(mods, options = {}) {
     }
   }
   for (const mod of mods) {
+    if (mod.provenance?.acquisitionDocumentRef) continue;
     const identity = supplementalEntryIdentity(mod);
     identity.file = existingByCanonical.get(normalize(mod.canonical)) || identity.file;
     const current = fs.existsSync(identity.file) ? fs.readFileSync(identity.file, 'utf8') : null;
@@ -233,6 +234,7 @@ function compileSupplementalMods(rawItems) {
   const records = [];
   for (const [nameKey, canonical] of Object.entries(en)) {
     if (!nameKey.endsWith('Name') || knownNames.has(normalize(canonical))) continue;
+    if (currentIdentities.get(normalize(canonical))?.catalog) continue;
     const offerMethods = syndicateOffers.get(augmentStem(nameKey)) || [];
     if (!/AugmentName$/i.test(nameKey) && !offerMethods.length) continue;
     const descriptionKey = en[nameKey.replace(/Name$/, 'Desc')]
@@ -269,6 +271,27 @@ function compileSupplementalMods(rawItems) {
       reviewRequired: !acquisitionComplete,
       evidenceStatus: acquisitionComplete ? 'official-syndicate-acquisition' : 'official-language-identity-acquisition-missing',
       provenance: { source: 'DE Languages.bin + ExportSyndicates', nameKey, descriptionKey }
+    });
+  }
+  // Explicit reviewed identities also cover weapon augments absent from the package.
+  // Language keys and an approved acquisition document are required for publication.
+  for (const identity of currentIdentities.values()) {
+    const metadata = identity.catalog;
+    if (!metadata || knownNames.has(normalize(identity.canonical)) || records.some(row => row.uniqueName === identity.uniqueName)) continue;
+    if (en[metadata.nameKey] !== identity.canonical || !zh[metadata.nameKey]) throw new Error('Reviewed Mod language identity mismatch: ' + identity.canonical);
+    const documents = require('../src/mod-content').modDocuments(root);
+    const entry = documents.get(identity.uniqueName)?.entry;
+    if (!entry || !hasApprovedAcquisition(entry)) throw new Error('Reviewed Mod requires approved acquisition: ' + identity.canonical);
+    records.push({
+      uniqueName: identity.uniqueName, canonical: identity.canonical, displayName: zh[metadata.nameKey], localizationStatus: 'official-zh',
+      type: metadata.type, typeDisplayName: getTypeDisplayName(metadata.type), category: 'Mods', compatName: metadata.compatName || null,
+      rarity: entry.rarity, polarity: entry.polarity, maxRank: entry.maxRank,
+      maxRankEffects: entry.effectDetailsEn || [], maxRankEffectsZh: require('../src/mod-effect-template').modEffectLines(entry),
+      traits: { prime: false, augment: true, exilus: false, utility: false, set: false, riven: false, pvp: false, archon: false, drift: false }, modSet: null,
+      officialCategoryIds: ['type.' + slug(metadata.type), ...(metadata.compatName ? ['compat.' + slug(metadata.compatName)] : []), 'trait.augment'],
+      wiki: { available: true, url: identity.sourceUrl }, localEntryIds: [entry.id], acquisitionMethods: [],
+      status: 'complete', reviewRequired: false, evidenceStatus: 'approved-acquisition',
+      provenance: { source: 'reviewed-current-mod-identity + DE Languages.bin', nameKey: metadata.nameKey, acquisitionDocumentRef: documents.get(identity.uniqueName).ref }
     });
   }
   return records.sort((a, b) => a.uniqueName.localeCompare(b.uniqueName));

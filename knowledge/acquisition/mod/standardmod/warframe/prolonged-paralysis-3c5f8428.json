@@ -11,13 +11,17 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "durationmod",
+        "crowdcontrolmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Berserker/ShieldBashAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "瘫痪强化：受影响的敌人会被 Valkyr 拉近并延长晕眩时间 200% 秒"
+      "瘫痪强化：受影响的敌人会被 Valkyr 拉近并延长晕眩时间 {effects.0-displayname} 秒"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -211,6 +215,15 @@
     },
     "effectDetailsEn": [
       "Paralysis Augment: Affected enemies are pulled towards Valkyr and the stun duration is increased by 200%."
+    ],
+    "effects": [
+      {
+        "stat": "ability-duration",
+        "displayName": "持续",
+        "value": 200,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

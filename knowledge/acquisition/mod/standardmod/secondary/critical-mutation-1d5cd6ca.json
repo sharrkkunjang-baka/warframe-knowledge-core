@@ -10,13 +10,17 @@
       "category": "mod",
       "categoryRefs": [
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "criticalchancemod",
+        "criticaldamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Pistol/Event/Nightwave/NightwaveCatabolystAugmentMod",
     "maxRank": 5,
     "effectDetails": [
-      "每击杀一个敌人，暴率和暴伤都增加 30%，最高可达 300% 当手雷爆炸击中的敌人少于 3 个时，减少 30% "
+      "击杀后： {effects.0} 至多 {effects.1-displayname}",
+      "榴弹爆炸击中的敌人少于 {effects.2-displayname}时 加成降低 {effects.3-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -224,6 +228,36 @@
     },
     "effectDetailsEn": [
       "Each kill increases Critical Chance and Critical Damage by 30% up to 300%. Reduce by 30% when fewer than 3 enemies are struck by the grenade explosion."
+    ],
+    "effects": [
+      {
+        "stat": "critical-bonus",
+        "displayName": "双暴加成",
+        "value": 30,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "maxed-critical-bonus",
+        "displayName": "最大双暴加成",
+        "value": 300,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "enemy-count",
+        "displayName": "敌人数量",
+        "value": 3,
+        "unit": "名",
+        "mode": "none"
+      },
+      {
+        "stat": "critical-bonus-decay",
+        "displayName": "双暴加成降低",
+        "value": 30,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

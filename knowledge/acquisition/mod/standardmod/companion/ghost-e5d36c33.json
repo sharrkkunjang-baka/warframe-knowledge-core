@@ -10,13 +10,20 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "roboticmod",
+        "sentinelmod",
+        "shademod",
+        "exclusivemod",
+        "cooldownmod",
+        "stealthmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/Ghost",
     "maxRank": 5,
     "effectDetails": [
-      "当敌人靠近至 24 米范围内时自动隐匿主人，若攻击将会中断隐匿 "
+      "{effects.0-displayname}内有敌人时：隐身自己与主人 持续至范围内无敌人累计{effects.1-displayname}或主人使用武器攻击",
+      "破隐后进入{effects.2}"
     ],
     "rarity": "Common",
     "polarity": "penjaga",
@@ -89,6 +96,10 @@
                 "revisionId": 2761285,
                 "section": "Acquisition",
                 "excerpt": "Ghost is automatically acquired upon obtaining Shade , Prisma Shade , or Shade Prime ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Shade , Prisma Shade , or Shade Prime"
               }
             }
           ],
@@ -335,6 +346,29 @@
     },
     "effectDetailsEn": [
       "Cloaks owner when enemies are within 24m. The cloak is disrupted if owner attacks."
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 24,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "deactivate-delay",
+        "displayName": "失效延迟",
+        "value": 3,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 7,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

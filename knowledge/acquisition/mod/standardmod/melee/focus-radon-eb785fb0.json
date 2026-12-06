@@ -10,14 +10,18 @@
       "category": "mod",
       "categoryRefs": [
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "damagemod",
+        "meleedamagemod",
+        "heavyattackefficiencymod",
+        "heavyattackmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/DualStat/RadiationEfficiencyMeleeMod",
     "maxRank": 3,
     "effectDetails": [
-      "+60% 辐射伤害",
-      "+40% 重击效率"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -154,6 +158,20 @@
     "effectDetailsEn": [
       "+60% 辐射Radiation",
       "+40% Heavy Attack Efficiency"
+    ],
+    "effects": [
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 60,
+        "unit": "%"
+      },
+      {
+        "stat": "heavy-attack-efficiency",
+        "displayName": "重击效率",
+        "value": 40,
+        "unit": "%"
+      }
     ]
   }
 ]

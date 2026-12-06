@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Magician/VolatileAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "裂隙涌流强化：在裂隙之中时，Limbo 可造成 30% 乘以受裂隙涌流影响的敌人之数量的额外伤害"
+      "裂隙涌流强化：在裂隙之中时，Limbo 可造成 {effects.0-displayname} 乘以受裂隙涌流影响的敌人之数量的额外伤害"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -376,6 +379,15 @@
     },
     "effectDetailsEn": [
       "Rift Surge Augment: Limbo deals 30% Extra Damage for each enemy affected by Rift Surge while in the rift."
+    ],
+    "effects": [
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 30,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

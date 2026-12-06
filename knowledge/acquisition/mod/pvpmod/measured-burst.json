@@ -14,7 +14,10 @@
       "categoryRefs": [
         "pvpmod",
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "fireratemod",
+        "damagemod"
       ]
     },
     "maxRank": 3,
@@ -23,8 +26,8 @@
     "pvpSlot": "Tiberon",
     "tradable": true,
     "effectDetails": [
-      "-60% 射速",
-      "+30% 伤害"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -54,14 +57,14 @@
     ],
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "-60% 射速",
+        "stat": "fire-rate",
+        "displayName": "射速",
         "value": -60,
         "unit": "%"
       },
       {
-        "stat": "effect-2",
-        "displayName": "+30% 伤害",
+        "stat": "damage",
+        "displayName": "基伤",
         "value": 30,
         "unit": "%"
       }

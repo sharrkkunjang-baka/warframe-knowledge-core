@@ -11,13 +11,17 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "damagemod",
+        "healthmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Pirate/LiquifyAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "劫掠强化：劫掠获得 50% 的最大 腐蚀伤害和护甲，并恢复经验共享范围内的队友 50 点生命 "
+      "劫掠强化：劫掠获得 {effects.0-displayname} 的最大 {腐蚀伤害图标}伤害和护甲，并恢复经验共享范围内的队友 {effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -222,6 +226,22 @@
     },
     "effectDetailsEn": [
       "Plunder Augment: Plunder gains 50% max 腐蚀Corrosive Damage and Armor, and heals allies within Affinity range for 50 Health."
+    ],
+    "effects": [
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 50,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "health",
+        "displayName": "最大生命",
+        "value": 50,
+        "unit": "点",
+        "mode": "none"
+      }
     ]
   }
 ]

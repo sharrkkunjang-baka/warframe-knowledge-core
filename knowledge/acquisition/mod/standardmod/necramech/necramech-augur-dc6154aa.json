@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "necramechmod",
-        "standardmod"
+        "standardmod",
+        "energymaxmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Necromech/NecromechEnergyToOvershieldsMod",
     "maxRank": 5,
     "effectDetails": [
-      "240% 用在技能上的能量将转化成护盾 "
+      "施放技能后：恢复技能蓝耗的 {effects.0-displayname}"
     ],
     "rarity": "Uncommon",
     "polarity": "madurai",
@@ -169,6 +170,15 @@
     },
     "effectDetailsEn": [
       "240% Energy spent on abilities is converted to Shields."
+    ],
+    "effects": [
+      {
+        "stat": "energy-to-shield",
+        "displayName": "能量转换比例",
+        "value": 240,
+        "unit": "% 点护盾",
+        "mode": "none"
+      }
     ]
   }
 ]

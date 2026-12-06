@@ -11,7 +11,10 @@
       "categoryRefs": [
         "exilusmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "elementaldamagemod",
+        "electricitydamagemod",
+        "statusapplicationmod"
       ],
       "officialUniqueName": "/Lotus/Upgrades/Mods/Warframe/AvatarRevengeDamageMelee"
     },
@@ -21,13 +24,22 @@
         "stat": "electric-retaliation-chance",
         "displayName": "护盾遭近战命中时电击反击几率",
         "value": 60,
-        "unit": "%"
+        "unit": "%",
+        "mode": "none"
       },
       {
         "stat": "electricity-damage",
-        "displayName": "电击伤害",
+        "displayName": "{电击伤害图标}伤害",
         "value": 80,
-        "unit": ""
+        "unit": "",
+        "mode": "none"
+      },
+      {
+        "stat": "trigger-chance",
+        "displayName": "触发几率",
+        "value": 10,
+        "unit": "%",
+        "mode": "none"
       }
     ],
     "prerequisites": [],
@@ -303,8 +315,9 @@
       }
     },
     "effectDetails": [
-      "+60% 几率护盾被敌人近战打中时，造成电击伤害",
-      "+80 电击伤害"
+      "对近战攻击护盾的敌人有 {effects.0-displayname} 几率",
+      "造成受损量的 {effects.1-displayname} 电击伤害",
+      "{effects.2-displayname} 几率触发异况"
     ],
     "effectDetailsEn": [
       "+60% Chance to deal Electrical Damage when shield struck by melee enemies.",

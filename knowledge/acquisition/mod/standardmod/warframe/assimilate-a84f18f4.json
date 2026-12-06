@@ -11,13 +11,18 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "energymaxmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Jade/SelfBulletAttractorAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "聚合吸收增强：Nyx 可以在聚合吸收期间施放武器，并且持续无限，但每秒消耗 6.5 能量，并且范围减半 "
+      "{effects.1}",
+      "{聚合吸收图标}期间允许使用武器 且变为导引技能而无持续施加",
+      "技能期间每秒耗蓝 {effects.0.value}点"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -278,6 +283,20 @@
     },
     "effectDetailsEn": [
       "Absorb Augment: Nyx can use weapons during Absorb and its duration is infinite, but it consumes 6.5  Energy/s and its area of effect is halved."
+    ],
+    "effects": [
+      {
+        "stat": "energy-cost",
+        "displayName": "能量消耗",
+        "value": 6.5,
+        "unit": "点",
+        "mode": "none"
+      },{
+        "stat": "ability-range",
+        "displayName": "范围",
+        "value": -50,
+        "unit": "%"
+      }
     ]
   }
 ]

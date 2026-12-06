@@ -10,13 +10,19 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "roboticmod",
+        "houndmod",
+        "elementaldamagemod",
+        "heatdamagemod",
+        "statusapplicationmod",
+        "cooldownmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/ZanukaPets/ZanukaPetPrecepts/ZanukaPetMegaLaserPrecept",
     "maxRank": 5,
     "effectDetails": [
-      "发射一束激光来造成 900 火焰伤害 持续 4.5 秒"
+      "发射激光对目标造成 {effects.0} 与 {effects.2} 持续 {effects.1-displayname} 冷却 {effects.3-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -89,6 +95,10 @@
                 "revisionId": 2696137,
                 "section": "Acquisition",
                 "excerpt": "Focused Prospectus is automatically acquired upon obtaining a Hound built with the Frak Stabilizer ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#hound-component",
+              "variables": {
+                "partCanonical": "Frak Stabilizer"
               }
             }
           ],
@@ -182,6 +192,36 @@
     },
     "effectDetailsEn": [
       "Fires a beam of energy that deals 900 Heat Damage over 4.5s."
+    ],
+    "effects": [
+      {
+        "stat": "heat",
+        "displayName": "{火焰伤害图标}伤害",
+        "value": 900,
+        "unit": "点",
+        "mode": "none"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 4.5,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "status-stack",
+        "displayName": "{火焰伤害图标}异况",
+        "value": 5,
+        "unit": "层",
+        "mode": "none"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 15,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

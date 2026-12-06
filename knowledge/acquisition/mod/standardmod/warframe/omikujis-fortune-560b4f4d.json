@@ -11,14 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod"
       ],
       "officialUniqueName": "/Lotus/Powersuits/Koumei/KoumeiFortuneAugmentCard"
     },
     "officialUniqueName": "/Lotus/Powersuits/Koumei/KoumeiFortuneAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "御神签强化：当你施放受 Koumei 被动效果强化的武器击杀敌人时，御神签的冷却减少 4 秒"
+      "御神签强化：当你施放受 Koumei 被动效果强化的武器击杀敌人时，御神签的冷却减少 {effects.0-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -158,6 +160,15 @@
     },
     "effectDetailsEn": [
       "Omikuji Augment: Reduce Omikuji's Cooldown by 4s when you kill an enemy with the weapon affected by Koumei's Passive."
+    ],
+    "effects": [
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 4,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

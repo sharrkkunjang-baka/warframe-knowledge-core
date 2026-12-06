@@ -11,13 +11,15 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Mag/PullAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "吸引强化：以 100% 几率将掉落物吸引到 Mag 所在之处 "
+      "吸引强化：以 {effects.0-displayname} 几率将掉落物吸引到 Mag 所在之处"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -222,6 +224,15 @@
     },
     "effectDetailsEn": [
       "Pull Augment: Adds 100% chance to pull pickups towards Mag."
+    ],
+    "effects": [
+      {
+        "stat": "trigger-chance",
+        "displayName": "触发几率",
+        "value": 100,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "healingmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Necro/SearchTheDeadAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "亵渎强化：不再消耗能量，但每具尸体会消耗 10 血量 "
+      "亵渎强化：不再消耗能量，但每具尸体会消耗 {effects.0-displayname} 血量"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -189,6 +192,15 @@
     },
     "effectDetailsEn": [
       "Desecrate Augment: No longer consumes Energy, but consumes 10 Health per corpse instead."
+    ],
+    "effects": [
+      {
+        "stat": "health-restoration",
+        "displayName": "生命恢复比例",
+        "value": 10,
+        "unit": "",
+        "mode": "none"
+      }
     ]
   }
 ]

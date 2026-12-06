@@ -10,13 +10,19 @@
       "category": "mod",
       "categoryRefs": [
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "elementaldamagemod",
+        "blastdamagemod",
+        "damagemod",
+        "meleedamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/Event/ProjectNightwatch/JatKittagNightwatchMod",
     "maxRank": 5,
     "effectDetails": [
-      "敌人死亡时爆炸，对 6 米半径内造成 300 爆炸伤害 （+60% 敌人最大生命值）"
+      "击杀时对所击杀敌人周围 {effects.0-displayname}内的敌人造成 {effects.1} （{effects.2.amount} 所击杀敌人的最大生命）",
+      "伤害衰减严重且需视野检测"
     ],
     "rarity": "Uncommon",
     "polarity": "madurai",
@@ -199,6 +205,27 @@
     },
     "effectDetailsEn": [
       "Enemies explode on death, dealing 300 爆炸Blast Damage (+60% Enemy Max Health) in a 6m radius."
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 6,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "blast",
+        "displayName": "{爆炸伤害图标}伤害",
+        "value": 300,
+        "unit": "点"
+      },
+      {
+        "stat": "percent",
+        "displayName": "最大生命百分比",
+        "value": 60,
+        "unit": "%"
+      }
     ]
   }
 ]

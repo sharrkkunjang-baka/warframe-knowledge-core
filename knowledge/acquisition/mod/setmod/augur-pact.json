@@ -15,18 +15,16 @@
         "setmod",
         "damagemod",
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "shieldrechargemod"
       ]
     },
     "maxRank": 5,
     "officialUniqueName": "/Lotus/Upgrades/Mods/Sets/Augur/SecondaryAugurPactMod",
     "setFamily": "Augur Set",
-    "setBonusDetails": [
-      "40% 用在技能上的能量将转化成护盾 "
-    ],
     "tradable": true,
     "effectDetails": [
-      "+90% 伤害"
+      "{effects.0}"
     ],
     "preferredSource": "Earth/Cetus (Level 20 - 40 Cetus Bounty), Rotation C",
     "prerequisites": [],
@@ -58,7 +56,7 @@
     "effects": [
       {
         "stat": "damage",
-        "displayName": "+90% 伤害",
+        "displayName": "基伤",
         "value": 90,
         "unit": "%"
       }
@@ -212,15 +210,9 @@
         ]
       }
     },
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Upgrades/WarframeAugurSetDesc",
-      "representativeCanonical": "Augur Accord"
-    },
     "effectDetailsEn": [
       "+90% Damage"
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/augur-set.json"
   }
 ]

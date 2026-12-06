@@ -10,13 +10,14 @@
       "category": "mod",
       "officialUniqueName": "/Lotus/Upgrades/Mods/Antiques/ReduceDeathEffect",
       "categoryRefs": [
-        "standardmod"
+        "standardmod",
+        "operatormod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Antiques/ReduceDeathEffect",
     "maxRank": 3,
     "effectDetails": [
-      "-60% 传识干扰持续时间"
+      "{effects.0}"
     ],
     "rarity": null,
     "polarity": null,
@@ -51,7 +52,7 @@
               "npcId": "npc.marie",
               "locationId": "hub.sanctum-anatomica",
               "sourceCanonical": "Marie at La Cathédrale, Sanctum Anatomica",
-              "sourceDisplayName": "始源星系解剖圣所拉卡瑟德拉勒的玛丽轮换商店",
+              "sourceDisplayName": "{Tau伤害图标}伤害抗性解剖圣所拉卡瑟德拉勒的玛丽轮换商店",
               "availability": "rotating",
               "requirements": {
                 "type": "currency",
@@ -340,6 +341,14 @@
     "generator": {
       "name": "sync-current-wiki-supplements",
       "version": 1
-    }
+    },
+    "effects": [
+      {
+        "stat": "transference-static-duration",
+        "displayName": "传识干扰持续时间",
+        "value": -60,
+        "unit": "%"
+      }
+    ]
   }
 ]

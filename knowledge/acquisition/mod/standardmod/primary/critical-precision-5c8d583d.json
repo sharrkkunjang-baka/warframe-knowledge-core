@@ -10,13 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "criticalchancemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/Event/Nightwave/NightwaveTiberonAugmentMod",
     "maxRank": 5,
     "effectDetails": [
-      "仅限多发点射模式：爆头可增加 10% 暴率，最高至 500% 单次多发点射中所有射击均未命中会移除最多 100% 额外的暴率 "
+      "多发点射时：爆头后{effects.0} 至多 {effects.1-displayname}",
+      "单次开火所有弹头均为爆头时降低 {effects.2-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -257,6 +260,29 @@
     },
     "effectDetailsEn": [
       "Burst Fire Only: Headshots increase Critical Chance by 10% up to 500%. Missing with all shots in a burst removes up to 100% of this bonus Critical Chance."
+    ],
+    "effects": [
+      {
+        "stat": "critical-chance",
+        "displayName": "暴率",
+        "value": 10,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "critical-chance",
+        "displayName": "暴率",
+        "value": 500,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "critical-chance",
+        "displayName": "暴率",
+        "value": 100,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

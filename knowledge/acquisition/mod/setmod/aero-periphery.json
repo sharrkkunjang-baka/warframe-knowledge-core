@@ -15,7 +15,9 @@
         "setmod",
         "exilusmod",
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "zoommod",
+        "crowdcontrolmod"
       ]
     },
     "maxRank": 3,
@@ -23,7 +25,7 @@
     "setFamily": "Aero Set",
     "tradable": true,
     "effectDetails": [
-      "空中瞄准时 -50% 变焦"
+      "悬浮时 {effects.0}"
     ],
     "preferredSource": "Jupiter/Ganymede (Disruption), Rotation A",
     "prerequisites": [],
@@ -55,7 +57,7 @@
     "effects": [
       {
         "stat": "zoom",
-        "displayName": "空中瞄准时 -50% 变焦",
+        "displayName": "变焦",
         "value": -50,
         "unit": "%"
       }
@@ -106,18 +108,9 @@
         ]
       }
     },
-    "setBonusDetails": [
-      "在空中瞄准时对敌人造成伤害后，落地时将使最多 5 名敌人进入 3 秒的睡眠状态 "
-    ],
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Mods/HawkSetPassiveDesc",
-      "representativeCanonical": "Aero Agility"
-    },
     "effectDetailsEn": [
       "-50% Zoom while Aim Gliding"
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/aero-set.json"
   }
 ]

@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Runner/RunnerTransferAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "热能抽离强化：范围内的友军可获得 75% 额外元素伤害 持续 30 秒"
+      "热能抽离强化：范围内的友军可获得 {effects.0-displayname} 额外元素伤害 持续 {effects.1-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -288,6 +291,22 @@
     },
     "effectDetailsEn": [
       "Thermal Sunder Augment: Allies in range gain 75% bonus Elemental Damage for 30s."
+    ],
+    "effects": [
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 75,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 30,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

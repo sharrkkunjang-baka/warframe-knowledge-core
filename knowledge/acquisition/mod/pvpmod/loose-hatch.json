@@ -14,7 +14,9 @@
       "categoryRefs": [
         "pvpmod",
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "reloadspeedmod",
+        "recoilcontrolmod"
       ]
     },
     "maxRank": 5,
@@ -23,8 +25,8 @@
     "pvpSlot": "Assault Rifle",
     "tradable": true,
     "effectDetails": [
-      "+30% 装填速度",
-      "+50% 后坐力"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -54,14 +56,14 @@
     "conclaveTier": "Mistral",
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "+30% 装填速度",
+        "stat": "reload-speed",
+        "displayName": "装填速度",
         "value": 30,
         "unit": "%"
       },
       {
-        "stat": "effect-2",
-        "displayName": "+50% 后坐力",
+        "stat": "recoil",
+        "displayName": "后坐力",
         "value": 50,
         "unit": "%"
       }

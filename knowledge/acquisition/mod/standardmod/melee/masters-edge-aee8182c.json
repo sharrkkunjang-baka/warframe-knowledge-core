@@ -10,13 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "damagemod",
+        "meleedamagemod",
+        "tennokaimod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/EmpoweredHeavyMelee/HeavyAgression",
     "maxRank": 5,
     "effectDetails": [
-      "解锁气解 Tenno 气解伤害增加 60% "
+      "解锁气解且气解时伤 {effects.0}"
     ],
     "rarity": "Uncommon",
     "polarity": "madurai",
@@ -154,6 +157,14 @@
     },
     "effectDetailsEn": [
       "Enables Tennokai. Increases Tennokai damage by 60%."
+    ],
+    "effects": [
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 60,
+        "unit": "%"
+      }
     ]
   }
 ]

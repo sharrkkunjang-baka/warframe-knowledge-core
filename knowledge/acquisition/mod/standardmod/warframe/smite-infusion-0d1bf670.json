@@ -11,13 +11,17 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "elementaldamagemod",
+        "radiationdamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Paladin/SmiteAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "惩击强化：对队友施展此技能，可使 15 米范围内队友的攻击增加 100% 的辐射伤害 持续 40 秒"
+      "惩击强化：对队友施展此技能，可使 {effects.0-displayname}范围内队友的攻击增加 {effects.1} 持续 {effects.2-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -277,6 +281,28 @@
     },
     "effectDetailsEn": [
       "Smite Augment: Hold to cast will grant all allies within 15m an additional 100% 辐射Radiation Damage to their attacks for 40s."
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 15,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "radiation",
+        "displayName": "{辐射伤害图标}伤害",
+        "value": 100,
+        "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 40,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

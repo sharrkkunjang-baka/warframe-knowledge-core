@@ -15,7 +15,9 @@
         "setmod",
         "exilusmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "parkourmod",
+        "damagereductionmod"
       ]
     },
     "maxRank": 5,
@@ -23,8 +25,8 @@
     "setFamily": "Boreal's Set",
     "tradable": true,
     "effectDetails": [
-      "空中瞄准时重力变为 -75%",
-      "+60% 空中瞄准/攀墙持续时间"
+      "悬浮时 {effects.0}",
+      "且{effects.1}"
     ],
     "preferredSource": "Earth/Cetus (Level 50 - 70 Cetus Bounty), Rotation B",
     "prerequisites": [],
@@ -56,13 +58,13 @@
     "effects": [
       {
         "stat": "aim-glide-gravity",
-        "displayName": "空中瞄准时重力变为 -75%",
+        "displayName": "重力",
         "value": -75,
         "unit": "%"
       },
       {
         "stat": "aim-glide-duration",
-        "displayName": "+60% 空中瞄准/攀墙持续时间",
+        "displayName": "悬浮/攀墙时间",
         "value": 60,
         "unit": "%"
       }
@@ -331,19 +333,10 @@
         ]
       }
     },
-    "setBonusDetails": [
-      "在空中时减少 20% 受到的伤害"
-    ],
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Upgrades/BorealSetBonus",
-      "representativeCanonical": "Boreal's Anguish"
-    },
     "effectDetailsEn": [
       "-75% Gravity while Aim Gliding",
       "+60% Aim Glide/Wall Latch Duration"
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/boreals-set.json"
   }
 ]

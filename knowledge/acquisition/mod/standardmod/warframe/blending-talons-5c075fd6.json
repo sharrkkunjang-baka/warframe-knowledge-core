@@ -11,13 +11,17 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "combomod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Garuda/GarudaUnstoppableAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "穿心利爪强化：点按以在 Garuda 周围进行 9 米的范围攻击 当击中受 切割异况影响的目标时，Garuda 的利爪可获得 100% 的额外连击数几率"
+      "{穿心利爪图标}：短按以立即向 {effects.0-displayname}内的敌人发射子弹",
+      "显赫命中有{切割伤害图标}异况的敌人时额外获得 {effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -201,6 +205,22 @@
     },
     "effectDetailsEn": [
       "Seeking Talons Augment: Tap to perform a 9m AoE around Garuda. Garuda's Talons gain 100% additional Combo Count Chance when hitting targets affected by 切割Slash Status."
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 9,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "combo",
+        "displayName": "连击",
+        "value": 1,
+        "unit": "点",
+        "mode": "none"
+      }
     ]
   }
 ]

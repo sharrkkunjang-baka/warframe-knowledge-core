@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/WeaponDamageAmountMod",
     "maxRank": 10,
     "effectDetails": [
-      "+165% 伤害"
+      "{effects.0}"
     ],
     "rarity": "Uncommon",
     "polarity": "madurai",
@@ -903,7 +904,7 @@
               },
               "sourceCanonical": "Electric Crawler",
               "sourceEntityId": "enemy.electric-crawler",
-              "sourceDisplayName": "电击爬行者"
+              "sourceDisplayName": "{电击伤害图标}爬行者"
             },
             {
               "type": "enemy-drop",
@@ -1247,6 +1248,14 @@
     },
     "effectDetailsEn": [
       "+165% Damage"
+    ],
+    "effects": [
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 165,
+        "unit": "%"
+      }
     ]
   }
 ]

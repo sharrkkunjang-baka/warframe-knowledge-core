@@ -10,14 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "shotgunmod",
-        "standardmod"
+        "standardmod",
+        "magazinemod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Shotgun/DualStat/RadiationClipShotgunMod",
     "maxRank": 3,
     "effectDetails": [
-      "+60% 辐射伤害",
-      "+40% 弹匣容量"
+      "{effects.1}",
+      "{effects.0}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -154,6 +156,20 @@
     "effectDetailsEn": [
       "+60% 辐射Radiation",
       "+40% Magazine Capacity"
+    ],
+    "effects": [
+      {
+        "stat": "magazine",
+        "displayName": "弹匣",
+        "value": 40,
+        "unit": "%"
+      },
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 60,
+        "unit": "%"
+      }
     ]
   }
 ]

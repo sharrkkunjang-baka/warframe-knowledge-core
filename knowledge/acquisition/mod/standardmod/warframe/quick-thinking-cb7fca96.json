@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "energymaxmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Warframe/AvatarPowerToHealthOnDeathMod",
     "maxRank": 5,
     "effectDetails": [
-      "以 240% 能量倍率来抵挡致死伤害"
+      "以 {effects.0}倍率来抵挡致死伤害"
     ],
     "rarity": "Rare",
     "polarity": "vazarin",
@@ -296,6 +297,15 @@
     },
     "effectDetailsEn": [
       "Drains Energy to stop Lethal Damage with 240% Efficiency."
+    ],
+    "effects": [
+      {
+        "stat": "energy",
+        "displayName": "能量",
+        "value": 240,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

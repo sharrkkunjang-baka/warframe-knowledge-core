@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "criticalchancemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Infestation/InfestRuptureAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "致病力强化：以致病力击中 4 名敌人，主要武器会获得 120% 暴率 持续 15 秒"
+      "致病力强化：以致病力击中 {effects.0-displayname} 名敌人，主要武器会获得 {effects.1} 持续 {effects.2-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -222,6 +225,29 @@
     },
     "effectDetailsEn": [
       "Virulence Augment: Hitting 4 enemies with Virulence grants 120% Primary Weapon Critical Chance for 15s."
+    ],
+    "effects": [
+      {
+        "stat": "target-count",
+        "displayName": "目标数量",
+        "value": 4,
+        "unit": "",
+        "mode": "none"
+      },
+      {
+        "stat": "critical-chance",
+        "displayName": "暴率",
+        "value": 120,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 15,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

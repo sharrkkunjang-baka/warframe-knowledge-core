@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "physicaldamagemod",
+        "impactdamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/WeaponEventMeleeImpactDamageMod",
     "maxRank": 5,
     "effectDetails": [
-      "+120% 冲击伤害"
+      "{effects.0}"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -59,7 +61,7 @@
         "identity": {
           "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/WeaponEventMeleeImpactDamageMod",
           "canonical": "Collision Force",
-          "displayName": "冲击巨力",
+          "displayName": "{冲击伤害图标}伤害巨力",
           "maxRank": 5,
           "variant": "standard",
           "typeFolder": "melee"
@@ -229,6 +231,14 @@
     },
     "effectDetailsEn": [
       "+120% 冲击Impact"
+    ],
+    "effects": [
+      {
+        "stat": "impact",
+        "displayName": "{冲击伤害图标}伤害",
+        "value": 120,
+        "unit": "%"
+      }
     ]
   }
 ]

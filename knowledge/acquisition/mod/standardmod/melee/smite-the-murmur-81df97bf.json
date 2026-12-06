@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "factiondamagemod",
+        "damagetomurmurmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/WeaponMeleeFactionDamageMurmurs",
     "maxRank": 5,
     "effectDetails": [
-      "x1.3 对低语者的伤害"
+      "{effects.0}"
     ],
     "rarity": "Uncommon",
     "polarity": "madurai",
@@ -155,6 +157,14 @@
     },
     "effectDetailsEn": [
       "x1.3 Damage to Murmur"
+    ],
+    "effects": [
+      {
+        "stat": "damage-to-murmur",
+        "displayName": "对 Murmur伤害",
+        "value": 1.3,
+        "unit": "x"
+      }
     ]
   }
 ]

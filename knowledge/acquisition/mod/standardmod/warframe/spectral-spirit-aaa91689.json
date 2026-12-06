@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "cooldownmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Dagath/DagathApparitionAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "墓灵强化：立即进入幽灵形态 武器和技能有 100% 几率施加厄运 非幽灵形态时的击杀会降低技能冷却 1 秒"
+      "墓灵强化：立即进入幽灵形态 武器和技能有 {effects.0-displayname} 几率施加厄运 非幽灵形态时的击杀会降低技能冷却 {effects.1-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -244,6 +247,22 @@
     },
     "effectDetailsEn": [
       "Grave Spirit Augment: Immediately assume Spectral Form. 100% chance for weapons and abilities to apply Doom. Kills outside of Spectral Form decrease its cooldown by 1s."
+    ],
+    "effects": [
+      {
+        "stat": "trigger-chance",
+        "displayName": "触发几率",
+        "value": 100,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 1,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

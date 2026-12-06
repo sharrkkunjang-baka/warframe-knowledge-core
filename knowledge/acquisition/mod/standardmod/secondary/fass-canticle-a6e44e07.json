@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "shieldrechargemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Grimoire/FassAuraMod",
     "maxRank": 3,
     "effectDetails": [
-      "击杀敌人会为经验共享范围内的队友提供 40% 护盾恢复速率和减少 28% 护盾恢复延迟 持续 15 秒"
+      "击杀后：为自己与经验共享范围内的队友提供 {effects.0} 和 {effects.1} 持续 {effects.2-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -178,6 +179,29 @@
     },
     "effectDetailsEn": [
       "Killing enemies grants Allies in Affinity Range 40% Shield Recharge Rate and -28% Shield Recharge Delay for 15s."
+    ],
+    "effects": [
+      {
+        "stat": "shield-recharge",
+        "displayName": "护盾恢复",
+        "value": 40,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "shield-recharge-delay",
+        "displayName": "护盾恢复延迟",
+        "value": 28,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 15,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

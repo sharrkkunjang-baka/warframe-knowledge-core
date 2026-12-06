@@ -14,7 +14,9 @@
       "categoryRefs": [
         "setmod",
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "punchthroughmod",
+        "criticaltiermod"
       ]
     },
     "maxRank": 5,
@@ -22,7 +24,7 @@
     "setFamily": "Vigilante Set",
     "tradable": true,
     "effectDetails": [
-      "+1.5 穿透"
+      "{effects.0}"
     ],
     "preferredSource": "Earth/Cetus (Level 30 - 50 Cetus Bounty), Rotation A",
     "prerequisites": [],
@@ -54,9 +56,9 @@
     "effects": [
       {
         "stat": "punch-through",
-        "displayName": "+1.5 穿透",
+        "displayName": "穿透",
         "value": 1.5,
-        "unit": ""
+        "unit": "米"
       }
     ],
     "tips": [],
@@ -350,18 +352,9 @@
         ]
       }
     },
-    "setBonusDetails": [
-      "5% 的几率强化主要武器的暴击 "
-    ],
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Upgrades/WarframeVigilanteSetDesc",
-      "representativeCanonical": "Vigilante Armaments"
-    },
     "effectDetailsEn": [
       "+1.5 Punch Through"
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/vigilante-set.json"
   }
 ]

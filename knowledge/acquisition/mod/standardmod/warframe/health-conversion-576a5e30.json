@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "armormod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Warframe/HealthPickupGivesArmourMod",
     "maxRank": 5,
     "effectDetails": [
-      "捡取生命球可获得 450 护甲，最多累计 3 次；受到伤害将会在 3 秒后失去1层累计效果 "
+      "捡取生命球可获得 {effects.0}，最多累计 {effects.1-displayname}；受到伤害将会在 {effects.2-displayname}后失去{effects.3-displayname}累计效果"
     ],
     "rarity": "Rare",
     "polarity": "vazarin",
@@ -279,6 +280,36 @@
     },
     "effectDetailsEn": [
       "Health Orbs grant 450 Armor, stacking up to 3x. Taking damage will consume a stack after 3s."
+    ],
+    "effects": [
+      {
+        "stat": "armor",
+        "displayName": "护甲",
+        "value": 450,
+        "unit": "",
+        "mode": "none"
+      },
+      {
+        "stat": "target-count",
+        "displayName": "目标数量",
+        "value": 3,
+        "unit": "次",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 3,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "stack-count",
+        "displayName": "层数",
+        "value": 1,
+        "unit": "层",
+        "mode": "none"
+      }
     ]
   }
 ]

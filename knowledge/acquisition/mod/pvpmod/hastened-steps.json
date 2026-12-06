@@ -14,7 +14,9 @@
       "categoryRefs": [
         "pvpmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "movementspeedmod",
+        "shieldmod"
       ]
     },
     "maxRank": 3,
@@ -23,8 +25,8 @@
     "pvpSlot": "WARFRAME",
     "tradable": true,
     "effectDetails": [
-      "+20% 冲刺速度",
-      "-20% 护盾容量"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -54,14 +56,14 @@
     ],
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "+20% 冲刺速度",
+        "stat": "utility-sprint-speed",
+        "displayName": "冲刺",
         "value": 20,
         "unit": "%"
       },
       {
-        "stat": "effect-2",
-        "displayName": "-20% 护盾容量",
+        "stat": "shields",
+        "displayName": "最大护盾",
         "value": -20,
         "unit": "%"
       }

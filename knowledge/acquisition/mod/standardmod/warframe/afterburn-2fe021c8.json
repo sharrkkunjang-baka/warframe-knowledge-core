@@ -11,13 +11,17 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Dragon/DragonBreathAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "光暴怒吼强化：光暴怒吼激活时每秒累积 100 伤害关闭后，Chroma 会将累积的能量放出，发出一枚最多可造成 500 伤害的元素弹 "
+      "{光暴怒吼图标}期间每秒累积 {effects.0} 至多累计至 {effects.1.value}",
+      "关闭技能将发射元素弹 命中后对 {effects.2-displayname}内的敌人造成所累计伤害值"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -141,6 +145,29 @@
     },
     "effectDetailsEn": [
       "Spectral Scream Augment: Upon deactivation, Chroma will launch an elemental projectile dealing 100 Damage for each second the ability was active, to a maximum of 500 Damage."
+    ],
+    "effects": [
+      {
+        "stat": "flat-damage",
+        "displayName": "伤害",
+        "value": 100,
+        "unit": "点",
+        "mode": "none"
+      },
+      {
+        "stat": "flat-damage",
+        "displayName": "伤害",
+        "value": 500,
+        "unit": "点",
+        "mode": "none"
+      },
+      {
+        "stat": "range",
+        "displayName": "米",
+        "value": 5,
+        "unit": "米",
+        "mode": "none"
+      }
     ]
   }
 ]

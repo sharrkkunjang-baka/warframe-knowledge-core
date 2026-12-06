@@ -4,6 +4,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const { EFFECTS_TOKEN, modEffectLines, hydrateModEntry } = require('./mod-effect-template');
+const relocatedDocuments = new Map();
 function files(directory) {
   if (!fs.existsSync(directory)) return [];
   return fs.readdirSync(directory, {withFileTypes:true}).flatMap(item => item.isDirectory()
@@ -23,22 +24,53 @@ function modDocuments(root = path.resolve(__dirname,'..')) {
   }
   return documents;
 }
-function resolveModContent(ref, root = path.resolve(__dirname,'..')) {
+function resolveModDocument(ref, root = path.resolve(__dirname,'..'), uniqueName) {
   const [relative,id] = String(ref||'').split('#');
   const base = path.resolve(root,'knowledge','acquisition','mod');
   const file = path.resolve(root,relative||'');
   if (!file.startsWith(base+path.sep) || !file.endsWith('.json') || !id) throw new Error('Invalid Mod content reference: '+ref);
-  const raw=JSON.parse(fs.readFileSync(file,'utf8'));
-  const entry=(Array.isArray(raw)?raw:[raw]).find(row=>row.id===id && row.subject?.category==='mod');
-  if(!entry)throw new Error('Unresolved Mod content reference: '+ref);
-  return hydrateModEntry(entry);
+  if (fs.existsSync(file)) {
+    const raw=JSON.parse(fs.readFileSync(file,'utf8'));
+    const entry=(Array.isArray(raw)?raw:[raw]).find(row=>row.id===id && row.subject?.category==='mod');
+    if(entry)return {file,entry,ref};
+  }
+  // A moved/renamed source retains its official identity. Resolve from current
+  // authoritative documents instead of guessing a new folder or item name.
+  let documents=relocatedDocuments.get(root);
+  const find=docs=>uniqueName ? docs.get(uniqueName) : [...docs.values()].find(doc=>doc.entry.id===id);
+  let document=documents&&find(documents);
+  if(!document||!fs.existsSync(document.file)){
+    documents=modDocuments(root);relocatedDocuments.set(root,documents);document=find(documents);
+  }
+  if(!document)throw new Error('Unresolved Mod content reference: '+ref);
+  const raw=JSON.parse(fs.readFileSync(document.file,'utf8'));
+  const entry=(Array.isArray(raw)?raw:[raw]).find(row=>(row.officialUniqueName||row.subject?.officialUniqueName)===(document.entry.officialUniqueName||document.entry.subject?.officialUniqueName));
+  if(!entry)throw new Error('Relocated Mod identity changed: '+ref);
+  return {...document,entry};
+}
+function resolveModContent(ref, root = path.resolve(__dirname,'..'), uniqueName) {
+  let document;
+  try {
+    document = resolveModDocument(ref,root,uniqueName);
+    return hydrateModEntry(document.entry, { root });
+  } catch (error) {
+    error.modSource ||= document?.ref || String(ref || '');
+    error.modName ||= document?.entry?.subject?.displayName || document?.entry?.title || null;
+    throw error;
+  }
 }
 function hydrateModCatalog(catalog,root=path.resolve(__dirname,'..')) {
   if(!catalog?.mods)return catalog;
   return {...catalog,mods:catalog.mods.map(mod=>{
     if(!mod.contentRef)return mod;
-    const entry=resolveModContent(mod.contentRef,root);
-    return {...mod,maxRankEffectsZh:modEffectLines(entry),maxRankEffects:entry.effectDetailsEn||[]};
+    const document=resolveModDocument(mod.contentRef,root,mod.uniqueName);
+    try {
+      const entry=hydrateModEntry(document.entry,{root});
+      return {...mod,contentRef:document.ref,maxRankEffectsZh:modEffectLines(entry),maxRankEffects:entry.effectDetailsEn||[]};
+    } catch (error) {
+      // 单份文案写错不能阻断整个 Mod 目录及其他实体。查询该身份时 resolveModContent 会再次校验并抛出定位错误。
+      return {...mod,contentRef:document.ref,modContentError:{code:error.code || 'WF_MOD_DATA_INVALID',field:error.modField || null,message:error.message}};
+    }
   })};
 }
 function externalizeModCatalog(catalog,root=path.resolve(__dirname,'..'),documents) {
@@ -48,7 +80,7 @@ function externalizeModCatalog(catalog,root=path.resolve(__dirname,'..'),documen
     const doc=documents.get(mod.uniqueName);
     if(!doc)throw new Error('Mod document missing; run sync-mods before catalog generation: '+mod.uniqueName);
     const {maxRankEffectsZh,maxRankEffects,...metadata}=mod;
-    return {...metadata,contentRef:doc.ref};
+    return {...metadata,displayName:String(metadata.displayName||'').replace(/\bOrokin\b/gi,'奥罗金'),contentRef:doc.ref};
   })};
 }
 function externalizeModAssetManifest(manifest,root=path.resolve(__dirname,'..'),documents) {
@@ -74,4 +106,4 @@ function seedModContent(catalog,root=path.resolve(__dirname,'..')) {
   }
   return written;
 }
-module.exports={seedModContent,files,modDocuments,resolveModContent,hydrateModCatalog,externalizeModCatalog,externalizeModAssetManifest,externalizeModKnowledge};
+module.exports={seedModContent,files,modDocuments,resolveModDocument,resolveModContent,hydrateModCatalog,externalizeModCatalog,externalizeModAssetManifest,externalizeModKnowledge};

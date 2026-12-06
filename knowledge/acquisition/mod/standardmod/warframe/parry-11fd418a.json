@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "blockingmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Warframe/AvatarParryMeleeMod",
     "maxRank": 5,
     "effectDetails": [
-      "战甲近战格挡后，有 +96% 几率使敌人进入可被处决的状态"
+      "战甲近战格挡后，有 {effects.0.amount} 几率使敌人进入可被处决的状态"
     ],
     "rarity": "Common",
     "polarity": "vazarin",
@@ -390,6 +391,14 @@
     },
     "effectDetailsEn": [
       "+96% chance to open enemies to Finisher Attacks after Warframe blocks Melee"
+    ],
+    "effects": [
+      {
+        "stat": "trigger-chance",
+        "displayName": "触发几率",
+        "value": 96,
+        "unit": "%"
+      }
     ]
   }
 ]

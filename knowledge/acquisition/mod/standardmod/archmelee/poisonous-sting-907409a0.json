@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "archmeleemod",
-        "standardmod"
+        "standardmod",
+        "elementaldamagemod",
+        "toxindamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Archwing/Melee/ArchwingWeaponToxinDamageMod",
     "maxRank": 5,
     "effectDetails": [
-      "+120% 毒素伤害"
+      "{effects.0}"
     ],
     "rarity": "Uncommon",
     "polarity": "naramon",
@@ -494,6 +496,14 @@
     },
     "effectDetailsEn": [
       "+120% Toxin"
+    ],
+    "effects": [
+      {
+        "stat": "toxin",
+        "displayName": "{毒素伤害图标}伤害",
+        "value": 120,
+        "unit": "%"
+      }
     ]
   }
 ]

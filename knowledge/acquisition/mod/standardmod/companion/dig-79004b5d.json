@@ -10,13 +10,21 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastmod",
+        "kubrowmod",
+        "sahasakubrowmod",
+        "exclusivemod",
+        "lootmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/KubrowPetPrecepts/KubrowDigPrecept",
     "maxRank": 5,
     "effectDetails": [
-      "+270% 成功几率"
+      "非攻击状态时：每{effects.0-displayname}耗时{effects.1-displayname}产出{effects.2-displayname}消耗品",
+      "有{effects.3-displayname}概率额外产出{effects.4-displayname}",
+      "仅产出血球、能量球与当前手持枪械适用的弹药包（含曲翼枪械）",
+      "战甲满血时不产出血球；能量满时不产出能量球；当前手持枪械满备弹时不产出弹药包"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -89,6 +97,10 @@
                 "revisionId": 2794093,
                 "section": "Acquisition",
                 "excerpt": "Dig is automatically acquired upon obtaining a Sahasa Kubrow ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Sahasa Kubrow"
               }
             },
             {
@@ -374,6 +386,43 @@
     },
     "effectDetailsEn": [
       "+270% Success Chance"
+    ],
+    "effects": [
+      {
+        "stat": "reactivate-delay",
+        "displayName": "产出间隔",
+        "value": 20,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "dig-duration",
+        "displayName": "挖掘耗时",
+        "value": 5,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "pickup-count",
+        "displayName": "消耗品产出数量",
+        "value": 2,
+        "unit": "份",
+        "mode": "none"
+      },
+      {
+        "stat": "extra-pickup-chance",
+        "displayName": "额外产出几率",
+        "value": 70,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "extra-pickup-count",
+        "displayName": "额外产出数量",
+        "value": 1,
+        "unit": "份",
+        "mode": "none"
+      }
     ]
   }
 ]

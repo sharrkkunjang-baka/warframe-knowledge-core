@@ -3,20 +3,22 @@
     "id": "knowledge.acquisition.mod.bane-of-grineer-13063d68",
     "kind": "knowledge",
     "module": "acquisition",
-    "title": "灭亡 克隆尼",
+    "title": "灭亡 Grineer",
     "subject": {
       "canonical": "Bane Of Grineer",
-      "displayName": "灭亡 克隆尼",
+      "displayName": "灭亡 Grineer",
       "category": "mod",
       "categoryRefs": [
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "factiondamagemod",
+        "damagetogrineermod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/WeaponFactionDamageGrineer",
     "maxRank": 5,
     "effectDetails": [
-      "x1.3 对 克隆尼 的伤害"
+      "{effects.0}"
     ],
     "rarity": "Uncommon",
     "polarity": "madurai",
@@ -57,7 +59,7 @@
         "identity": {
           "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/WeaponFactionDamageGrineer",
           "canonical": "Bane Of Grineer",
-          "displayName": "灭亡 克隆尼",
+          "displayName": "灭亡 Grineer",
           "maxRank": 5,
           "variant": "standard",
           "typeFolder": "primary"
@@ -514,6 +516,14 @@
     },
     "effectDetailsEn": [
       "x1.3 Damage to Grineer"
+    ],
+    "effects": [
+      {
+        "stat": "damage-to-grineer",
+        "displayName": "对 Grineer伤害",
+        "value": 1.3,
+        "unit": "x"
+      }
     ]
   }
 ]

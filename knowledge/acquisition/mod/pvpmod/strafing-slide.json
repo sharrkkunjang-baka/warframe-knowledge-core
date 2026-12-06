@@ -14,7 +14,9 @@
       "categoryRefs": [
         "pvpmod",
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "recoilcontrolmod",
+        "accuracymod"
       ]
     },
     "maxRank": 3,
@@ -23,8 +25,8 @@
     "pvpSlot": "Pistol",
     "tradable": true,
     "effectDetails": [
-      "-20% 后坐力",
-      "和 +20% 的精准度，处于滑行时"
+      "{effects.0}",
+      "和 {effects.1.amount} 的精准度，处于滑行时"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -55,14 +57,14 @@
     "conclaveTier": "Whirlwind",
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "-20% 后坐力",
+        "stat": "recoil",
+        "displayName": "后坐力",
         "value": -20,
         "unit": "%"
       },
       {
-        "stat": "effect-2",
-        "displayName": "和 +20% 的精准度，处于滑行时",
+        "stat": "accuracy",
+        "displayName": "精准度",
         "value": 20,
         "unit": "%"
       }

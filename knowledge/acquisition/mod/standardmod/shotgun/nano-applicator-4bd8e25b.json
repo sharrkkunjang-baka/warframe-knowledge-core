@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "shotgunmod",
-        "standardmod"
+        "standardmod",
+        "statuschancemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Shotgun/Event/StatusProcWhileAimingShotgunMod",
     "maxRank": 5,
     "effectDetails": [
-      "施放技能后： 瞄准时增加 +90% 触率 持续 9 秒"
+      "施放技能后：{effects.0} 持续 {effects.1-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -254,6 +255,21 @@
     },
     "effectDetailsEn": [
       "On Ability Cast:\n+90% Status Chance when Aiming for 9s"
+    ],
+    "effects": [
+      {
+        "stat": "aim-status-chance",
+        "displayName": "瞄准时触率",
+        "value": 90,
+        "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 9,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

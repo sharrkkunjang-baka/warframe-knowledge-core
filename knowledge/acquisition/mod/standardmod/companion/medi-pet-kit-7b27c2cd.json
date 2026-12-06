@@ -10,14 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "healingmod",
+        "revivemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Sentinel/Events/Index/CompanionMedipetKitMod",
     "maxRank": 5,
     "effectDetails": [
-      "同伴每秒恢复 +12 生命",
-      "-15 秒同伴恢复时间"
+      "同伴 {effects.0}",
+      "且 {effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "vazarin",
@@ -656,6 +658,20 @@
     "effectDetailsEn": [
       "+12 Companion Health Regen/s",
       "-15s Companion Recovery Time"
+    ],
+    "effects": [
+      {
+        "stat": "heal-per-second",
+        "displayName": "每秒回血",
+        "value": 12,
+        "unit": "点"
+      },
+      {
+        "stat": "revive-time",
+        "displayName": "欧统搬倒地恢复时间",
+        "value": -15,
+        "unit": "秒"
+      }
     ]
   }
 ]

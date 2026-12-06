@@ -14,7 +14,9 @@
       "categoryRefs": [
         "pvpmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "strengthmod",
+        "castingspeedmod"
       ]
     },
     "maxRank": 3,
@@ -23,7 +25,7 @@
     "pvpSlot": "WARFRAME",
     "tradable": true,
     "effectDetails": [
-      "在低血量时：；+30% 强度；+30% 施放速度 持续 8 秒"
+      "在低血量时：；{effects.0}；{effects.1} 持续 {effects.2-displayname}"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -53,10 +55,23 @@
     ],
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "在低血量时：；+30% 强度；+30% 施放速度 持续 8 秒",
+        "stat": "ability-strength",
+        "displayName": "强度",
         "value": 30,
         "unit": "%"
+      },
+      {
+        "stat": "casting-speed",
+        "displayName": "施放速度",
+        "value": 30,
+        "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 8,
+        "unit": "秒",
+        "mode": "none"
       }
     ],
     "tips": [],

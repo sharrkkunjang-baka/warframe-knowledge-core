@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Harlequin/IllusionAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "镜厅强化：每击杀一名敌人，你的分身所造成伤害增加 5% "
+      "镜厅强化：每击杀一名敌人，你的分身所造成伤害增加 {effects.0-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -200,6 +203,15 @@
     },
     "effectDetailsEn": [
       "Hall of Mirrors Augment: The damage of your doppelgangers is increased by 5% every time you kill an enemy."
+    ],
+    "effects": [
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 5,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

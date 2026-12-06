@@ -1,17 +1,19 @@
 'use strict'
 const fs = require('node:fs')
 const path = require('node:path')
-const Database = require('better-sqlite3')
 
 const ROOT = path.resolve(__dirname, '..')
-const ITEMS_ROOT = path.dirname(require.resolve('warframe-items'))
-const FISH_PATH = path.join(ITEMS_ROOT, 'data', 'json', 'Fish.json')
-const I18N_PATH = path.join(ITEMS_ROOT, 'data', 'json', 'i18n.json')
 const DB_PATH = path.join(ROOT, '.cache', 'warframe-wiki.sqlite')
 const OUTPUT = path.join(ROOT, 'knowledge', 'supplemental', 'fish-items.json')
 const WIKI_EVIDENCE_PATH = path.join(ROOT, 'generated', 'acquisition-wiki-evidence.json')
 const ASSET_CATALOG_PATH = path.join(ROOT, 'generated', 'resource-asset-catalog.json')
 const NON_FISH_CATCHES = new Set(['Boot', 'Crewman’S Boot', "Crewman's Boot", 'Stocking'])
+const FISHING_BAIT_GUIDE = Object.freeze({ source: 'wiki.warframe.com', url: 'https://wiki.warframe.com/w/Fishing#Bait', pageTitle: 'Fishing' })
+const PEPPERED_BAIT_TARGETS = new Set(['Charc Eel', 'Goopolla', 'Mortus Lungfish'])
+const COMMON_UNBAITED_FISH = new Set([
+  'Khut-Khut', 'Mawfish', 'Tralok', 'Yogwun',
+  'Amniophysi', 'Barbisteo', 'Cryptosuctus', 'Kymaeros', 'Lobotriscid'
+])
 
 function readJson(file) { return JSON.parse(fs.readFileSync(file, 'utf8')) }
 function uniqueFishName(item) { return item.name }
@@ -25,12 +27,22 @@ function labelled(text, label, following) {
   return match(text, new RegExp(`${label}:\\s*(.+?)(?=\\s+(?:${following.join('|')}):|\\s+[A-Z][A-Za-z-]*(?:\\s+[A-Z][A-Za-z-]*)*\\s+Bait\\s+(?:needed|recommended)\\.|\\s+(?:Small|Medium|Large|Farming spots|Trophy)\\b|$)`, 'i'))
 }
 function baitProfile(text) {
+  const residue = String(text).match(/\b((?:Processed\s+)?(?:Fass|Vome)\s+Residue)\s+(needed|required|recommended)\b/i)
+  if (residue) return { status: residue[2].toLowerCase() === 'recommended' ? 'recommended' : 'required', name: residue[1] }
   const required = match(text, /\b([A-Z][A-Za-z-]*(?:\s+[A-Z][A-Za-z-]*)*\s+Bait)\s+needed\./i)
   if (required) return { status: 'required', name: required }
   const recommended = match(text, /\b([A-Z][A-Za-z-]*(?:\s+[A-Z][A-Za-z-]*)*\s+Bait)\s+recommended\./i)
   if (recommended) return { status: 'recommended', name: recommended }
   if (/\b(?:no bait (?:is )?required|without bait|does not require bait)\b/i.test(text)) return { status: 'not-required', name: null }
   return { status: 'review-required', name: null }
+}
+function reviewedBait(canonical, profile, provenance) {
+  if (profile.status !== 'review-required') return { ...profile, provenance }
+  // Fishing's current bait guide distinguishes naturally spawning common fish
+  // from species with named attractants and calls out these three peppered targets.
+  if (PEPPERED_BAIT_TARGETS.has(canonical)) return { status: 'recommended', name: 'Peppered Bait', provenance: FISHING_BAIT_GUIDE }
+  if (COMMON_UNBAITED_FISH.has(canonical)) return { status: 'not-required', name: null, provenance: FISHING_BAIT_GUIDE }
+  return { ...profile, provenance: null }
 }
 function field(value, provenance) {
   return { value: value || null, reviewStatus: value ? 'approved' : 'review-required', provenance: value ? provenance : null }
@@ -156,11 +168,19 @@ function fishEntry(item, i18n, db, wikiByCanonical = new Map(), assetByUniqueNam
   } else profile.activity = normalizeActivity(profile.activity)
   profile.biome = normalizeBiome(profile.biome)
   const processing = isFish ? (orb?.processing || processingOutputs(text, displayByCanonical)) : []
-  const requiredFieldsComplete = Boolean(profile.biome && profile.activity && profile.bait.status !== 'review-required')
   const provenance = wiki ? {
     source: 'wiki.warframe.com', url: wiki.url, pageTitle: wiki.pageTitle,
     revisionId: wiki.revisionId, revisionTimestamp: wiki.timestamp, fetchedAt: wiki.syncedAt
   } : null
+  const baitData = reviewedBait(item.name, profile.bait, provenance)
+  const bait = {
+    status: baitData.status,
+    canonical: baitData.name,
+    displayName: displayByCanonical.get(baitData.name) || baitData.name,
+    reviewStatus: baitData.status === 'review-required' ? 'review-required' : 'approved',
+    provenance: baitData.provenance
+  }
+  const requiredFieldsComplete = Boolean(profile.biome && profile.activity && bait.status !== 'review-required')
   const base = {
     uniqueName: item.uniqueName.replace(/(?:Small|Medium|Large)$/, ''),
     canonical: item.name,
@@ -177,7 +197,7 @@ function fishEntry(item, i18n, db, wikiByCanonical = new Map(), assetByUniqueNam
     fishProfile: isFish ? {
       biome: profile.biome,
       activity: profile.activity,
-      bait: profile.bait.name,
+      bait: bait.canonical,
       effectiveSpears: profile.effectiveSpears,
       maximumWeight: profile.maximumWeight,
       maximumPoint: profile.maximumPoint,
@@ -191,13 +211,7 @@ function fishEntry(item, i18n, db, wikiByCanonical = new Map(), assetByUniqueNam
       openWorld: field(asset?.openWorld || null, provenance),
       biome: { ...field(profile.biome, provenance), displayName: displayBiome(profile.biome) },
       activity: { ...field(profile.activity, provenance), displayName: displayActivity(profile.activity) },
-      bait: {
-        status: profile.bait.status,
-        canonical: profile.bait.name,
-        displayName: displayByCanonical.get(profile.bait.name) || profile.bait.name,
-        reviewStatus: profile.bait.status === 'review-required' ? 'review-required' : 'approved',
-        provenance: profile.bait.status === 'review-required' ? null : provenance
-      },
+      bait,
       effectiveSpears: spearProfile(profile.effectiveSpears, provenance),
       method: asset?.openWorld === 'duviri' ? 'maw-feeding' : 'fishing',
       processingOutputs: processing,
@@ -211,13 +225,7 @@ function fishEntry(item, i18n, db, wikiByCanonical = new Map(), assetByUniqueNam
       openWorld: field(asset?.openWorld || null, provenance),
       biome: { ...field(profile.biome, provenance), displayName: displayBiome(profile.biome) },
       activity: { ...field(profile.activity, provenance), displayName: displayActivity(profile.activity) },
-      bait: {
-        status: profile.bait.status,
-        canonical: profile.bait.name,
-        displayName: displayByCanonical.get(profile.bait.name) || profile.bait.name,
-        reviewStatus: profile.bait.status === 'review-required' ? 'review-required' : 'approved',
-        provenance: profile.bait.status === 'review-required' ? null : provenance
-      },
+      bait,
       effectiveSpears: spearProfile(profile.effectiveSpears, provenance),
       method: asset?.openWorld === 'duviri' ? 'maw-feeding' : 'fishing',
       relations: { animalTags: [], processingOutputs: processing, baitTargets: [] },
@@ -230,8 +238,10 @@ function fishEntry(item, i18n, db, wikiByCanonical = new Map(), assetByUniqueNam
   return base
 }
 function run() {
-  const fish = readJson(FISH_PATH), i18n = readJson(I18N_PATH)
-  const db = fs.existsSync(DB_PATH) ? new Database(DB_PATH, { readonly: true }) : null
+  const itemsRoot = path.dirname(require.resolve('warframe-items'))
+  const fish = readJson(path.join(itemsRoot, 'data', 'json', 'Fish.json'))
+  const i18n = readJson(path.join(itemsRoot, 'data', 'json', 'i18n.json'))
+  const db = fs.existsSync(DB_PATH) ? new (require('better-sqlite3'))(DB_PATH, { readonly: true }) : null
   const evidence = fs.existsSync(WIKI_EVIDENCE_PATH) ? readJson(WIKI_EVIDENCE_PATH) : { entries: [] }
   const catalog = fs.existsSync(ASSET_CATALOG_PATH) ? readJson(ASSET_CATALOG_PATH) : { entries: [] }
   const wikiByCanonical = new Map((evidence.entries || []).map(entry => [String(entry.canonical || '').toLowerCase(), entry]))

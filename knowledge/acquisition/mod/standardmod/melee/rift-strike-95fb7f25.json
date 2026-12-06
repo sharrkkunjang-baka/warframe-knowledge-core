@@ -10,13 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "heavyattackmod",
+        "teleportmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/Event/ProjectNightwatch/TwinBasolkNightwatchMod",
     "maxRank": 5,
     "effectDetails": [
-      "重击现在能瞬移攻击至多 25 米外的敌人"
+      "重击时瞄准 {effects.0-displayname}内的敌人以在出刀的同时瞬移至该敌人位置"
     ],
     "rarity": "Uncommon",
     "polarity": "naramon",
@@ -243,6 +246,15 @@
     },
     "effectDetailsEn": [
       "Heavy attacks now step through the rift to attack enemies up to 25m away"
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 25,
+        "unit": "米",
+        "mode": "none"
+      }
     ]
   }
 ]

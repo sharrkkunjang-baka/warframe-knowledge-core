@@ -11,13 +11,17 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "castingspeedmod",
+        "armormod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Mag/CrushAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "粉碎强化：粉碎增加 +50% 施放速度 幸存敌人的护甲减少 75%，并且他们在 7 秒内无法移动 "
+      "粉碎强化：粉碎增加 {effects.0} 幸存敌人的护甲减少 {effects.1-displayname}，并且他们在 {effects.2-displayname}内无法移动"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -212,6 +216,28 @@
     },
     "effectDetailsEn": [
       "Crush Augment: Crush gains +50% casting speed. The armor of surviving enemies decreases by 75% and they are unable to move for 7s."
+    ],
+    "effects": [
+      {
+        "stat": "casting-speed",
+        "displayName": "施放速度",
+        "value": 50,
+        "unit": "%"
+      },
+      {
+        "stat": "armor",
+        "displayName": "护甲",
+        "value": 75,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 7,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

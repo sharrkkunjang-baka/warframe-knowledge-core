@@ -84,7 +84,7 @@ function isFlawedMod(item) {
 
 function getModVariant(item) {
   if (isFlawedMod(item)) return 'flawed'
-  if (item?.isPrime) return 'prime'
+  if (item?.isPrime || /^(?:Primed\s)|\sPrime$/iu.test(getCanonical(item) || '')) return 'prime'
   return 'standard'
 }
 

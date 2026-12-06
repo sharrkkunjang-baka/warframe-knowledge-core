@@ -14,7 +14,13 @@
       "categoryRefs": [
         "setmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "armormod",
+        "healthmod",
+        "slamdamagemod",
+        "crowdcontrolmod",
+        "physicaldamagemod",
+        "puncturedamagemod"
       ]
     },
     "maxRank": 5,
@@ -22,8 +28,8 @@
     "setFamily": "Jugulus Set",
     "tradable": true,
     "effectDetails": [
-      "+55% 护甲",
-      "+20% 点生命"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "preferredSource": "Deimos/Cambion Drift (Level 25 - 30 Cambion Drift Bounty), Rotation B",
     "prerequisites": [],
@@ -55,13 +61,13 @@
     "effects": [
       {
         "stat": "armor",
-        "displayName": "+55% 护甲",
+        "displayName": "护甲",
         "value": 55,
         "unit": "%"
       },
       {
         "stat": "health",
-        "displayName": "+20% 点生命",
+        "displayName": "最大生命",
         "value": 20,
         "unit": "%"
       }
@@ -303,19 +309,10 @@
         ]
       }
     },
-    "setBonusDetails": [
-      "震地攻击产生卷须来抽打 3 米内的敌人，击晕他们并造成 25 点穿刺伤害冷却 12 秒"
-    ],
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Upgrades/BonebladeSetDesc",
-      "representativeCanonical": "Jugulus Barbs"
-    },
     "effectDetailsEn": [
       "+55% Armor",
       "+20% Health"
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/jugulus-set.json"
   }
 ]

@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "criticalchancemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Wraith/WraithReapAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "收割强化：对受到死亡收割影响的敌人增加 50% 暴率 敌人死亡时生成一个新的幽影 最多拥有 3 个幽影 "
+      "收割强化：对受到死亡收割影响的敌人增加 {effects.0} 敌人死亡时生成一个新的幽影 最多拥有 {effects.1-displayname}幽影"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -343,6 +346,22 @@
     },
     "effectDetailsEn": [
       "Reap Augment: Increase Critical Chance by 50% on enemies inflicted with Death Harvest. A new Shadow emerges from those enemies when they perish. Limit of 3 Shadows."
+    ],
+    "effects": [
+      {
+        "stat": "critical-chance",
+        "displayName": "暴率",
+        "value": 50,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "target-count",
+        "displayName": "目标数量",
+        "value": 3,
+        "unit": "个",
+        "mode": "none"
+      }
     ]
   }
 ]

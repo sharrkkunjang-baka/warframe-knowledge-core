@@ -10,13 +10,17 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastmod",
+        "kavatmod",
+        "adarzakavatmod",
+        "exclusivemod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/CatbrowPetPrecepts/CatbrowReflectPrecept",
     "maxRank": 3,
     "effectDetails": [
-      "镜像型库娃有 40% 几率将伤害倍化 60% 后反射给一名敌人 "
+      "受伤后： {effects.0-displayname} 几率对攻击者造成所受伤害的 {effects.1-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -89,6 +93,10 @@
                 "revisionId": 2696201,
                 "section": "Acquisition",
                 "excerpt": "Reflect is automatically acquired upon obtaining a Adarza Kavat ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Adarza Kavat"
               }
             }
           ],
@@ -155,6 +163,22 @@
     },
     "effectDetailsEn": [
       "Adarza Kavat has a 40% chance to reflect damage back to an enemy, amplifying it by 60%."
+    ],
+    "effects": [
+      {
+        "stat": "trigger-chance",
+        "displayName": "触发几率",
+        "value": 40,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "target-count",
+        "displayName": "目标数量",
+        "value": 60,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

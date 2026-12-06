@@ -21,7 +21,7 @@ const FRAME_CURRENCIES = Object.freeze([
   { canonical: 'Operational Supply Standing', displayName: '行动补给声望', kind: 'standing', boosterEffects: { resourceAmount: 'unknown', resourceDropChance: 'unknown', exchangeCost: 'unaffected', scope: 'in-mission-pickups-only', evidence: [] }, officialSource: 'DE Languages.bin EventSyndicateTitle rank keys + current wiki.warframe.com Operation: Plague Star acquisition evidence', acquisitionDependency: { acquisitionSummary: '在瘟疫之星行动期间完成行动补给赏金获得', sourceRefs: ['https://wiki.warframe.com/w/Operation:_Plague_Star'], reviewStatus: 'approved' } },
   { canonical: 'Belric Crystal Fragment', kind: 'resource-token', acquisitionDependency: { acquisitionSummary: '在火星 Tyana Pass 镜像防御中收集水晶残留，并通过轮次结算获得', sourceRefs: ['https://wiki.warframe.com/w/Crystal_Fragment'], reviewStatus: 'approved' } },
   { canonical: 'Rania Crystal Fragment', kind: 'resource-token', acquisitionDependency: { acquisitionSummary: '在火星 Tyana Pass 镜像防御中收集水晶残留，并通过轮次结算获得', sourceRefs: ['https://wiki.warframe.com/w/Crystal_Fragment'], reviewStatus: 'approved' } },
-  { canonical: 'Entropic Kuva', displayName: '熵之赤毒', kind: 'resource-token', aliases: ['熵', '蓝辣椒', '青辣椒', '蓝赤毒', '青赤毒'], officialSource: 'Warframe Update 44: Iceblade of Narin（DE 公开导出尚未收录，采用已复核条目）', acquisitionDependency: { type: 'mission-enemy-drop-and-vendor-exchange', locationId: 'hub.zariman', npcId: 'npc.cephalon-melica', normalAmount: { min: 3, max: 7 }, acquisitionSummary: '在扎里曼任务中击杀熵卓越者掉落 3~7 个；不吃任何资源数量/掉率加成与寻回者；用于中枢梅莉卡处兑换（Narin 全套 790）', source: 'reviewed-update-44', reviewStatus: 'approved' }, boosterEffects: { resourceAmount: 'unaffected', resourceDropChance: 'unaffected', exchangeCost: 'unaffected', scope: 'in-mission-pickups-only', evidence: [{ source: 'reviewed-update-44', note: 'Update 44 复核文案：扎里曼任务中击杀熵卓越者掉落 3~7 个，不吃任何资源加成与寻回者。', reviewStatus: 'approved' }] } },
+  { canonical: 'Entropic Kuva', displayName: '熵之赤毒', kind: 'resource-token', officialSource: 'Warframe Update 44: Iceblade of Narin（DE 公开导出尚未收录，采用已复核条目）', acquisitionDependency: { type: 'mission-enemy-drop-and-vendor-exchange', locationId: 'hub.zariman', npcId: 'npc.cephalon-melica', normalAmount: { min: 3, max: 7 }, acquisitionSummary: '在扎里曼任务中击杀熵卓越者掉落 3~7 个；不吃任何资源数量/掉率加成与寻回者；用于中枢梅莉卡处兑换（Narin 全套 790）', source: 'reviewed-update-44', reviewStatus: 'approved' }, boosterEffects: { resourceAmount: 'unaffected', resourceDropChance: 'unaffected', exchangeCost: 'unaffected', scope: 'in-mission-pickups-only', evidence: [{ source: 'reviewed-update-44', note: 'Update 44 复核文案：扎里曼任务中击杀熵卓越者掉落 3~7 个，不吃任何资源加成与寻回者。', reviewStatus: 'approved' }] } },
   { canonical: 'Fate Pearl', kind: 'resource-token' },
   { canonical: 'Pathos Clamp', kind: 'resource-token' },
   { canonical: 'Lua Thrax Plasm', kind: 'resource-token' },
@@ -35,7 +35,7 @@ const FRAME_CURRENCIES = Object.freeze([
   { canonical: 'Mother Token', kind: 'exchange-token' },
   { canonical: 'Orokin Ducats', kind: 'standard' },
   { canonical: "Nora's Mix Vol. 8 Cred", kind: 'seasonal-token', acquisitionDependency: { acquisitionSummary: '完成午夜电波行动并提升午夜电波等级，从等级奖励中获得', sourceRefs: ['https://www.warframe.com/news/nightwave-guide'], reviewStatus: 'approved' } },
-  { canonical: "Kullervo's Bane", kind: 'exchange-token', aliases: ['灾刃'], acquisitionDependency: { type: 'boss-and-spiral-completion', gameModeId: 'mission-node.the-duviri-experience-solnode236', locationId: 'acquisition-source.kullervos-hold', moodSpirals: ['恐惧', '愤怒', '悲伤'], bossName: 'Kullervo', finalBossName: '奥金魇龙', note: '刷取时请选择双衍历程；孤独纪事只有该战斗被选为复眠螺旋事件时才会出现，不能稳定前往挑战', sourceRefs: ['local-current-wiki-db: Kullervo#Acquisition', 'DE Languages.bin /Lotus/Language/Duviri/MapLabelKullervosHold', 'DE ExportRegions SolNode236'], reviewStatus: 'approved' } }
+  { canonical: "Kullervo's Bane", kind: 'exchange-token', acquisitionDependency: { type: 'boss-and-spiral-completion', gameModeId: 'mission-node.the-duviri-experience-solnode236', locationId: 'acquisition-source.kullervos-hold', moodSpirals: ['恐惧', '愤怒', '悲伤'], bossName: 'Kullervo', finalBossName: '奥金魇龙', note: '刷取时请选择双衍历程；孤独纪事只有该战斗被选为复眠螺旋事件时才会出现，不能稳定前往挑战', sourceRefs: ['local-current-wiki-db: Kullervo#Acquisition', 'DE Languages.bin /Lotus/Language/Duviri/MapLabelKullervosHold', 'DE ExportRegions SolNode236'], reviewStatus: 'approved' } }
 ])
 const ID_OVERRIDES = Object.freeze({ 'Operational Supply Standing': 'currency.standing.operational-supply', 'Corrupted Holokey': 'currency.corrupted-holokey', 'Live Heartcell': 'currency.live-heartcell', "Kullervo's Bane": 'currency.kullervos-bane', 'Emerald Talent': 'currency.emerald-talent', 'Crimson Talent': 'currency.crimson-talent', 'Jade Talent': 'currency.jade-talent' })
 const CATEGORY_NAMES = Object.freeze({ standard: '通用货币', premium: '高级货币', standing: '声望', 'exchange-token': '兑换代币', 'resource-token': '资源代币', 'seasonal-token': '赛季代币' })
@@ -72,7 +72,7 @@ function build() {
       canonical: item.canonical,
       displayName: item.displayName,
       kind: previous.kind || officialCurrencyKind(item),
-      aliases: previous.aliases || [],
+      aliases: [],
       officialUniqueName: item.uniqueName,
       officialSource: previous.officialSource || 'knowledge/generated/official-items.json (DE Languages.bin / Public Export)',
       localizationStatus: item.localizationStatus,
@@ -88,7 +88,7 @@ function build() {
     const id = ID_OVERRIDES[definition.canonical] || `currency.${definition.canonical.normalize('NFKD').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}`
     for (const [existingId, existing] of byId) if (existing.canonical === definition.canonical && existingId !== id) byId.delete(existingId)
     const previous = byId.get(id) || {}
-    byId.set(id, { ...previous, id, canonical: definition.canonical, displayName: definition.displayName || item.displayName, kind: definition.kind, aliases: definition.aliases || previous.aliases || [], ...(definition.officialUniqueName || item?.uniqueName ? { officialUniqueName: definition.officialUniqueName || item.uniqueName } : {}), officialSource: definition.officialSource || 'knowledge/generated/official-items.json', ...(definition.acquisitionDependency ? { acquisitionDependency: definition.acquisitionDependency } : {}), ...((definition.boosterEffects || previous.boosterEffects) ? { boosterEffects: definition.boosterEffects || previous.boosterEffects } : {}) })
+    byId.set(id, { ...previous, id, canonical: definition.canonical, displayName: definition.displayName || item.displayName, kind: definition.kind, aliases: [], ...(definition.officialUniqueName || item?.uniqueName ? { officialUniqueName: definition.officialUniqueName || item.uniqueName } : {}), officialSource: definition.officialSource || 'knowledge/generated/official-items.json', ...(definition.acquisitionDependency ? { acquisitionDependency: definition.acquisitionDependency } : {}), ...((definition.boosterEffects || previous.boosterEffects) ? { boosterEffects: definition.boosterEffects || previous.boosterEffects } : {}) })
   }
   return [...byId.values()]
 }

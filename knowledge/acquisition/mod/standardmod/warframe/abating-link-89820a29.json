@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "armormod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Trinity/LinkAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "链接强化：被链接敌人的护甲减少 60% "
+      "{链接图标}：剥除所影响敌人 {effects.0}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -126,6 +129,15 @@
     },
     "effectDetailsEn": [
       "Link Augment: Reduces Armor Rating by 60% on enemies targeted by Link."
+    ],
+    "effects": [
+      {
+        "stat": "armor",
+        "displayName": "护甲",
+        "value": 60,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

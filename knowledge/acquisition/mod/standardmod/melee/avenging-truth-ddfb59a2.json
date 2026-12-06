@@ -11,14 +11,19 @@
       "categoryRefs": [
         "syndicatemod",
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "damagemod",
+        "meleedamagemod",
+        "blockingmod",
+        "heavyattackmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Syndicate/SilvaAegisMod",
     "maxRank": 3,
     "effectDetails": [
-      "格挡吸收50%所受伤害，附加给下次重击的基伤乘区（最终加算）",
-      "+1 '真相'"
+      "格挡吸收{effects.0-displayname}所受伤害，附加给下次重击的基伤乘区（最终加算）",
+      "{effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -183,6 +188,21 @@
     "effectDetailsEn": [
       "Blocking absorbs 50% of incoming damage, stored as Extra Damage for the next charge attack.",
       "+1 'Truth'"
+    ],
+    "effects": [
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 50,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "syndicate-effect",
+        "displayName": "'真相'",
+        "value": 1,
+        "unit": ""
+      }
     ]
   }
 ]

@@ -10,13 +10,17 @@
       "category": "mod",
       "categoryRefs": [
         "plexusmod",
-        "standardmod"
+        "standardmod",
+        "damagemod",
+        "armormod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Railjack/Piloting/LavanHijackMatrixAura",
     "maxRank": 5,
     "effectDetails": [
-      "+22% 曲翼速度和伤害 +36% 曲翼护盾和护甲 +67% 被捕获的战舰速度和伤害"
+      "{effects.0}",
+      "{effects.1}",
+      "{effects.2}"
     ],
     "rarity": "Uncommon",
     "polarity": "madurai",
@@ -370,6 +374,26 @@
     },
     "effectDetailsEn": [
       "+22% Archwing Speed and Damage\n+36% Archwing Shield and Armor\n+67% Captured Crewship Speed and Damage"
+    ],
+    "effects": [
+      {
+        "stat": "archwing-move-speed-and-damage",
+        "displayName": "曲翼移速与技能伤害",
+        "value": 22,
+        "unit": "%"
+      },
+      {
+        "stat": "archwing-shield-and-armor",
+        "displayName": "曲翼最大护盾与护甲",
+        "value": 36,
+        "unit": "%"
+      },
+      {
+        "stat": "crewship-move-speed-and-damage",
+        "displayName": "友军战舰的移速与伤害",
+        "value": 67,
+        "unit": "%"
+      }
     ]
   }
 ]

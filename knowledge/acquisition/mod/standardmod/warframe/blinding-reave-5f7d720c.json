@@ -11,13 +11,18 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "meleerangemod",
+        "crowdcontrolmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Revenant/RevenantAfflictionAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "精华掠夺强化：精华掠夺增加 40% 的攻击范围，被烟雾击中的敌人会被致盲 10 秒"
+      "{精华掠夺图标}：此技能提升 {effects.0}",
+      "技能命中的敌人会被致盲 {effects.1-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -189,6 +194,22 @@
     },
     "effectDetailsEn": [
       "Reave Augment: Reave gains +40% range and enemies are blinded by its fog for 10s."
+    ],
+    "effects": [
+      {
+        "stat": "aibility-range",
+        "displayName": "范围",
+        "value": 40,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 10,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

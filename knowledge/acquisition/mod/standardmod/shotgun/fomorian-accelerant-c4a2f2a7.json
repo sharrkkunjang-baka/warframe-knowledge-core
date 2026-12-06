@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "shotgunmod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "projectilespeedmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Shotgun/Event/ProjectNightwatch/DrakgoonNightwatchMod",
     "maxRank": 3,
     "effectDetails": [
-      "高射炮弹片将反弹至多 4 次 并且速度加快 60% "
+      "{effects.0-displayname} 且 {effects.1-displayname}"
     ],
     "rarity": "Uncommon",
     "polarity": "madurai",
@@ -132,6 +134,21 @@
     },
     "effectDetailsEn": [
       "Flak now bounces up to 4x and travels 60% faster."
+    ],
+    "effects": [
+      {
+        "stat": "bounce-count",
+        "displayName": "弹射",
+        "value": 3,
+        "unit": "次"
+      },
+      {
+        "stat": "projectile-speed",
+        "displayName": "投射物速度",
+        "value": 60,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

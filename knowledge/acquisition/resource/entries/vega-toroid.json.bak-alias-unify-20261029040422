@@ -1,0 +1,148 @@
+{
+  "id": "knowledge.acquisition.resource.vega-toroid",
+  "kind": "knowledge",
+  "module": "acquisition",
+  "title": "Vega Toroid",
+  "subject": {
+    "canonical": "Vega Toroid",
+    "displayName": "维加环型装置",
+    "category": "resource",
+    "officialUniqueName": "/Lotus/Types/Gameplay/Venus/Resources/ArachnoidMicroidItem",
+    "categoryRefs": [
+      "resource-current-wiki"
+    ],
+    "roleTags": [
+      "resource",
+      "exchange-token",
+      "standing-turn-in"
+    ]
+  },
+  "aliases": [
+    "维加环形装置"
+  ],
+  "prerequisites": [],
+  "methodRefs": [],
+  "resourceAcquisition": {
+    "generated": {
+      "officialUniqueName": "/Lotus/Types/Gameplay/Venus/Resources/ArachnoidMicroidItem",
+      "canonical": "Vega Toroid",
+      "displayName": "维加环型装置",
+      "localizationStatus": "official-zh",
+      "semanticKinds": [
+        "droppable",
+        "resource"
+      ],
+      "evidence": [
+        {
+          "type": "raw-official-drop",
+          "canonical": "Mite Raknoid",
+          "chance": 0.01,
+          "rarity": "Common",
+          "reviewStatus": "pending"
+        },
+        {
+          "type": "raw-official-drop",
+          "canonical": "Narmer Mite",
+          "chance": 0.01,
+          "rarity": "Common",
+          "reviewStatus": "pending"
+        },
+        {
+          "type": "raw-official-drop",
+          "canonical": "Orb Vallis - Spaceport Enemies",
+          "chance": 0.02,
+          "rarity": "Uncommon",
+          "reviewStatus": "pending"
+        },
+        {
+          "type": "raw-official-drop",
+          "canonical": "Venus/Orb Vallis (Level 40 - 60 PROFIT-TAKER - PHASE 1), Rotation C",
+          "chance": 0.125,
+          "rarity": "Uncommon",
+          "reviewStatus": "pending"
+        }
+      ],
+      "routing": {
+        "category": "resource-current-wiki",
+        "variables": {
+          "resourceName": "维加环型装置"
+        },
+        "methods": [
+          {
+            "type": "enemy-drop",
+            "sourceEntityId": "enemy.mite-raknoid",
+            "locationId": "landscape.orb-vallis",
+            "chance": 0.01,
+            "requirements": {
+              "type": "none"
+            },
+            "reviewStatus": "approved"
+          },
+          {
+            "type": "open-world-gathering",
+            "locationId": "landscape.orb-vallis",
+            "sourceDisplayName": "奥布山谷航天站及洞穴",
+            "requirements": {
+              "type": "none"
+            },
+            "reviewStatus": "approved"
+          }
+        ],
+        "status": "compiled"
+      }
+    },
+    "manual": {
+      "tips": [],
+      "tipKeywords": [],
+      "routingOverride": {
+        "category": "resource-current-wiki",
+        "variables": {
+          "resourceName": "维加环型装置"
+        },
+        "methods": [
+          {
+            "type": "enemy-drop",
+            "sourceEntityId": "enemy.mite-raknoid",
+            "locationId": "landscape.orb-vallis",
+            "chance": 0.01,
+            "requirements": {
+              "type": "none"
+            },
+            "reviewStatus": "approved"
+          },
+          {
+            "type": "open-world-gathering",
+            "locationId": "landscape.orb-vallis",
+            "sourceDisplayName": "奥布山谷航天站及洞穴",
+            "requirements": {
+              "type": "none"
+            },
+            "reviewStatus": "approved"
+          }
+        ],
+        "status": "compiled"
+      },
+      "reviewedBy": [
+        "de-public-export-and-current-wiki-audit"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://github.com/WFCD/warframe-items",
+      "label": "warframe-items / Warframe Public Export"
+    }
+  ],
+  "gameVersion": "current",
+  "updatedAt": "2026-07-14",
+  "reviewStatus": "approved",
+  "reviewedBy": [
+    "de-public-export-and-current-wiki-audit"
+  ],
+  "summary": "维加环型装置的资源身份与获取证据 ",
+  "tags": [
+    "acquisition",
+    "resource",
+    "official-generated"
+  ]
+}

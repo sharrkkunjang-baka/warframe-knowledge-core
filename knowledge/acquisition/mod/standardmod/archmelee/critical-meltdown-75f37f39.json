@@ -10,14 +10,17 @@
       "category": "mod",
       "categoryRefs": [
         "archmeleemod",
-        "standardmod"
+        "standardmod",
+        "criticalchancemod",
+        "elementaldamagemod",
+        "radiationdamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Archwing/Melee/ArchwingEventRadiationCritChanceMeleeMod",
     "maxRank": 3,
     "effectDetails": [
-      "+60% 辐射伤害",
-      "+60% 暴率"
+      "{effects.1}",
+      "{effects.0}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -134,6 +137,20 @@
     "effectDetailsEn": [
       "+60% 辐射Radiation",
       "+60% Critical Chance"
+    ],
+    "effects": [
+      {
+        "stat": "critical-chance",
+        "displayName": "暴率",
+        "value": 60,
+        "unit": "%"
+      },
+      {
+        "stat": "radiation",
+        "displayName": "{辐射伤害图标}伤害",
+        "value": 60,
+        "unit": "%"
+      }
     ]
   }
 ]

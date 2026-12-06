@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "parazonmod",
-        "standardmod"
+        "standardmod",
+        "lootmod",
+        "healingmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/DataSpike/Assassin/OnExecutionHealthDropMod",
     "maxRank": 0,
     "effectDetails": [
-      "灭骸之刃处决后 100% 几率掉落生命球"
+      "灭骸之刃处决后必定额外掉落生命球"
     ],
     "rarity": "Common",
     "polarity": "universal",
@@ -166,6 +168,15 @@
     },
     "effectDetailsEn": [
       "100% chance to drop a Health Orb on Mercy"
+    ],
+    "effects": [
+      {
+        "stat": "trigger-chance",
+        "displayName": "触发几率",
+        "value": 100,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

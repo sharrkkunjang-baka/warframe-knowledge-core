@@ -10,13 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "archwingmod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "crowdcontrolmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Archwing/StealthJetPack/GravInstabilityAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "星体震荡强化：黑洞可以削弱范围内的热能并完全冻结附近的敌人 5 秒"
+      "{星体震荡图标} 可冻结范围的敌人 {effects.0-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -140,6 +143,15 @@
     },
     "effectDetailsEn": [
       "Cosmic Crush Augment: The black hole saps the area of heat, freezing enemies in range. Enemies near the black hole are completely frozen for 5s."
+    ],
+    "effects": [
+      {
+        "stat": "freeze-duration",
+        "displayName": "冻结时间",
+        "value": 5,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

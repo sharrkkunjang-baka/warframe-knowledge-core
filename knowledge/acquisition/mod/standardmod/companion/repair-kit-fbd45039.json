@@ -10,13 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "roboticmod",
+        "sentinelmod",
+        "healingmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Sentinel/SentinelRepairKitMod",
     "maxRank": 5,
     "effectDetails": [
-      "同伴每秒恢复 +18 生命"
+      "{effects.0}"
     ],
     "rarity": "Common",
     "polarity": "vazarin",
@@ -127,6 +130,14 @@
     },
     "effectDetailsEn": [
       "+18 Companion Health Regen/s"
+    ],
+    "effects": [
+      {
+        "stat": "heal-per-second",
+        "displayName": "同伴每秒回血",
+        "value": 18,
+        "unit": "点"
+      }
     ]
   }
 ]

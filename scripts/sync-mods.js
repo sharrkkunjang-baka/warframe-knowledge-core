@@ -3,6 +3,7 @@
 const fs = require('node:fs')
 const path = require('node:path')
 const Items = require('warframe-items')
+const { enrichModStats } = require('../src/mod-stat-coverage')
 const {
   filterPlayableMods,
   getCanonical,
@@ -157,15 +158,21 @@ function createSyncPlan(options = {}) {
       const nextEntries = Array.isArray(update.value) ? update.value : [update.value]
       const nextEntry = nextEntries[match.index]
       let changed = false
+      const stats = enrichModStats(nextEntry)
+      if (stats.entry !== nextEntry) {
+        Object.assign(nextEntry, stats.entry)
+        changed = true
+      }
 
       if (!getOfficialUniqueName(nextEntry)) {
         nextEntry.officialUniqueName = item.uniqueName
         changed = true
       }
       const currentRefs = nextEntry.subject.categoryRefs || []
-      const missingRefs = getCategoryRefs(item).filter(ref => !currentRefs.includes(ref))
-      if (missingRefs.length) {
-        nextEntry.subject.categoryRefs = [...currentRefs, ...missingRefs]
+      const effectRefs = require('../src/mod-effect-categories').normalizeEffectCategoryRefs(nextEntry, item)
+      const nextRefs = require('../src/companion-mod-categories').normalizeCompanionCategoryRefs([...effectRefs, ...getCategoryRefs(item)], item)
+      if (JSON.stringify(nextRefs) !== JSON.stringify(currentRefs)) {
+        nextEntry.subject.categoryRefs = nextRefs
         changed = true
       }
       if (changed) {
@@ -245,10 +252,17 @@ function run(argv = process.argv.slice(2)) {
   const dryRun = argv.includes('--dry-run')
   const plan = createSyncPlan()
   const changes = plan.expectedFiles.filter(file => file.current !== file.content)
+  const statAudit = require('./repair-mod-stat-coverage').planRepair()
+  if (statAudit.errors.length) throw new Error(`Mod stat 文案解析失败：${JSON.stringify(statAudit.errors)}`)
+  if (statAudit.gaps.length) {
+    console.error(`官方当前描述含有本地缺失属性：${JSON.stringify(statAudit.gaps)}`)
+    if (!dryRun) throw new Error('请先核实并补齐属性数值，拒绝用陈旧上游覆盖。')
+  }
 
+  const locations = require('./repair-prime-mod-locations').planPrimeModLocations()
   printSummary(plan)
   if (check) {
-    if (changes.length) {
+    if (changes.length || locations.moves.length) {
       throw new Error(`Mod stubs 已漂移：${changes.length} 个文件`)
     } else {
       console.log('mod-stubs-in-sync')
@@ -258,7 +272,7 @@ function run(argv = process.argv.slice(2)) {
 
   if (dryRun) {
     const creates = changes.filter(file => file.current === null).length
-    console.log(`dry-run create=${creates} update=${changes.length - creates}`)
+    console.log(`dry-run create=${creates} update=${changes.length - creates} relocate-prime=${locations.moves.length}`)
     return plan
   }
 
@@ -273,7 +287,9 @@ function run(argv = process.argv.slice(2)) {
     fs.mkdirSync(path.dirname(change.file), { recursive: true })
     fs.writeFileSync(change.file, change.content)
   }
-  console.log(`created-or-updated=${changes.length}`)
+  const primeLocations = require('./repair-prime-mod-locations')
+  const relocated = primeLocations.applyPrimeModLocations(primeLocations.planPrimeModLocations())
+  console.log(`created-or-updated=${changes.length} relocated-prime=${relocated.moved}`)
   return plan
 }
 

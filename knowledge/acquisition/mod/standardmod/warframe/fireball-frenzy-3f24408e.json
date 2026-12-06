@@ -11,13 +11,17 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "elementaldamagemod",
+        "heatdamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Ember/FireBallAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "火球强化：长按来施放技能，使 15 米内的友军攻击附加 100% 额外的火焰伤害 持续 40 秒"
+      "火球强化：长按来施放技能，使 {effects.0-displayname}内的友军攻击附加 {effects.1-displayname} 额外的{火焰伤害图标}伤害 持续 {effects.2-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -233,6 +237,29 @@
     },
     "effectDetailsEn": [
       "Fireball Augment: Hold to cast will grant all allies within 15m an additional 100% Heat Damage to their attacks for 40s."
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 15,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "heat-damage",
+        "displayName": "{火焰伤害图标}伤害",
+        "value": 100,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 40,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

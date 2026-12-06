@@ -14,7 +14,10 @@
       "categoryRefs": [
         "pvpmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "crowdcontrolmod"
       ]
     },
     "maxRank": 3,
@@ -23,7 +26,7 @@
     "pvpSlot": "Nyx",
     "tradable": true,
     "effectDetails": [
-      "聚合吸收强化：制造一个每 3 秒会将敌方以每秒 15 米的速度吸入的圆环 "
+      "聚合吸收强化：制造一个每 {effects.0-displayname}会将敌方以每秒 {effects.1-displayname}的速度吸入的圆环"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -53,10 +56,18 @@
     "conclaveTier": "Tempest",
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "聚合吸收强化：制造一个每 3 秒会将敌方以每秒 15 米的速度吸入的圆环 ",
+        "stat": "trigger-interval",
+        "displayName": "触发间隔",
         "value": 3,
-        "unit": ""
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "pull-speed",
+        "displayName": "牵引速度",
+        "value": 15,
+        "unit": "米",
+        "mode": "none"
       }
     ],
     "tips": [],

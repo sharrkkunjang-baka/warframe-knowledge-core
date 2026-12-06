@@ -10,15 +10,18 @@
       "category": "mod",
       "categoryRefs": [
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "weakpointdamagemod",
+        "criticalchancemod",
+        "multishotmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/WeaponWeakpointCriticalChanceMod",
     "maxRank": 10,
     "effectDetails": [
-      "+350% 弱点倍率",
-      "+350% 命中弱点时的暴率",
-      "多重固定为 1"
+      "{effects.0}",
+      "{effects.1}",
+      "多重固定为 {effects.2-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -310,6 +313,27 @@
     "effectDetailsEn": [
       "+350% Weak Point Damage",
       "+350% Weak Point Critical Chance. Multishot cannot be modified."
+    ],
+    "effects": [
+      {
+        "stat": "weak-point-multiplier",
+        "displayName": "弱点倍率",
+        "value": 350,
+        "unit": "%"
+      },
+      {
+        "stat": "critical-chance",
+        "displayName": "命中弱点时的暴率",
+        "value": 350,
+        "unit": "%"
+      },
+      {
+        "stat": "multishot",
+        "displayName": "多重",
+        "value": 1,
+        "unit": "",
+        "mode": "none"
+      }
     ]
   }
 ]

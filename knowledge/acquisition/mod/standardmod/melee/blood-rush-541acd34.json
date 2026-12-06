@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "criticalchancemod",
+        "combomod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/Event/ComboCritChanceMod",
     "maxRank": 10,
     "effectDetails": [
-      "每1×连击+40%暴率 至多440%"
+      "每{effects.0-displayname}×连击 {effects.1} 至多{effects.2-displayname}"
     ],
     "rarity": "Uncommon",
     "polarity": "madurai",
@@ -404,6 +406,28 @@
     },
     "effectDetailsEn": [
       "+40% Critical Chance stacks with Combo Multiplier"
+    ],
+    "effects": [
+      {
+        "stat": "critical-chance",
+        "displayName": "暴率",
+        "value": 1,
+        "unit": "",
+        "mode": "none"
+      },
+      {
+        "stat": "critical-chance",
+        "displayName": "暴率",
+        "value": 40,
+        "unit": "%"
+      },
+      {
+        "stat": "critical-chance",
+        "displayName": "暴率",
+        "value": 440,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastclawmod",
+        "healingmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Sentinel/Kubrow/BeastWeapon/BeastDrainingBiteMod",
     "maxRank": 3,
     "effectDetails": [
-      "每叠加1层 切割，每次攻击都会窃取 100 点生命值 "
+      "命中后目标每有 1层 {切割伤害图标}异况 自身便恢复 {effects.0}"
     ],
     "rarity": "Common",
     "polarity": "madurai",
@@ -157,6 +159,15 @@
     },
     "effectDetailsEn": [
       "100 health stolen each hit per stack of 切割Slash."
+    ],
+    "effects": [
+      {
+        "stat": "heal",
+        "displayName": "回复量",
+        "value": 100,
+        "unit": "点生命",
+        "mode": "none"
+      }
     ]
   }
 ]

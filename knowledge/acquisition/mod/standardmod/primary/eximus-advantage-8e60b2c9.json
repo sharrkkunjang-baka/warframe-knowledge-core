@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/Event/Nightwave/NightwaveZylokAugmentMod",
     "maxRank": 5,
     "effectDetails": [
-      "对卓越者敌人命中弱点会使次要武器伤害++600% 持续 10 秒"
+      "命中卓越者的弱点后：{effects.0.amount} 持续 {effects.1-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -224,6 +226,21 @@
     },
     "effectDetailsEn": [
       "Headshots on Eximus enemies increase Secondary Damage by +600% for 10 secs."
+    ],
+    "effects": [
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 600,
+        "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 10,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

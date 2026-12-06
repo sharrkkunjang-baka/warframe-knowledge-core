@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "plexusmod",
-        "standardmod"
+        "standardmod",
+        "ammoefficiencymod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Railjack/Gunnery/ZektiFreeSuperWeaponAmmo",
     "maxRank": 5,
     "effectDetails": [
-      "前装光能炮有 +90% 的几率不消耗穹顶能量弹"
+      "光炮开火有 {effects.0}"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -268,6 +269,14 @@
     },
     "effectDetailsEn": [
       "Forward Artillery has a +90% chance to not consume Dome Charges"
+    ],
+    "effects": [
+      {
+        "stat": "-chance",
+        "displayName": "几率不耗弹药",
+        "value": 90,
+        "unit": "%"
+      }
     ]
   }
 ]

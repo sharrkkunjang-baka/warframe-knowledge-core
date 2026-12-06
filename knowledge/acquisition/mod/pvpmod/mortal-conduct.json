@@ -14,7 +14,9 @@
       "categoryRefs": [
         "pvpmod",
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "healingmod",
+        "blockingmod"
       ]
     },
     "maxRank": 3,
@@ -23,7 +25,7 @@
     "pvpSlot": "Melee",
     "tradable": true,
     "effectDetails": [
-      "低于 50 血量状态：；+60% 导引时进行格挡可降低受到的伤害 持续 8 秒"
+      "低于 {effects.0-displayname} 血量状态：；{effects.1.amount} 导引时进行格挡可降低受到的伤害 持续 {effects.2-displayname}"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -53,10 +55,24 @@
     ],
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "低于 50 血量状态：；+60% 导引时进行格挡可降低受到的伤害 持续 8 秒",
+        "stat": "health-restoration",
+        "displayName": "生命恢复比例",
         "value": 50,
+        "unit": "",
+        "mode": "none"
+      },
+      {
+        "stat": "health-restoration",
+        "displayName": "生命恢复比例",
+        "value": 60,
         "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 8,
+        "unit": "秒",
+        "mode": "none"
       }
     ],
     "tips": [],

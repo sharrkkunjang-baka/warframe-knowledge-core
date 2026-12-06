@@ -11,13 +11,15 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Frost/IceShieldAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "冰雪护罩强化：进入护罩内的敌人有 50% 几率被冰冻 10 秒"
+      "{冰雪护罩图标}强化：触碰罩子的敌人有 {effects.0-displayname} 几率被冰冻 {effects.1-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -201,6 +203,22 @@
     },
     "effectDetailsEn": [
       "Snow Globe Augment: Enemies that enter have a 50% chance to become frozen solid for 10s."
+    ],
+    "effects": [
+      {
+        "stat": "trigger-chance",
+        "displayName": "触发几率",
+        "value": 50,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 10,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "criticalchancemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Pistol/Event/CritChanceWhileAimingPistolMod",
     "maxRank": 5,
     "effectDetails": [
-      "命中弱点后： 瞄准时增加 +135% 暴率 持续 9 秒"
+      "命中弱点后： {effects.0} 持续 {effects.1-displayname}"
     ],
     "rarity": "Common",
     "polarity": "madurai",
@@ -334,6 +335,21 @@
     },
     "effectDetailsEn": [
       "On Headshot:\n+135% Critical Chance when Aiming for 9s"
+    ],
+    "effects": [
+      {
+        "stat": "aim-critical-chance",
+        "displayName": "瞄准时暴率",
+        "value": 135,
+        "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 9,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

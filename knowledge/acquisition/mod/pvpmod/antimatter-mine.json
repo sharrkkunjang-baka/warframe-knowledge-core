@@ -14,7 +14,9 @@
       "categoryRefs": [
         "pvpmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod"
       ]
     },
     "maxRank": 3,
@@ -23,7 +25,7 @@
     "pvpSlot": "Nova",
     "tradable": true,
     "effectDetails": [
-      "反物质释放强化：制造一个完全充能完毕但无法移动的球体，在 6 秒后或敌人接近时引爆 "
+      "反物质释放强化：制造一个完全充能完毕但无法移动的球体，在 {effects.0-displayname}后或敌人接近时引爆"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -53,10 +55,11 @@
     "conclaveTier": "Tempest",
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "反物质释放强化：制造一个完全充能完毕但无法移动的球体，在 6 秒后或敌人接近时引爆 ",
+        "stat": "effect-duration",
+        "displayName": "效果时间",
         "value": 6,
-        "unit": ""
+        "unit": "秒",
+        "mode": "none"
       }
     ],
     "tips": [],

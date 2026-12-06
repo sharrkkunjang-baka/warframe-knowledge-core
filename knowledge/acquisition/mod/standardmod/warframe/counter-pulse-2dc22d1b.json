@@ -11,13 +11,15 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Mag/ShieldRegenAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "护盾极化强化：敌人的武器将被干扰，被护盾极化击中的机器人将瘫痪 4 秒"
+      "护盾极化强化：敌人的武器将被干扰，被护盾极化击中的机器人将瘫痪 {effects.0-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -189,6 +191,15 @@
     },
     "effectDetailsEn": [
       "Polarize Augment: Enemy weapons are jammed and robotics are disabled for 4s when hit by Polarize."
+    ],
+    "effects": [
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 4,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

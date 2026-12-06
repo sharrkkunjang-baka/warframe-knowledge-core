@@ -11,7 +11,9 @@
       "categoryRefs": [
         "auramod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "healthmod",
+        "healingmod"
       ],
       "officialUniqueName": "/Lotus/Upgrades/Mods/Aura/WarframeAuraBloodLetterMod"
     },
@@ -27,7 +29,8 @@
         "stat": "ally-health-on-kill",
         "displayName": "同时为友军恢复",
         "value": 20,
-        "unit": "点生命"
+        "unit": "点生命",
+        "mode": "none"
       }
     ],
     "prerequisites": [],
@@ -371,7 +374,7 @@
                   "pageId": 1449742,
                   "revisionId": 2793388,
                   "section": "Notes",
-                  "excerpt": "Overshields make Hildryn completely immune to this damage, due to her passive."
+                  "excerpt": "Overshields make Hildryn completely invulnerability to this damage, due to her passive."
                 }
               },
               {
@@ -454,7 +457,7 @@
     },
     "effectDetails": [
       "{effects.0.displayName} {effects.0.absValue}{effects.0.unit}",
-      "{effects.1.displayName} {effects.1.value}{effects.1.unit}",
+      "{effects.1.displayName} {effects.1-displayname}",
       "可触发掉血赋能如复仇者"
     ],
     "effectDetailsEn": [

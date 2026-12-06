@@ -10,13 +10,18 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "roboticmod",
+        "sentinelmod",
+        "nautilusmod",
+        "exclusivemod",
+        "cooldownmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/RepairShip",
     "maxRank": 5,
     "effectDetails": [
-      "鹦鹉螺有 100% 的几率修复附近的航道星舰舰体损伤并扑灭航道星舰上的火灾 冷却 20 秒"
+      "自动修复航道星舰的故障（火灾 濒死等） 冷却 {effects.0-displayname}"
     ],
     "rarity": "Common",
     "polarity": "penjaga",
@@ -89,6 +94,10 @@
                 "revisionId": 2696116,
                 "section": "Acquisition",
                 "excerpt": "Auto Omni is automatically acquired upon obtaining Nautilus or Nautilus Prime ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Nautilus or Nautilus Prime"
               }
             }
           ],
@@ -138,6 +147,15 @@
     },
     "effectDetailsEn": [
       "Nautilus has 100% chance to repair nearby Railjack hull damages and extinguishes fires on Railjack. Cooldown: 20s."
+    ],
+    "effects": [
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 20,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

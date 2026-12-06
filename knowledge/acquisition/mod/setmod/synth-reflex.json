@@ -15,18 +15,17 @@
         "setmod",
         "exilusmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "parkourmod",
+        "reloadspeedmod"
       ]
     },
     "maxRank": 3,
     "officialUniqueName": "/Lotus/Upgrades/Mods/Sets/Synth/WarframeSynthReflexMod",
     "setFamily": "Synth Set",
-    "setBonusDetails": [
-      "收起主要武器/次要武器时，每秒自动装填 5% 的弹匣 "
-    ],
     "tradable": true,
     "effectDetails": [
-      "装备时：；+40% 旋身飞跃速度 持续 2 秒"
+      "切换武器后 {effects.0} 持续 {effects.1-displayname}"
     ],
     "preferredSource": "Venus/Orb Vallis (Level 100 - 100 Orb Vallis Bounty), Rotation A",
     "prerequisites": [],
@@ -58,9 +57,16 @@
     "effects": [
       {
         "stat": "bullet-jump",
-        "displayName": "装备时：；+40% 旋身飞跃速度 持续 2 秒",
+        "displayName": "子弹跳速度",
         "value": 40,
         "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 2,
+        "unit": "秒",
+        "mode": "none"
       }
     ],
     "tips": [],
@@ -303,15 +309,9 @@
         ]
       }
     },
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Upgrades/SynthModSetBonus",
-      "representativeCanonical": "Synth Deconstruct"
-    },
     "effectDetailsEn": [
       "On Equip:\n+40% Bullet Jump for 2s"
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/synth-set.json"
   }
 ]

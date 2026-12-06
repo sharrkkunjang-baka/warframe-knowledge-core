@@ -11,13 +11,18 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "energyrecoverymod",
+        "damagemod",
+        "vehiclemobilitymod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Brawler/BrawlerPassiveAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "被动强化：当 阿特拉斯 高于 1400 碎石时，施放「土石坍方」不会消耗能量，并造成 2 倍伤害，行进速度提高 2 倍 "
+      "被动强化：当 阿特拉斯 高于 {effects.0-displayname} 碎石时，施放「土石坍方」不会消耗能量，并造成 {effects.1-displayname} 倍伤害，行进速度提高 {effects.2-displayname} 倍"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -256,6 +261,29 @@
     },
     "effectDetailsEn": [
       "Passive Augment: When above 1400 Rubble, Landslide costs no Energy, deals 2x Damage, and travels 2x faster."
+    ],
+    "effects": [
+      {
+        "stat": "energy-refund",
+        "displayName": "耗能返还比例",
+        "value": 1400,
+        "unit": "",
+        "mode": "none"
+      },
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 2,
+        "unit": "",
+        "mode": "none"
+      },
+      {
+        "stat": "ship-speed",
+        "displayName": "航道星舰速度",
+        "value": 2,
+        "unit": "",
+        "mode": "none"
+      }
     ]
   }
 ]

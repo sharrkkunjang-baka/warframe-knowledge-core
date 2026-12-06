@@ -11,13 +11,15 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Pirate/CannonBarrageAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "暴风雨弹幕强化：每个技能产生的投射物有 100% 的几率造成病毒异况效果 "
+      "暴风雨弹幕强化：每个技能产生的投射物有 {effects.0-displayname} 的几率造成病毒异况效果"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -167,6 +169,15 @@
     },
     "effectDetailsEn": [
       "Tempest Barrage Augment: Each projectile has a 100% chance of inflicting a 病毒Viral Status Effect."
+    ],
+    "effects": [
+      {
+        "stat": "trigger-chance",
+        "displayName": "触发几率",
+        "value": 100,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

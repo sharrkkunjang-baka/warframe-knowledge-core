@@ -15,7 +15,10 @@
         "setmod",
         "meleedamagemod",
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "damagemod",
+        "statuschancemod",
+        "slamdamagemod"
       ]
     },
     "maxRank": 5,
@@ -23,8 +26,8 @@
     "setFamily": "Nira's Set",
     "tradable": true,
     "effectDetails": [
-      "+90% 近战伤害",
-      "+60% 触率"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "preferredSource": "Earth/Cetus (Level 50 - 70 Cetus Bounty), Rotation A",
     "prerequisites": [],
@@ -56,13 +59,13 @@
     "effects": [
       {
         "stat": "melee-damage",
-        "displayName": "+90% 近战伤害",
+        "displayName": "基伤",
         "value": 90,
         "unit": "%"
       },
       {
         "stat": "status-chance",
-        "displayName": "+60% 触率",
+        "displayName": "触率",
         "value": 60,
         "unit": "%"
       }
@@ -248,19 +251,10 @@
         ]
       }
     },
-    "setBonusDetails": [
-      "增加 100% 震地攻击伤害"
-    ],
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Upgrades/NiraSetBonus",
-      "representativeCanonical": "Nira's Anguish"
-    },
     "effectDetailsEn": [
       "+90% Melee Damage",
       "+60% Status Chance"
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/niras-set.json"
   }
 ]

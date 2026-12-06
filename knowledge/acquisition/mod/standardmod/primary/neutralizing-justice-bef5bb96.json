@@ -11,14 +11,15 @@
       "categoryRefs": [
         "syndicatemod",
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Syndicate/MiterMod",
     "maxRank": 3,
     "effectDetails": [
-      "米特尔每一个锯片都具有 +90% 的几率立刻消除虚能船员的力场 ",
-      "+1 '正义'"
+      "米特尔每一个锯片都具有 {effects.0.amount} 的几率立刻消除虚能船员的力场 ",
+      "{effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "vazarin",
@@ -205,6 +206,20 @@
     "effectDetailsEn": [
       "Each Miter blade has a +90% chance to immediately destroy a Nullifier field.",
       "+1 'Justice'"
+    ],
+    "effects": [
+      {
+        "stat": "trigger-chance",
+        "displayName": "触发几率",
+        "value": 90,
+        "unit": "%"
+      },
+      {
+        "stat": "syndicate-effect",
+        "displayName": "'正义'",
+        "value": 1,
+        "unit": ""
+      }
     ]
   }
 ]

@@ -15,7 +15,11 @@
         "setmod",
         "exilusmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "parkourmod",
+        "movementspeedmod",
+        "heavyattackmod",
+        "teleportmod"
       ]
     },
     "maxRank": 5,
@@ -23,8 +27,8 @@
     "setFamily": "Amar's Set",
     "tradable": true,
     "effectDetails": [
-      "+15% 跑酷",
-      "+15% 冲刺速度"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "preferredSource": "Earth/Cetus (Level 50 - 70 Cetus Bounty), Rotation A",
     "prerequisites": [],
@@ -56,13 +60,13 @@
     "effects": [
       {
         "stat": "parkour-velocity",
-        "displayName": "+15% 跑酷",
+        "displayName": "跑酷",
         "value": 15,
         "unit": "%"
       },
       {
         "stat": "sprint-speed",
-        "displayName": "+15% 冲刺速度",
+        "displayName": "冲刺",
         "value": 15,
         "unit": "%"
       }
@@ -113,19 +117,10 @@
         ]
       }
     },
-    "setBonusDetails": [
-      "施放重击时可瞬移至在 10 米内目标的身边 "
-    ],
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Upgrades/AmarSetBonus",
-      "representativeCanonical": "Amar's Anguish"
-    },
     "effectDetailsEn": [
       "+15% to Parkour Velocity",
       "+15% Sprint Speed"
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/amars-set.json"
   }
 ]

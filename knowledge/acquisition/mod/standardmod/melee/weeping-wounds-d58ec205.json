@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "statuschancemod",
+        "combomod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/Event/ComboStatusChanceMod",
     "maxRank": 5,
     "effectDetails": [
-      "连击倍率可叠加 +40% 触率"
+      "每1×连击 {effects.0} 至多{effects.1-displayname}"
     ],
     "rarity": "Uncommon",
     "polarity": "madurai",
@@ -309,6 +311,20 @@
     },
     "effectDetailsEn": [
       "+40% Status Chance per Combo Multiplier"
+    ],
+    "effects": [
+      {
+        "stat": "status-chance",
+        "displayName": "触率",
+        "value": 40,
+        "unit": "%"
+      },
+      {
+        "stat": "max-status-chance",
+        "displayName": "最大触率",
+        "value": 440,
+        "unit": "%"
+      }
     ]
   }
 ]

@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "elementaldamagemod",
+        "electricitydamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Pistol/WeaponElectricityDamageMod",
     "maxRank": 5,
     "effectDetails": [
-      "+90% 电击伤害"
+      "{effects.0}"
     ],
     "rarity": "Uncommon",
     "polarity": "naramon",
@@ -1198,6 +1200,14 @@
     },
     "effectDetailsEn": [
       "+90% Electricity"
+    ],
+    "effects": [
+      {
+        "stat": "electricity",
+        "displayName": "{电击伤害图标}伤害",
+        "value": 90,
+        "unit": "%"
+      }
     ]
   }
 ]

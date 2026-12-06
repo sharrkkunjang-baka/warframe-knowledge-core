@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "lootmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Trinity/WellOfLifeAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "生命之井强化：被标记的敌人死亡时会掉落 4 个生命球，并有 100% 的几率掉落额外的能量球 "
+      "生命之井强化：被标记的敌人死亡时会掉落 {effects.0-displayname}生命球，并有 {effects.1-displayname} 的几率掉落额外的能量球"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -178,6 +181,22 @@
     },
     "effectDetailsEn": [
       "Well of Life Augment: On death, marked enemies will drop 4 Health Orbs with a 100% chance of dropping an Energy Orb."
+    ],
+    "effects": [
+      {
+        "stat": "target-count",
+        "displayName": "目标数量",
+        "value": 4,
+        "unit": "个",
+        "mode": "none"
+      },
+      {
+        "stat": "trigger-chance",
+        "displayName": "触发几率",
+        "value": 100,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

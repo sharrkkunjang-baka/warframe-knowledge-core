@@ -11,14 +11,15 @@
       "categoryRefs": [
         "syndicatemod",
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Syndicate/LankaMod",
     "maxRank": 3,
     "effectDetails": [
-      "击杀飞行的敌人时将从他们的残骸中创造一个电击陷阱 持续 8 秒",
-      "+1 '数列'"
+      "击杀飞行的敌人时将从他们的残骸中创造一个电击陷阱 持续 {effects.0-displayname}",
+      "{effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -149,6 +150,21 @@
     "effectDetailsEn": [
       "Killing a flying enemy creates a lightning trap from their remains, lasting 8s",
       "+1 'Sequence'"
+    ],
+    "effects": [
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 8,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "syndicate-effect",
+        "displayName": "'数列'",
+        "value": 1,
+        "unit": ""
+      }
     ]
   }
 ]

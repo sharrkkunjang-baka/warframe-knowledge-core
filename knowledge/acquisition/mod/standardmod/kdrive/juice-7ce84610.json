@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "kdrivemod",
-        "standardmod"
+        "standardmod",
+        "energymaxmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Hoverboard/HBEnergyTricksMod",
     "maxRank": 10,
     "effectDetails": [
-      "施放特技来获取能量：每 100 特技分数可充能 55 能量 "
+      "施放特技来获取能量：每 {effects.0-displayname} 特技分数可充能 {effects.1}"
     ],
     "rarity": "Common",
     "polarity": "vazarin",
@@ -124,6 +125,22 @@
     },
     "effectDetailsEn": [
       "Executing tricks charges Energy: 55 Energy per 100 Trick Points."
+    ],
+    "effects": [
+      {
+        "stat": "energy",
+        "displayName": "能量",
+        "value": 100,
+        "unit": "",
+        "mode": "none"
+      },
+      {
+        "stat": "energy",
+        "displayName": "能量",
+        "value": 55,
+        "unit": "",
+        "mode": "none"
+      }
     ]
   }
 ]

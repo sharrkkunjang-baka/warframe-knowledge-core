@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "castingspeedmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Warframe/AvatarCastingSpeedMod",
     "maxRank": 3,
     "effectDetails": [
-      "+50% 施放速度"
+      "{effects.0}"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -337,13 +338,25 @@
       "manual": {
         "methods": [],
         "methodRefs": [],
-        "overrides": {},
+        "overrides": {
+          "presentation": {
+            "enemySummary": "Grineer三霸（入侵追杀事件 概率）"
+          }
+        },
         "reviewStatus": "draft",
         "reviewedBy": []
       }
     },
     "effectDetailsEn": [
       "+50% Casting Speed"
+    ],
+    "effects": [
+      {
+        "stat": "casting-speed",
+        "displayName": "施放速度",
+        "value": 50,
+        "unit": "%"
+      }
     ]
   }
 ]

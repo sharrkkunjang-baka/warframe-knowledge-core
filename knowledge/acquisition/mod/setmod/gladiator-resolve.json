@@ -14,7 +14,10 @@
       "categoryRefs": [
         "setmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "healthmod",
+        "combomod",
+        "criticalchancemod"
       ]
     },
     "maxRank": 5,
@@ -22,7 +25,7 @@
     "setFamily": "Gladiator Set",
     "tradable": true,
     "effectDetails": [
-      "+40% 点生命"
+      "{effects.0}"
     ],
     "preferredSource": "Earth/Cetus (Level 30 - 50 Cetus Bounty), Rotation B",
     "prerequisites": [],
@@ -54,7 +57,7 @@
     "effects": [
       {
         "stat": "health",
-        "displayName": "+40% 点生命",
+        "displayName": "最大生命",
         "value": 40,
         "unit": "%"
       }
@@ -238,18 +241,9 @@
         ]
       }
     },
-    "setBonusDetails": [
-      "连击倍率可叠加 10% 近战暴率"
-    ],
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Upgrades/WarframeGladiatorSetDesc",
-      "representativeCanonical": "Gladiator Aegis"
-    },
     "effectDetailsEn": [
       "+40% Health"
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/gladiator-set.json"
   }
 ]

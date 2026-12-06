@@ -11,13 +11,18 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "damagemod",
+        "lootmod",
+        "healingmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Nezha/NezhaRingAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "乾坤火圈强化：每一个被击中的敌人将增加火圈 2 倍的伤害以及 0.25 倍掉落生命球的几率 "
+      "乾坤火圈强化：每一个被击中的敌人将增加火圈 {effects.0-displayname} 倍的伤害以及 {effects.1-displayname} 倍掉落生命球的几率"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -233,6 +238,22 @@
     },
     "effectDetailsEn": [
       "Blazing Chakram Augment: Each enemy hit increases the ring's Damage by 2x and the chance for enemies to drop Health Orbs on death by +0.25x."
+    ],
+    "effects": [
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 2,
+        "unit": "",
+        "mode": "none"
+      },
+      {
+        "stat": "trigger-chance",
+        "displayName": "触发几率",
+        "value": 0.25,
+        "unit": "",
+        "mode": "none"
+      }
     ]
   }
 ]

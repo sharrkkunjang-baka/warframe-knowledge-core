@@ -3,20 +3,22 @@
     "id": "knowledge.acquisition.mod.flawed-bane-of-corpus-8cf75908",
     "kind": "knowledge",
     "module": "acquisition",
-    "title": "残缺 灭亡 科普斯",
+    "title": "残缺 灭亡 Corpus",
     "subject": {
       "canonical": "Flawed Bane Of Corpus",
-      "displayName": "残缺 灭亡 科普斯",
+      "displayName": "残缺 灭亡 Corpus",
       "category": "mod",
       "categoryRefs": [
         "flawedmod",
-        "primarymod"
+        "primarymod",
+        "factiondamagemod",
+        "damagetocorpusmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/Beginner/WeaponFactionDamageCorpusBeginner",
     "maxRank": 3,
     "effectDetails": [
-      "x1.1 对 科普斯 的伤害"
+      "{effects.0}"
     ],
     "rarity": "Uncommon",
     "polarity": "madurai",
@@ -57,7 +59,7 @@
         "identity": {
           "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/Beginner/WeaponFactionDamageCorpusBeginner",
           "canonical": "Flawed Bane Of Corpus",
-          "displayName": "残缺 灭亡 科普斯",
+          "displayName": "残缺 灭亡 Corpus",
           "maxRank": 3,
           "variant": "flawed",
           "typeFolder": "primary"
@@ -91,6 +93,14 @@
     },
     "effectDetailsEn": [
       "x1.1 Damage to Corpus"
+    ],
+    "effects": [
+      {
+        "stat": "damage-to-corpus",
+        "displayName": "对 Corpus伤害",
+        "value": 1.1,
+        "unit": "x"
+      }
     ]
   }
 ]

@@ -10,13 +10,18 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastmod",
+        "kubrowmod",
+        "chesakubrowmod",
+        "exclusivemod",
+        "cooldownmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/KubrowPetPrecepts/KubrowDisarmPrecept",
     "maxRank": 5,
     "effectDetails": [
-      "库狛发出咆哮声，使 10 米范围内的敌人踉跄并丢下武器 "
+      "战斗时：每 {effects.1-displayname}踉跄并永久缴械{effects.0-displayname}内的敌人"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -90,6 +95,10 @@
                 "pageTitle": "Neutralize (Mod)",
                 "section": "Acquisition",
                 "excerpt": "Neutralize is automatically acquired upon obtaining a Chesa Kubrow."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Chesa Kubrow"
               }
             }
           ],
@@ -117,6 +126,22 @@
     },
     "effectDetailsEn": [
       "The kubrow roars, causing enemies within 10m to stumble and drop their weapons."
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 10,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 15,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

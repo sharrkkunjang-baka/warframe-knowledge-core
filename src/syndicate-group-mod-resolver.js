@@ -94,7 +94,13 @@ function createSyndicateGroupModResolver(options = {}) {
     const abilityCanonical = normalizeStem(ability.name).replace(/[^a-z0-9]/g, '');
     if (abilityCanonical && canonical.startsWith(abilityCanonical)) return true;
     const displayName = String(ability.displayName || '').trim();
-    return displayName && (mod.effectDetails || []).some(text => String(text).startsWith(`${displayName}强化`));
+    const zhEffects = [...(mod.effectDetails || []), ...(mod.maxRankEffectsZh || [])];
+    if (displayName && zhEffects.some(text => String(text).trim().startsWith(`${displayName}强化`))) return true;
+    // Public Export cards expose the explicit ability label through maxRankEffects.
+    // Internal asset stems can retain a previous ability name after a rework.
+    const abilityName = normalizeStem(ability.name).trim();
+    return Boolean(abilityName) && [...(mod.effectDetailsEn || []), ...(mod.maxRankEffects || [])]
+      .some(text => normalizeStem(String(text).trim()).startsWith(`${abilityName} augment:`));
   }
 
   function frameAugmentIndex(frame) {

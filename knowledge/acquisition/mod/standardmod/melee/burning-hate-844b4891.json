@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "statusdamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/Event/Nightwave/NightwaveStalkerScytheAugmentMod",
     "maxRank": 5,
     "effectDetails": [
-      "对有火焰异况的敌人额外施加120%异况伤害（元素师同级）"
+      "对有{火焰伤害图标}异况的敌人：{effects.0}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -216,6 +218,14 @@
     },
     "effectDetailsEn": [
       "When Hate damages enemies inflicted with Heat Status, they become vulnerable to 120% more Status Damage."
+    ],
+    "effects": [
+      {
+        "stat": "status-damage",
+        "displayName": "异况伤害（元素师同级）",
+        "value": 120,
+        "unit": "%"
+      }
     ]
   }
 ]

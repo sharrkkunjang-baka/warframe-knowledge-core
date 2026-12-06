@@ -11,13 +11,15 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Dragon/DragonLuckAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "元素之护强化：队友在离开范围之后会保留其效果的 100% 剩余持续时间 "
+      "元素之护强化：队友在离开范围之后会保留其效果的 {effects.0-displayname} 剩余持续时间"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -201,6 +203,15 @@
     },
     "effectDetailsEn": [
       "Elemental Ward Augment: Allies that leave the radius will retain the effect for 100% of the remaining duration."
+    ],
+    "effects": [
+      {
+        "stat": "effect-duration-retention",
+        "displayName": "效果持续保留比例",
+        "value": 100,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

@@ -14,7 +14,12 @@
       "categoryRefs": [
         "setmod",
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "physicaldamagemod",
+        "slashdamagemod",
+        "statuschancemod",
+        "evasionmod",
+        "statusimmunitymod"
       ]
     },
     "maxRank": 5,
@@ -22,8 +27,8 @@
     "setFamily": "Carnis Set",
     "tradable": true,
     "effectDetails": [
-      "+90% 切割伤害",
-      "+60% 触率"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "preferredSource": "Deimos/Cambion Drift (Level 25 - 30 Cambion Drift Bounty), Rotation B",
     "prerequisites": [],
@@ -55,13 +60,13 @@
     "effects": [
       {
         "stat": "slash-damage",
-        "displayName": "+90% 切割伤害",
+        "displayName": "{切割伤害图标}伤害",
         "value": 90,
         "unit": "%"
       },
       {
         "stat": "status-chance",
-        "displayName": "+60% 触率",
+        "displayName": "触率",
         "value": 60,
         "unit": "%"
       }
@@ -331,19 +336,10 @@
         ]
       }
     },
-    "setBonusDetails": [
-      "通过重击击杀敌人可以使敌人对战甲的精准度降低 10%，并免疫异况 持续 2 秒"
-    ],
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Upgrades/HeavyAttackMovementBonusDesc",
-      "representativeCanonical": "Carnis Carapace"
-    },
     "effectDetailsEn": [
       "+90% 切割Slash",
       "+60% Status Chance"
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/carnis-set.json"
   }
 ]

@@ -10,14 +10,17 @@
       "category": "mod",
       "categoryRefs": [
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "statuschancemod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/WeaponStatusChanceSPMod",
     "maxRank": 10,
     "effectDetails": [
-      "+80% 触率",
-      "击杀后： 目标身上的每种异况可增加 +40% 直接伤害 持续 20 秒 最多叠加到 2 层 "
+      "{effects.0}",
+      "击杀后：命中时，敌人每有1种异况就额外对其造成 {effects.0} 每层异况带来的增伤至多叠加至 {effects.3-displayname}",
+      "持续 {effects.2-displayname} 增伤对范围伤害无效"
     ],
     "rarity": "Rare",
     "polarity": "vazarin",
@@ -318,6 +321,34 @@
     "effectDetailsEn": [
       "+80% Status Chance",
       "On Kill:\n+40% Direct Damage per Status Type affecting the target for 20s. Stacks up to 2x."
+    ],
+    "effects": [
+      {
+        "stat": "status-chance",
+        "displayName": "触率",
+        "value": 80,
+        "unit": "%"
+      },
+      {
+        "stat": "damage-per-status",
+        "displayName": "基伤",
+        "value": 40,
+        "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 20,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "max-damage-per-status",
+        "displayName": "基伤/种异况",
+        "value": 160,
+        "unit": "层",
+        "mode": "none"
+      }
     ]
   }
 ]

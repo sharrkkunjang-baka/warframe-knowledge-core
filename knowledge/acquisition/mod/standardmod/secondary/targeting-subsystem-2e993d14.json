@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "durationmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Pistol/Event/AccuracyWhileAimingPistolMod",
     "maxRank": 5,
     "effectDetails": [
-      "击中后： 瞄准时精准度 +30% 持续 9 秒"
+      "命中后：{effects.0} {effects.1-displayname}"
     ],
     "rarity": "Uncommon",
     "polarity": "madurai",
@@ -317,6 +318,21 @@
     },
     "effectDetailsEn": [
       "On Hit:\n+30% Accuracy when Aiming for 9s"
+    ],
+    "effects": [
+      {
+        "stat": "aim-accuracy",
+        "displayName": "瞄准时精准度",
+        "value": 30,
+        "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 9,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

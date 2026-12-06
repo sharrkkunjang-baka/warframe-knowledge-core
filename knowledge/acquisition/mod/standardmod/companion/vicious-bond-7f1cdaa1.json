@@ -10,13 +10,17 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "bondmod",
+        "armormod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/VoidBond/BoneSplitter",
     "maxRank": 5,
     "effectDetails": [
-      "同伴近战攻击会削减敌人 15% 的护甲 最近受到技能伤害的敌人会把效果扩散到周围 9 米内的敌人身上 "
+      "同伴近战攻击剥除敌人 {effects.0-displayname} 的护甲",
+      "敌人被同伴/战甲技能伤害后 {effects.2-displayname}内被Mod影响时 Mod额外影响该名敌人周围 {effects.1-displayname}内的其它敌人",
+      "疫病尖刺等算为近战但无近战行为的伤害无法触发近战剥甲效果"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -227,6 +231,29 @@
     },
     "effectDetailsEn": [
       "Companion melee attacks strip 15% of enemy armor. Enemies recently damaged by Abilities spread the effect to other enemies in a 9m radius."
+    ],
+    "effects": [
+      {
+        "stat": "armor",
+        "displayName": "护甲",
+        "value": 15,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 9,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "mark-duration",
+        "displayName": "标记持续",
+        "value": 10,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

@@ -11,7 +11,10 @@
       "categoryRefs": [
         "auramod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "statuschancemod",
+        "statusdamagemod",
+        "heavyattackmod"
       ],
       "officialUniqueName": "/Lotus/Upgrades/Mods/Aura/FairyQuest/FairyQuestShieldsToCritAuraMod"
     },
@@ -33,7 +36,8 @@
         "stat": "shields-per-hit",
         "displayName": "成功命中所消耗的护盾",
         "value": 90,
-        "unit": "点"
+        "unit": "点",
+        "mode": "none"
       }
     ],
     "prerequisites": [],
@@ -259,7 +263,7 @@
     },
     "effectDetails": [
       "有护盾且未耗尽时：{effects.0}、{effects.1}",
-      "{effects.2.displayName} {effects.2.value}{effects.2.unit}"
+      "{effects.2.displayName} {effects.2-displayname}"
     ],
     "effectDetailsEn": [
       "Squad receives +60% Status Chance and Status Damage on Heavy Attacks, but lose 90 Shields per hit."

@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastclawmod",
+        "statusapplicationmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Sentinel/Kubrow/BeastWeapon/BeastKnockdownWeaponMod",
     "maxRank": 3,
     "effectDetails": [
-      "近战攻击会击倒敌人并造成 +4 冲击异况"
+      "攻击附加踉跄与 {effects.0}"
     ],
     "rarity": "Uncommon",
     "polarity": "naramon",
@@ -156,7 +158,16 @@
       }
     },
     "effectDetailsEn": [
-      "Melee attacks knock down enemies and apply +4 冲击Impact Status Effects"
+      "Melee attacks knock down enemies and apply +4 Impact Status Effects"
+    ],
+    "effects": [
+      {
+        "stat": "impact-status",
+        "displayName": "{冲击伤害图标}异况",
+        "value": 4,
+        "unit": "层",
+        "mode": "none"
+      }
     ]
   }
 ]

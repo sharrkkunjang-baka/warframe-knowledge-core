@@ -14,7 +14,9 @@
       "categoryRefs": [
         "pvpmod",
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "damagemod"
       ]
     },
     "maxRank": 5,
@@ -23,8 +25,8 @@
     "pvpSlot": "Daikyu",
     "tradable": true,
     "effectDetails": [
-      "增加 +40% 伤害",
-      "若目标距离 15 米以上 "
+      "增加 {effects.0}",
+      "若目标距离 {effects.1-displayname}以上"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -55,16 +57,17 @@
     "conclaveTier": "Hurricane",
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "增加 +40% 伤害",
+        "stat": "damage",
+        "displayName": "基伤",
         "value": 40,
         "unit": "%"
       },
       {
-        "stat": "effect-2",
-        "displayName": "若目标距离 15 米以上 ",
+        "stat": "effect-range",
+        "displayName": "效果范围",
         "value": 15,
-        "unit": ""
+        "unit": "米",
+        "mode": "none"
       }
     ],
     "tips": [],

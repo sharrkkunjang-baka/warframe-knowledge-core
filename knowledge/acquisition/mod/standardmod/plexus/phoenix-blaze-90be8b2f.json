@@ -10,13 +10,66 @@
       "category": "mod",
       "categoryRefs": [
         "plexusmod",
-        "standardmod"
+        "standardmod",
+        "railjackbattlemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Railjack/Abilities/CrewShipPhoenixAbilityCard",
     "maxRank": 10,
     "effectDetails": [
-      "让航道星舰包裹在烈火中，增加炮台伤害和射速 "
+      "进入导引状态期间不断耗蓝 {effects.0} {effects.1} {effects.2}",
+      "期间飞行会留下 {effects.3}的路径持续灼烧其中的敌人 路径持续 {effects.6-displaynaame}",
+      "再次施放以结束导引并对 {effects.4-displayname}内的敌人造成 {effects.5}"
+    ],
+    "effects": [
+      {
+        "stat": "turret-heat",
+        "displayName": "{火焰伤害图标}伤害",
+        "value": 60,
+        "unit": "%"
+      },
+      {
+        "stat": "turret-resistance",
+        "displayName": "减伤",
+        "value": 40,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "ship-movespeed",
+        "displayName": "航道星舰移速",
+        "value": 20,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "trail-heat",
+        "displayName": "{火焰伤害图标}伤害",
+        "value": 200,
+        "unit": "点",
+        "mode": "none"
+      },
+      {
+        "stat": "effect0-range",
+        "displayName": "效果范围",
+        "value": 250,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "explode-heat",
+        "displayName": "{火焰伤害图标}伤害",
+        "value": 100,
+        "unit": "点",
+        "mode": "none"
+      },
+      {
+        "stat": "trail-duration",
+        "displayName": "路径持续",
+        "value": 5,
+        "unit": "秒",
+        "mode": "none"
+      }
     ],
     "rarity": "Uncommon",
     "polarity": "universal",

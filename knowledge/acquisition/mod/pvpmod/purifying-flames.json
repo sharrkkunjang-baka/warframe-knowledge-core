@@ -14,7 +14,9 @@
       "categoryRefs": [
         "pvpmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod"
       ]
     },
     "maxRank": 3,
@@ -23,7 +25,7 @@
     "pvpSlot": "Ember",
     "tradable": true,
     "effectDetails": [
-      "火焰冲击强化：受到火焰之环影响的友军会清除所有异况并获得 4 秒异况免疫 "
+      "火焰冲击强化：受到火焰之环影响的友军会清除所有异况并获得 {effects.0-displayname}异况免疫"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -53,10 +55,11 @@
     "conclaveTier": "Tempest",
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "火焰冲击强化：受到火焰之环影响的友军会清除所有异况并获得 4 秒异况免疫 ",
+        "stat": "effect-duration",
+        "displayName": "效果时间",
         "value": 4,
-        "unit": ""
+        "unit": "秒",
+        "mode": "none"
       }
     ],
     "tips": [],

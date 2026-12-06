@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Necro/CloneTheDeadAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "亡者幽影强化：距离 50 米内的每个幽影会替 Nekros 分担承受 6% 伤害"
+      "亡者幽影强化：距离 {effects.0-displayname}内的每个幽影会替 Nekros 分担承受 {effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -223,6 +226,22 @@
     },
     "effectDetailsEn": [
       "Shadows of the Dead Augment: Each Shadow within 50m take 6% of the Damage done to Nekros in his stead."
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 50,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 6,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

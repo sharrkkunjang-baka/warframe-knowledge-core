@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "lootmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Glass/GlassFragmentAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "光谱盛怒强化：死于光谱盛怒内的敌人会有 50% 几率掉落一个能量球 "
+      "光谱盛怒强化：死于光谱盛怒内的敌人会有 {effects.0-displayname} 几率掉落一个能量球"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -190,6 +193,15 @@
     },
     "effectDetailsEn": [
       "Spectrorage Augment: Enemies that die within Spectrorage have a 50% chance to drop an Energy Orb."
+    ],
+    "effects": [
+      {
+        "stat": "trigger-chance",
+        "displayName": "触发几率",
+        "value": 50,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

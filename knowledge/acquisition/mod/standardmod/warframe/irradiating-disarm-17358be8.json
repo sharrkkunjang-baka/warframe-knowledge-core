@@ -11,13 +11,15 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Loki/DisarmAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "解除武装强化：敌人被缴械的同时也会受到 辐射异况的影响 9 秒"
+      "解除武装强化：敌人被缴械的同时也会受到 辐射异况的影响 {effects.0-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -211,6 +213,15 @@
     },
     "effectDetailsEn": [
       "Radial Disarm Augment: Enemies will be affected by 辐射Radiation Status for 9s"
+    ],
+    "effects": [
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 9,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

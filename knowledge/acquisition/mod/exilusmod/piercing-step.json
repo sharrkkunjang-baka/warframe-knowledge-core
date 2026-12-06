@@ -6,12 +6,15 @@
     "title": "穿刺步伐",
     "subject": {
       "canonical": "Piercing Step",
-      "displayName": "穿刺步伐",
+      "displayName": "{{穿刺伤害图标}伤害图标}步伐",
       "category": "mod",
       "categoryRefs": [
         "exilusmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "parkourmod",
+        "physicaldamagemod",
+        "puncturedamagemod"
       ],
       "officialUniqueName": "/Lotus/Upgrades/Mods/Warframe/PunctureParkourTwoMod"
     },
@@ -25,13 +28,13 @@
       },
       {
         "stat": "aim-glide-wall-latch-duration",
-        "displayName": "空中瞄准/攀墙持续时间",
+        "displayName": "悬浮/攀墙时间",
         "value": 18,
         "unit": "%"
       },
       {
         "stat": "bullet-jump-puncture-damage",
-        "displayName": "旋身飞跃穿刺伤害",
+        "displayName": "子弹跳碰撞{穿刺伤害图标}伤害",
         "value": 60,
         "unit": "%"
       }
@@ -232,7 +235,7 @@
         "identity": {
           "officialUniqueName": "/Lotus/Upgrades/Mods/Warframe/PunctureParkourTwoMod",
           "canonical": "Piercing Step",
-          "displayName": "穿刺步伐",
+          "displayName": "{{穿刺伤害图标}伤害图标}步伐",
           "maxRank": 5
         }
       },
@@ -251,9 +254,9 @@
       }
     },
     "effectDetails": [
-      "+18% 跑酷",
-      "+18% 空中瞄准/攀墙持续时间",
-      "旋身飞跃造成+60% 穿刺穿刺伤害"
+      "{effects.0}",
+      "{effects.1}",
+      "子弹跳碰撞 {effects.2.amount} 穿刺{穿刺伤害图标}伤害"
     ],
     "effectDetailsEn": [
       "+18% to Parkour Velocity",

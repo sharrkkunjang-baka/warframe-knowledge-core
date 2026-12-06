@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "energymaxmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Grimoire/XataStrikeMod",
     "maxRank": 3,
     "effectDetails": [
-      "次要射击模式每击中一个敌人就会提供每秒 1 能量恢复 持续 20 秒 最多可叠加 10 次 "
+      "次要射击命中后：{effects.0} 至多 {effects.2-displayname} 持续 {effects.1-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -189,6 +190,29 @@
     },
     "effectDetailsEn": [
       "Alternate Fire grants 1 Energy Regen/s for 20s for each enemy hit. Stacks up to 10 times."
+    ],
+    "effects": [
+      {
+        "stat": "energy-heal",
+        "displayName": "能量恢复",
+        "value": 1,
+        "unit": "点/秒",
+        "mode": "none"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 20,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "max-energy-heal",
+        "displayName": "最大能量恢复",
+        "value": 10,
+        "unit": "点/秒",
+        "mode": "none"
+      }
     ]
   }
 ]

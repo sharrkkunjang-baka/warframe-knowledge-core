@@ -10,13 +10,19 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastmod",
+        "kubrowmod",
+        "raksakubrowmod",
+        "exclusivemod",
+        "movementspeedmod",
+        "cooldownmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/KubrowPetPrecepts/KubrowFearPrecept",
     "maxRank": 5,
     "effectDetails": [
-      "库狛发出令人毛骨悚然的嚎叫，对 24 米范围的15 名敌人心中烙下长达16 秒的恐惧 "
+      "每{effects.4-displayname}降低 {effects.0-displayname}内的 {effects.1}敌人 {effects.3-displayname} 持续{effects.2-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -89,6 +95,10 @@
                 "revisionId": 2728530,
                 "section": "Acquisition",
                 "excerpt": "Howl is automatically acquired upon obtaining a Raksa Kubrow ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Raksa Kubrow"
               }
             }
           ],
@@ -957,6 +967,43 @@
     },
     "effectDetailsEn": [
       "The kubrow cries out with a blood-curdling howl that strikes fear into 15 enemies within 24m for 16s."
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 24,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "enemy-count",
+        "displayName": "敌人",
+        "value": 15,
+        "unit": "名",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 16,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "movespeed",
+        "displayName": "移速",
+        "value": 40,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 40,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

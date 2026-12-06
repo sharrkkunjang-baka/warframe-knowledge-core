@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "criticaldamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Ranger/RangerQuiverAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "战术箭袋强化：悬丝箭使友军获得 100% 暴伤 隐蔽箭有 100% 的几率防止异况"
+      "战术箭袋强化：悬丝箭使友军获得 {effects.0} 隐蔽箭有 {effects.1-displayname} 的几率防止异况"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -200,6 +203,22 @@
     },
     "effectDetailsEn": [
       "Quiver Augment: Dashwire grants allies 100% Critical Damage. Cloak arrow has a 100% chance to prevent Status Effects."
+    ],
+    "effects": [
+      {
+        "stat": "critical-damage",
+        "displayName": "暴伤",
+        "value": 100,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "trigger-chance",
+        "displayName": "触发几率",
+        "value": 100,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

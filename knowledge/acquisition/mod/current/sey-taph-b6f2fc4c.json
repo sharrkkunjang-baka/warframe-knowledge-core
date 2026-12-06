@@ -10,13 +10,15 @@
       "category": "mod",
       "officialUniqueName": "/Lotus/Upgrades/Mods/Antiques/VoidSlingEfficiency",
       "categoryRefs": [
-        "standardmod"
+        "standardmod",
+        "efficiencymod",
+        "operatormod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Antiques/VoidSlingEfficiency",
     "maxRank": 5,
     "effectDetails": [
-      "30% 虚空弹射效率"
+      "{effects.0-displayname} 虚空弹射效率"
     ],
     "rarity": null,
     "polarity": null,
@@ -51,7 +53,7 @@
               "npcId": "npc.marie",
               "locationId": "hub.sanctum-anatomica",
               "sourceCanonical": "Marie at La Cathédrale, Sanctum Anatomica",
-              "sourceDisplayName": "始源星系解剖圣所拉卡瑟德拉勒的玛丽轮换商店",
+              "sourceDisplayName": "{Tau伤害图标}伤害抗性解剖圣所拉卡瑟德拉勒的玛丽轮换商店",
               "availability": "rotating",
               "requirements": {
                 "type": "currency",
@@ -296,6 +298,15 @@
     "generator": {
       "name": "sync-current-wiki-supplements",
       "version": 1
-    }
+    },
+    "effects": [
+      {
+        "stat": "ability-efficiency",
+        "displayName": "效率",
+        "value": 30,
+        "unit": "%",
+        "mode": "none"
+      }
+    ]
   }
 ]

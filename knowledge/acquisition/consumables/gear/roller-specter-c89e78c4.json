@@ -10,8 +10,9 @@
     "officialUniqueName": "/Lotus/Types/Restoratives/Consumable/RollerBall",
     "categoryRefs": [
       "consumable.gear",
-      "acquisition.unresolved",
-      "acquisition.crafting"
+      "acquisition.crafting",
+      "acquisition.vendor",
+      "acquisition.enemy"
     ]
   },
   "description": {
@@ -30,7 +31,7 @@
       "routes": [
         {
           "scope": "blueprint",
-          "category": "unresolved",
+          "category": "vendor",
           "partRefs": [
             "/Lotus/Types/Recipes/Components/RollerBallBlueprint"
           ],
@@ -44,15 +45,39 @@
             {
               "type": "syndicate-exchange",
               "scope": "blueprint",
-              "factionId": "faction.cephalon-suda",
+              "factionId": "faction.steel-meridian",
+              "sourceCanonical": "Steel Meridian",
+              "standing": 2500,
+              "requirements": {
+                "type": "standing",
+                "factionId": "faction.steel-meridian",
+                "rank": 1,
+                "rankName": "勇气",
+                "amount": 2500
+              },
+              "reviewStatus": "approved",
+              "provenance": {
+                "source": "DE ExportRecipes + Syndicate Offerings",
+                "recipeUniqueName": "/Lotus/Types/Recipes/Components/RollerBallBlueprint",
+                "field": "syndicate specter offering (Rank 1, 2,500 Standing)"
+              }
+            },
+            {
+              "type": "enemy-drop",
+              "scope": "blueprint",
+              "factionId": "faction.steel-meridian",
+              "sourceCanonical": "Steel Meridian Death Squad",
+              "variables": {
+                "syndicateAssassin": true
+              },
               "requirements": {
                 "type": "none"
               },
               "reviewStatus": "approved",
               "provenance": {
-                "source": "DE ExportRecipes",
+                "source": "Syndicate Death Squad drop",
                 "recipeUniqueName": "/Lotus/Types/Recipes/Components/RollerBallBlueprint",
-                "field": "syndicate specter recipe family"
+                "field": "syndicate assassin drop"
               }
             }
           ],
@@ -222,7 +247,7 @@
     }
   ],
   "gameVersion": "current",
-  "updatedAt": "2026-07-16",
+  "updatedAt": "2026-11-28",
   "reviewStatus": "approved",
   "status": "complete",
   "coverage": {

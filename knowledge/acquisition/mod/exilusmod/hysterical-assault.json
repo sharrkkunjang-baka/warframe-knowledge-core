@@ -12,7 +12,12 @@
         "exilusmod",
         "warframemod",
         "standardmod",
-        "syndicatemod"
+        "syndicatemod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "trackingmod",
+        "parkourmod",
+        "movementspeedmod"
       ],
       "officialUniqueName": "/Lotus/Powersuits/Berserker/LastStandAugmentCard"
     },
@@ -20,13 +25,35 @@
     "effects": [
       {
         "stat": "leap-range",
-        "displayName": "跃向敌人最大距离",
+        "displayName": "索敌距离",
         "value": 50,
-        "unit": "米"
+        "unit": "×范围米"
+      },
+      {
+        "stat": "parkour-velocity",
+        "displayName": "跑酷速度",
+        "value": 50,
+        "unit": "%",
+        "condition": "on-hysteria-leap"
+      },
+      {
+        "stat": "utility-sprint-speed",
+        "displayName": "冲刺",
+        "value": 50,
+        "unit": "%",
+        "condition": "on-hysteria-leap"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "加速持续时间",
+        "value": 5,
+        "unit": "秒",
+        "mode": "none"
       }
     ],
     "effectDetails": [
-      "狂化爆发强化：瞄准并近战攻击键来跳跃到至多 50 米之外的敌人处 "
+      "手持显赫时瞄准敌人按下近战攻击键将飞跃至其面前并挥扫一次（索敌 {effects.0.value} {effects.0.unit}）",
+      "飞跃后 {effects.1}、{effects.2}，持续 {effects.3-displayname}"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -224,7 +251,14 @@
       }
     },
     "effectDetailsEn": [
-      "Hysteria Augment: Aim and then attack to leap onto enemies up to 50m away."
-    ]
+      "Hysteria Augment: Attack with Valkyr's Talons to leap onto targeted enemies up to 50m away. Gain +50% Parkour Velocity and +50% Sprint Speed for 5s."
+    ],
+    "modStatEvidence": {
+      "source": "wiki.warframe.com",
+      "url": "https://wiki.warframe.com/w/Hysterical_Assault",
+      "section": "Stats",
+      "verifiedAt": "2026-10-22",
+      "officialDescriptionKey": "/Lotus/Language/Suits/LastStandAbilityAugment1Desc"
+    }
   }
 ]

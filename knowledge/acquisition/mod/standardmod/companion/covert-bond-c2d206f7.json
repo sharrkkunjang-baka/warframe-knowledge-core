@@ -10,13 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "bondmod",
+        "stealthmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/VoidBond/PredatoryResponse",
     "maxRank": 5,
     "effectDetails": [
-      "处决和灭骸之刃处决可以让你的同伴获得 10 秒的隐身能力，且攻击不会中断 最多持续 60 秒"
+      "处决为同伴 {effects.0-displayname}隐身 且隐身期间也有高攻击欲望 可累加延长至 {effects.1-displayname}",
+      "卓越者残血时可按交互键进行灭骸之击 但此行为不算处决"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -174,6 +177,22 @@
     },
     "effectDetailsEn": [
       "Finisher and Mercy Kills grant your Companion 10s of stealth that attacks will not disrupt. Max 60s."
+    ],
+    "effects": [
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 10,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 60,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

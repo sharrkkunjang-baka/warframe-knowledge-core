@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "rangemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Nezha/NezhaSpearAugmentTwoCard",
     "maxRank": 3,
     "effectDetails": [
-      "圣火尖枪强化：异况会扩散至所有被刺中的敌人 尖枪的威力伤害将根据剩余的 切割、 毒素和 火焰异况的 1.5 倍增加 基础范围为 14 米 "
+      "圣火尖枪强化：异况会扩散至所有被刺中的敌人 尖枪的威力伤害将根据剩余的 切割、 毒素和 火焰异况的 {effects.0-displayname} 倍增加 基础范围为 {effects.1-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -288,6 +291,22 @@
     },
     "effectDetailsEn": [
       "Divine Spears Augment: Status Effects spread to all speared enemies. Spear explosions scale by 1.5x of remaining 切割Slash, Toxin and Heat Status Effects. Base Radius is 14m."
+    ],
+    "effects": [
+      {
+        "stat": "ability-range",
+        "displayName": "范围",
+        "value": 1.5,
+        "unit": "",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 14,
+        "unit": "米",
+        "mode": "none"
+      }
     ]
   }
 ]

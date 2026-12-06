@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "kdrivemod",
-        "standardmod"
+        "standardmod",
+        "energymaxmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Hoverboard/HBEnergyInjectionMod",
     "maxRank": 10,
     "effectDetails": [
-      "增加 11 加速速度 每秒消耗 10 能量 "
+      "增加 {effects.0-displayname} 加速速度 每秒消耗 {effects.1}"
     ],
     "rarity": "Common",
     "polarity": "naramon",
@@ -224,6 +225,22 @@
     },
     "effectDetailsEn": [
       "Add 11 Boost Speed. Consumes 10 Energy/s"
+    ],
+    "effects": [
+      {
+        "stat": "energy",
+        "displayName": "能量",
+        "value": 11,
+        "unit": "",
+        "mode": "none"
+      },
+      {
+        "stat": "energy",
+        "displayName": "能量",
+        "value": 10,
+        "unit": "",
+        "mode": "none"
+      }
     ]
   }
 ]

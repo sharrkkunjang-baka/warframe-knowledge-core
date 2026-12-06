@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Harlequin/ObjectChangeAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "戏法强化：将掉落物转换为有 100% 几率触发造成 1000 伤害的感应地雷 "
+      "戏法强化：将掉落物转换为有 {effects.0-displayname} 几率触发造成 {effects.1}的感应地雷"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -266,6 +269,22 @@
     },
     "effectDetailsEn": [
       "Sleight of Hand Augment: Ammo and Orbs pickups are turned into proximity mines that deal 1000 Damage with a 100% Status Chance."
+    ],
+    "effects": [
+      {
+        "stat": "trigger-chance",
+        "displayName": "触发几率",
+        "value": 100,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 1000,
+        "unit": "",
+        "mode": "none"
+      }
     ]
   }
 ]

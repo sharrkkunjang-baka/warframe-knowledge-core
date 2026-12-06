@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "strengthmod",
+        "abilityaugmentmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Nezha/NezhaDisablePassiveMod",
     "maxRank": 5,
     "effectDetails": [
-      "解除 哪吒 的被动技能 强度提高 15% "
+      "解除 哪吒 的被动技能 强度提高 {effects.0-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -155,6 +158,15 @@
     },
     "effectDetailsEn": [
       "Disable Nezha's passive ability. Increase Ability Strength by 15%."
+    ],
+    "effects": [
+      {
+        "stat": "ability-strength",
+        "displayName": "强度",
+        "value": 15,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

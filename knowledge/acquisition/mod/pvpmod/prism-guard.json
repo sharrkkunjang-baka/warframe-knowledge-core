@@ -14,7 +14,9 @@
       "categoryRefs": [
         "pvpmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod"
       ]
     },
     "maxRank": 3,
@@ -23,7 +25,7 @@
     "pvpSlot": "Mirage",
     "tradable": true,
     "effectDetails": [
-      "棱镜强化：棱镜将会在 幻影 上方跟随 持续时间变为 4 秒"
+      "棱镜强化：棱镜将会在 幻影 上方跟随 持续时间变为 {effects.0-displayname}"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -53,10 +55,11 @@
     "conclaveTier": "Tempest",
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "棱镜强化：棱镜将会在 幻影 上方跟随 持续时间变为 4 秒",
+        "stat": "effect-duration",
+        "displayName": "效果时间",
         "value": 4,
-        "unit": ""
+        "unit": "秒",
+        "mode": "none"
       }
     ],
     "tips": [],

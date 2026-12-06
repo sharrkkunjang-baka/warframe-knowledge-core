@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "combomod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/WeaponMeleeComboChanceFromDot",
     "maxRank": 3,
     "effectDetails": [
-      "切割触发造成伤害时 +100% 的几率增加连击数 "
+      "近战施加的{切割伤害图标}每次跳出伤害都会 {effects.0}"
     ],
     "rarity": "Uncommon",
     "polarity": "naramon",
@@ -330,7 +331,15 @@
       }
     },
     "effectDetailsEn": [
-      "+100% chance to increase Melee Combo Counter when 切割Slash Status deals damage."
+      "+100% chance to increase Melee Combo Counter when Slash Status deals damage."
+    ],
+    "effects": [
+      {
+        "stat": "combo",
+        "displayName": "连击",
+        "value": 1,
+        "unit": "点"
+      }
     ]
   }
 ]

@@ -14,7 +14,9 @@
       "categoryRefs": [
         "pvpmod",
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "fireratemod"
       ]
     },
     "maxRank": 3,
@@ -23,7 +25,7 @@
     "pvpSlot": "Gorgon",
     "tradable": true,
     "effectDetails": [
-      "击杀后：；+30% 射速 持续 3 秒"
+      "击杀后：；{effects.0} 持续 {effects.1-displayname}"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -53,10 +55,17 @@
     ],
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "击杀后：；+30% 射速 持续 3 秒",
+        "stat": "fire-rate",
+        "displayName": "射速",
         "value": 30,
         "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 3,
+        "unit": "秒",
+        "mode": "none"
       }
     ],
     "tips": [],

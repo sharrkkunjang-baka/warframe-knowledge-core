@@ -10,13 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/WeaponBeamExplodeOnDeath",
     "maxRank": 5,
     "effectDetails": [
-      "被击杀的敌人不久后会爆炸，造成 600 伤害"
+      "击杀敌人会对其周围 {effects.1-displayname}内的敌人造成 {effects.0}",
+      "需要视野检测 且存在严重衰减",
+      "伤害仅受歧视Mod 范围无法被爆炸半径Mod改变"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -1862,6 +1865,21 @@
     },
     "effectDetailsEn": [
       "Enemies killed explode, dealing 600 Damage shortly after death."
+    ],
+    "effects": [
+      {
+        "stat": "blast-damage",
+        "displayName": "{爆炸伤害图标}伤害",
+        "value": 600,
+        "unit": "点",
+        "mode": "none"
+      },{
+        "stat": "effect-range",
+        "displayName": "爆炸范围",
+        "value": 18,
+        "unit": "米",
+        "mode": "none"
+      }
     ]
   }
 ]

@@ -15,7 +15,10 @@
         "setmod",
         "strengthmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "armormod",
+        "heavyattackmod",
+        "teleportmod"
       ]
     },
     "maxRank": 5,
@@ -23,8 +26,8 @@
     "setFamily": "Amar's Set",
     "tradable": true,
     "effectDetails": [
-      "+25% 护甲",
-      "+15% 强度"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "preferredSource": "Earth/Cetus (Level 50 - 70 Cetus Bounty), Rotation C",
     "prerequisites": [],
@@ -56,13 +59,13 @@
     "effects": [
       {
         "stat": "armor",
-        "displayName": "+25% 护甲",
+        "displayName": "护甲",
         "value": 25,
         "unit": "%"
       },
       {
         "stat": "ability-strength",
-        "displayName": "+15% 强度",
+        "displayName": "强度",
         "value": 15,
         "unit": "%"
       }
@@ -113,19 +116,10 @@
         ]
       }
     },
-    "setBonusDetails": [
-      "施放重击时可瞬移至在 10 米内目标的身边 "
-    ],
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Upgrades/AmarSetBonus",
-      "representativeCanonical": "Amar's Anguish"
-    },
     "effectDetailsEn": [
       "+25% Armor",
       "+15% Ability Strength"
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/amars-set.json"
   }
 ]

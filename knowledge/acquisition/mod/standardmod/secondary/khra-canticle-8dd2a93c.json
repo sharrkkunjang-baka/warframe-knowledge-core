@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "lootmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Grimoire/KhraAuraMod",
     "maxRank": 3,
     "effectDetails": [
-      "敌人死亡时 12% 的几率掉落通用补给球 "
+      "击杀后：{effects.0-displayname} 几率额外掉落出通用补给球"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -178,6 +179,15 @@
     },
     "effectDetailsEn": [
       "Enemies have a 12% chance to drop a Universal Orb on death."
+    ],
+    "effects": [
+      {
+        "stat": "trigger-chance",
+        "displayName": "触发几率",
+        "value": 12,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

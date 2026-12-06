@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "archgunmod",
-        "standardmod"
+        "standardmod",
+        "criticalchancemod",
+        "criticaldamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingRifleCritChanceDamageAimingMod",
     "maxRank": 5,
     "effectDetails": [
-      "+60% 瞄准时的暴率和伤害"
+      "瞄准时 {effects.0}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -256,6 +258,14 @@
     },
     "effectDetailsEn": [
       "+60% Critical Chance and Damage when Aiming"
+    ],
+    "effects": [
+      {
+        "stat": "critical-chance-and-damage",
+        "displayName": "双暴",
+        "value": 60,
+        "unit": "%"
+      }
     ]
   }
 ]

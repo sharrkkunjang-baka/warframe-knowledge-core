@@ -357,7 +357,7 @@ for (const entry of entries) {
         if (method.reviewStatus !== 'draft') errors.push(`${entry.id}: 自动 Wiki method 禁止标记为非 draft`);
       }
       for (const effect of entry.effects || []) {
-        if (!effect.stat || !effect.displayName || typeof effect.value !== 'number' || typeof effect.unit !== 'string') errors.push(`${entry.id}: effects 字段格式错误`);
+        if (!effect.stat || !effect.displayName || !require('../src/mod-effect-value').isModEffectValue(effect) || typeof effect.unit !== 'string') errors.push(`${entry.id}: effects 字段格式错误`);
         if (invalidUserTextPattern.test(effect.displayName || '')) errors.push(`${entry.id}: effects.displayName 含未清理的标记或换行转义`);
       }
       if (entry.effectDetails !== undefined && (!Array.isArray(entry.effectDetails) || entry.effectDetails.some(detail => typeof detail !== 'string' || !detail.trim()))) errors.push(`${entry.id}: effectDetails 必须是非空字符串数组`);

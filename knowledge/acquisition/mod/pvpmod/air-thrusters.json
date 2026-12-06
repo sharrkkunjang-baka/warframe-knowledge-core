@@ -14,7 +14,8 @@
       "categoryRefs": [
         "pvpmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "parkourmod"
       ]
     },
     "maxRank": 3,
@@ -23,8 +24,8 @@
     "pvpSlot": "WARFRAME",
     "tradable": true,
     "effectDetails": [
-      "在空中时提升+100% 滑行速度，",
-      "-20% 移动力加成"
+      "在空中时提升{effects.0}，",
+      "{effects.1}"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -54,14 +55,14 @@
     "conclaveTier": "Mistral",
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "在空中时提升+100% 滑行速度，",
+        "stat": "slide",
+        "displayName": "滑行速度",
         "value": 100,
         "unit": "%"
       },
       {
-        "stat": "effect-2",
-        "displayName": "-20% 移动力加成",
+        "stat": "mobility",
+        "displayName": "移动力加成",
         "value": -20,
         "unit": "%"
       }

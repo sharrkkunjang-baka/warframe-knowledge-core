@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Fairy/FairyLightAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "幻灯强化：被引诱的敌人会受到 100% 的额外武器伤害"
+      "{幻灯图标} 会对目标施加 {effects.0}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -189,6 +192,15 @@
     },
     "effectDetailsEn": [
       "Lantern Augment: Attracted enemies take 100% more Weapon Damage."
+    ],
+    "effects": [
+      {
+        "stat": "damage-invulnerable",
+        "displayName": "易伤",
+        "value": 100,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

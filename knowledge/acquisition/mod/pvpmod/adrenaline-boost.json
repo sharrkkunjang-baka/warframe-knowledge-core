@@ -14,7 +14,9 @@
       "categoryRefs": [
         "pvpmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "energymaxmod",
+        "healthmod"
       ]
     },
     "maxRank": 3,
@@ -23,8 +25,8 @@
     "pvpSlot": "WARFRAME",
     "tradable": true,
     "effectDetails": [
-      "+50% 能量",
-      "-20% 生命"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -54,14 +56,14 @@
     ],
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "+50% 能量",
+        "stat": "energy",
+        "displayName": "能量",
         "value": 50,
         "unit": "%"
       },
       {
-        "stat": "effect-2",
-        "displayName": "-20% 生命",
+        "stat": "health",
+        "displayName": "最大生命",
         "value": -20,
         "unit": "%"
       }

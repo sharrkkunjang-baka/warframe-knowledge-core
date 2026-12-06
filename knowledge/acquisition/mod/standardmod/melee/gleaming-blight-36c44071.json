@@ -11,14 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "statuschancemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Syndicate/DarkDaggerMod",
     "maxRank": 3,
     "effectDetails": [
-      "+100% 触率",
-      "+1 '毁坏'"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -137,6 +139,20 @@
     "effectDetailsEn": [
       "+100% Status Chance",
       "+1 'Blight'"
+    ],
+    "effects": [
+      {
+        "stat": "status-chance",
+        "displayName": "触率",
+        "value": 100,
+        "unit": "%"
+      },
+      {
+        "stat": "syndicate-effect",
+        "displayName": "'毁坏'",
+        "value": 1,
+        "unit": ""
+      }
     ]
   }
 ]

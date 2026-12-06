@@ -11,13 +11,15 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Garuda/GarudaShieldAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "恐惧魔镜强化：当恐惧魔镜割取一名敌人的生命之力并将其击杀后，可无敌 8 秒"
+      "恐惧魔镜强化：当恐惧魔镜割取一名敌人的生命之力并将其击杀后，可无敌 {effects.0-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -211,6 +213,15 @@
     },
     "effectDetailsEn": [
       "Dread Mirror Augment: Become unkillable for 8s when Dread Mirror kills a target by ripping its life force."
+    ],
+    "effects": [
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 8,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

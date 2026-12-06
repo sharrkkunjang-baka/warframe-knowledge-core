@@ -10,14 +10,17 @@
       "category": "mod",
       "categoryRefs": [
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "criticaldamagemod",
+        "heavyattackspeedmod",
+        "heavyattackmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/DualSource/Melee/CritDamageChargeSpeedMod",
     "maxRank": 5,
     "effectDetails": [
-      "+85% 暴伤",
-      "+60% 重击准备速度"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -104,6 +107,20 @@
     "effectDetailsEn": [
       "+85% Critical Damage",
       "+60% Heavy Attack Wind Up Speed"
+    ],
+    "effects": [
+      {
+        "stat": "critical-damage",
+        "displayName": "暴伤",
+        "value": 85,
+        "unit": "%"
+      },
+      {
+        "stat": "heavy-attack-speed",
+        "displayName": "重击前摇",
+        "value": 60,
+        "unit": "%"
+      }
     ]
   }
 ]

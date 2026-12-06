@@ -12,17 +12,27 @@ function deepFreeze(value) {
   return value;
 }
 function normalize(value) { return String(value ?? '').normalize('NFKC').trim().toLocaleLowerCase('en-US').replace(/[\s_\-·'’/]+/g, ''); }
-function createRegistry(entries) {
-  const values = deepFreeze(entries.map(entry => ({ ...entry })));
-  const index = new Map();
+function createRegistry(entries, options = {}) {
+  let values, index, aliasSnapshot;
+  function refresh() {
+  const next = options.aliasDomain ? require('./slang-alias-store').getAliasSnapshot({ coreRoot: options.coreRoot }) : null;
+  if (index && next === aliasSnapshot) return;
+  aliasSnapshot = next;
+  values = deepFreeze(entries.map(entry => ({ ...entry, aliases: next?.centralized
+    ? (next.facts[options.aliasDomain]?.[entry.canonical] || [])
+    : (entry.aliases || []) })));
+  index = new Map();
   for (const entry of values) for (const key of [entry.id, entry.canonical, entry.displayName, ...(entry.aliases || [])]) {
     const normalized = normalize(key);
     if (normalized && !index.has(normalized)) index.set(normalized, entry);
   }
+  }
+  refresh();
   return Object.freeze({
-    values,
-    get(query) { return index.get(normalize(query)) || null; },
+    get values() { refresh(); return values; },
+    get(query) { refresh(); return index.get(normalize(query)) || null; },
     search(query) {
+      refresh();
       const q = normalize(query);
       if (!q) return [];
       return values.filter(entry => [entry.id, entry.canonical, entry.displayName, ...(entry.aliases || [])].some(value => normalize(value).includes(q)));
@@ -44,13 +54,14 @@ function readIndexedEntries(root, directory) {
 }
 function displayEntityName(entry) { return entry ? (typeof entry.displayName === 'string' && entry.displayName.trim() ? entry.displayName : entry.canonical) : ''; }
 function loadEntityRegistries(root = path.join(__dirname, '..')) {
-  const load = directory => createRegistry(readIndexedEntries(root, directory));
+  const domain = directory => ({curreicies:'currencies',npc:'npcs'})[directory] || directory;
+  const load = directory => createRegistry(readIndexedEntries(root, directory), { coreRoot: root, aliasDomain: domain(directory) });
   const rawLocations = load('locations');
-  const locations = createRegistry(rawLocations.values.map(entry => officialMissionNode(entry, rawLocations)));
+  const locations = createRegistry(rawLocations.values.map(entry => officialMissionNode(entry, rawLocations)), { coreRoot: root, aliasDomain: 'locations' });
   const enemies = createRegistry(load('enemies').values.map(entry => {
     const bossLocation = assassinationLocation(entry);
     return bossLocation ? { ...entry, bossLocation } : entry;
-  }));
+  }), { coreRoot: root, aliasDomain: 'enemies' });
   return deepFreeze({
     locations,
     currencies: load('curreicies'),

@@ -14,7 +14,9 @@
       "categoryRefs": [
         "setmod",
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastmod",
+        "damagemod"
       ]
     },
     "maxRank": 5,
@@ -22,7 +24,7 @@
     "setFamily": "Hunter Set",
     "tradable": true,
     "effectDetails": [
-      "对敌人造成 切割状态时会使同伴转向攻击他们 持续 6 秒"
+      "造成 {切割伤害图标}异况时会使同伴转向攻击该敌人 持续 {effects.0-displayname}"
     ],
     "preferredSource": "Earth/Cetus (Level 40 - 50 Ghoul Bounty), Rotation A",
     "prerequisites": [],
@@ -53,10 +55,11 @@
     ],
     "effects": [
       {
-        "stat": "slash-damage",
-        "displayName": "对敌人造成 切割状态时会使同伴转向攻击他们 持续 6 秒",
+        "stat": "buff-duration",
+        "displayName": "效果持续",
         "value": 6,
-        "unit": "秒"
+        "unit": "秒",
+        "mode": "none"
       }
     ],
     "tips": [],
@@ -231,18 +234,9 @@
         ]
       }
     },
-    "setBonusDetails": [
-      "同伴对有切割异况的敌人额外造成的伤害中，基础伤害额外提升150% "
-    ],
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Upgrades/WarframeHunterSetDesc",
-      "representativeCanonical": "Hunter Adrenaline"
-    },
     "effectDetailsEn": [
       "Applying a 切割Slash Status to an enemy causes the Companion to attack them for 6s."
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/hunter-set.json"
   }
 ]

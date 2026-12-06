@@ -11,14 +11,20 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "elementaldamagemod",
+        "heatdamagemod",
+        "statusapplicationmod"
       ],
       "officialUniqueName": "/Lotus/Powersuits/Wisp/WispSunAugmentCard"
     },
     "officialUniqueName": "/Lotus/Powersuits/Wisp/WispSunAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "太阳之门强化：Wisp 召唤 2 个幻影施放一次太阳之门爆炸，引爆后留下持续 10 秒的区域，每秒造成 500火焰伤害且必定触发火焰和辐射异况"
+      "{太阳之门图标}：技能结束后在准心处生成 {effects.3-displayname}区域，每秒对其内敌人造成 {effects.2}与{火焰伤害图标}、{辐射伤害图标异况 持续 {effects.1-displayname}",
+      ""
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -302,6 +308,29 @@
     },
     "effectDetailsEn": [
       "Sol Gate Augment : Wisp and 2 spectral images cast a single blast of Sol Gate, leaving an area with 500 Heat Damage / Second with guaranteed Heat and Radiation Status Effects for 10s."
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "技能范围",
+        "value": 10,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 10,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "heat-damage",
+        "displayName": "{火焰伤害图标}伤害",
+        "value": 500,
+        "unit": "点",
+        "mode": "none"
+      }
     ]
   }
 ]

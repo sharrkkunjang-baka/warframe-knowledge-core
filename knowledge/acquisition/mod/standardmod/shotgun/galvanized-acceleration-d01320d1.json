@@ -10,14 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "shotgunmod",
-        "standardmod"
+        "standardmod",
+        "projectilespeedmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Shotgun/WeaponProjectileSpeedSPMod",
     "maxRank": 10,
     "effectDetails": [
-      "+30% 投射物速度/光束长度",
-      "击杀后： +30% 投射物速度/光束长度 持续 10 秒 最多叠加到 2 层 "
+      "{effects.0}",
+      "击杀后： {effects.0} 至多 {effects.2-displayname} 持续 {effects.1-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -186,6 +187,28 @@
     "effectDetailsEn": [
       "+30% Projectile Speed/Beam Length",
       "On Kill:\n+30% Projectile Speed/Beam Length for 10s. Stacks up to 2x."
+    ],
+    "effects": [
+      {
+        "stat": "projectile-speed-and-beam-length",
+        "displayName": "投射物速度/光束长度",
+        "value": 30,
+        "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 10,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "max-projectile-speed-and-beam-length",
+        "displayName": "最大投射物五毒/光束长度",
+        "value": 60,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

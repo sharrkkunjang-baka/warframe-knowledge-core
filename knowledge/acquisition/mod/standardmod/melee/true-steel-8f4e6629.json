@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "criticalchancemod",
+        "heavyattackmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/WeaponCritChanceMod",
     "maxRank": 5,
     "effectDetails": [
-      "+120% 暴率（重击时 x2）"
+      "{effects.0}"
     ],
     "rarity": "Common",
     "polarity": "madurai",
@@ -960,6 +962,14 @@
     },
     "effectDetailsEn": [
       "+120% Critical Chance (x2 for Heavy Attacks)"
+    ],
+    "effects": [
+      {
+        "stat": "critical-chance",
+        "displayName": "暴率（重击时×2）",
+        "value": 120,
+        "unit": "%"
+      }
     ]
   }
 ]

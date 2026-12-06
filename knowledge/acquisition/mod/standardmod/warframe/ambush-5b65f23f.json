@@ -10,13 +10,17 @@
       "category": "mod",
       "categoryRefs": [
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "damagemod",
+        "stealthmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/GhostAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "当幽灵的隐身破除时，阴影的拥有者将 +240% 武器伤害 持续 3 秒"
+      "解除阴影提供的隐身后： 为主人 {effects.0.amount} 持续 {effects.1-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -106,6 +110,21 @@
     },
     "effectDetailsEn": [
       "When Ghost invisibility is broken, Shade's owner is granted +240% Weapon Damage for 3s."
+    ],
+    "effects": [
+      {
+        "stat": "great-damage",
+        "displayName": "武器伤害（独立乘区）",
+        "value": 240,
+        "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 3,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

@@ -13,9 +13,16 @@ const INDEX_PATH = path.join(RESOURCE_ROOT, 'categories.json')
 function readJson(file) { return JSON.parse(fs.readFileSync(file, 'utf8')) }
 const INDEX = fs.existsSync(INDEX_PATH) ? readJson(INDEX_PATH) : { resources: [] }
 const ENTRIES = INDEX.resources.map(item => readJson(path.join(RESOURCE_ROOT, ...item.file.split('/'))))
-const RESOURCE_ALIASES = readJson(path.join(ROOT, 'knowledge', 'facts', 'aliases.json')).resources || {}
-function resourceAliases(entry) { return [...new Set([...(entry.aliases || []), ...(RESOURCE_ALIASES[entry.subject.canonical] || [])])] }
-const REGISTRY = createRegistry(ENTRIES.map(entry => ({ id: entry.id, canonical: entry.subject.canonical, displayName: entry.subject.displayName, aliases: resourceAliases(entry), entry })))
+const { getAliasSnapshot } = require('./slang-alias-store')
+let resourceSnapshot, REGISTRY
+function resourceAliases(entry) { return resourceSnapshot.facts.resources?.[entry.subject.canonical] || [] }
+function refreshResourceAliases() {
+  const next = getAliasSnapshot({ coreRoot: ROOT })
+  if (next === resourceSnapshot) return
+  resourceSnapshot = next
+  REGISTRY = createRegistry(ENTRIES.map(entry => ({ id: entry.id, canonical: entry.subject.canonical, displayName: entry.subject.displayName, aliases: resourceAliases(entry), entry })))
+}
+refreshResourceAliases()
 const COLLECTIONS = Object.freeze({
   '环形装置': entry => / Toroid$/i.test(entry.subject.canonical),
   '环型装置': entry => / Toroid$/i.test(entry.subject.canonical),
@@ -85,6 +92,7 @@ function renderRoute(entry) {
   return applyTemplate(method.template, { ...variables, resourceName })
 }
 function resolveResource(query) {
+  refreshResourceAliases()
   const direct = REGISTRY.get(query)?.entry || null
   if (direct?.reviewStatus === 'approved') return direct
   const normalized = String(query || '').normalize('NFKC').trim().toLowerCase()

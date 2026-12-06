@@ -12,7 +12,8 @@
         "driftmod",
         "exilusmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "aurastrengthmod"
       ]
     },
     "maxRank": 5,
@@ -27,6 +28,12 @@
         "stat": "aura-effectiveness",
         "displayName": "自身光环数值",
         "value": 15,
+        "unit": "%"
+      },
+      {
+        "stat": "aura-effectiveness",
+        "displayName": "光环效果",
+        "value": 22.5,
         "unit": "%"
       }
     ],
@@ -205,9 +212,9 @@
       }
     },
     "effectDetails": [
-      "全队光环 +15% 效果",
-      "全队增强后的光环对自身额外 +15% 效果",
-      "二者为乘算 自身实际享受 +22.5% 光环效果"
+      "全队光环 {effects.0.amount} 效果",
+      "全队增强后的光环对自身额外 {effects.1.amount} 效果",
+      "二者为乘算 自身实际享受 {effects.2}"
     ],
     "effectDetailsEn": [
       "Squad benefits +15% more from Auras",

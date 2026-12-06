@@ -14,7 +14,8 @@
       "categoryRefs": [
         "pvpmod",
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "trackingmod"
       ]
     },
     "maxRank": 3,
@@ -23,8 +24,8 @@
     "pvpSlot": "Melee",
     "tradable": true,
     "effectDetails": [
-      "当装备近战武器时，处于空中时锁定 +5 米内的目标 ",
-      "-100% 导引伤害"
+      "当装备近战武器时，处于空中时锁定 {effects.0.amount}内的目标 ",
+      "{effects.1}"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -53,14 +54,14 @@
     ],
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "当装备近战武器时，处于空中时锁定 +5 米内的目标 ",
+        "stat": "targeting-range",
+        "displayName": "索敌范围",
         "value": 5,
-        "unit": ""
+        "unit": "米"
       },
       {
-        "stat": "effect-2",
-        "displayName": "-100% 导引伤害",
+        "stat": "channeling-damage",
+        "displayName": "导引伤害",
         "value": -100,
         "unit": "%"
       }

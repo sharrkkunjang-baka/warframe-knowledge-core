@@ -11,14 +11,18 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "durationmod",
+        "teleportmod"
       ],
       "officialUniqueName": "/Lotus/Powersuits/Ninja/TeleportToAugmentCard"
     },
     "officialUniqueName": "/Lotus/Powersuits/Ninja/TeleportToAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "瞬移强化：施放瞬移可将跑酷 提高 30% 持续时间 12 秒 施放瞬移处决目标可将烟幕持续时间延长 5 秒 瞬移的灭骸之刃处决可完全恢复持续时间 "
+      "瞬移强化：施放瞬移可将跑酷 提高 {effects.0}时间 {effects.1-displayname} 施放瞬移处决目标可将烟幕持续时间延长 {effects.2-displayname} 瞬移的灭骸之刃处决可完全恢复持续时间"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -170,6 +174,29 @@
     },
     "effectDetailsEn": [
       "Teleport Augment: Using Teleport increases Parkour Velocity by 30% for 12s. Executing a target with Teleport extends Smoke Screen's duration by 5s. Teleport Mercy Kills fully refresh the duration."
+    ],
+    "effects": [
+      {
+        "stat": "ability-duration",
+        "displayName": "持续",
+        "value": 30,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 12,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 5,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

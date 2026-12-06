@@ -10,13 +10,18 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "roboticmod",
+        "statusapplicationmod",
+        "cooldownmod",
+        "trackingmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/CoolantLeak",
     "maxRank": 3,
     "effectDetails": [
-      "当附近有多个敌人时，释放一个范围 10 米的 冰冻爆炸 叠加 3 层异况 冷却为 10 秒"
+      "每{effects.2-displayname}秒 若{effects.3-displayname}范围内的敌人数量不少于{effects.4.value}个时",
+      "立刻对 {effects.0-displayname} 内的敌人造成 {effects.1-displayname} 层{冰冻伤害图标}异况"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -222,6 +227,43 @@
     },
     "effectDetailsEn": [
       "Unleashes a 10m radial blast of Cold when multiple enemies are nearby. Add 3 stacks. 10s cooldown."
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "范围",
+        "value": 10,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "status-stack",
+        "displayName": "异况层数",
+        "value": 3,
+        "unit": "层",
+        "mode": "none"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 10,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "check-range",
+        "displayName": "检测范围",
+        "value": 10,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "minimum-enemy-count-required",
+        "displayName": "最低所需敌人数量",
+        "value": 2,
+        "unit": "名",
+        "mode": "none"
+      }
     ]
   }
 ]

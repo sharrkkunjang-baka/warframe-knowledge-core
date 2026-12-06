@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "damagemod",
+        "meleedamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/WeaponDamageIfVictimProcActive",
     "maxRank": 5,
     "effectDetails": [
-      "命中时目标每有1种异况便 +80% 基伤"
+      "命中时：敌人每有1种异况就额外对其造成 {effects.0}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -669,6 +671,14 @@
     },
     "effectDetailsEn": [
       "+80% Melee Damage per Status Type affecting the target"
+    ],
+    "effects": [
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 80,
+        "unit": "%"
+      }
     ]
   }
 ]

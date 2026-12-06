@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "primemod",
-        "primarymod"
+        "primarymod",
+        "ammopickupmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/Expert/WeaponRifleConvertAmmoModExpert",
     "maxRank": 10,
     "effectDetails": [
-      "将拾取的次要武器弹药转换为 92% 弹药拾取 "
+      "拾取副手弹药时：将其转为{effects.0-displayname}的步枪弹药"
     ],
     "rarity": "Legendary",
     "polarity": "naramon",
@@ -149,6 +150,15 @@
     },
     "effectDetailsEn": [
       "Converts Secondary ammo pickups to 92% of Ammo Pick Up."
+    ],
+    "effects": [
+      {
+        "stat": "ammo-pickup",
+        "displayName": "弹药拾取",
+        "value": 92,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

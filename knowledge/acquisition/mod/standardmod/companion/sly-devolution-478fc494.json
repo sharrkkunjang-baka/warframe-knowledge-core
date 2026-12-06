@@ -10,13 +10,20 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastmod",
+        "vulpaphylamod",
+        "slyvulpaphylamod",
+        "exclusivemod",
+        "invulnerabilitymod",
+        "revivemod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/CreaturePets/CreaturePrecepts/VulpineInfestedCatbrowRespawn",
     "maxRank": 3,
     "effectDetails": [
-      "倒地后化为幼体形态，并在 30 秒后恢复其真实形态 主人的击杀会使敌人对战甲的命中率降低 20% 持续 8 秒"
+      "{effects.1}",
+      "倒地后：在恢复之前变为守护 主人击杀后在 {effects.2-displayname}内 {effects.0}"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -89,6 +96,10 @@
                 "revisionId": 2696222,
                 "section": "Acquisition",
                 "excerpt": "Sly Devolution is automatically acquired upon obtaining a Sly Vulpaphyla ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Sly Vulpaphyla"
               }
             }
           ],
@@ -171,6 +182,29 @@
     },
     "effectDetailsEn": [
       "Devolves into its larval form when downed and regains its true form after 30s. Your kills reduce enemy accuracy against Warframes by 20% for 8s."
+    ],
+    "effects": [
+      {
+        "stat": "invulnerability-chance",
+        "displayName": "免伤几率",
+        "value": 20,
+        "unit": "%",
+        "mode": "remove"
+      },
+      {
+        "stat": "revive-time",
+        "displayName": "同伴恢复时间",
+        "value": 30,
+        "unit": "秒",
+        "mode": "remove"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "增益持续",
+        "value": 8,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Warframe/AvatarHolsterDamageMod",
     "maxRank": 10,
     "effectDetails": [
-      "装备时： +165% 伤害 持续 3 秒"
+      "装备时： {effects.0} 持续 {effects.1-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -283,6 +284,21 @@
     },
     "effectDetailsEn": [
       "On Equip:\n+165% Damage for 3s"
+    ],
+    "effects": [
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 165,
+        "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 3,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

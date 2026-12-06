@@ -11,13 +11,17 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "elementaldamagemod",
+        "toxindamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Saryn/WeaponPoisonAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "剧毒鞭笞强化：每次击杀敌人都会产生一片范围 5 米的毒雾，每秒造成 300 毒素伤害 持续 12 秒 近战击杀将造成双倍的伤害"
+      "剧毒鞭笞强化：每次击杀敌人都会产生一片范围 {effects.0-displayname}的毒雾，每秒造成 {effects.1} 持续 {effects.2-displayname} 近战击杀将造成双倍的伤害"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -211,6 +215,29 @@
     },
     "effectDetailsEn": [
       "Toxic Lash Augment: Create 5m toxic clouds, dealing 300 Toxin Damage/s for 12s with every kill. Damage is twice as strong for Melee kills."
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 5,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "toxin-damage",
+        "displayName": "{毒素伤害图标}伤害",
+        "value": 300,
+        "unit": "",
+        "mode": "none"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 12,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "rangemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Rhino/RadialBlastAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "战吼强化：战吼增加 40% 范围 对 25 米范围内的敌人造成击倒和 5 层的 穿刺异况"
+      "战吼强化：战吼增加 {effects.0} 对 {effects.1-displayname}范围内的敌人造成击倒和 {effects.2-displayname}的 穿刺异况"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -222,6 +225,29 @@
     },
     "effectDetailsEn": [
       "Roar Augment: Roar gains +40% range. Enemies within 25m are knocked down and suffer 5 stacks of 穿刺Puncture Status."
+    ],
+    "effects": [
+      {
+        "stat": "ability-range",
+        "displayName": "范围",
+        "value": 40,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 25,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "stack-count",
+        "displayName": "层数",
+        "value": 5,
+        "unit": "层",
+        "mode": "none"
+      }
     ]
   }
 ]

@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "parazonmod",
-        "standardmod"
+        "standardmod",
+        "scanningmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/DataSpike/Potency/GainAntivirusAndSpeedOnUseMod",
     "maxRank": 3,
     "effectDetails": [
-      "获得 10% 查杀进度和 25% 几率掉落杀毒 Mod"
+      "处决I系玄骸时：{effects.0} 且有 {effects.1}掉落杀毒 Mod"
     ],
     "rarity": "Rare",
     "polarity": "universal",
@@ -148,6 +149,21 @@
     },
     "effectDetailsEn": [
       "Gain 10% Disinfection and 25% chance to drop an Antivirus mod"
+    ],
+    "effects": [
+      {
+        "stat": "scan-progress",
+        "displayName": "查杀进度",
+        "value": 10,
+        "unit": "%"
+      },
+      {
+        "stat": "chance",
+        "displayName": "几率",
+        "value": 25,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

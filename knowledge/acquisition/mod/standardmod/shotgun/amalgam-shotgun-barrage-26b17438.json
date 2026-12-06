@@ -10,14 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "shotgunmod",
-        "standardmod"
+        "standardmod",
+        "fireratemod",
+        "revivemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/DualSource/Shotgun/ShotgunMedicMod",
     "maxRank": 5,
     "effectDetails": [
-      "+85% 射速",
-      "+45% 复活速度"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -104,6 +106,20 @@
     "effectDetailsEn": [
       "+85% Fire Rate",
       "+45% Revive Speed"
+    ],
+    "effects": [
+      {
+        "stat": "fire-rate",
+        "displayName": "射速",
+        "value": 85,
+        "unit": "%"
+      },
+      {
+        "stat": "revive-speed",
+        "displayName": "复活速度",
+        "value": 45,
+        "unit": "%"
+      }
     ]
   }
 ]

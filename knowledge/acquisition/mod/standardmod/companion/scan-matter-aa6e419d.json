@@ -10,13 +10,18 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "roboticmod",
+        "sentinelmod",
+        "oxylusmod",
+        "exclusivemod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/LocateResources",
     "maxRank": 3,
     "effectDetails": [
-      "显示 60 米范围内的资源箱和矿床 每 3 秒自动破坏资源箱并收集资源 "
+      "{effects.0}",
+      "每 {effects.1-displayname}破坏资源箱并收集资源"
     ],
     "rarity": "Common",
     "polarity": "penjaga",
@@ -89,6 +94,10 @@
                 "revisionId": 2787377,
                 "section": "Acquisition",
                 "excerpt": "Scan Matter is automatically acquired upon obtaining Oxylus ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Oxylus"
               }
             }
           ],
@@ -160,6 +169,22 @@
     },
     "effectDetailsEn": [
       "Reveals resource containers and mineral deposits within 60m. Automatically breaks containers and collects resources every 3s."
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "物品/矿物雷达",
+        "value": 60,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "trigger-interval",
+        "displayName": "触发间隔",
+        "value": 3,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

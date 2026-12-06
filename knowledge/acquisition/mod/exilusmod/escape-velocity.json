@@ -12,7 +12,10 @@
         "exilusmod",
         "warframemod",
         "standardmod",
-        "syndicatemod"
+        "syndicatemod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "movementspeedmod"
       ],
       "officialUniqueName": "/Lotus/Powersuits/AntiMatter/WormHoleAugmentCard"
     },
@@ -20,19 +23,20 @@
     "effects": [
       {
         "stat": "ally-speed",
-        "displayName": "穿过虫洞的队友速度",
+        "displayName": "移速",
         "value": 50,
-        "unit": "%"
+        "unit": "%",
+        "mode": "none"
       },
       {
         "stat": "effect-duration",
-        "displayName": "效果持续时间",
+        "displayName": "效果持续",
         "value": 7,
         "unit": "秒"
       }
     ],
     "effectDetails": [
-      "虫洞强化：穿过虫洞的队友获得 50% 速度加成 持续 7 秒"
+      "穿过传送门的玩家移速提升 {effects.0-displayname} 持续 {effects.1.value} {effects.1.unit}"
     ],
     "prerequisites": [],
     "methodRefs": [

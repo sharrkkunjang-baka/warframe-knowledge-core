@@ -6,18 +6,22 @@
     "title": "穿刺抛体",
     "subject": {
       "canonical": "Piercing Navigator",
-      "displayName": "穿刺抛体",
+      "displayName": "{{穿刺伤害图标}伤害图标}抛体",
       "category": "mod",
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "criticalchancemod",
+        "punchthroughmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Ranger/RangerControlAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "导向拋体强化：每次命中增加投射物 10% 的暴率，最高达到50%  +3 投射物穿透效果 "
+      "导向拋体强化：每次命中增加投射物 {effects.0-displayname} 的暴率，最高达到{effects.1-displayname}  {effects.2.amount} 投射物穿透效果"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -62,7 +66,7 @@
         "identity": {
           "officialUniqueName": "/Lotus/Powersuits/Ranger/RangerControlAugmentCard",
           "canonical": "Piercing Navigator",
-          "displayName": "穿刺抛体",
+          "displayName": "{{穿刺伤害图标}伤害图标}抛体",
           "maxRank": 3,
           "variant": "standard",
           "typeFolder": "warframe"
@@ -222,6 +226,28 @@
     },
     "effectDetailsEn": [
       "Navigator Augment: Each hit increases the projectile's Critical Chance by 10% up to a max of 50%.\n+3 Projectile Punch Through."
+    ],
+    "effects": [
+      {
+        "stat": "critical-chance",
+        "displayName": "暴率",
+        "value": 10,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "critical-chance",
+        "displayName": "暴率",
+        "value": 50,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "punch-through",
+        "displayName": "穿透",
+        "value": 3,
+        "unit": ""
+      }
     ]
   }
 ]

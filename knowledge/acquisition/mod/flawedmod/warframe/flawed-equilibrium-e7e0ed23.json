@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "flawedmod",
-        "warframemod"
+        "warframemod",
+        "energymaxmod",
+        "healingmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Warframe/Beginner/AvatarPickupBonusModBeginner",
     "maxRank": 3,
     "effectDetails": [
-      "拾取生命球额外 +32% 能量 拾取能量球额外 +32% 生命 "
+      "拾取生命球额外 {effects.0} 拾取能量球额外 {effects.1.amount} 生命"
     ],
     "rarity": "Uncommon",
     "polarity": "naramon",
@@ -91,6 +93,20 @@
     },
     "effectDetailsEn": [
       "Health pickups give +32% Energy. Energy pickups give +32% Health."
+    ],
+    "effects": [
+      {
+        "stat": "energy",
+        "displayName": "能量",
+        "value": 32,
+        "unit": "%"
+      },
+      {
+        "stat": "energy-orb-to-health",
+        "displayName": "能量球恢复生命比例",
+        "value": 32,
+        "unit": "%"
+      }
     ]
   }
 ]

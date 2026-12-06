@@ -10,13 +10,18 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "roboticmod",
+        "sentinelmod",
+        "nautilusmod",
+        "exclusivemod",
+        "cooldownmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/GatherEnemies",
     "maxRank": 5,
     "effectDetails": [
-      "鹦鹉螺把目标范围 30 米内的敌人强行聚集以便于瞄准 冷却 15 秒"
+      "每{effects.1-displayname}将 {effects.0-displayname} 内的敌人在 {effects.2-displayname} 内持续聚到主人面前5米处"
     ],
     "rarity": "Common",
     "polarity": "penjaga",
@@ -89,6 +94,10 @@
                 "revisionId": 2780745,
                 "section": "Acquisition",
                 "excerpt": "Cordon is automatically acquired upon obtaining Nautilus or Nautilus Prime ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Nautilus or Nautilus Prime"
               }
             }
           ],
@@ -138,6 +147,29 @@
     },
     "effectDetailsEn": [
       "Nautilus forces enemies within 30m of the target into clusters for easier targeting. Cooldown: 15s."
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 30,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 15,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-duration",
+        "displayName": "效果持续",
+        "value": 1,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

@@ -1,0 +1,100 @@
+{
+  "id": "knowledge.acquisition.resource.crisma-toroid",
+  "kind": "knowledge",
+  "module": "acquisition",
+  "title": "Crisma Toroid",
+  "subject": {
+    "canonical": "Crisma Toroid",
+    "displayName": "圣油环型装置",
+    "category": "resource",
+    "officialUniqueName": "/Lotus/Types/Gameplay/Venus/Resources/ArachnoidCamperItem",
+    "categoryRefs": [
+      "resource-current-wiki"
+    ],
+    "roleTags": [
+      "resource",
+      "exchange-token",
+      "standing-turn-in"
+    ]
+  },
+  "aliases": [
+    "圣油环形装置"
+  ],
+  "prerequisites": [],
+  "methodRefs": [],
+  "resourceAcquisition": {
+    "generated": {
+      "officialUniqueName": "/Lotus/Types/Gameplay/Venus/Resources/ArachnoidCamperItem",
+      "canonical": "Crisma Toroid",
+      "displayName": "圣油环型装置",
+      "localizationStatus": "official-zh",
+      "semanticKinds": [
+        "resource"
+      ],
+      "evidence": [],
+      "routing": {
+        "category": "resource-current-wiki",
+        "variables": {
+          "resourceName": "圣油环型装置"
+        },
+        "methods": [
+          {
+            "type": "enemy-drop",
+            "sourceEntityId": "enemy.profit-taker-orb",
+            "locationId": "landscape.orb-vallis",
+            "hideProbability": true,
+            "requirements": {
+              "type": "none"
+            },
+            "reviewStatus": "approved"
+          }
+        ],
+        "status": "compiled"
+      }
+    },
+    "manual": {
+      "tips": [],
+      "tipKeywords": [],
+      "routingOverride": {
+        "category": "resource-current-wiki",
+        "variables": {
+          "resourceName": "圣油环型装置"
+        },
+        "methods": [
+          {
+            "type": "enemy-drop",
+            "sourceEntityId": "enemy.profit-taker-orb",
+            "locationId": "landscape.orb-vallis",
+            "hideProbability": true,
+            "requirements": {
+              "type": "none"
+            },
+            "reviewStatus": "approved"
+          }
+        ],
+        "status": "compiled"
+      },
+      "reviewedBy": [
+        "de-public-export-and-current-wiki-audit"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "url": "https://github.com/WFCD/warframe-items",
+      "label": "warframe-items / Warframe Public Export"
+    }
+  ],
+  "gameVersion": "current",
+  "updatedAt": "2026-07-14",
+  "reviewStatus": "approved",
+  "reviewedBy": [
+    "de-public-export-and-current-wiki-audit"
+  ],
+  "summary": "圣油环型装置的资源身份与获取证据 ",
+  "tags": [
+    "acquisition",
+    "resource",
+    "official-generated"
+  ]
+}

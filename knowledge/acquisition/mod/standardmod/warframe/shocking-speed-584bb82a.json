@@ -6,18 +6,22 @@
     "title": "电击加速",
     "subject": {
       "canonical": "Shocking Speed",
-      "displayName": "电击加速",
+      "displayName": "{电击伤害图标}加速",
       "category": "mod",
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "elementaldamagemod",
+        "electricitydamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Volt/SpeedAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "加速强化：在加速的效果下移动时，3 米范围内的敌人将受到 300 电击伤害并必定触发 "
+      "加速强化：在加速的效果下移动时，{effects.0-displayname}范围内的敌人将受到 {effects.1}并必定触发"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -62,7 +66,7 @@
         "identity": {
           "officialUniqueName": "/Lotus/Powersuits/Volt/SpeedAugmentCard",
           "canonical": "Shocking Speed",
-          "displayName": "电击加速",
+          "displayName": "{电击伤害图标}加速",
           "maxRank": 3,
           "variant": "standard",
           "typeFolder": "warframe"
@@ -233,6 +237,22 @@
     },
     "effectDetailsEn": [
       "Speed Augment: While moving under the effects of Speed, enemies within 3m will take 300 Electricity Damage with guaranteed Status effect."
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 3,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "electricity-damage",
+        "displayName": "电击伤害",
+        "value": 300,
+        "unit": "",
+        "mode": "none"
+      }
     ]
   }
 ]

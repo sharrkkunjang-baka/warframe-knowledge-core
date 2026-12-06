@@ -2,6 +2,7 @@
 
 const { normalizeRequirements, renderRequirements, exchangeRequirementIssues, collectCurrencyBoosterDiagnostics } = require('./acquisition-protocol')
 const { displayEntityName } = require('./entities')
+const { collapseEidolonOutcomes } = require('./eidolon-acquisition')
 
 function methodIdentity(method) {
   return JSON.stringify({
@@ -149,7 +150,7 @@ function structuredMethods(methods, registries) {
     ].filter(Boolean)
     output[existingIndex] = { ...existing, provenanceAlternatives: alternatives }
   }
-  return output
+  return collapseEidolonOutcomes(output)
 }
 
 function normalizeRoute(route = {}) {

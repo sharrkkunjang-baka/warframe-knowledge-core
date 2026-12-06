@@ -10,14 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "crowdcontrolmod",
+        "blockingmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Warframe/AvatarParryReflectMod",
     "maxRank": 5,
     "effectDetails": [
-      "+40% 几率在格挡时让敌人失衡",
-      "+10% 几率在格挡时击晕敌人"
+      "{effects.0.amount} 几率在格挡时让敌人失衡",
+      "{effects.1.amount} 几率在格挡时击晕敌人"
     ],
     "rarity": "Uncommon",
     "polarity": "vazarin",
@@ -302,6 +304,20 @@
     "effectDetailsEn": [
       "+40% chance to Stagger on Block",
       "+10% chance to Stun on Block"
+    ],
+    "effects": [
+      {
+        "stat": "trigger-chance",
+        "displayName": "触发几率",
+        "value": 40,
+        "unit": "%"
+      },
+      {
+        "stat": "trigger-chance",
+        "displayName": "触发几率",
+        "value": 10,
+        "unit": "%"
+      }
     ]
   }
 ]

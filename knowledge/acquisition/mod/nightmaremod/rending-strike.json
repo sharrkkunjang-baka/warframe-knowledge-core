@@ -12,7 +12,10 @@
         "nightmaremod",
         "damagemod",
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "physicaldamagemod",
+        "slashdamagemod",
+        "puncturedamagemod"
       ]
     },
     "maxRank": 3,
@@ -22,13 +25,13 @@
         "stat": "slash-damage",
         "value": 60,
         "unit": "%",
-        "displayName": "切割伤害"
+        "displayName": "{切割伤害图标}伤害"
       },
       {
         "stat": "puncture-damage",
         "value": 80,
         "unit": "%",
-        "displayName": "穿刺伤害"
+        "displayName": "{穿刺伤害图标}伤害"
       }
     ],
     "prerequisites": [],
@@ -186,8 +189,8 @@
       }
     },
     "effectDetails": [
-      "+60% 穿刺穿刺伤害",
-      "+80% 穿刺穿刺伤害"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "effectDetailsEn": [
       "+60% 切割Slash",

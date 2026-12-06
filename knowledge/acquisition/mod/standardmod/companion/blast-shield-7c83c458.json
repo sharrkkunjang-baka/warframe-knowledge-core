@@ -10,13 +10,19 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "roboticmod",
+        "moamod",
+        "shieldmod",
+        "trackingmod",
+        "physicaldamagemod",
+        "impactdamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/MoaPets/MoaPetPrecept/MoaChargePrecept",
     "maxRank": 5,
     "effectDetails": [
-      "过载护盾增加 3000 飞跃冲向 10 米内的一名敌人，造成 30 点冲击伤害并击退 5 米内的其他敌人，同时重置过载护盾 "
+      "获得 {effects.0} 并冲向 {effects.1}内的敌人 冲刺结束后对 {effects.3} 内的敌人造成 {effects.2} 与击倒 并刷新先前获得的过载护盾"
     ],
     "rarity": "Common",
     "polarity": "penjaga",
@@ -89,6 +95,10 @@
                 "revisionId": 2791534,
                 "section": "Acquisition",
                 "excerpt": "Blast Shield is automatically acquired upon obtaining a MOA built with the Nychus Model ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#moa-assembly",
+              "variables": {
+                "partCanonical": "Nychus Model"
               }
             }
           ],
@@ -237,6 +247,36 @@
     },
     "effectDetailsEn": [
       "Overshields increased by +3000. Leap at an enemy within 10m dealing 30 冲击Impact Damage and knocking down other enemies within 5m and resets Overshields."
+    ],
+    "effects": [
+      {
+        "stat": "overloaded-shields",
+        "displayName": "过载护盾",
+        "value": 3000,
+        "unit": "点",
+        "mode": "none"
+      },
+      {
+        "stat": "check-range",
+        "displayName": "检测范围",
+        "value": 10,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "flat-impact-damage",
+        "displayName": "{冲击伤害图标}伤害",
+        "value": 30,
+        "unit": "点",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 5,
+        "unit": "米",
+        "mode": "none"
+      }
     ]
   }
 ]

@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "damagemod",
+        "abilityaugmentmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Fairy/FairyDisablePassiveMod",
     "maxRank": 3,
     "effectDetails": [
-      "取消剃刀之翼的吸取效果 在空中时，受到的伤害减少 40% "
+      "取消剃刀之翼的吸取效果 在空中时，受到的伤害减少 {effects.0-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -200,6 +203,15 @@
     },
     "effectDetailsEn": [
       "Disable vacuum in Razorwing. Reduced Damage by 40% while Airborne."
+    ],
+    "effects": [
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 40,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

@@ -10,13 +10,30 @@
       "category": "mod",
       "categoryRefs": [
         "plexusmod",
-        "standardmod"
+        "standardmod",
+        "railjackbattlemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Railjack/Abilities/CrewShipAttractorAbilityCard",
     "maxRank": 5,
     "effectDetails": [
-      "漩涡能吸收来袭的伤害，并可以引爆来释放伤害"
+      "在前方创造 {effects.0-displayname}漩涡吸收周围 {effects.1-displayname}内的任何子弹的伤害",
+      "结束或再次按下将引爆，对范围内敌人造成伤害"
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 70,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-duration",
+        "displayName": "漩涡持续",
+        "value": 8,
+        "unit": "秒"
+      }
     ],
     "rarity": "Uncommon",
     "polarity": "universal",

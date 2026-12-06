@@ -10,13 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/Event/CorpusArena/PentaCorpusArenaMod",
     "maxRank": 5,
     "effectDetails": [
-      "榴弹会系上 9 米内的 5 名敌人 "
+      "榴弹直接命中不再造成伤害",
+      "榴弹着地时不爆炸 而是是粘在物体表面延迟 {effects.2-displayname}后爆炸",
+      "延迟引爆期间束缚 {effects.0-displayname}内的 {effects.1-displayname}敌人"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -742,6 +745,29 @@
     },
     "effectDetailsEn": [
       "Grenades tether up to 5 enemies from 9m away."
+    ],
+    "effects": [
+      {
+        "stat": "target-count",
+        "displayName": "目标数量",
+        "value": 9,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "enemy-count",
+        "displayName": "敌人数量",
+        "value": 5,
+        "unit": "名",
+        "mode": "none"
+      },
+      {
+        "stat": "delay",
+        "displayName": "延迟爆炸秒数",
+        "value": 10,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

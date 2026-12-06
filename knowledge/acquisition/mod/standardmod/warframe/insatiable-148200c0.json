@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "strengthmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Infestation/InfestPodsAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "贪婪强化：Nidus 在感染范围内时 60% 几率获得额外突变适性叠层 此几率的基础数值可通过强度来提升，当此数值超过 100% 时叠层可多次叠加 "
+      "贪婪强化：Nidus 在感染范围内时 {effects.0-displayname} 几率获得额外突变适性叠层 此几率的基础数值可通过强度来提升，当此数值超过 {effects.1-displayname} 时叠层可多次叠加"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -212,6 +215,22 @@
     },
     "effectDetailsEn": [
       "Ravenous Augment: Nidus has a chance for additional Mutation stacks while in the infestation. The base 60% chance increases with power strength, and multiple stacks are possible above 100%."
+    ],
+    "effects": [
+      {
+        "stat": "trigger-chance",
+        "displayName": "触发几率",
+        "value": 60,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "ability-strength",
+        "displayName": "强度",
+        "value": 100,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

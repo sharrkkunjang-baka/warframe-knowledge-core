@@ -10,13 +10,21 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastmod",
+        "kubrowmod",
+        "raksakubrowmod",
+        "exclusivemod",
+        "shieldmod",
+        "cooldownmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/KubrowPetPrecepts/KubrowShieldPrecept",
     "maxRank": 5,
     "effectDetails": [
-      "库狛会保护它的主人，它会用自己最大护盾的 30% 来为自己和主人恢复护盾，并将其护盾恢复速度加到其主人身上 持续 3 秒"
+      "战甲护盾未满时：为野兽与战甲恢复相当于野兽最大护盾 {effects.0.value}{effects.0.unit} 的护盾",
+      "随后再恢复各自最大护盾的 {effects.0.value}{effects.0.unit}",
+      "并将野兽的护盾恢复速度共享给战甲，持续 {effects.1-displayname}；冷却 {effects.2-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -89,6 +97,10 @@
                 "revisionId": 2728529,
                 "section": "Acquisition",
                 "excerpt": "Protect is automatically acquired upon obtaining a Raksa Kubrow ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Raksa Kubrow"
               }
             },
             {
@@ -363,6 +375,29 @@
     },
     "effectDetailsEn": [
       "The kubrow comes to the defense of its master, replenishing both of their shields by 30% of its maximum shields and adding its shield regeneration rate to its master's for 3s."
+    ],
+    "effects": [
+      {
+        "stat": "shields",
+        "displayName": "护盾",
+        "value": 15,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "增益持续",
+        "value": 3,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": "5",
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

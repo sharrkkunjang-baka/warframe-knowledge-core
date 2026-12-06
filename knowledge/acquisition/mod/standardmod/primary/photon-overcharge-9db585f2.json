@@ -10,14 +10,18 @@
       "category": "mod",
       "categoryRefs": [
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "criticaldamagemod",
+        "lootmod",
+        "energyrecoverymod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Nightwave/GlaxionNightwaveMod",
     "maxRank": 5,
     "effectDetails": [
-      "+90% 暴伤",
-      "击杀或助攻时：敌人被击杀后身上的每层 冰冻异况会使其有 2% 几率掉落能量球 "
+      "{effects.0}",
+      "击杀或助攻时：敌人被击杀后身上的每层 冰冻异况会使其有 {effects.1-displayname} 几率掉落能量球"
     ],
     "rarity": "Rare",
     "polarity": "vazarin",
@@ -193,6 +197,21 @@
     "effectDetailsEn": [
       "+90% Critical Damage",
       "On Kill or Assist: Slain enemies have a 2% chance to drop an Energy Orb per Cold Status affecting them."
+    ],
+    "effects": [
+      {
+        "stat": "critical-damage",
+        "displayName": "暴伤",
+        "value": 90,
+        "unit": "%"
+      },
+      {
+        "stat": "trigger-chance",
+        "displayName": "触发几率",
+        "value": 2,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

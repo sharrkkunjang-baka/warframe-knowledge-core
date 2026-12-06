@@ -1,5 +1,6 @@
 'use strict'
 const { normalizeCambionCycleText } = require('./cambion-cycles')
+const { renderEidolonSource } = require('./eidolon-acquisition')
 
 const { isRailjackCacheSource, railjackCacheObjective } = require('./railjack-cache-acquisition')
 
@@ -544,6 +545,12 @@ function assassinationSourceLabel(method, source, options = {}) {
   return [planet, node, source].filter(Boolean).join('')
 }
 
+function isDescendiaMethod(method) {
+  return method.missionTypeId === 'mission-type.the-descendia'
+    || ['activity.the-descendia', 'acquisition-source.roathes-oblivion'].includes(method.locationId)
+    || [method.sourceCanonical, method.sourceDisplayName].some(name => /\bDescendia\b|沉沦之地/i.test(name || ''))
+}
+
 function renderStructuredMethod(method, options = {}) {
   const variables = method.variables || {}
   const rewardQuantity = Array.isArray(method.quantityRange) && method.quantityRange.length === 2
@@ -559,16 +566,40 @@ function renderStructuredMethod(method, options = {}) {
   const exchangeSource = npc ? `${location ? `${location}的` : ''}${npc}` : source
   const scopeName = componentScopeLabel(method, options)
   const prefix = scopeName ? `${scopeName}：` : ''
+  if (method.eidolonOutcomes?.length) return `${prefix}${renderEidolonSource(method, options)}`
   // 配方属于“合成”查询的数据，不是“刷”查询中的独立获取来源。
   if (method.type === 'recipe' || method.category === 'crafting') return null
+  // Upstream arcane tables encode Circuit stages as generic mission rewards.
+  // Normalize both that representation and localized equivalents before the
+  // generic probability formatter; existing visible-line dedup merges stages.
+  const rawRewardSource = String(method.sourceCanonical || '')
+  const normalCircuitStage = /^Duviri\/Endless:\s*Tier\s*\d+\s*\(Normal\)$/i.test(rawRewardSource)
+    || /^普通(?:无尽)?回廊第?\s*\d+\s*阶段奖励/.test(source)
+  if (normalCircuitStage) return '偶尔作为普通回廊阶段奖励'
+  const orphixReward = method.missionTypeId === 'mission-type.orphix'
+    || /Orphix|奥影/i.test(String(method.missionTypeCanonical || '') + String(method.missionTypeDisplayName || '') + rawRewardSource)
+    || /^(?:Veil\/Erato|Neptune\/Mammon's Prospect|Pluto\/Khufu Envoy|Venus\/Vesper Strait) \(Skirmish\), Rotation C$/i.test(rawRewardSource)
+  const rotation = String(method.rotation || rawRewardSource.match(/Rotation\s+([ABC])/i)?.[1] || '').toUpperCase()
+  if (orphixReward && rotation === 'C') return '九重天 奥影 任务C轮概率获得'
+  if (variables.weeklyRewardMode && isDescendiaMethod(method)) {
+    return `${prefix}${source}（第6、13层各1个，第20层3个）(概率)`
+  }
   if (method.type === 'market-purchase' || (!method.type && method.category === 'market')) return `${prefix}${source ? `在${source}购买` : '在商店购买'}`
-  // 无尽回廊走统一模板（与 Ash 卡面一致）：回廊是每周轮换，不能写成"第 N 周轮换可获取"，
-  // 也不该用"整套蓝图："当标签。
-  if (method.type === 'circuit-reward') return '全套：等待普通无尽回廊轮换，具体查询“灵化表”'
+  // 全套轮换仅适用于战甲；Mod 等物品来自奖励阶段，不是全套蓝图。
+  if (method.type === 'circuit-reward') {
+    const category = options.subjectCategory || method.category
+    if (category === 'mod') return '偶尔作为普通回廊阶段奖励'
+    if (['frame', 'warframe'].includes(category) || ['blueprint', 'components', 'component'].includes(method.scope)) return '全套：等待普通无尽回廊轮换，具体查询“灵化表”'
+    return method.prerequisite === 'steel-path' ? '有时作为钢铁回廊阶段奖励' : '偶尔作为普通回廊阶段奖励'
+  }
   if (method.type === 'dojo-research') {
     const explicitPresentation = String(variables.presentationText || '').trim()
     if (explicitPresentation) return `${prefix}${explicitPresentation}`
     return `${prefix}${source ? `在氏族道场「${source}」复制蓝图` : '在氏族道场研究并复制蓝图'}`
+  }
+  // 只有 Wiki/人工来源已明确标记为随同伴附送的方法才展示；专属兼容性不代表免费附送。
+  if (method.type === 'companion-included') {
+    return prefix + require('./companion-included-presentation').renderCompanionIncludedMethod(method)
   }
   if (method.type === 'included-with-equipment') {
     const equipmentOptions = (variables.equipmentOptions || []).filter(Boolean)
@@ -588,7 +619,13 @@ function renderStructuredMethod(method, options = {}) {
     )
     return `${prefix}${bountySource ? `完成${bountySource}获得` : method.type === 'heist-reward' ? '完成利润收割者抢劫获得' : '完成奥布山谷赏金获得'}`
   }
-  if (method.type === 'nightwave-offering') return `${prefix}在午夜电波商店轮换购买`
+  if (method.type === 'nightwave-offering') {
+    const credCost = variables.credCost
+    if (method.availability === 'weekly-rotation' && Number.isInteger(credCost) && credCost > 0) {
+      return `${prefix}午夜电波 → 货币兑换（每周轮换，上架时用 ${credCost} 枚当季午夜电波代币兑换）`
+    }
+    return `${prefix}在午夜电波商店轮换购买`
+  }
   // 午夜电波的「等级奖励」与商店轮换是两回事：自激奇点这类 Mod 只在某一期诺拉的混选里
   // 作为等级奖励出现（例如第 9 期等级 25），过期后只能等官方复刻，不能写成"在商店购买"。
   if (method.type === 'legacy-nightwave-reward') {
@@ -656,7 +693,7 @@ function renderStructuredMethod(method, options = {}) {
   if (method.type === 'reward-or-drop' && method.sourceKind === 'mission-reward') {
     const missionRewardSource = stripBountyRotationTerms(source)
     if (/赏金/.test(missionRewardSource)) return `${prefix}${missionRewardSource ? `${missionRewardSource}${/奖励$/.test(missionRewardSource) ? '' : '奖励'}` : '赏金结算奖励'}（概率）`
-    const chance = method.probability != null && method.probability !== '' && Number.isFinite(Number(method.probability)) && Number(method.probability) > 0 && Number(method.probability) <= 1 ? `（${Number((Number(method.probability) * 100).toFixed(4))}%）` : ''
+    const chance = method.probability != null && method.probability !== '' && Number.isFinite(Number(method.probability)) && Number(method.probability) > 0 && Number(method.probability) <= 1 ? `（${method.mergedMissionRewardRotations ? '各 ' : ''}${Number((Number(method.probability) * 100).toFixed(4))}%）` : ''
     if (/^Lua\/Circulus \(Survival\), Rotation C$/i.test(String(method.sourceCanonical || ''))) return `${prefix}月球联结生存每20分钟概率获得${chance}`
     const normalizedSource = missionRewardSource.replace(/[，,]\s*(?:轮次\s*)?([A-C])(?:轮)?/g, ' $1轮')
     return `${prefix}${normalizedSource ? `完成${normalizedSource}` : '完成指定任务'}概率获得${chance}`
@@ -681,6 +718,10 @@ function renderStructuredMethod(method, options = {}) {
     return `${prefix}\u51fb\u8d25${adversary || '\u5bf9\u624b'}\u6982\u7387\u83b7\u5f97`
   }
   if (method.type === 'enemy-drop') {
+    if (method.variables?.syndicateAssassin) {
+      const faction = method.factionDisplayName || (method.factionId ? (options.registries?.factions?.get?.(method.factionId)?.displayName || '') : '') || source || '指定集团'
+      return `${prefix}击杀任务中遭遇的${faction}的杀手（概率）`
+    }
     const bossTarget = assassinationSourceLabel(method, source, options)
     if (bossTarget) return `${prefix}${rewardKind}\u51fb\u8d25${bossTarget}${method.hideProbability ? '\u83b7\u5f97' : Number(method.chance) >= 1 ? '\u5fc5\u5b9a\u83b7\u5f97' : '\u6982\u7387\u83b7\u5f97'}${rewardSuffix}`
     const appearanceCondition = localizeAcquisitionText(variables.appearanceCondition || '')
@@ -697,6 +738,12 @@ function renderStructuredMethod(method, options = {}) {
     return `${prefix}${rewardKind}${source ? `击败${source}` : '击败指定敌人'}${missionContext}${method.hideProbability ? '获得' : Number(method.chance) >= 1 ? '必定获得' : '概率获得'}${rewardSuffix}`
   }
   if (method.type === 'mission-reward') {
+    const railjackPresentation=railjackRewardPresentation(method);
+    if(railjackPresentation)return prefix+rewardKind+railjackPresentation+rewardSuffix;
+    if(method.variables?.compactDefenseLocations?.length){
+      const chance=Number.isFinite(method.chance)?'（'+Number((method.chance*100).toFixed(4))+'%）':'（概率）';
+      return prefix+rewardKind+method.variables.compactDefenseLocations.join(' ')+ method.variables.compactMissionType+method.rotation+'轮'+chance+rewardSuffix;
+    }
     const rawSource = String(method.sourceCanonical || '')
     const { GRANUM_VOID_OBJECTIVE, granumVoidDisplayName } = require('./granum-void')
     const granumVoid = granumVoidDisplayName(method.missionTypeId || method.sourceEntityId || rawSource)
@@ -1108,7 +1155,81 @@ function collapseOpenWorldBountyStageMethods(methods) {
   return [...collapsed, ...passthrough]
 }
 
+
+// Presentation compaction keeps the reward roll, chance and conditions intact.
+function collapseDefenseLocations(methods) {
+  const groups=new Map(),output=[];
+  for(const method of methods || []) {
+    const raw=String(method.sourceCanonical || '');
+    const concrete=raw.match(/^([^/]+)\/(.+?)\s*\((Defense|Survival|Interception|Excavation)\),\s*Rotation\s+([ABC])$/i);
+    const defense=method.type==='mission-reward' && Boolean(concrete);
+    const rotation=String(method.rotation || raw.match(/Rotation\s+([ABC])/i)?.[1] || '').toUpperCase();
+    if(!defense || !rotation || method.variables?.objective || method.variables?.rewardKind || method.requirementLines?.length || method.scope && method.scope!=='item') {output.push(method);continue;}
+    // Parse the unlocalized structural source before translating planet names.
+    const location=concrete ? localizeAcquisitionText(concrete[1])+'/'+concrete[2].trim() : '';
+    const missionType=concrete ? localizeAcquisitionText(concrete[3]) : '';
+    if(!location || /^(?:Tier|Dark Sector)/i.test(location)) {output.push(method);continue;}
+    const key=JSON.stringify([missionType,rotation,method.chance??null,method.quantity??null,method.quantityRange||null,method.prerequisite||'',method.availability||'',method.hideProbability||false,method.variables?.partName||'',method.requirements||null]);
+    let group=groups.get(key);if(!group){group={...method,rotation,variables:{...method.variables,compactDefenseLocations:[],compactMissionType:missionType}};groups.set(key,group);output.push(group);}
+    if(!group.variables.compactDefenseLocations.includes(location))group.variables.compactDefenseLocations.push(location);
+  }
+  return output;
+}
+
+function railjackRewardPresentation(method) {
+  const raw=String(method.missionTypeCanonical || '')+' '+String(method.sourceCanonical || '');
+  const poi=raw.match(/(?:Corpus|Grineer)?\s*(Venus|Neptune|Pluto|Veil)(?: Proxima)? Point of Interest/i);
+  const cache=String(method.sourceCanonical || '').match(/^(Venus|Neptune|Pluto|Veil)(?: Proxima)?\//i);
+  if(!poi && !(cache && /Caches/i.test(raw) && ['A','B'].includes(method.rotation)))return null;
+  const region={Venus:'金星',Neptune:'海王星',Pluto:'冥王星',Veil:'面纱'}[(poi||cache)[1]];
+  const faction=/Corpus/i.test(raw)?'Corpus ': /Grineer/i.test(raw)?'Grineer ':'';
+  const objective=poi || method.rotation==='A' ? '前哨战结算奖励':'白点';
+  const chance=Number.isFinite(method.chance)?'（'+Number((method.chance*100).toFixed(4))+'%）':'（概率）';
+  return faction+region+(objective==='白点'?'前哨站':'')+objective+chance;
+}
+
+// Compact only ordinary mission rewards encoded as separate rotation sources.
+// Preserve each structured method (including its source ID and evidence).
+function mergeEqualMissionRewardRotations(methods) {
+  const groups = new Map()
+  const output = []
+  for (const method of methods) {
+    const canonical = /^([^,/]+),\s*Rotation\s+([ABC])$/i.exec(method.sourceCanonical || '')
+    const label = /^(.+?)[，,]\s*轮次\s*([ABC])$/.exec(method.sourceDisplayName || '')
+    if (method.type !== 'reward-or-drop' || method.sourceKind !== 'mission-reward'
+      || !canonical || !label || canonical[2].toUpperCase() !== label[2]
+      || /Orphix|奥影|赏金/i.test(canonical[1] + label[1] + (method.missionTypeCanonical || '') + (method.missionTypeDisplayName || ''))
+      || method.missionTypeId === 'mission-type.orphix'
+      || !(method.probability > 0 && method.probability <= 1)) {
+      output.push(method)
+      continue
+    }
+
+    const { sourceCanonical, sourceDisplayName, sourceEntityId, rotation, provenance, ...reward } = method
+    if (rotation && rotation !== label[2]) {
+      output.push(method)
+      continue
+    }
+    // Keep distinct quantities, prerequisites, scope and other reward conditions separate.
+    const key = JSON.stringify([canonical[1], label[1], reward])
+    const group = groups.get(key)
+    if (group) {
+      group.rotations.add(label[2])
+    } else {
+      groups.set(key, { label: label[1], index: output.length, rotations: new Set([label[2]]) })
+      output.push(method)
+    }
+  }
+  for (const { label, index, rotations } of groups.values()) {
+    if (rotations.size < 2) continue
+    const merged = [...rotations].sort().join('、')
+    output[index] = { ...output[index], sourceDisplayName: `${label} ${merged} 轮`, mergedMissionRewardRotations: true }
+  }
+  return output
+}
+
 function mergeAlternativeSources(methods, options = {}) {
+  methods = collapseDefenseLocations(methods);
   methods = collapseOpenWorldBountyStageMethods(suppressRedundantSpyMissionMethods(collapseAscensionSisterDropVariants(methods)))
   const groups = new Map(), passthrough = []
   const canonicalEnemy = name => localizeAcquisitionText(name).replace(/\s*\([^)]*\)\s*$/g, '').trim()
@@ -1124,7 +1245,7 @@ function mergeAlternativeSources(methods, options = {}) {
   for (const method of canonicalMethods) {
     if (!['enemy-drop', 'mission-reward'].includes(method.type)) { passthrough.push(method); continue }
     const variables = method.variables || {}
-    const probabilityKey = options.showProbabilities === false ? [] : [method.chance ?? null, method.sourceDropChance ?? null, method.conditionalChance ?? null]
+    const probabilityKey = options.showProbabilities === false && !method.variables?.compactDefenseLocations ? [] : [method.chance ?? null, method.sourceDropChance ?? null, method.conditionalChance ?? null]
     // 只有来源不同、奖励语义完全相同的方法才能合并。数量、保底/额外、目标条件
     // 任一不同都必须保留为独立方法，避免把表格列和奖励阶数错位拼接。
     const rewardKey = [method.quantity ?? null, method.quantityRange || null, variables.rewardKind || '', variables.objective || '', variables.appearanceCondition || '']
@@ -1144,10 +1265,23 @@ function mergeAlternativeSources(methods, options = {}) {
     const locations = [...new Set(group.map(method => method.locationDisplayName).filter(Boolean))]
     merged.push({ ...group[0], sourceDisplayName: names.join('、'), locationDisplayName: locations.length === 1 ? locations[0] : '', sourceCanonical: group.map(method => method.sourceCanonical).filter(Boolean).join(' | '), bossSourceExpanded: group.some(method => Boolean(assassinationSourceLabel(method, method.sourceDisplayName || method.locationDisplayName, options))), mergedSourceCount: group.length })
   }
-  return [...merged, ...passthrough]
+  return mergeEqualMissionRewardRotations([...merged, ...passthrough])
+}
+
+function suppressCoveredSteelPathCircuitDetails(methods) {
+  const rewardScope = method => JSON.stringify([method.scope || 'item', method.variables?.partName || ''])
+  const covered = new Set(methods.filter(method => method.type === 'circuit-reward'
+    && method.sourceCanonical === 'Steel Path Circuit weekly progress rewards'
+    && method.prerequisite === 'steel-path').map(rewardScope))
+  if (!covered.size) return methods
+  // Keep official drop records; the card and text only show the curated summary.
+  return methods.filter(method => !(method.type === 'reward-or-drop'
+    && /^Duviri\/Endless:\s*(?:Tier\s+\d+|Repeated Rewards)\s*\(Hard\)$/i.test(method.sourceCanonical || '')
+    && covered.has(rewardScope(method))))
 }
 
 function applyDisplaySummaries(methods) {
+  methods = suppressCoveredSteelPathCircuitDetails(methods || [])
   const counts = new Map()
   for (const method of methods || []) if (method.displayGroupId && method.displaySummary) counts.set(method.displayGroupId, (counts.get(method.displayGroupId) || 0) + 1)
   const emitted = new Set(), output = []
@@ -1259,6 +1393,17 @@ function acquisitionCardSections(methods, options = {}) {
   const enemySummary = String(options.presentation?.enemySummary || '').trim()
   if (enemySummary && groupedEnemyMethods.length) sections.enemy.push({ text: enemySummary, methods: sourceMethods.filter(method => acquisitionCardGroup(method) === 'enemy'), method: groupedEnemyMethods[0] })
   for (const method of enemySummary ? [] : groupedEnemyMethods) {
+    if (method.type === 'enemy-drop' && method.variables?.syndicateAssassin) {
+      const headline = renderStructuredMethod(method, { ...options, showProbabilities: false })
+      if (headline) {
+        const identity = `syndicate-assassin:${method.scope || ''}:${method.factionId || headline}`
+        if (!seen.has(identity)) {
+          seen.add(identity)
+          sections.enemy.push({ text: `- ${headline}`, method })
+        }
+      }
+      continue
+    }
     if (method.type === 'adversary-drop' && method.variables?.adversaryAction === 'final-confrontation') {
       const headline = renderStructuredMethod(method, { ...options, showProbabilities: false })
       if (headline) {
@@ -1272,6 +1417,12 @@ function acquisitionCardSections(methods, options = {}) {
     }
     const name = method.sourceDisplayName || method.variables?.sourceName || method.sourceCanonical
     if (!name) continue
+    if (method.eidolonOutcomes?.length) {
+      const text = renderEidolonSource(method, { ...options, showProbabilities: true })
+      const identity = `eidolon:${method.scope || 'item'}:${method.sourceCanonical}`
+      if (!seen.has(identity)) { seen.add(identity); sections.enemy.push({ text: `- ${text}`, method }) }
+      continue
+    }
     const bossLocation = method.bossLocation || null
     const bossContext = bossLocation
       ? [...new Set([
@@ -1323,7 +1474,7 @@ function acquisitionCardSections(methods, options = {}) {
     const lines = method.type === 'quest-reward'
       ? [headline]
       : mergeMethodPresentationLines(method, headline, requirementLines)
-    if (method.prerequisite === 'steel-path') lines.push('需要已解锁钢铁之路')
+    if (method.prerequisite === 'steel-path' && !isDescendiaMethod(method)) lines.push('需要已解锁钢铁之路')
     const text = [...new Set(lines.filter(Boolean))].join('\n')
     const group = acquisitionCardGroup(method)
     // 卡片隐藏概率后，相同的人类可见来源只保留一行。赏金的“阶段 2/3”和
@@ -1430,7 +1581,7 @@ function renderAcquisition(methods, options = {}) {
       lines.push(headline)
     }
     if (method.prerequisiteText) lines.push(`前置：${method.prerequisiteText}`)
-    if (method.prerequisite === 'steel-path') lines.push('需要已解锁钢铁之路')
+    if (method.prerequisite === 'steel-path' && !isDescendiaMethod(method)) lines.push('需要已解锁钢铁之路')
   }
   const unique = mergeRolePresentationLines(simplifyHigherEliteSanctuaryRotationLines([...new Set(lines.filter(Boolean))], renderMethods))
   const name = options.displayName || ''

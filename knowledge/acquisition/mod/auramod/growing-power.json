@@ -11,7 +11,8 @@
       "categoryRefs": [
         "auramod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "strengthmod"
       ],
       "officialUniqueName": "/Lotus/Upgrades/Mods/Aura/FairyQuest/FairyQuestCritToAbilityAuraMod"
     },
@@ -25,9 +26,10 @@
       },
       {
         "stat": "effect-duration",
-        "displayName": "效果持续时间",
+        "displayName": "效果持续",
         "value": 6,
-        "unit": "秒"
+        "unit": "秒",
+        "mode": "none"
       }
     ],
     "prerequisites": [],
@@ -263,7 +265,7 @@
       }
     },
     "effectDetails": [
-      "武器触发后 {effects.0} 持续 {effects.1.value}{effects.1.unit}",
+      "武器触发后 {effects.0} 持续 {effects.1-displayname}",
       "包括同伴技能"
     ],
     "effectDetailsEn": [

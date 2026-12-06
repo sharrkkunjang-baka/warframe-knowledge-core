@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "roboticmod",
+        "shieldmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/Events/CorpusArena/ShieldAuraPrecept",
     "maxRank": 5,
     "effectDetails": [
-      "增加战甲最大护盾和 60% 护盾再生速度 持续 10 秒"
+      "增加战甲最大护盾和 {effects.0-displayname} 护盾再生速度 持续 {effects.1-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -731,6 +733,22 @@
     },
     "effectDetailsEn": [
       "Increase Warframe Max Shields and Shield Regeneration by 60% for 10s."
+    ],
+    "effects": [
+      {
+        "stat": "shields",
+        "displayName": "最大护盾",
+        "value": 60,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 10,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

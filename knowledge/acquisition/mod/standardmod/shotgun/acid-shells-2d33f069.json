@@ -10,13 +10,18 @@
       "category": "mod",
       "categoryRefs": [
         "shotgunmod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "elementaldamagemod",
+        "corrosivedamagemod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Shotgun/Event/ProjectNightwatch/SobekNightwatchMod",
     "maxRank": 5,
     "effectDetails": [
-      "敌人死亡时爆炸，在半径 15 米内造成 450 腐蚀伤害（+45% 敌人最大生命） "
+      "击杀后：对尸体周围 {effects.0-displayname}内的敌人造成 {effects.1}（{effects.2.amount} 所击杀敌人的最大生命） ",
+      "武器异况造成的击杀无法触发此效果"
     ],
     "rarity": "Uncommon",
     "polarity": "madurai",
@@ -105,7 +110,28 @@
       }
     },
     "effectDetailsEn": [
-      "Enemies explode on death, dealing 450 腐蚀Corrosive Damage (+45% Enemy Max Health) in a 15m radius."
+      "Enemies explode on death, dealing 450 Corrosive Damage (+45% Enemy Max Health) in a 10m radius."
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 10,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "corrosive",
+        "displayName": "{腐蚀伤害图标}伤害",
+        "value": 450,
+        "unit": "点"
+      },
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 45,
+        "unit": "%"
+      }
     ]
   }
 ]

@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "kdrivemod",
-        "standardmod"
+        "standardmod",
+        "kdrivetrickmod",
+        "combomod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Hoverboard/HBEliteTricksterMod",
     "maxRank": 5,
     "effectDetails": [
-      "将最大特技组合数提升到 6000"
+      "将最大特技组合数提升到 {effects.0-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -124,6 +126,15 @@
     },
     "effectDetailsEn": [
       "Increase Maximum Trick Combo to 6000"
+    ],
+    "effects": [
+      {
+        "stat": "trick-score-cap",
+        "displayName": "技巧分数上限",
+        "value": 6000,
+        "unit": "",
+        "mode": "none"
+      }
     ]
   }
 ]

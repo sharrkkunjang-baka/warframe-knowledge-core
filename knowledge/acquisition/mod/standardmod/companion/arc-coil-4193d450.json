@@ -10,13 +10,22 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "roboticmod",
+        "sentinelmod",
+        "dirigamod",
+        "exclusivemod",
+        "trackingmod",
+        "elementaldamagemod",
+        "electricitydamagemod",
+        "cooldownmod",
+        "statusapplicationmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/ArcTrap",
     "maxRank": 5,
     "effectDetails": [
-      "守护会以迅雷不及掩耳的速度攻击 10 米内的 7 名敌人，造成 100电击伤害，并有 10% 的几率附加负面状态 "
+      "每{effects.4-displayname}对 {effects.0-displayname} 内的 {effects.1-displayname}敌人造成 {effects.2}（{effects.3-displayname}几率触发异况）"
     ],
     "rarity": "Common",
     "polarity": "penjaga",
@@ -80,6 +89,10 @@
                 "pageTitle": "Diriga",
                 "section": "Lead",
                 "excerpt": "Diriga utilizes the Calculated Shot, Arc Coil and Electro Pulse precepts."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Diriga"
               }
             }
           ],
@@ -103,6 +116,43 @@
     },
     "effectDetailsEn": [
       "Sentinel will zap up to 7 enemies within 10m, dealing 100 Electricity Damage with a 10% Status Chance."
+    ],
+    "effects": [
+      {
+        "stat": "check-range",
+        "displayName": "检测范围",
+        "value": 10,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "target-count",
+        "displayName": "目标数量",
+        "value": 7,
+        "unit": "名",
+        "mode": "none"
+      },
+      {
+        "stat": "flat-electricity-damage",
+        "displayName": "{电击伤害图标}伤害",
+        "value": 100,
+        "unit": "点",
+        "mode": "none"
+      },
+      {
+        "stat": "trigger-chance",
+        "displayName": "触发几率",
+        "value": 10,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 10,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

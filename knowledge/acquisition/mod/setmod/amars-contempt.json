@@ -15,7 +15,12 @@
         "setmod",
         "meleedamagemod",
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "damagemod",
+        "physicaldamagemod",
+        "slashdamagemod",
+        "heavyattackmod",
+        "teleportmod"
       ]
     },
     "maxRank": 5,
@@ -23,8 +28,8 @@
     "setFamily": "Amar's Set",
     "tradable": true,
     "effectDetails": [
-      "+90% 近战伤害",
-      "+30% 切割伤害"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "preferredSource": "Earth/Cetus (Level 50 - 70 Cetus Bounty), Rotation B",
     "prerequisites": [],
@@ -56,13 +61,13 @@
     "effects": [
       {
         "stat": "melee-damage",
-        "displayName": "+90% 近战伤害",
+        "displayName": "基伤",
         "value": 90,
         "unit": "%"
       },
       {
         "stat": "slash-damage",
-        "displayName": "+30% 切割伤害",
+        "displayName": "{切割伤害图标}伤害",
         "value": 30,
         "unit": "%"
       }
@@ -113,19 +118,10 @@
         ]
       }
     },
-    "setBonusDetails": [
-      "施放重击时可瞬移至在 10 米内目标的身边 "
-    ],
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Upgrades/AmarSetBonus",
-      "representativeCanonical": "Amar's Anguish"
-    },
     "effectDetailsEn": [
       "+90% Melee Damage",
       "+30% 切割Slash"
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/amars-set.json"
   }
 ]

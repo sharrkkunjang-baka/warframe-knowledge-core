@@ -10,13 +10,22 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastmod",
+        "vulpaphylamod",
+        "panzervulpaphylamod",
+        "exclusivemod",
+        "elementaldamagemod",
+        "viraldamagemod",
+        "revivemod",
+        "cooldownmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/CreaturePets/CreaturePrecepts/ArmoredInfestedCatbrowRespawn",
     "maxRank": 3,
     "effectDetails": [
-      "倒地后化为幼体形态，并用毛刺攻击敌人，每发造成 60 病毒伤害在 30 秒后以它的真实形态复活 "
+      "{effects.1}",
+      "倒地后：在恢复之前变为守护 远程攻击敌人 每 {effects.2-displayname}射出3发子弹造成 {effects.0} 并不断叠层{病毒伤害图标|异况}"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -89,6 +98,10 @@
                 "revisionId": 2730240,
                 "section": "Acquisition",
                 "excerpt": "Panzer Devolution is automatically acquired upon obtaining a Panzer Vulpaphyla ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Panzer Vulpaphyla"
               }
             }
           ],
@@ -226,6 +239,28 @@
     },
     "effectDetailsEn": [
       "Devolves into its larval form when downed and attacks enemies with quills, dealing 60 病毒Viral Damage each. Regains true form after 30s."
+    ],
+    "effects": [
+      {
+        "stat": "viral",
+        "displayName": "{病毒伤害图标}伤害",
+        "value": 60,
+        "unit": "点"
+      },
+      {
+        "stat": "revive-time",
+        "displayName": "同伴恢复时间",
+        "value": 30,
+        "unit": "秒",
+        "mode": "remove"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 13,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

@@ -14,7 +14,10 @@
       "categoryRefs": [
         "pvpmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "shieldrechargemod"
       ]
     },
     "maxRank": 3,
@@ -23,7 +26,7 @@
     "pvpSlot": "Excalibur",
     "tradable": true,
     "effectDetails": [
-      "突斩强化：解除位于突斩路径上友军的 4 个负面状态并恢复 70% 的护盾值 "
+      "突斩强化：解除位于突斩路径上友军的 {effects.0-displayname}负面状态并恢复 {effects.1-displayname} 的护盾值"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -53,10 +56,18 @@
     "conclaveTier": "Tempest",
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "突斩强化：解除位于突斩路径上友军的 4 个负面状态并恢复 70% 的护盾值 ",
+        "stat": "target-count",
+        "displayName": "目标数量",
         "value": 4,
-        "unit": "%"
+        "unit": "个",
+        "mode": "none"
+      },
+      {
+        "stat": "shield-restoration",
+        "displayName": "护盾恢复比例",
+        "value": 70,
+        "unit": "%",
+        "mode": "none"
       }
     ],
     "tips": [],

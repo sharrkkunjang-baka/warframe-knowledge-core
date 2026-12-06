@@ -11,14 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "statusdurationmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Syndicate/AcridMod",
     "maxRank": 3,
     "effectDetails": [
-      "+200% 触发时间",
-      "+1 '数列'"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "vazarin",
@@ -61,7 +63,7 @@
         "identity": {
           "officialUniqueName": "/Lotus/Upgrades/Mods/Syndicate/AcridMod",
           "canonical": "Toxic Sequence",
-          "displayName": "毒素数列",
+          "displayName": "{{毒素伤害图标}伤害图标}数列",
           "maxRank": 3,
           "variant": "standard",
           "typeFolder": "secondary"
@@ -149,6 +151,20 @@
     "effectDetailsEn": [
       "+200% Status Duration",
       "+1 'Sequence'"
+    ],
+    "effects": [
+      {
+        "stat": "status-duration",
+        "displayName": "异况持续",
+        "value": 200,
+        "unit": "%"
+      },
+      {
+        "stat": "syndicate-effect",
+        "displayName": "'数列'",
+        "value": 1,
+        "unit": ""
+      }
     ]
   }
 ]

@@ -10,13 +10,19 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "roboticmod",
+        "sentinelmod",
+        "djinnmod",
+        "exclusivemod",
+        "trackingmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/Thumper",
     "maxRank": 5,
     "effectDetails": [
-      "引灵会攻击 60 米范围内的第一名可视敌人 "
+      "守护会攻击 {effects.0-displayname}内的敌人",
+      "未配备任何攻击指令Mod时 无法攻击"
     ],
     "rarity": "Common",
     "polarity": "penjaga",
@@ -89,6 +95,10 @@
                 "revisionId": 2696112,
                 "section": "Acquisition",
                 "excerpt": "Thumper is automatically acquired upon obtaining Djinn ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Djinn"
               }
             }
           ],
@@ -167,6 +177,15 @@
     },
     "effectDetailsEn": [
       "Djinn will attack the first visible enemy within 60m."
+    ],
+    "effects": [
+      {
+        "stat": "check-range",
+        "displayName": "检测范围",
+        "value": 60,
+        "unit": "米",
+        "mode": "none"
+      }
     ]
   }
 ]

@@ -11,13 +11,17 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "healthmod",
+        "healingmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Dragon/DragonScalesAugmentTwoCard",
     "maxRank": 3,
     "effectDetails": [
-      "怨怒护甲强化：Chroma 的生命值会承受 50% 经验共享范围内队友受到的伤害小队击杀后在 3 秒内恢复 5% 点生命并增加 1 秒怨怒护甲持续时间 "
+      "怨怒护甲强化：Chroma 的生命值会承受 {effects.0-displayname} 经验共享范围内队友受到的伤害小队击杀后在 {effects.1-displayname}内恢复 {effects.2-displayname} 点生命并增加 {effects.3-displayname}怨怒护甲持续时间"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -255,6 +259,36 @@
     },
     "effectDetailsEn": [
       "Vex Armor Augment: Chroma's Health takes 50% of damage dealt to squadmates within Affinity Range. Squad kills restore 5% of his Health over 3s and increases Vex Armor duration by 1s."
+    ],
+    "effects": [
+      {
+        "stat": "health",
+        "displayName": "最大生命",
+        "value": 50,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 3,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "health-restoration",
+        "displayName": "生命恢复比例",
+        "value": 5,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 1,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

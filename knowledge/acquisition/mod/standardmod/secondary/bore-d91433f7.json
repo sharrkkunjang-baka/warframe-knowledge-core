@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "physicaldamagemod",
+        "puncturedamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Pistol/WeaponEventPunctureDamageMod",
     "maxRank": 5,
     "effectDetails": [
-      "+120% 穿刺伤害"
+      "{effects.0}"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -216,6 +218,14 @@
     },
     "effectDetailsEn": [
       "+120% 穿刺Puncture"
+    ],
+    "effects": [
+      {
+        "stat": "puncture",
+        "displayName": "{穿刺伤害图标}伤害",
+        "value": 120,
+        "unit": "%"
+      }
     ]
   }
 ]

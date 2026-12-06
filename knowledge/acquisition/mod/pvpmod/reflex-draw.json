@@ -14,7 +14,9 @@
       "categoryRefs": [
         "pvpmod",
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "recoilcontrolmod",
+        "accuracymod"
       ]
     },
     "maxRank": 3,
@@ -23,7 +25,7 @@
     "pvpSlot": "Pistol",
     "tradable": true,
     "effectDetails": [
-      "装备时：；-40% 后坐力，增加 40% 精准度 持续 8 秒"
+      "装备时：；{effects.0}，增加 {effects.1} 持续 {effects.2-displayname}"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -54,10 +56,24 @@
     "conclaveTier": "Mistral",
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "装备时：；-40% 后坐力，增加 40% 精准度 持续 8 秒",
+        "stat": "recoil",
+        "displayName": "后坐力",
         "value": -40,
         "unit": "%"
+      },
+      {
+        "stat": "accuracy",
+        "displayName": "精准度",
+        "value": 40,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 8,
+        "unit": "秒",
+        "mode": "none"
       }
     ],
     "tips": [],

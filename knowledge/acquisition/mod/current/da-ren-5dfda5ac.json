@@ -10,14 +10,16 @@
       "category": "mod",
       "officialUniqueName": "/Lotus/Upgrades/Mods/Antiques/ShieldSchool",
       "categoryRefs": [
-        "standardmod"
+        "standardmod",
+        "shieldmod",
+        "operatormod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Antiques/ShieldSchool",
     "maxRank": 5,
     "effectDetails": [
-      "300 指挥官护盾",
-      "每个 Unairu 学派 Mod 可 +30 加成"
+      "{effects.0-displayname} 指挥官护盾",
+      "每个 Unairu 学派 Mod 可 {effects.1.amount} 加成"
     ],
     "rarity": null,
     "polarity": null,
@@ -52,7 +54,7 @@
               "npcId": "npc.marie",
               "locationId": "hub.sanctum-anatomica",
               "sourceCanonical": "Marie at La Cathédrale, Sanctum Anatomica",
-              "sourceDisplayName": "始源星系解剖圣所拉卡瑟德拉勒的玛丽轮换商店",
+              "sourceDisplayName": "{Tau伤害图标}伤害抗性解剖圣所拉卡瑟德拉勒的玛丽轮换商店",
               "availability": "rotating",
               "requirements": {
                 "type": "currency",
@@ -338,6 +340,21 @@
     "generator": {
       "name": "sync-current-wiki-supplements",
       "version": 1
-    }
+    },
+    "effects": [
+      {
+        "stat": "shields",
+        "displayName": "最大护盾",
+        "value": 300,
+        "unit": "",
+        "mode": "none"
+      },
+      {
+        "stat": "school-bonus",
+        "displayName": "学派加成",
+        "value": 30,
+        "unit": ""
+      }
+    ]
   }
 ]

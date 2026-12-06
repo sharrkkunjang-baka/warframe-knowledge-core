@@ -10,8 +10,8 @@
     "officialUniqueName": "/Lotus/Types/Restoratives/Consumable/CorruptedBombardBall",
     "categoryRefs": [
       "consumable.gear",
-      "acquisition.unresolved",
-      "acquisition.crafting"
+      "acquisition.crafting",
+      "acquisition.vendor"
     ]
   },
   "description": {
@@ -30,7 +30,7 @@
       "routes": [
         {
           "scope": "blueprint",
-          "category": "unresolved",
+          "category": "vendor",
           "partRefs": [
             "/Lotus/Types/Recipes/Components/CorruptedBombardBallBlueprint"
           ],
@@ -42,17 +42,33 @@
           },
           "methods": [
             {
-              "type": "syndicate-exchange",
+              "type": "vendor-exchange",
               "scope": "blueprint",
-              "factionId": "faction.steel-meridian",
+              "npcId": "npc.baro-ki-teer",
+              "locationId": "hub.any-relay",
+              "sourceCanonical": "Baro Ki'Teer",
+              "availability": "rotating",
               "requirements": {
-                "type": "none"
+                "type": "currency",
+                "usage": "exchange",
+                "npcId": "npc.baro-ki-teer",
+                "locationId": "hub.any-relay",
+                "currency": [
+                  {
+                    "currencyId": "currency.credits",
+                    "amount": 50000
+                  },
+                  {
+                    "currencyId": "currency.orokin-ducats",
+                    "amount": 100
+                  }
+                ]
               },
               "reviewStatus": "approved",
               "provenance": {
-                "source": "DE ExportRecipes",
+                "source": "Baro Ki'Teer Void Trader offerings",
                 "recipeUniqueName": "/Lotus/Types/Recipes/Components/CorruptedBombardBallBlueprint",
-                "field": "syndicate specter recipe family"
+                "field": "baro specter offering (100 Ducats + 50,000 Credits)"
               }
             }
           ],
@@ -222,7 +238,7 @@
     }
   ],
   "gameVersion": "current",
-  "updatedAt": "2026-07-16",
+  "updatedAt": "2026-11-28",
   "reviewStatus": "approved",
   "status": "complete",
   "coverage": {

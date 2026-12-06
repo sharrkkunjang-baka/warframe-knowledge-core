@@ -3,17 +3,20 @@
     "id": "knowledge.acquisition.mesas-waltz",
     "kind": "knowledge",
     "module": "acquisition",
-    "title": "梅萨的华尔兹",
+    "title": "Mesa 的华尔兹",
     "subject": {
       "canonical": "Mesa's Waltz",
-      "displayName": "梅萨的华尔兹",
+      "displayName": "Mesa 的华尔兹",
       "category": "mod",
       "categoryRefs": [
         "exilusmod",
         "pvpmod",
         "warframemod",
         "standardmod",
-        "syndicatemod"
+        "syndicatemod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "movementspeedmod"
       ],
       "officialUniqueName": "/Lotus/Powersuits/Cowgirl/GunFuPvPAugmentCard"
     },
@@ -21,13 +24,14 @@
     "effects": [
       {
         "stat": "peacemaker-movement-speed",
-        "displayName": "和平使者期间移动速度",
+        "displayName": "和平使者期间移速",
         "value": 50,
-        "unit": "%"
+        "unit": "%",
+        "mode": "none"
       }
     ],
     "effectDetails": [
-      "和平使者强化：在施放和平使者过程中，梅萨 能以 50% 的速度移动 "
+      "{和平使者图标}期间 抗击倒能力减弱 但能以 {effects.0-displayname} 最终移速走动"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -216,7 +220,7 @@
         "identity": {
           "officialUniqueName": "/Lotus/Powersuits/Cowgirl/GunFuPvPAugmentCard",
           "canonical": "Mesa's Waltz",
-          "displayName": "梅萨的华尔兹",
+          "displayName": "Mesa 的华尔兹",
           "maxRank": 3
         }
       },

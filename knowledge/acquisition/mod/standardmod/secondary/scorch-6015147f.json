@@ -10,14 +10,17 @@
       "category": "mod",
       "categoryRefs": [
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "elementaldamagemod",
+        "heatdamagemod",
+        "statuschancemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Pistol/DualStat/FireEventPistolMod",
     "maxRank": 3,
     "effectDetails": [
-      "+60% 火焰伤害",
-      "+60% 触率"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -292,6 +295,20 @@
     "effectDetailsEn": [
       "+60% Heat",
       "+60% Status Chance"
+    ],
+    "effects": [
+      {
+        "stat": "heat",
+        "displayName": "{火焰伤害图标}伤害",
+        "value": 60,
+        "unit": "%"
+      },
+      {
+        "stat": "status-chance",
+        "displayName": "触率",
+        "value": 60,
+        "unit": "%"
+      }
     ]
   }
 ]

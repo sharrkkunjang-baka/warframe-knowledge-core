@@ -28,7 +28,6 @@ const REVIEWED_RESOURCE_ROUTES = Object.freeze({
   },
   'Steel Essence': {
     description: '钢铁之路专属资源，可在中继站的 Teshin「钢铁之路荣誉」商店消费。',
-    aliases: ['小小黑精华'],
     methods: [
       { type: 'enemy-drop', sourceDisplayName: '追随者（焦虑、怨恨、躁狂、苦难、折磨、暴力）', quantity: 2, chance: 1, variables: { appearanceCondition: '任意可生成追随者的钢铁之路任务' }, requirements: { type: 'mode', modeId: 'steel-path' }, reviewStatus: 'approved' },
       { type: 'mission-reward', sourceDisplayName: '钢铁之路虚空裂缝', quantity: 1, chance: 1, variables: { objective: '开启 1 个虚空遗物' }, requirements: { type: 'none' }, reviewStatus: 'approved' },
@@ -46,6 +45,11 @@ const REVIEWED_RESOURCE_ROUTES = Object.freeze({
   },
   'Corrupted Holokey': {
     description: '用于在中继站向 Ergo Glast 购买轮换的信条近战武器；这是消费用途，不是获取来源。',
+    cardAcquisitionLines: [
+      '击杀帕尔沃斯的姐妹掉落1个（保底，满队最多4个）',
+      '虚空风暴结算保底：面纱2个、土星/地球1个（保底）',
+      '虚空风暴（九重天开核桃）结算奖励：面纱10个、土星5个、地球3个（概率）'
+    ],
     methods: [
       ...[
         ['地球比邻星域虚空风暴', 1, 3, 0.375], ['金星比邻星域虚空风暴', 1, 3, 0.375],
@@ -73,32 +77,27 @@ const REVIEWED_RESOURCE_ROUTES = Object.freeze({
 
 const TOROID_FAMILY = Object.freeze({
   '/Lotus/Types/Gameplay/Venus/Resources/ArachnoidMicroidItem': {
-    aliases: ['维加环形装置'],
     methods: [
       { type: 'enemy-drop', sourceEntityId: 'enemy.mite-raknoid', locationId: 'landscape.orb-vallis', chance: 0.01, requirements: { type: 'none' }, reviewStatus: 'approved' },
       { type: 'open-world-gathering', locationId: 'landscape.orb-vallis', sourceDisplayName: '奥布山谷航天站及洞穴', requirements: { type: 'none' }, reviewStatus: 'approved' }
     ]
   },
   '/Lotus/Types/Gameplay/Venus/Resources/ArachnoidHungerItem': {
-    aliases: ['告达环形装置'],
     methods: [
       { type: 'enemy-drop', sourceEntityId: 'enemy.scyto-raknoid', locationId: 'landscape.orb-vallis', chance: 0.2, requirements: { type: 'none' }, reviewStatus: 'approved' },
       { type: 'open-world-gathering', locationId: 'landscape.orb-vallis', sourceDisplayName: '奥布山谷升华实验室及洞穴', requirements: { type: 'none' }, reviewStatus: 'approved' }
     ]
   },
   '/Lotus/Types/Gameplay/Venus/Resources/ArachnoidWraithItem': {
-    aliases: ['索拉环形装置'],
     methods: [
       { type: 'enemy-drop', sourceEntityId: 'enemy.kyta-raknoid', locationId: 'landscape.orb-vallis', chance: 0.2, requirements: { type: 'none' }, reviewStatus: 'approved' },
       { type: 'open-world-gathering', locationId: 'landscape.orb-vallis', sourceDisplayName: '奥布山谷润盈殿及洞穴', requirements: { type: 'none' }, reviewStatus: 'approved' }
     ]
   },
   '/Lotus/Types/Gameplay/Venus/Resources/ArachnoidCamperTerraItem': {
-    aliases: ['天蓝环形装置'],
     methods: [{ type: 'enemy-drop', sourceEntityId: 'enemy.exploiter-orb', locationId: 'landscape.orb-vallis', hideProbability: true, requirements: { type: 'none' }, reviewStatus: 'approved' }]
   },
   '/Lotus/Types/Gameplay/Venus/Resources/ArachnoidCamperItem': {
-    aliases: ['圣油环形装置'],
     methods: [{ type: 'enemy-drop', sourceEntityId: 'enemy.profit-taker-orb', locationId: 'landscape.orb-vallis', hideProbability: true, requirements: { type: 'none' }, reviewStatus: 'approved' }]
   }
 })
@@ -286,6 +285,7 @@ function buildEntry(item, old) {
     tipKeywords: Array.isArray(previousManual.tipKeywords) ? previousManual.tipKeywords : [],
     ...((reviewedRoute?.presentationText || previousManual.presentationText) ? { presentationText: reviewedRoute?.presentationText || previousManual.presentationText } : {}),
     ...((reviewedRoute?.description || previousManual.description) ? { description: reviewedRoute?.description || previousManual.description } : {}),
+    ...((reviewedRoute?.cardAcquisitionLines || previousManual.cardAcquisitionLines) ? { cardAcquisitionLines: reviewedRoute?.cardAcquisitionLines || previousManual.cardAcquisitionLines } : {}),
     // 此表中的审核路由由生成器维护；重建时用最新审核事实替换旧的同源路由。
     // 其他资源仍严格保留人工 routingOverride，不受影响。
     routingOverride: reviewedRouting || preservedRoutingOverride || toroidRouting,
@@ -309,7 +309,7 @@ function buildEntry(item, old) {
     id: `knowledge.acquisition.resource.${slug(item.canonical)}`,
     kind: 'knowledge', module: 'acquisition', title: item.canonical,
     subject: { canonical: item.canonical, displayName: item.displayName, category: 'resource', officialUniqueName: item.uniqueName, categoryRefs: [routing.category], ...(toroid ? { roleTags: ['resource', 'exchange-token', 'standing-turn-in'] } : {}) },
-    ...((old?.aliases?.length || toroid?.aliases?.length || reviewedRoute?.aliases?.length) ? { aliases: [...new Set([...(old?.aliases || []), ...(toroid?.aliases || []), ...(reviewedRoute?.aliases || [])])] } : {}),
+    aliases: [], // Community aliases are read from source/slang/resources.md.
     prerequisites: Array.isArray(old?.prerequisites) ? old.prerequisites : [], methodRefs: Array.isArray(old?.methodRefs) ? old.methodRefs : [],
     resourceAcquisition: { generated, manual },
     sources: [{ url: 'https://github.com/WFCD/warframe-items', label: 'warframe-items / Warframe Public Export' }],

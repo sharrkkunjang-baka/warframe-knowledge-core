@@ -15,7 +15,9 @@
         "setmod",
         "criticalchancemod",
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "statuschancemod",
+        "damagereductionmod"
       ]
     },
     "maxRank": 3,
@@ -23,7 +25,8 @@
     "setFamily": "Proton Set",
     "tradable": true,
     "effectDetails": [
-      "攀墙期间增加 +120% 触率和暴率 "
+      "攀墙期间 {effects.0}",
+      "脱离墙壁后消失"
     ],
     "preferredSource": "Jupiter/Ganymede (Disruption), Rotation B",
     "prerequisites": [],
@@ -54,8 +57,8 @@
     ],
     "effects": [
       {
-        "stat": "critical-chance",
-        "displayName": "攀墙期间增加 +120% 触率和暴率 ",
+        "stat": "status-and-critical-chance",
+        "displayName": "触率和暴率",
         "value": 120,
         "unit": "%"
       }
@@ -566,18 +569,9 @@
         ]
       }
     },
-    "setBonusDetails": [
-      "攀墙期间获得 17% 伤害减免 "
-    ],
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Mods/SpiderSetModPassiveDesc",
-      "representativeCanonical": "Proton Jet"
-    },
     "effectDetailsEn": [
       "During a Wall Latch gain +120% Status Chance and Critical Chance."
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/proton-set.json"
   }
 ]

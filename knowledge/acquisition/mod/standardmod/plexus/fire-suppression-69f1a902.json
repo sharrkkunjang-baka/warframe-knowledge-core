@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "plexusmod",
-        "standardmod"
+        "standardmod",
+        "railjacksupportmod",
+        "cooldownmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Railjack/Tactical/FireExtinguish",
     "maxRank": 5,
     "effectDetails": [
-      "扑灭 1 起火灾 冷却 200 秒"
+      "扑灭火灾 冷却 {effects.1-displayname}"
     ],
     "rarity": "Common",
     "polarity": "universal",
@@ -506,6 +508,15 @@
     },
     "effectDetailsEn": [
       "Extinguish 1 fire\nCooldown: 200s"
+    ],
+    "effects": [
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 200,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

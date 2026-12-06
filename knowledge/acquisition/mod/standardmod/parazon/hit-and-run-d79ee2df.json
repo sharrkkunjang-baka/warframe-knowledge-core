@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "parazonmod",
-        "standardmod"
+        "standardmod",
+        "parkourmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/DataSpike/Assassin/OnExecutionParkourSpeedMod",
     "maxRank": 0,
     "effectDetails": [
-      "灭骸之刃处决后增加 60% 的跑酷 持续 15 秒"
+      "灭骸之刃处决后增加 {effects.0} 持续 {effects.1-displayname}"
     ],
     "rarity": "Uncommon",
     "polarity": "universal",
@@ -268,6 +269,21 @@
     },
     "effectDetailsEn": [
       "+60% Parkour Speed after a Mercy for 15s"
+    ],
+    "effects": [
+      {
+        "stat": "parkour-velocity",
+        "displayName": "跑酷",
+        "value": 60,
+        "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 15,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

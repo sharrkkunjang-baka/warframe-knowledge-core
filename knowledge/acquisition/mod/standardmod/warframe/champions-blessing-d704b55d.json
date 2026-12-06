@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "durationmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Trinity/BlessingAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "祝福强化：治疗友军可使主要和次要武器获得与治疗百分比相同的暴率 持续 30 秒，最高获得 350% 增益 "
+      "{祝福图标}：治疗自己与队友时根据有效治疗量提至多 {effects.1}双暴 持续 {effects.0-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -277,6 +280,22 @@
     },
     "effectDetailsEn": [
       "Blessing Augment: Gain Primary and Secondary Critical Chance for 30s for each percent you heal on allies up to 350%."
+    ],
+    "effects": [
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 30,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "primary-and-secondary-critical",
+        "displayName": "主副手双暴（不受强度影响）",
+        "value": 350,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

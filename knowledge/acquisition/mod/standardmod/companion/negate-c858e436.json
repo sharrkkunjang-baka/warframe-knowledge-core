@@ -10,13 +10,18 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "roboticmod",
+        "sentinelmod",
+        "wyrmmod",
+        "exclusivemod",
+        "cooldownmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/ProcAbsorb",
     "maxRank": 5,
     "effectDetails": [
-      "每 5 秒，守护将防止其拥有者受到异况"
+      "战甲遭受异况时：移除异况 冷却 {effects.0-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -100,7 +105,7 @@
                   "pageId": 1306449,
                   "revisionId": 2792207,
                   "section": "Notes",
-                  "excerpt": "Negate makes the user's Warframe status immune until any instance where they would have normally taken a status effect, then the cooldown begins where they are no longer immune."
+                  "excerpt": "Negate makes the user's Warframe status invulnerability until any instance where they would have normally taken a status effect, then the cooldown begins where they are no longer invulnerability."
                 }
               },
               {
@@ -213,6 +218,15 @@
     },
     "effectDetailsEn": [
       "Sentinel prevents Status Effects from applying to its owner once every 5s."
+    ],
+    "effects": [
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 5,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

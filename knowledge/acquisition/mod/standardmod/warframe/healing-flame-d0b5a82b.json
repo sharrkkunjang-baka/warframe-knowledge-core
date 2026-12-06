@@ -11,13 +11,17 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "healingmod",
+        "healthmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Ember/FireBlastAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "火焰冲击强化：根据当前的浴火献祭水平，每个被击中的敌人能恢复 25 到 50 点生命值 Ember 装备时，过量治疗为你提供超宏防护 "
+      "火焰冲击强化：根据当前的浴火献祭水平，每个被击中的敌人能恢复 {effects.0-displayname} 到 {effects.1} Ember 装备时，过量治疗为你提供超宏防护"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -200,6 +204,22 @@
     },
     "effectDetailsEn": [
       "Fire Blast Augment: Each enemy hit heals by 25 to 50 depending on current Immolation level. With Ember, over healing grants you Overguard."
+    ],
+    "effects": [
+      {
+        "stat": "health-restoration",
+        "displayName": "生命恢复比例",
+        "value": 25,
+        "unit": "",
+        "mode": "none"
+      },
+      {
+        "stat": "health",
+        "displayName": "最大生命",
+        "value": 50,
+        "unit": "点",
+        "mode": "none"
+      }
     ]
   }
 ]

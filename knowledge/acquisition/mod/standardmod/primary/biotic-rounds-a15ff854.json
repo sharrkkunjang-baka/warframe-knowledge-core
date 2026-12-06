@@ -10,13 +10,18 @@
       "category": "mod",
       "categoryRefs": [
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "elementaldamagemod",
+        "viraldamagemod",
+        "statusapplicationmod",
+        "magneticdamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Nightwave/NightwaveTC2024AK47AugmentMod",
     "maxRank": 5,
     "effectDetails": [
-      "弱点击杀后： +150% 病毒伤害 +150% 磁力伤害 +150% 病毒触率 +150% 磁力触率  持续 15 秒"
+      "弱点击杀后： {effects.0} {effects.3} {effects.4} {effects.1}  持续 {effects.2-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -171,7 +176,40 @@
       }
     },
     "effectDetailsEn": [
-      "On Weak Point Kill:\n+150% 病毒Viral and 磁力Magnetic Damage and Status Chance for 15s"
+      "On Weak Point Kill:\n+150% Viral and Magnetic Damage and Status Chance for 15s"
+    ],
+    "effects": [
+      {
+        "stat": "viral",
+        "displayName": "{病毒伤害图标}伤害",
+        "value": 150,
+        "unit": "%"
+      },
+      {
+        "stat": "magnetic-status-chance",
+        "displayName": "{磁力伤害图标}触率",
+        "value": 150,
+        "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 15,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "magnetic",
+        "displayName": "{磁力伤害图标}伤害",
+        "value": 150,
+        "unit": "%"
+      },
+      {
+        "stat": "viral-status-chance",
+        "displayName": "{病毒伤害图标}触率",
+        "value": 150,
+        "unit": "%"
+      }
     ]
   }
 ]

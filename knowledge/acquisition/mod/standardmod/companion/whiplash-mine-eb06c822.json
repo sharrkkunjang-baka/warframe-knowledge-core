@@ -10,13 +10,17 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "roboticmod",
+        "moamod",
+        "crowdcontrolmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/MoaPets/MoaPetPrecept/MoaTetherVaccumMinePrecept",
     "maxRank": 3,
     "effectDetails": [
-      "设置一枚绊绳地雷以束缚 20 米内的所有敌人 3 秒后将范围内的敌人拉向地雷 "
+      "丢下地雷定身 {effects.0-displayname} 内的敌人 {effects.1-displayname}后这些敌人会被拉向中央",
+      "作用对象模糊不清 可定住传承种但有的敌人明明有特效却无法定身"
     ],
     "rarity": "Common",
     "polarity": "penjaga",
@@ -89,6 +93,10 @@
                 "revisionId": 2703124,
                 "section": "Acquisition",
                 "excerpt": "Whiplash Mine is automatically acquired upon obtaining a MOA built with the Para Model ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#moa-assembly",
+              "variables": {
+                "partCanonical": "Para Model"
               }
             }
           ],
@@ -193,6 +201,22 @@
     },
     "effectDetailsEn": [
       "Deploys a tether mine snaring all enemies in a 20m. After 3s, all enemies still in range get pulled to the mine."
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 20,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 3,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

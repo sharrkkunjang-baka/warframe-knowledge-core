@@ -11,13 +11,17 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "criticalchancemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Ranger/RangerBowAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "月神狩弓强化：射出单箭矢，爆头时可 +50% 暴率，并且造成 7 米范围的爆炸 但移除了弓箭的穿透效果 "
+      "{月神狩弓图标}：显赫的多重锁定为1 无法穿透 {effects.2}（爆头时 {effects.0-displayname}）",
+      "显赫爆头时对 {effects.1-displayname}内敌人造成{爆炸伤害图标}与{冲击伤害图标}异况 {effects.3-displayname}几率触发{爆炸伤害图标}异况"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -332,6 +336,35 @@
     },
     "effectDetailsEn": [
       "Artemis Bow Augment: Fires a single arrow that has +50% Critical Chance on Headshots and explodes in a 7m radius. Removes Punch Through."
+    ],
+    "effects": [
+      {
+        "stat": "headshot-base-critical-chance",
+        "displayName": "爆头时基础暴率倍率",
+        "value": 3,
+        "unit": "×"
+      },
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 7,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "base-critical-chance",
+        "displayName": "基础暴率",
+        "value": 25,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "blast-status-chance",
+        "displayName": "爆炸触发几率",
+        "value": 20,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

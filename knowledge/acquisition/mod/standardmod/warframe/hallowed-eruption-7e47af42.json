@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "durationmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Paladin/StairwayToHeavenAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "神圣领域强化：再次施展技能会造成剩余的伤害，并有几率触发辐射效果  被动：+100% 神圣领域持续时间 "
+      "神圣领域强化：再次施展技能会造成剩余的伤害，并有几率触发辐射效果  被动：{effects.0.amount} 神圣领域持续时间"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -266,6 +269,14 @@
     },
     "effectDetailsEn": [
       "Hallowed Ground Augment: Reactivate to deal all Remaining Damage and 辐射Radiation Status.\nPassive: +100% Hallowed Ground Duration."
+    ],
+    "effects": [
+      {
+        "stat": "ability-duration",
+        "displayName": "持续",
+        "value": 100,
+        "unit": "%"
+      }
     ]
   }
 ]

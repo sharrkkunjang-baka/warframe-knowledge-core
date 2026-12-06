@@ -2,6 +2,7 @@
 
 const fs = require('node:fs');
 const path = require('node:path');
+const { effectiveRivenDisposition } = require('./riven-disposition-policy');
 
 const ROOT = path.resolve(__dirname, '..');
 const WIKI_ATTACKS_PATH = path.join(ROOT, 'knowledge', 'generated', 'weapon-wiki-attacks.json');
@@ -10,20 +11,41 @@ const INCARNON_FORMS_PATH = path.join(ROOT, 'knowledge', 'supplemental', 'weapon
 const ATTACK_OVERRIDES_PATH = path.join(ROOT, 'knowledge', 'supplemental', 'weapon-attack-overrides.json');
 
 const TRIGGER_ZH = Object.freeze({
+  'Auto-Spool': '未预热',
   'Semi-Auto': '半自动',
   'Auto': '全自动',
   'Burst': '半自动',
   'Held': '按住',
   'Auto / Semi': '全自动 / 半自动',
   'Charge': '蓄力',
-  'Active': '激活'
+  'Active': '激活',
+  'Semi': '半自动',
+  'Duplex': '双发',
+  'Mag Burst': '整匣连发',
+  'Auto Charge': '自动蓄力',
+  'Held / Semi': '连射 / 半自动',
+  'Auto / Active': '全自动 / 手动引爆'
 });
 
+function normalizeTriggerKey(value) {
+  return value.trim().toLowerCase().replace(/[\s_-]+/g, ' ').replace(/ *\/ */g, ' / ');
+}
+
+const TRIGGER_ZH_BY_KEY = new Map(Object.entries(TRIGGER_ZH)
+  .map(([key, label]) => [normalizeTriggerKey(key), label]));
+
 const ATTACK_NAME_ZH = Object.freeze({
+  'Auto-Spool': '未预热',
+  'Fully Spooled': '预热完成',
   'Charged Shot': '蓄力',
   'Charged Attack': '蓄力',
   'Charged Shot Explosion': '爆炸',
   'Alternate Fire': '次要射击',
+  'Plasma Bomb Impact': '次要射击球体爆炸',
+  'Cluster Bombs Impact': '次要射击球体命中',
+  'Orb Merging Damage': '球体融合伤害',
+  'Orb Explosion': '球体爆炸',
+  'Fully Stacked Orb Singularity': '满融合球体持续伤害',
   'Auto': '全自动',
   'Charge': '蓄力',
   'Throw': '投掷',
@@ -41,6 +63,68 @@ const ATTACK_NAME_ZH = Object.freeze({
   'Grenade Impact': '榴弹撞击',
   'Charged Shot Laser': '充能开火'
 });
+
+// Descriptive labels for otherwise unnamed attacks. These do not override a
+// charge or other trigger classification chosen by resolvePanelTitle.
+const ATTACK_STAGE_ZH = Object.freeze({
+  'Active Attack': '次要射击',
+  'Alt-Fire': '次要射击',
+  'Alt-Fire Contact': '次要射击命中',
+  'Barrage Mode': '弹幕模式',
+  'Burst Mode': '连发模式',
+  'Burst Shot': '连发射击',
+  'Full Auto Mode': '全自动模式',
+  'Held': '连射',
+  'Lock-On Mode': '锁定模式',
+  'Quick Shot': '快速射击',
+  'Semi-Auto': '半自动',
+  'Semi-Auto Mode': '半自动模式',
+  'Air Burst Projectile': '空爆弹',
+  'Beacon': '追踪信标',
+  'Buckshot': '鹿弹',
+  'Cannon Mode Cluster Bomb Contact': '炮击模式子炸弹命中',
+  'Cluster Bombs': '子炸弹',
+  'Cube (direct hit)': '能量方块直接命中',
+  'Cube (shot by player)': '射击能量方块引爆',
+  'Dagger Projectile': '匕首投射物',
+  'Harpoon': '鱼叉',
+  'Heavy Attack Glaive': '重击投掷战刃',
+  'Homing Spore Contact': '追踪孢子命中',
+  'Infested Harpoon Contact': '感染鱼叉命中',
+  'Infested Orb': '感染团块',
+  'Polearm Throw': '投掷长柄武器',
+  'Shield Throw': '投掷盾牌',
+  'Soul Swarm Projectile': '魂群投射物',
+  'Spear Throw': '投掷标枪',
+  'Spear Throw Impact': '投掷标枪命中',
+  '3.5x Zoom Radial Attack': '3.5 倍变焦范围攻击',
+  'Attacks While Disc Deployed': '圆盘部署期间射击',
+  'Disc Aura': '圆盘光环',
+  'Electric Quill': '电击刺镖',
+  'Energy Wave': '能量波',
+  'Energy Wave Explosion': '能量波爆炸',
+  'Fire Quill': '火焰刺镖',
+  'Fireballs': '火球',
+  'First Shockwave': '第一道冲击波',
+  'Hover Attack': '悬浮攻击',
+  'Ice Quill': '冰冻刺镖',
+  'Incarnon Form Held Damage': '灵化形态蓄力期间光束伤害',
+  'Partial Reload Impact': '非空弹匣装填投弹命中',
+  'Reload From Empty Impact': '空弹匣装填投弹命中',
+  'Second Shockwave': '第二道冲击波',
+  'Spectral Axe': '光谱战斧',
+  'Spectral Blade': '爆炸刀片',
+  'Spectral Dagger': '光谱匕首',
+  'Stormpath Slide Attack': '暴风之道滑行攻击',
+  'Turret Expiry': '炮塔耗尽爆炸'
+});
+
+function localizeAttackName(name) {
+  if (Object.hasOwn(ATTACK_NAME_ZH, name)) return ATTACK_NAME_ZH[name];
+  if (Object.hasOwn(ATTACK_STAGE_ZH, name)) return ATTACK_STAGE_ZH[name];
+  const ordinal = /^(\d+)(?:st|nd|rd|th) Attack$/i.exec(name || '');
+  return ordinal ? '第' + ordinal[1] + '段攻击' : null;
+}
 
 function panelDamageTotal(panel) {
   return (panel?.damage || []).reduce((sum, row) => sum + Number(row.amount || 0), 0);
@@ -63,14 +147,18 @@ function compactWeaponPanels(panels, maximum = 6) {
     if (!parent) continue;
     parent.rows ||= [];
     if (!parent._hasDirectRow) {
-      parent.rows.unshift({ title: '直接命中', damage: parent.damage, stats: [], attackName: parent.attackName });
+      if (parent.damage.length || parent.totalDamage != null) {
+        parent.rows.unshift({ title: '直接命中', damage: parent.damage, stats: [], attackName: parent.attackName });
+      }
       parent.damage = [];
       parent._hasDirectRow = true;
     }
     parent.rows.push({
-      title: child.shotType === 'AoE' ? '范围伤害' : '直接命中',
+      title: localizeAttackName(child.attackName) || (child.shotType === 'AoE' ? '范围伤害' : '直接命中'),
       damage: child.damage,
-      stats: diffPanelStats(child.stats, parent.stats),
+      // Keep complete values here so display inheritance can also show resets
+      // back to a parent's value after a different sibling value.
+      stats: child.stats,
       attackName: child.attackName
     });
     groupedChildren.add(child);
@@ -125,6 +213,17 @@ const DAMAGE_TYPE_ZH = Object.freeze({
   Corrosive: '腐蚀',
   Viral: '病毒',
   Void: '虚空'
+});
+
+// Forced procs include crowd-control effects as well as damage types.
+const NON_DAMAGE_PROC_ZH = Object.freeze({
+  Stagger: '失衡',
+  'Big Stagger': '重度失衡',
+  Lifted: '浮空',
+  Ragdoll: '布娃娃化',
+  Knockdown: '击倒',
+  Blind: '致盲',
+  Stun: '眩晕'
 });
 
 const DAMAGE_TYPE_ALIASES = Object.freeze({
@@ -254,11 +353,18 @@ function formatNumber(value, digits = 0) {
 function localizeTrigger(trigger) {
   const text = String(trigger || '').trim();
   if (!text) return null;
-  return TRIGGER_ZH[text] || text;
+  const key = normalizeTriggerKey(text);
+  const exact = TRIGGER_ZH_BY_KEY.get(key);
+  if (exact) return exact;
+  const labels = key.split(' / ').map(part => TRIGGER_ZH_BY_KEY.get(part));
+  // Leave an unrecognized source label intact so the catalog coverage check
+  // can report the exact missing term rather than hiding it under generic copy.
+  return labels.every(Boolean) ? labels.join(' / ') : text;
 }
 
 function resolvePanelTitle(attack, weaponMeta = {}) {
   const attackName = String(attack?.AttackName || '').trim();
+  if (attackName === 'Auto-Spool' || attackName === 'Fully Spooled') return ATTACK_NAME_ZH[attackName];
   const isPrimary = Number(attack?.AttackIndex) === 1 || attackName === 'Normal Attack';
   if (/^Uncharged/i.test(attackName)) return '非蓄力（次要射击）';
   const isCharged = Number(attack?.ChargeTime) > 0 || /^(Charge|Auto Charge)$/i.test(String(attack?.Trigger || '').trim()) || /charged|charge/i.test(attackName)
@@ -269,13 +375,20 @@ function resolvePanelTitle(attack, weaponMeta = {}) {
   if (isCharged) return isExplicitSecondary ? '充能开火（次要射击）' : (ATTACK_NAME_ZH[attackName] || '蓄力');
   if (/^Burst$/i.test(String(attack?.Trigger || '').trim()) || (attack?.BurstCount && Number(attack.BurstCount) > 1)) return '半自动';
   if (isPrimary && /^(Auto|Auto \/ Burst)$/i.test(String(attack?.Trigger || weaponMeta?.Trigger || ''))) return '全自动';
+  // This composite Wiki trigger describes both the beam and the charged
+  // alt-fire. The first panel only describes the automatic beam.
+  if (isPrimary && attack?.Trigger === 'Held' && weaponMeta?.Trigger === 'Held / Charge') return '自动';
   if (isPrimary && weaponMeta?.Trigger) return localizeTrigger(weaponMeta.Trigger);
   if (attackName === 'Normal Attack') {
     const isMelee = String(weaponMeta?.Slot || '').toLowerCase() === 'melee' || Number.isFinite(Number(weaponMeta?.MeleeRange));
     if (isMelee) return '平A';
     return localizeTrigger(attack?.Trigger || weaponMeta?.Trigger) || '普通攻击';
   }
-  if (ATTACK_NAME_ZH[attackName]) return ATTACK_NAME_ZH[attackName];
+  if (/^Burst (?:Mode|Shot)$/.test(attackName) && normalizeTriggerKey(String(attack?.Trigger || '')) === 'mag burst') {
+    return localizeTrigger(attack.Trigger);
+  }
+  const localized = localizeAttackName(attackName);
+  if (localized) return localized;
   if (attack?.ShotType === 'AoE' && !/slam/i.test(attackName)) return '范围攻击';
   return attackName || '攻击模式';
 }
@@ -290,7 +403,13 @@ function buildPanelStats(attack, weaponMeta = {}) {
   push('crit-chance', '暴击几率', formatPercent(attack?.CritChance, Number(attack?.CritChance) < 0.1 ? 2 : 0));
   push('crit-multiplier', '暴击倍率', Number.isFinite(Number(attack?.CritMultiplier)) ? `${formatNumber(attack.CritMultiplier, 1)}x` : null);
   push('status-chance', '触发几率', formatPercent(attack?.StatusChance, Number(attack?.StatusChance) < 0.1 ? 2 : 0));
-  if (Array.isArray(attack?.ForcedProcs) && attack.ForcedProcs.length) push('forced-procs', '必定触发', attack.ForcedProcs.map(proc => DAMAGE_TYPE_ZH[proc] || proc).join('、'));
+  if (Array.isArray(attack?.ForcedProcs) && attack.ForcedProcs.length) {
+    const procs = attack.ForcedProcs.map(proc => {
+      const key = String(proc).trim();
+      return NON_DAMAGE_PROC_ZH[key] || DAMAGE_TYPE_ZH[normalizeDamageKey(key)] || key;
+    });
+    push('forced-procs', '必定触发', procs.join('、'));
+  }
   if (Number(attack?.BurstCount) > 1) push('burst-count', '连发数', formatNumber(attack.BurstCount, 0));
   const isSlam = /slam attack/i.test(String(attack?.AttackName || ''));
   const isMelee = String(weaponMeta?.Slot || '').toLowerCase() === 'melee' || Number.isFinite(Number(weaponMeta?.MeleeRange));
@@ -321,7 +440,11 @@ function buildPanelStats(attack, weaponMeta = {}) {
 }
 
 function buildPanelFromWikiAttack(attack, weaponMeta = {}) {
+  // The plasma bomb and its bomblets are two parts of the same alt-fire.
+  const sharesPlasmaStats = attack.ShotType === 'Projectile'
+    && ['Plasma Bomb Impact', 'Cluster Bombs Impact'].includes(attack.AttackName);
   return {
+    ...(sharesPlasmaStats ? { sharedStatsGroup: 'plasma-bomb-secondary' } : {}),
     id: `attack-${attack.AttackIndex || attack.AttackName || 'unknown'}`,
     attackIndex: Number(attack.AttackIndex),
     parentAttackIndex: Number(attack.AttackParentIndex),
@@ -351,15 +474,15 @@ function buildSupplementalPanels(attacks = []) {
   })).filter(panel => panel.damage.length);
 }
 
-function buildSupplementalPanelsFromExport(weapon = {}) {
-  return buildSupplementalPanels((weapon.behaviours || []).map((behaviour, index) => ({
-    AttackIndex: `export-impact-${index + 1}`,
-    AttackName: 'Radial Attack',
-    ShotType: 'AoE',
-    StatusChance: behaviour?.impact?.procChance,
-    Damage: behaviour?.impact || {},
-    source: 'DE ExportWeapons'
-  })));
+// ExportWeapons behaviour.impact is an on-hit damage record, not a radial
+// declaration. The export carries no radius/area discriminator here, so it
+// cannot establish an extra AoE mode. Keep Wiki/reviewed attacks authoritative.
+function buildExportSupplementalAttacks(weapon = {}, weaponMeta = {}) {
+  return [];
+}
+
+function buildSupplementalPanelsFromExport(weapon = {}, weaponMeta = {}) {
+  return buildSupplementalPanels(buildExportSupplementalAttacks(weapon, weaponMeta));
 }
 
 function damageSignature(panel) {
@@ -377,15 +500,9 @@ function buildFallbackPanelFromExport(weapon) {
     if (canonical && Number.isFinite(amount) && amount > 0) damageObject[canonical] = amount;
   }
   const damage = extractDamageRows(damageObject);
-  const trigger = String(weapon.trigger || '')
-    .replace(/^SEMI$/i, 'Semi-Auto')
-    .replace(/^AUTO$/i, 'Auto')
-    .replace(/^BURST$/i, 'Burst')
-    .replace(/^HELD$/i, 'Held')
-    .replace(/_/g, '-');
   return {
     id: 'attack-export-primary',
-    title: localizeTrigger(trigger) || '普通攻击',
+    title: localizeTrigger(weapon.trigger) || '普通攻击',
     attackName: 'Normal Attack',
     shotType: null,
     damage,
@@ -423,9 +540,10 @@ function buildWeaponAttackPanels(entry = {}) {
     const secondaryPanels = wikiPanels.filter(panel => secondaryAttackIndices.includes(panel.attackIndex) && !Number.isFinite(panel.parentAttackIndex));
     if (secondaryPanels.length > 1) for (const child of secondaryPanels.slice(1)) child.parentAttackIndex = secondaryPanels[0].attackIndex;
     const wikiDamage = new Set(wikiPanels.map(damageSignature));
-    const persistedSupplemental = buildSupplementalPanels(wikiEntry?.supplementalAttacks || [])
+    const persistedSupplemental = buildSupplementalPanels((wikiEntry?.supplementalAttacks || [])
+      .filter(attack => !(attack.source === 'DE ExportWeapons' && /^export-impact-/.test(String(attack.AttackIndex)))))
       .filter(panel => !wikiDamage.has(damageSignature(panel)));
-    const supplementalFallback = buildSupplementalPanelsFromExport(exportWeapon)
+    const supplementalFallback = buildSupplementalPanelsFromExport(exportWeapon, weaponMeta)
       .filter(panel => !wikiDamage.has(damageSignature(panel)));
     const supplemental = persistedSupplemental.length
       ? persistedSupplemental
@@ -441,7 +559,7 @@ function buildWeaponAttackPanels(entry = {}) {
   return [];
 }
 
-function buildWeaponInfo(entry = {}) {
+function buildWeaponInfo(entry = {}, rivenIdentity = null) {
   const weaponIdentity = entry.weaponIdentity || {};
   const uniqueName = entry.officialUniqueName || entry.subject?.officialUniqueName || null;
   const wikiEntry = uniqueName ? loadWikiAttacks()[uniqueName] : null;
@@ -451,7 +569,7 @@ function buildWeaponInfo(entry = {}) {
   return {
     panels: buildWeaponAttackPanels(entry),
     incarnonPanel: getIncarnonFormPanel(entry),
-    disposition: weaponIdentity.disposition ?? weaponIdentity.omegaAttenuation ?? wikiPayload?.Disposition ?? exportWeapon?.omegaAttenuation ?? null,
+    disposition: effectiveRivenDisposition(rivenIdentity?.omegaAttenuation ?? weaponIdentity.disposition ?? weaponIdentity.omegaAttenuation ?? wikiPayload?.Disposition ?? exportWeapon?.omegaAttenuation ?? null),
     masteryReq: weaponIdentity.masteryReq ?? wikiPayload?.Mastery ?? exportWeapon?.masteryReq ?? null,
     equipmentType: weaponIdentity.equipmentType || entry.subject?.categoryRefs?.find(ref => /^weapon\./.test(ref))?.replace(/^weapon\./, '') || null
   };
@@ -502,6 +620,7 @@ module.exports = {
   buildPanelFromWikiAttack,
   buildSupplementalPanels,
   buildSupplementalPanelsFromExport,
+  buildExportSupplementalAttacks,
   extractDamageRows,
   parseWikiWeaponRender,
   resolvePanelTitle,

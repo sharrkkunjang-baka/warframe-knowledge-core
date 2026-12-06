@@ -14,7 +14,9 @@
       "categoryRefs": [
         "pvpmod",
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "blastareamod",
+        "projectilespeedmod"
       ]
     },
     "maxRank": 3,
@@ -23,8 +25,8 @@
     "pvpSlot": "Pistol",
     "tradable": true,
     "effectDetails": [
-      "+100% 爆炸半径",
-      "-50% 投射物速度"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -54,14 +56,14 @@
     ],
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "+100% 爆炸半径",
+        "stat": "blast-radius",
+        "displayName": "爆炸半径",
         "value": 100,
         "unit": "%"
       },
       {
-        "stat": "effect-2",
-        "displayName": "-50% 投射物速度",
+        "stat": "projectile-speed",
+        "displayName": "投射物速度",
         "value": -50,
         "unit": "%"
       }

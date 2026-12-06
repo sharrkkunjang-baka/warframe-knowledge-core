@@ -2,7 +2,7 @@
 
 const fs = require('node:fs');
 const path = require('node:path');
-const { parseWikiWeaponRender } = require('../src/weapon-wiki-attacks');
+const { parseWikiWeaponRender, buildExportSupplementalAttacks } = require('../src/weapon-wiki-attacks');
 
 const ROOT = path.resolve(__dirname, '..');
 const CATALOG = path.join(ROOT, 'knowledge', 'generated', 'official-weapons.json');
@@ -58,16 +58,7 @@ async function run(argv = process.argv.slice(2)) {
   for (const weapon of targets) {
     try {
       const payload = await fetchWikiPayload(weapon.canonical);
-      const supplementalAttacks = (exportWeapons[weapon.uniqueName]?.behaviours || [])
-        .map((behaviour, index) => ({
-          AttackIndex: `export-impact-${index + 1}`,
-          AttackName: 'Radial Attack',
-          ShotType: 'AoE',
-          StatusChance: behaviour?.impact?.procChance,
-          Damage: behaviour?.impact || null,
-          source: 'DE ExportWeapons'
-        }))
-        .filter(attack => attack.Damage && Object.keys(attack.Damage).some(key => key !== 'procChance' && Number(attack.Damage[key]) > 0));
+      const supplementalAttacks = buildExportSupplementalAttacks(exportWeapons[weapon.uniqueName] || {}, payload);
       entries[weapon.uniqueName] = {
         uniqueName: weapon.uniqueName,
         canonical: weapon.canonical,

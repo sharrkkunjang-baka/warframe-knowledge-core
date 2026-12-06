@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "kdrivemod",
-        "standardmod"
+        "standardmod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Hoverboard/HBTrickExplosionMod",
     "maxRank": 3,
     "effectDetails": [
-      "完成一项特技可对周围敌人造成 40% 特技分数的爆炸伤害，有效半径4 米 "
+      "完成一项特技可对周围敌人造成 {effects.0-displayname} 特技分数的爆炸伤害，有效半径{effects.1-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -169,6 +170,22 @@
     },
     "effectDetailsEn": [
       "Landing a trick releases an explosion dealing 40% Trick Score 爆炸Blast Damage to enemies within 4m."
+    ],
+    "effects": [
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 40,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 4,
+        "unit": "米",
+        "mode": "none"
+      }
     ]
   }
 ]

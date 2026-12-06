@@ -44,6 +44,15 @@ function createFishingQueries(root = path.join(__dirname, '..')) {
   const catalogFile = path.join(root, 'generated', 'resource-asset-catalog.json');
   const catalog = fs.existsSync(catalogFile) ? JSON.parse(fs.readFileSync(catalogFile, 'utf8')) : { entries: [] };
   const assets = new Map((catalog.entries || catalog.resources || []).map(entry => [entry.stableIdentity?.uniqueName, entry]));
+  const assetsByCanonical = new Map();
+  for (const entry of assets.values()) {
+    const key = normalize(entry.stableIdentity?.canonical);
+    if (key && !assetsByCanonical.has(key)) assetsByCanonical.set(key, entry);
+  }
+  function resourceImage(canonical, displayName) {
+    const asset = assetsByCanonical.get(normalize(canonical));
+    return { kind: 'resource', uniqueName: asset?.stableIdentity?.uniqueName || null, canonical, displayName, expectedMediaFilename: asset?.expectedMediaFilename || null };
+  }
   const fish = items.filter(item => item.kind === 'fish' && REGION_ORDER.includes(item.fishInfo?.openWorld?.value)).map(item => {
     const asset = assets.get(item.uniqueName) || {};
     return Object.freeze({
@@ -56,12 +65,11 @@ function createFishingQueries(root = path.join(__dirname, '..')) {
       biome: item.fishInfo.biome?.displayName || item.fishInfo.biome?.value || '待补',
       activity: displayActivity(item.fishInfo.activity?.displayName || item.fishInfo.activity?.value),
       bait: item.fishInfo.bait ? { ...item.fishInfo.bait, displayName: normalizeCambionCycleText(item.fishInfo.bait.displayName, { cambion: item.fishInfo.openWorld.value === 'cambion-drift' }) } : null,
-      baitImage: item.fishInfo.bait?.canonical ? (() => {
-        const baitAsset = [...assets.values()].find(entry => normalize(entry.stableIdentity?.canonical) === normalize(item.fishInfo.bait.canonical));
-        return { kind: 'resource', uniqueName: baitAsset?.stableIdentity?.uniqueName || null, canonical: item.fishInfo.bait.canonical, displayName: normalizeCambionCycleText(item.fishInfo.bait.displayName, { cambion: item.fishInfo.openWorld.value === 'cambion-drift' }), expectedMediaFilename: baitAsset?.expectedMediaFilename || null };
-      })() : null,
+      baitImage: item.fishInfo.bait?.canonical ? resourceImage(item.fishInfo.bait.canonical, normalizeCambionCycleText(item.fishInfo.bait.displayName, { cambion: item.fishInfo.openWorld.value === 'cambion-drift' })) : null,
       effectiveSpears: item.fishInfo.effectiveSpears || null,
-      processingOutputs: item.fishInfo.processingOutputs || [],
+      processingOutputs: (item.fishInfo.processingOutputs || []).map(output => ({
+        ...output, image: resourceImage(output.canonical, output.displayName)
+      })),
       image: { kind: 'resource', uniqueName: item.uniqueName, canonical: item.canonical, displayName: item.displayName, expectedMediaFilename: asset.expectedMediaFilename || null }
     });
   });
@@ -86,10 +94,7 @@ function createFishingQueries(root = path.join(__dirname, '..')) {
     const exactFish = fish.find(item => [item.displayName, item.canonical, ...item.aliases].some(value => normalize(value) === key));
     if (exactFish) return { kind: 'fishing-fish-detail', title: exactFish.displayName, fish: exactFish };
     const material = materialIndex.get(key);
-    if (material) {
-      const asset = [...assets.values()].find(entry => normalize(entry.stableIdentity?.canonical) === normalize(material.canonical));
-      return { kind: 'fishing-material-detail', title: material.displayName, material: { ...material, image: { kind: 'resource', uniqueName: asset?.stableIdentity?.uniqueName || null, canonical: material.canonical, displayName: material.displayName, expectedMediaFilename: asset?.expectedMediaFilename || null } } };
-    }
+    if (material) return { kind: 'fishing-material-detail', title: material.displayName, material: { ...material, image: resourceImage(material.canonical, material.displayName) } };
     const fuzzyFish = fish.filter(item => [item.displayName, item.canonical, ...item.aliases].some(value => normalize(value).includes(key) || key.includes(normalize(value))));
     if (fuzzyFish.length === 1) return { kind: 'fishing-fish-detail', title: fuzzyFish[0].displayName, fish: fuzzyFish[0] };
     return { kind: 'fishing-not-found', title: '鱼类查询', query, suggestions: fuzzyFish.slice(0, 8).map(item => item.displayName) };

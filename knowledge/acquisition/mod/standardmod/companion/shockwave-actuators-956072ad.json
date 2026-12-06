@@ -10,13 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "roboticmod",
+        "moamod",
+        "cooldownmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/MoaPets/MoaPetPrecept/MoaShockwavePrecept",
     "maxRank": 3,
     "effectDetails": [
-      "发射冲击波，击倒 12 米范围内的敌人 冲击波每 10 秒充能一次 "
+      "战斗时：每 {effects.1-displayname}击退且击倒 {effects.0-displayname}内的敌人"
     ],
     "rarity": "Common",
     "polarity": "penjaga",
@@ -89,6 +92,10 @@
                 "revisionId": 2696129,
                 "section": "Acquisition",
                 "excerpt": "Shockwave Actuators is automatically acquired upon obtaining a MOA built with the Lambeo Model ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#moa-assembly",
+              "variables": {
+                "partCanonical": "Lambeo Model"
               }
             }
           ],
@@ -216,6 +223,22 @@
     },
     "effectDetailsEn": [
       "Blasts a shockwave knocking down those within 12m. The shockwave recharges every 10s."
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 12,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 10,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

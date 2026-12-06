@@ -11,13 +11,17 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "cooldownmod",
+        "rangemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Alchemist/SerpentAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "毒蛇之咬强化：击中至少 4 名敌人时，减少技能冷却 4 秒 毒蛇之咬获得额外 30% 范围 "
+      "毒蛇之咬强化：击中至少 {effects.0-displayname} 名敌人时，减少技能冷却 {effects.1-displayname} 毒蛇之咬获得额外 {effects.2}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -178,6 +182,29 @@
     },
     "effectDetailsEn": [
       "Ophidian Bite Augment: Reduce Ability Cooldowns by 4s when at least 4 enemies are hit. Ophidian Bite is granted 30% additional Ability Range."
+    ],
+    "effects": [
+      {
+        "stat": "target-count",
+        "displayName": "目标数量",
+        "value": 4,
+        "unit": "",
+        "mode": "none"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 4,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "ability-range",
+        "displayName": "范围",
+        "value": 30,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

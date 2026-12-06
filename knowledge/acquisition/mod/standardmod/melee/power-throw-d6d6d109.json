@@ -10,14 +10,17 @@
       "category": "mod",
       "categoryRefs": [
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "punchthroughmod",
+        "damagemod",
+        "meleedamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/WeaponGlaivePowerthrowMod",
     "maxRank": 5,
     "effectDetails": [
-      "+2 穿透",
-      "连续投掷时（最多叠加 3 次）： +100% 投掷伤害"
+      "{effects.0}",
+      "投掷后若在战刃回到手上时仍按住近战键：{effects.2} {effects.1-displayname} 反之清空"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -384,6 +387,27 @@
     "effectDetailsEn": [
       "+2 Punch Through",
       "On Consecutive throw (Max stacks 3):\n+100% Throw Damage"
+    ],
+    "effects": [
+      {
+        "stat": "punch-through",
+        "displayName": "穿透",
+        "value": 2,
+        "unit": ""
+      },
+      {
+        "stat": "max-great-damage",
+        "displayName": "最大 伤害（独立乘区）",
+        "value": 300,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "great-damage",
+        "displayName": "伤害（独立乘区）",
+        "value": 100,
+        "unit": "%"
+      }
     ]
   }
 ]

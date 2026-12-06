@@ -14,7 +14,11 @@
       "categoryRefs": [
         "setmod",
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "helminthclawmod",
+        "beastclawmod",
+        "damagemod",
+        "summonmod"
       ]
     },
     "maxRank": 3,
@@ -22,7 +26,7 @@
     "setFamily": "Strain Set",
     "tradable": true,
     "effectDetails": [
-      "每颗包囊都能让 大嘴 疾冲者 +40% 伤害"
+      "每颗包囊都能让 Helmith 疾冲者 {effects.0}"
     ],
     "preferredSource": "Venus/Orb Vallis (Level 40 - 60 PROFIT-TAKER - PHASE 2), Rotation C",
     "prerequisites": [],
@@ -54,7 +58,7 @@
     "effects": [
       {
         "stat": "damage",
-        "displayName": "每颗包囊都能让 大嘴 疾冲者 +40% 伤害",
+        "displayName": "利爪基伤",
         "value": 40,
         "unit": "%"
       }
@@ -318,18 +322,9 @@
         ]
       }
     },
-    "setBonusDetails": [
-      "在 6 秒内生长至多 2 颗包囊，包囊每 25 秒会爆裂并生出一只蛆虫 "
-    ],
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Upgrades/StrainModSetBonus",
-      "representativeCanonical": "Strain Consume"
-    },
     "effectDetailsEn": [
       "Helminth Charger gains +40% Damage per Cyst."
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/strain-set.json"
   }
 ]

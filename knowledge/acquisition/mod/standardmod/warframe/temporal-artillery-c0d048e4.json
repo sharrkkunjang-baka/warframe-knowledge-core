@@ -11,13 +11,17 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "combomod",
+        "combocountmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Odalisk/OdaliskBFGAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "炽烈炮击强化：激活时泊之锚时，一个现有的火炮会跟随 Protea 并暂停计算其持续时间 火炮最高拥有 20x 连击数 "
+      "炽烈炮击强化：激活时泊之锚时，一个现有的火炮会跟随 Protea 并暂停计算其持续时间 火炮最高拥有 {effects.0-displayname}x 连击数"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -244,6 +248,15 @@
     },
     "effectDetailsEn": [
       "Blaze Artillery Augment : When Temporal Anchor is activated, one existing Artillery unit will attach to Protea, halting its duration countdown. Max combo count is 20x."
+    ],
+    "effects": [
+      {
+        "stat": "combo-count",
+        "displayName": "连击数",
+        "value": 20,
+        "unit": "",
+        "mode": "none"
+      }
     ]
   }
 ]

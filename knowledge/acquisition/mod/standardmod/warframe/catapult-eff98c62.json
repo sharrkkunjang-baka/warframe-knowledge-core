@@ -11,13 +11,17 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "crowdcontrolmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Devourer/DevourerBowlAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "肉弹碾压强化：用 来将 Grendel 发射到准星指向方向 消耗 5  下蹲可减速 "
+      "{肉弹碾压图标}：开火以消耗 {effects.0}来向准心处弹射",
+      "可通过下蹲键刹车"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -200,6 +204,15 @@
     },
     "effectDetailsEn": [
       "Pulverize Augment:  to launch Grendel in your aim direction. Costs 5. Crouch to slow down."
+    ],
+    "effects": [
+      {
+        "stat": "energy-cost",
+        "displayName": "能量",
+        "value": 5,
+        "unit": "点",
+        "mode": "none"
+      }
     ]
   }
 ]

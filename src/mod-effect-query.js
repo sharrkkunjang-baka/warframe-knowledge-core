@@ -3,7 +3,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const { performance } = require('node:perf_hooks');
-const { resolveModContent } = require('./mod-content');
+const { resolveModContent, resolveModDocument } = require('./mod-content');
 const { modEffectLines } = require('./mod-effect-template');
 const indexes = new Map();
 const normalize = text => String(text || '').normalize('NFKC').toLowerCase().replace(/[\s·・‧•_\-]+/g, '');
@@ -25,11 +25,12 @@ function statKey(file) {
 function loadIndex(root) {
   const catalogPath = path.join(root, 'knowledge/categories/official.json');
   const aliasesPath = path.join(root, 'knowledge/facts/aliases.json');
-  const fingerprint = `${statKey(catalogPath)}:${statKey(aliasesPath)}`;
+  const snapshot = require('./slang-alias-store').getAliasSnapshot({ coreRoot: root });
+  const fingerprint = `${statKey(catalogPath)}:${snapshot.fingerprint}`;
   const previous = indexes.get(root);
   if (previous?.fingerprint === fingerprint) return previous.names;
   const catalog = JSON.parse(fs.readFileSync(catalogPath, 'utf8'));
-  const aliases = JSON.parse(fs.readFileSync(aliasesPath, 'utf8')).mods || {};
+  const aliases = snapshot.facts.mods || {};
   const names = new Map();
   for (const mod of catalog.mods || []) {
     if (!mod.contentRef) continue;
@@ -53,14 +54,17 @@ function queryMaintainedModEffect(question, options = {}) {
   if (matches?.size !== 1) return null;
   const mod = matches.values().next().value;
   // Always read the authoritative document: edits become visible immediately.
-  const entry = resolveModContent(mod.contentRef, root);
+  const document = resolveModDocument(mod.contentRef, root, mod.uniqueName);
+  const entry = resolveModContent(document.ref, root, mod.uniqueName);
   const effects = modEffectLines(entry).filter(Boolean);
   if (!effects.length) return null;
   const title = entry.subject.displayName || entry.title;
+  const setBonus = (entry.setBonusDetails || []).map(line => `套装效果：${line}`);
   return {
     kind: 'maintained-mod-effect', title, canonical: entry.subject.canonical,
-    maxRank: entry.maxRank, effects, source: mod.contentRef,
-    text: `${title}（满级）：\n${effects.join('\n')}`,
+    maxRank: entry.maxRank, effects, source: document.ref,
+    setBonus,
+    text: `${title}（满级）：\n${[...effects, ...setBonus].join('\n')}`,
     durationMs: Number((performance.now() - started).toFixed(2))
   };
 }

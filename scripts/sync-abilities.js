@@ -122,7 +122,10 @@ function buildCatalog(exported, english, chinese) {
     });
   }
   const abilities = [...byUniqueName.values()].sort((a, b) => a.canonical.localeCompare(b.canonical, 'en'));
-  for (const ability of abilities) if (ability.owners.length > 1) ability.sharedAbilityId = ability.abilityId;
+  for (const ability of abilities) {
+    if (ability.owners.length > 1) ability.sharedAbilityId = ability.abilityId;
+    Object.assign(ability, require('../src/ability-channeling').abilityChannelingFields(ability));
+  }
   const baseFrames = new Set(suits.map(suit => baseFrameName(suit, english)).filter(name => !/ Prime$/i.test(name)));
   const coveredFrames = new Set(abilities.flatMap(item => item.owners.map(owner => owner.frameCanonical)));
   const recent = Object.fromEntries(['Temple','Uriel','Sirius','Orion'].map(name => [name, abilities.filter(item => item.owners.some(owner => owner.form === name || owner.frameCanonical === name)).length]));

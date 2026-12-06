@@ -11,13 +11,17 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "damagemod",
+        "statusapplicationmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Alchemist/AlchemistPassiveAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "被动增强：施放具有额外元素伤害的技能将会为武器附加 200% 该元素伤害，并必定触发其异况 持续 20 秒"
+      "被动增强：施放具有额外元素伤害的技能将会为武器附加 {effects.0-displayname} 该元素伤害，并必定触发其异况 持续 {effects.1-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -332,6 +336,22 @@
     },
     "effectDetailsEn": [
       "Passive Augment: Casting an Ability imbued with extra Elemental Damage applies that Element as a 200% bonus to your weapons with guaranteed Status for 20s."
+    ],
+    "effects": [
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 200,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 20,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

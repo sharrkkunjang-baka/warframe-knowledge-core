@@ -10,15 +10,18 @@
       "category": "mod",
       "categoryRefs": [
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "weakpointdamagemod",
+        "healingmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/DualSource/Rifle/DaikyuKatanaMod",
     "maxRank": 5,
     "effectDetails": [
-      "+75% 爆头倍率",
-      "+3% 侍刃类武器的生命偷取",
-      "60% 几率拾起施放过的箭矢 "
+      "{effects.0}",
+      "侍刃：近战命中时恢复所造成伤害量的 {effects.1-displayname}点生命",
+      "射出的箭有 {effects.2-displayname} 几率可被拾取回收弹药"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -110,6 +113,27 @@
       "+75% to Headshot Multiplier",
       "+3% Life Steal on Nikanas",
       "60% chance to pickup used arrows."
+    ],
+    "effects": [
+      {
+        "stat": "headshot-multiplier",
+        "displayName": "爆头倍率",
+        "value": 75,
+        "unit": "%"
+      },
+      {
+        "stat": "life-steal",
+        "displayName": "吸血",
+        "value": 3,
+        "unit": "%"
+      },
+      {
+        "stat": "pickup-chance",
+        "displayName": "拾取几率",
+        "value": 60,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "scanningmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Brawler/BrawlerGazeAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "石化凝视强化：被石化的敌人会被扫描进资料库并在击杀后有 25% 几率额外掉落道具 "
+      "石化凝视强化：被石化的敌人会被扫描进资料库并在击杀后有 {effects.0-displayname} 几率额外掉落道具"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -255,6 +258,15 @@
     },
     "effectDetailsEn": [
       "Petrify Augment: Petrified enemies are scanned into the Codex and have a 25% chance to drop additional loot when killed."
+    ],
+    "effects": [
+      {
+        "stat": "trigger-chance",
+        "displayName": "触发几率",
+        "value": 25,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

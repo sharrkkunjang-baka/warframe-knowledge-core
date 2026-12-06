@@ -10,14 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "archmeleemod",
-        "standardmod"
+        "standardmod",
+        "pickuprangemod",
+        "meleerangemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Archwing/Melee/ArchwingMeleeRangeIncMod",
     "maxRank": 3,
     "effectDetails": [
-      "+100 吸引范围（太空）",
-      "+3 近战范围"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "rarity": "Common",
     "polarity": "madurai",
@@ -566,6 +568,20 @@
     "effectDetailsEn": [
       "+100 Attraction Range (In Space)",
       "+3 Melee Range"
+    ],
+    "effects": [
+      {
+        "stat": "pickup-range",
+        "displayName": "拾取范围",
+        "value": 100,
+        "unit": "米（太空）"
+      },
+      {
+        "stat": "melee-range",
+        "displayName": "攻击范围",
+        "value": 3,
+        "unit": "米"
+      }
     ]
   }
 ]

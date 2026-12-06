@@ -10,14 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "plexusmod",
-        "standardmod"
+        "standardmod",
+        "railjackweaponmod",
+        "projectilespeedmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Railjack/Gunnery/VidarTurretRangeAndSpeed",
     "maxRank": 10,
     "effectDetails": [
-      "+32.2% 炮台范围",
-      "+70% 炮台投射物速度"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -304,6 +306,20 @@
     "effectDetailsEn": [
       "+32.2% Turret Range",
       "+70% Turret Projectile Speed"
+    ],
+    "effects": [
+      {
+        "stat": "turret-range",
+        "displayName": "炮台射程",
+        "value": 32.2,
+        "unit": "%"
+      },
+      {
+        "stat": "turret-projectile-speed",
+        "displayName": "炮台投射物速度",
+        "value": 70,
+        "unit": "%"
+      }
     ]
   }
 ]

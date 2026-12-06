@@ -10,13 +10,20 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastmod",
+        "kubrowmod",
+        "sahasakubrowmod",
+        "exclusivemod",
+        "criticalchancemod",
+        "crowdcontrolmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Sentinel/Kubrow/KubrowFinisherMod",
     "maxRank": 5,
     "effectDetails": [
-      "库狛攻击处于可处决状态的敌人时，暴率 +300% 如果敌人在攻击过程中死亡，则 6 米范围内的敌人有 30% 几率会被击倒并处于可处决状态 "
+      "啃咬目标要害 此次攻击 {effects.0} 若目标在动作期间死亡则有 {effects.2-displayname} 几率击倒 {effects.1-displayname}内的敌人且令其可被处决",
+      "若未击杀则目标也会就地不起数秒"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -89,6 +96,10 @@
                 "revisionId": 2696192,
                 "section": "Acquisition",
                 "excerpt": "Ferocity is automatically acquired upon obtaining a Sahasa Kubrow ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Sahasa Kubrow"
               }
             }
           ],
@@ -209,6 +220,28 @@
     },
     "effectDetailsEn": [
       "Kubrow attacks an enemy open to finishers with +300% crit chance. If the enemy dies during the attack, enemies within 6m have a 30% chance to be knocked down and opened to finishers."
+    ],
+    "effects": [
+      {
+        "stat": "critical-chance",
+        "displayName": "暴率",
+        "value": 300,
+        "unit": "%"
+      },
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 6,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "ragdoll-chance",
+        "displayName": "击倒几率",
+        "value": 30,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

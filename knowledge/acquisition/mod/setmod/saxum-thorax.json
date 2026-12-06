@@ -14,7 +14,11 @@
       "categoryRefs": [
         "setmod",
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "physicaldamagemod",
+        "impactdamagemod",
+        "statuschancemod",
+        "flatdamagemod"
       ]
     },
     "maxRank": 5,
@@ -22,8 +26,8 @@
     "setFamily": "Saxum Set",
     "tradable": true,
     "effectDetails": [
-      "+90% 冲击伤害",
-      "+60% 触率"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "preferredSource": "Deimos/Cambion Drift (Level 25 - 30 Cambion Drift Bounty), Rotation C",
     "prerequisites": [],
@@ -55,13 +59,13 @@
     "effects": [
       {
         "stat": "impact-damage",
-        "displayName": "+90% 冲击伤害",
+        "displayName": "{冲击伤害图标}伤害",
         "value": 90,
         "unit": "%"
       },
       {
         "stat": "status-chance",
-        "displayName": "+60% 触率",
+        "displayName": "触率",
         "value": 60,
         "unit": "%"
       }
@@ -467,19 +471,10 @@
         ]
       }
     },
-    "setBonusDetails": [
-      "击飞的敌人在死亡时爆炸，对 4 米范围内的敌人造成最大生命值 10% 的冲击伤害冷却 6 秒"
-    ],
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Upgrades/LiftedEnemiesExplodeImpactDamageDesc",
-      "representativeCanonical": "Saxum Carapace"
-    },
     "effectDetailsEn": [
       "+90% 冲击Impact",
       "+60% Status Chance"
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/saxum-set.json"
   }
 ]

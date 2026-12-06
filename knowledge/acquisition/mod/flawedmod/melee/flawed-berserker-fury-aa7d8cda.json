@@ -10,13 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "flawedmod",
-        "meleemod"
+        "meleemod",
+        "attackspeedmod",
+        "durationmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/Beginner/WeaponCritFireRateBonusModBeginner",
     "maxRank": 3,
     "effectDetails": [
-      "近战击杀后： +23.3% 攻击速度 持续 10 秒 最多叠加到 2 层 "
+      "近战击杀后： {effects.0} 至多 {effects.1} {effects.2-displayname}",
+      "倒计时结束后减少层数并刷新倒计时"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -91,6 +94,28 @@
     },
     "effectDetailsEn": [
       "On Melee Kill:\n+23.3% Attack Speed for 10s. Stacks up to 2x."
+    ],
+    "effects": [
+      {
+        "stat": "attack-speed",
+        "displayName": "攻速",
+        "value": 23.3,
+        "unit": "%"
+      },
+      {
+        "stat": "ability-duration",
+        "displayName": "持续",
+        "value": 46.6,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 10,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

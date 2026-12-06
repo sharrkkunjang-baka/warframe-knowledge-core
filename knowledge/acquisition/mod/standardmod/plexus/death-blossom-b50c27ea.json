@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "plexusmod",
-        "standardmod"
+        "standardmod",
+        "cooldownmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Railjack/Tactical/CrewShipDeathBlossomAbilityCard",
     "maxRank": 5,
     "effectDetails": [
-      "取消炮台冷却，效果持续 30 秒 冷却 300 秒"
+      "取消炮台冷却 持续 {effects.0-displayname} 冷却 {effects.1-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "universal",
@@ -166,6 +167,22 @@
     },
     "effectDetailsEn": [
       "Turret Cooldowns removed for 30s\nCooldown: 300s"
+    ],
+    "effects": [
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 30,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 300,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

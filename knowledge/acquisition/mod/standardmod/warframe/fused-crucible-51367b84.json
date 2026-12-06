@@ -11,14 +11,17 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "energymaxmod"
       ],
       "officialUniqueName": "/Lotus/Powersuits/ConcreteFrame/ConcreteLaserAugmentCard"
     },
     "officialUniqueName": "/Lotus/Powersuits/ConcreteFrame/ConcreteLaserAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "堆芯迸发强化：成为一种导引技能，每秒消耗 20能量，并逐渐增强 激活的辐射柱体会触发连锁反应，并且其持续时间会冻结 同时大幅降低移动速度 "
+      "堆芯迸发强化：成为一种导引技能，每秒消耗 {effects.0}，并逐渐增强 激活的辐射柱体会触发连锁反应，并且其持续时间会冻结 同时大幅降低移动速度"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -258,6 +261,15 @@
     },
     "effectDetailsEn": [
       "Crucible Blast Augment: Becomes a channeled ability consuming 20  Energy/s that ramps up. While active Chyrinka Pillars trigger chain reactions and their duration is frozen. Mobility is greatly reduced."
+    ],
+    "effects": [
+      {
+        "stat": "energy",
+        "displayName": "能量",
+        "value": 20,
+        "unit": "",
+        "mode": "none"
+      }
     ]
   }
 ]

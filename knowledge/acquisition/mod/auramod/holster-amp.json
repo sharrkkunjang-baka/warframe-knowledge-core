@@ -11,7 +11,8 @@
       "categoryRefs": [
         "auramod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "damagemultipliermod"
       ],
       "officialUniqueName": "/Lotus/Upgrades/Mods/Aura/PlayerHolsterSpeedAuraMod"
     },
@@ -19,7 +20,7 @@
     "effects": [
       {
         "stat": "weapon-damage",
-        "displayName": "枪械基伤",
+        "displayName": "枪械伤害",
         "value": 60,
         "unit": "%"
       },
@@ -27,7 +28,8 @@
         "stat": "effect-duration",
         "displayName": "效果持续",
         "value": 3,
-        "unit": "秒"
+        "unit": "秒",
+        "mode": "none"
       }
     ],
     "prerequisites": [],
@@ -299,7 +301,7 @@
       }
     },
     "effectDetails": [
-      "切换武器后 {effects.0}（独立乘区） 持续 {effects.1.value}{effects.1.unit}",
+      "切换武器后 {effects.0}（独立乘区） 持续 {effects.1-displayname}",
       "对近战无效但对神威·触染投射物有效"
     ],
     "effectDetailsEn": [

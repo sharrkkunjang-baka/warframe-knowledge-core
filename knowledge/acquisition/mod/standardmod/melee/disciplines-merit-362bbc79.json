@@ -10,13 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "tennokaimod",
+        "heavyattackmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/EmpoweredHeavyMelee/CertainStrike",
     "maxRank": 3,
     "effectDetails": [
-      "解锁气解且每4次命中获得气解而非概率获得"
+      "解锁气解且近战每命中 {effects.0-displayname}便获得气解而非概率获得",
+      "获得后可再次积累层数 所以可以打出 重击 A 重击 的连贯操作"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -231,6 +234,15 @@
     },
     "effectDetailsEn": [
       "Enables Tennokai. Opportunities occur every 4 melee hits instead of at random."
+    ],
+    "effects": [
+      {
+        "stat": "times",
+        "displayName": "命中次数",
+        "value": 4,
+        "unit": "次",
+        "mode": "none"
+      }
     ]
   }
 ]

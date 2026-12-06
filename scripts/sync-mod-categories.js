@@ -54,4 +54,13 @@ for (const [id, canonical, displayName, aliases, description] of definitions) {
   fs.writeFileSync(path.join(categoriesDirectory, `${id}.json`), `${JSON.stringify(category, null, 2)}\n`);
 }
 
-console.log(`已同步 ${definitions.length} 个全量 Mod 分类。`);
+for (const category of require('../src/companion-mod-categories').categories) {
+  fs.writeFileSync(path.join(categoriesDirectory, category.id + '.json'), JSON.stringify(category, null, 2) + '\n');
+}
+for (const category of require('../src/mod-effect-categories').categories) {
+  const file = path.join(categoriesDirectory, category.id + '.json');
+  const old = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : {};
+  const merged = { ...old, ...category, canonical: old.canonical || category.canonical, aliases: [...new Set([...(old.aliases || []), ...category.aliases])] };
+  fs.writeFileSync(file, JSON.stringify(merged, null, 2) + '\n');
+}
+console.log('已同步 Mod 分类（含装备槽位、效果与功能细分）。');

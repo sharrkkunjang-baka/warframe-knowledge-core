@@ -14,7 +14,10 @@
       "categoryRefs": [
         "pvpmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "healthmod"
       ]
     },
     "maxRank": 3,
@@ -23,7 +26,7 @@
     "pvpSlot": "Atlas",
     "tradable": true,
     "effectDetails": [
-      "漫步石者强化：阿特拉斯 化身为一名身覆岩石铠甲的漫步石者，获得超宏防护并且可以吸收相当于最大生命值 300% 的伤害"
+      "漫步石者强化：阿特拉斯 化身为一名身覆岩石铠甲的漫步石者，获得超宏防护并且可以吸收相当于最大生命值 {effects.0-displayname} 的伤害"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -53,10 +56,11 @@
     "conclaveTier": "Tempest",
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "漫步石者强化：阿特拉斯 化身为一名身覆岩石铠甲的漫步石者，获得超宏防护并且可以吸收相当于最大生命值 300% 的伤害",
+        "stat": "health",
+        "displayName": "最大生命",
         "value": 300,
-        "unit": "%"
+        "unit": "%",
+        "mode": "none"
       }
     ],
     "tips": [],
@@ -207,7 +211,7 @@
                   "pageId": 945758,
                   "revisionId": 2772299,
                   "section": "Notes",
-                  "excerpt": "Atlas is immune to Status Effects while protected by Rumbled's Overguard."
+                  "excerpt": "Atlas is invulnerability to Status Effects while protected by Rumbled's Overguard."
                 }
               },
               {

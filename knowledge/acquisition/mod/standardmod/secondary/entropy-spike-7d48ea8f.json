@@ -11,14 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "statusapplicationmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Syndicate/BoltoMod",
     "maxRank": 3,
     "effectDetails": [
-      "+20% 爆炸率（谨慎施放）",
-      "+1 '熵数'"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -281,6 +283,20 @@
     "effectDetailsEn": [
       "+20% Chance to Explode (Use with Caution)",
       "+1 'Entropy'"
+    ],
+    "effects": [
+      {
+        "stat": "explosion-chance",
+        "displayName": "爆炸几率",
+        "value": 20,
+        "unit": "%"
+      },
+      {
+        "stat": "syndicate-effect",
+        "displayName": "'熵数'",
+        "value": 1,
+        "unit": ""
+      }
     ]
   }
 ]

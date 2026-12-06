@@ -11,15 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Syndicate/ObexMod",
     "maxRank": 3,
     "effectDetails": [
-      "倒地处决击杀敌人将对10米内敌人造成",
-      "1000+此人最大生命20%的 爆炸伤害",
-      "+1 '熵数'"
+      "处决击杀时对{effects.0-displayname}内的敌人造成",
+      "{effects.1-displayname}+所杀敌人最大生命{effects.2-displayname}的 {爆炸伤害图标}伤害",
+      "{effects.3}"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -186,6 +187,35 @@
       "(+20% Enemy Max Health) 爆炸Blast Damage",
       "in a +10m radius.",
       "+1 'Entropy'"
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 10,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "health",
+        "displayName": "最大生命",
+        "value": 1000,
+        "unit": "",
+        "mode": "none"
+      },
+      {
+        "stat": "health",
+        "displayName": "最大生命",
+        "value": 20,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "syndicate-effect",
+        "displayName": "'熵数'",
+        "value": 1,
+        "unit": ""
+      }
     ]
   }
 ]

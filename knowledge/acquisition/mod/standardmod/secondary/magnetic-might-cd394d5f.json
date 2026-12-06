@@ -10,14 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "criticaldamagemod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Pistol/DualStat/MagneticCritDamagePistolMod",
     "maxRank": 3,
     "effectDetails": [
-      "+60% 磁力伤害",
-      "+40% 暴伤"
+      "{effects.1}",
+      "{effects.0}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -128,6 +130,20 @@
     "effectDetailsEn": [
       "+60% 磁力Magnetic",
       "+40% Critical Damage"
+    ],
+    "effects": [
+      {
+        "stat": "critical-damage",
+        "displayName": "暴伤",
+        "value": 40,
+        "unit": "%"
+      },
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 60,
+        "unit": "%"
+      }
     ]
   }
 ]

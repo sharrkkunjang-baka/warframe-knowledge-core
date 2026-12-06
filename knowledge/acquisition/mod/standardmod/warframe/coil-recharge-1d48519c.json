@@ -11,13 +11,21 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "elementaldamagemod",
+        "electricitydamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Gyre/GyreSphereAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "旋爆视界强化：可以召回回旋球 其范围内的敌人将遭受 500 电击伤害，并使其他敌人受到连锁电击 被拉入爆炸范围的敌人将受到额外电击 "
+      "{旋爆视界图标}：大幅延长球体持续 期间再次按下技能不再引爆而是将其拉向自身",
+      "每 {effects.1-displayname} 电击1名敌人 随后连锁至多{effects.3-displayanme} 对他们造成 {effects.0}",
+      "期间球体每移动15米 放电间隔便缩短0.25秒 至多 {effects.2.value}",
+      "引爆时，每移动过15米便放1次电 最少1次",
+      "球体可被近战打飞 长按技能以提前引爆球体"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -211,6 +219,33 @@
     },
     "effectDetailsEn": [
       "Coil Horizon Augment: Gyratory Sphere can be recalled. Enemies in its radius suffer 500  Electricity Damage and chain other enemies. Enemies pulled into detonation suffer additional discharges."
+    ],
+    "effects": [
+      {
+        "stat": "electricity",
+        "displayName": "{电击伤害图标}伤害",
+        "value": 500,
+        "unit": "点",
+        "mode": "none"
+      },{
+        "stat": "damage-interval",
+        "displayName": "伤害频率",
+        "value": 4,
+        "unit": "秒",
+        "mode": "none"
+      },{
+        "stat": "max-damage-interval",
+        "displayName": "最短伤害频率",
+        "value": 0.25,
+        "unit": "秒",
+        "mode": "none"
+      },{
+        "stat": "electricity",
+        "displayName": "{电击伤害图标}伤害",
+        "value": 500,
+        "unit": "点",
+        "mode": "none"
+      } 
     ]
   }
 ]

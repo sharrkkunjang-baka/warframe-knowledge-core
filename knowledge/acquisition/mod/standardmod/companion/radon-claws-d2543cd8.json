@@ -10,14 +10,17 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastclawmod",
+        "criticaldamagemod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Sentinel/Kubrow/DualStat/KubrowRadiationEventMeleeMod",
     "maxRank": 3,
     "effectDetails": [
-      "+60% 辐射伤害",
-      "+80% 暴伤"
+      "{effects.1}",
+      "{effects.0}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -168,6 +171,20 @@
     "effectDetailsEn": [
       "+60% 辐射Radiation",
       "+80% Critical Damage"
+    ],
+    "effects": [
+      {
+        "stat": "critical-damage",
+        "displayName": "暴伤",
+        "value": 80,
+        "unit": "%"
+      },
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 60,
+        "unit": "%"
+      }
     ]
   }
 ]

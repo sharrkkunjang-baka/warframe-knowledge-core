@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "plexusmod",
-        "standardmod"
+        "standardmod",
+        "healingmod",
+        "cooldownmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Railjack/Tactical/CrewShipMassRecallAbilityCard",
     "maxRank": 5,
     "effectDetails": [
-      "召回所有舰员到航道星舰，并为他们恢复 100% 生命 冷却 240 秒"
+      "将所有不在船内的玩家传回飞船并恢复 {effects.0} 冷却 {effects.1-displayname}"
     ],
     "rarity": "Uncommon",
     "polarity": "universal",
@@ -426,7 +428,23 @@
       }
     },
     "effectDetailsEn": [
-      "Recall all Crew Members to the Railjack and Heal them for 100%\nCooldown: 240s"
+      "Recall all Crew Members to the Railjack and Heal them for 75%\nCooldown: 240s"
+    ],
+    "effects": [
+      {
+        "stat": "health-restoration",
+        "displayName": "生命",
+        "value": 75,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 240,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

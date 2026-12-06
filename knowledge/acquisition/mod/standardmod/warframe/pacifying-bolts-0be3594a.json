@@ -11,13 +11,15 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Jade/DaggerAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "精神飞刃强化：投掷额外 3 个精神飞刃，必定造成 辐射异况 受攻击的敌人将陷入 10 秒困惑状态 "
+      "精神飞刃强化：投掷额外 {effects.0-displayname}精神飞刃，必定造成 辐射异况 受攻击的敌人将陷入 {effects.1-displayname}困惑状态"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -266,6 +268,22 @@
     },
     "effectDetailsEn": [
       "Psychic Bolts Augment: Throw an additional 3 force bolts with guaranteed 辐射Radiation Status Effect. Enemies struck are confused for 10s."
+    ],
+    "effects": [
+      {
+        "stat": "target-count",
+        "displayName": "目标数量",
+        "value": 3,
+        "unit": "个",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 10,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

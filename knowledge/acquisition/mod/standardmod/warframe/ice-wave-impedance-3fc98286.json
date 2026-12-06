@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "statusapplicationmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Frost/IceSpikeAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "冰浪强化：制造一道持续 12 秒的冰痕 接触它的敌人每秒都会被施加 冰冻异况"
+      "冰浪强化：制造一道持续 {effects.0-displayname}的冰痕 接触它的敌人每秒都会被施加 冰冻异况"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -259,6 +262,15 @@
     },
     "effectDetailsEn": [
       "Ice Wave Augment: Create a frozen trail for 12 seconds. Enemies that touch it are inflicted with Cold Status every second."
+    ],
+    "effects": [
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 12,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

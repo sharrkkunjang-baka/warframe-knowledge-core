@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "plexusmod",
-        "standardmod"
+        "standardmod",
+        "ammoefficiencymod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Railjack/Gunnery/LavanFreeOrdnanceAmmo",
     "maxRank": 5,
     "effectDetails": [
-      "火炮武器有 +90% 的几率不消耗火炮弹药"
+      "火炮开火有 {effects.0}"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -336,6 +337,15 @@
     },
     "effectDetailsEn": [
       "Ordnance weapons have a +90% chance to not consume Munitions"
+    ],
+    "effects": [
+      {
+        "stat": "-chance",
+        "displayName": "几率不消耗弹药",
+        "value": 90,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

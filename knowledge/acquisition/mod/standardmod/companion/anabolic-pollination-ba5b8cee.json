@@ -10,13 +10,24 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastmod",
+        "kubrowmod",
+        "predasitemod",
+        "pharaohpredasitemod",
+        "exclusivemod",
+        "elementaldamagemod",
+        "toxindamagemod",
+        "cooldownmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/CreaturePets/CreaturePrecepts/InfestedPredatorBuffSporesPrecept",
     "maxRank": 3,
     "effectDetails": [
-      "释放一团孢子，以增加 100% 毒素伤害 持续 15 秒"
+      "每{effects.4-displayname}：",
+      "{effects.2-displayname}内随自身移动不断留下持续{effects.3-displayname}的毒区",
+      "进入毒区的玩家与野兽 {effects.0} 持续 {effects.1-displayname}",
+      "所获得的 {effects.0.displayname}无法复合但影响元素占比"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -80,6 +91,10 @@
                 "pageTitle": "Pharaoh Predasite",
                 "section": "Lead",
                 "excerpt": "Its precepts Anabolic Pollination and Endoparasitic Vector are tied to the Pharaoh Predasite."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Pharaoh Predasite"
               }
             }
           ],
@@ -103,6 +118,42 @@
     },
     "effectDetailsEn": [
       "Release a cloud of spores that persists for 10s increasing Toxin Damage by +100% for 15s."
+    ],
+    "effects": [
+      {
+        "stat": "toxin-damage",
+        "displayName": "{毒素伤害图标}伤害",
+        "value": 100,
+        "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "增伤持续",
+        "value": 15,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-duration",
+        "displayName": "效果持续",
+        "value": 2,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-duration-2",
+        "displayName": "区域持续时间",
+        "value": 10,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 16,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

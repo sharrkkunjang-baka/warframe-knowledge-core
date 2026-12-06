@@ -6,18 +6,22 @@
     "title": "电击项圈",
     "subject": {
       "canonical": "Shock Collar",
-      "displayName": "电击项圈",
+      "displayName": "{电击伤害图标}项圈",
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastclawmod",
+        "elementaldamagemod",
+        "electricitydamagemod",
+        "statuschancemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Sentinel/Kubrow/DualStat/KubrowElectEventMeleeMod",
     "maxRank": 3,
     "effectDetails": [
-      "+60% 电击伤害",
-      "+60% 触率"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -58,7 +62,7 @@
         "identity": {
           "officialUniqueName": "/Lotus/Upgrades/Mods/Sentinel/Kubrow/DualStat/KubrowElectEventMeleeMod",
           "canonical": "Shock Collar",
-          "displayName": "电击项圈",
+          "displayName": "{电击伤害图标}项圈",
           "maxRank": 3,
           "variant": "standard",
           "typeFolder": "companion"
@@ -282,6 +286,20 @@
     "effectDetailsEn": [
       "+60% Electricity",
       "+60% Status Chance"
+    ],
+    "effects": [
+      {
+        "stat": "electricity",
+        "displayName": "{电击伤害图标}伤害",
+        "value": 60,
+        "unit": "%"
+      },
+      {
+        "stat": "status-chance",
+        "displayName": "触率",
+        "value": 60,
+        "unit": "%"
+      }
     ]
   }
 ]

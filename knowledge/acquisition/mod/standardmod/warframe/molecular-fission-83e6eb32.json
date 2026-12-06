@@ -11,13 +11,15 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/AntiMatter/MolecularPrimeAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "分子填充强化：被湮灭流星群击中的敌人会被填充 被击杀后，受填充影响的敌人会生成一个湮灭流星群粒子，并且有 100% 几率将额外生成两个 "
+      "分子填充强化：被湮灭流星群击中的敌人会被填充 被击杀后，受填充影响的敌人会生成一个湮灭流星群粒子，并且有 {effects.0-displayname} 几率将额外生成两个"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -289,6 +291,15 @@
     },
     "effectDetailsEn": [
       "Molecular Prime Augment: Enemies hit by Null Stars are primed. When killed, primed enemies will restore a Null Star charge and have a 100% chance of restoring two."
+    ],
+    "effects": [
+      {
+        "stat": "trigger-chance",
+        "displayName": "触发几率",
+        "value": 100,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

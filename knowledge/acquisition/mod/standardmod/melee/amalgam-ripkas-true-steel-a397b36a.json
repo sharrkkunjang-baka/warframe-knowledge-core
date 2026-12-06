@@ -10,15 +10,20 @@
       "category": "mod",
       "categoryRefs": [
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "criticalchancemod",
+        "reloadspeedmod",
+        "goremod",
+        "heavyattackmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/DualSource/Melee/RipkasShotgunMod",
     "maxRank": 5,
     "effectDetails": [
-      "+187% 暴率（重击时 x2）",
-      "+20% 霰弹枪装填速度",
-      "+100% 分尸几率"
+      "{effects.0}",
+      "{effects.1}",
+      "近战击杀必定分尸"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -110,6 +115,26 @@
       "+187% Critical Chance (x2 for Heavy Attacks)",
       "+20% Reload Speed on Shotguns",
       "+100% Gore Chance"
+    ],
+    "effects": [
+      {
+        "stat": "critical-chance",
+        "displayName": "暴率（重击时×2）",
+        "value": 187,
+        "unit": "%"
+      },
+      {
+        "stat": "reload-speed",
+        "displayName": "霰弹枪装填速度",
+        "value": 20,
+        "unit": "%"
+      },
+      {
+        "stat": "gore-chance",
+        "displayName": "分尸几率",
+        "value": 100,
+        "unit": "%"
+      }
     ]
   }
 ]

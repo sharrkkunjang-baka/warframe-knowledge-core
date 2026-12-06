@@ -3,20 +3,22 @@
     "id": "knowledge.acquisition.mod.primed-cleanse-corpus-373c6fd1",
     "kind": "knowledge",
     "module": "acquisition",
-    "title": "净化 科普斯 Prime",
+    "title": "净化 Corpus Prime",
     "subject": {
       "canonical": "Primed Cleanse Corpus",
-      "displayName": "净化 科普斯 Prime",
+      "displayName": "净化 Corpus Prime",
       "category": "mod",
       "categoryRefs": [
         "primemod",
-        "shotgunmod"
+        "shotgunmod",
+        "factiondamagemod",
+        "damagetocorpusmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Shotgun/Expert/WeaponShotgunFactionDamageCorpusExpert",
     "maxRank": 10,
     "effectDetails": [
-      "x1.55 对 科普斯 的伤害"
+      "{effects.0}"
     ],
     "rarity": "Legendary",
     "polarity": "madurai",
@@ -60,7 +62,7 @@
         "identity": {
           "officialUniqueName": "/Lotus/Upgrades/Mods/Shotgun/Expert/WeaponShotgunFactionDamageCorpusExpert",
           "canonical": "Primed Cleanse Corpus",
-          "displayName": "净化 科普斯 Prime",
+          "displayName": "净化 Corpus Prime",
           "maxRank": 10,
           "variant": "prime",
           "typeFolder": "shotgun"
@@ -183,6 +185,14 @@
     },
     "effectDetailsEn": [
       "x1.55 Damage to Corpus"
+    ],
+    "effects": [
+      {
+        "stat": "damage-to-corpus",
+        "displayName": "对 Corpus伤害",
+        "value": 1.55,
+        "unit": "x"
+      }
     ]
   }
 ]

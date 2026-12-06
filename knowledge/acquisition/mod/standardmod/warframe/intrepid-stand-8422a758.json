@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "overguardmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Hoplite/HopliteArmyAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "终极之战强化：每一支对敌人造成伤害的标枪都使 Styanax 获得 60 超宏防护，并使他经验共享范围内的队友获得 30 超宏防护 "
+      "终极之战强化：每一支对敌人造成伤害的标枪都使 Styanax 获得 {effects.0}，并使他经验共享范围内的队友获得 {effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -222,6 +225,22 @@
     },
     "effectDetailsEn": [
       "Final Stand Augment: Each javelin that damages an enemy grants 60 Overguard to Styanax and 30 Overguard to his allies within Affinity Range."
+    ],
+    "effects": [
+      {
+        "stat": "overguard",
+        "displayName": "超宏防护",
+        "value": 60,
+        "unit": "",
+        "mode": "none"
+      },
+      {
+        "stat": "overguard",
+        "displayName": "超宏防护",
+        "value": 30,
+        "unit": "",
+        "mode": "none"
+      }
     ]
   }
 ]

@@ -14,7 +14,8 @@
       "categoryRefs": [
         "pvpmod",
         "shotgunmod",
-        "standardmod"
+        "standardmod",
+        "enemyradarmod"
       ]
     },
     "maxRank": 5,
@@ -23,7 +24,7 @@
     "pvpSlot": "Shotgun",
     "tradable": true,
     "effectDetails": [
-      "在小地图中揭示目标 +6 秒"
+      "在小地图中揭示目标 {effects.0.amount}"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -53,10 +54,10 @@
     "conclaveTier": "Mistral",
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "在小地图中揭示目标 +6 秒",
+        "stat": "reveal-duration",
+        "displayName": "目标揭示时间",
         "value": 6,
-        "unit": ""
+        "unit": "秒"
       }
     ],
     "tips": [],

@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "enemyradarmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Saryn/PoisonAugmentTwoCard",
     "maxRank": 3,
     "effectDetails": [
-      "毒性孢子强化：在小地图上显示 40 米内被毒性孢子感染的敌人 侦敌雷达 +40 "
+      "毒性孢子强化：在小地图上显示 {effects.0-displayname}内被毒性孢子感染的敌人 侦敌雷达 {effects.1.amount}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -233,6 +236,21 @@
     },
     "effectDetailsEn": [
       "Spores Augment: Infected enemies within 40m appear on the minimap. +40 Enemy Radar."
+    ],
+    "effects": [
+      {
+        "stat": "enemy-radar",
+        "displayName": "侦敌雷达",
+        "value": 40,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "enemy-radar",
+        "displayName": "侦敌雷达",
+        "value": 40,
+        "unit": ""
+      }
     ]
   }
 ]

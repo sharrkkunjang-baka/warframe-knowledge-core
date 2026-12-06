@@ -10,13 +10,22 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastmod",
+        "kubrowmod",
+        "predasitemod",
+        "pharaohpredasitemod",
+        "exclusivemod",
+        "trackingmod",
+        "elementaldamagemod",
+        "viraldamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/CreaturePets/CreaturePrecepts/InfestedPredatorSpitParasitePrecept",
     "maxRank": 3,
     "effectDetails": [
-      "将内寄生虫传至 30 米内的一名敌人 触须会从其中生成，缠住 10 米范围内敌人，敌人离寄生虫越远则速度越慢，并且在 5 秒内，以每秒 20 病毒伤害的频率造成伤害"
+      "锁定 {effects.0-displayname}内的1名敌人 随后减速该敌人与周围 {effects.1-displayname}内的其它敌人",
+      "并每秒造成 {effects.3} {effects.2-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -89,6 +98,10 @@
                 "revisionId": 2789706,
                 "section": "Acquisition",
                 "excerpt": "Endoparasitic Vector is automatically acquired upon obtaining a Pharaoh Predasite ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Pharaoh Predasite"
               }
             }
           ],
@@ -237,6 +250,35 @@
     },
     "effectDetailsEn": [
       "Transmit an endoparasite to an enemy within 30m. Tentacles spawn from it, clinging to enemies within 10m slowing them as they move further from the parasite, and dealing 20 病毒Viral Damage/sec over 5s."
+    ],
+    "effects": [
+      {
+        "stat": "check-range",
+        "displayName": "检测范围",
+        "value": 30,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 10,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 5,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "viral",
+        "displayName": "{病毒伤害图标}伤害",
+        "value": 20,
+        "unit": "点"
+      }
     ]
   }
 ]

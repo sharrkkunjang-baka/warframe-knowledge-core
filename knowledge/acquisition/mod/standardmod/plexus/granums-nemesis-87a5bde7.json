@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "plexusmod",
-        "standardmod"
+        "standardmod",
+        "factiondamagemod",
+        "damagetocorpusmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Railjack/Gunnery/VidarCorpusKiller",
     "maxRank": 5,
     "effectDetails": [
-      "x1.41 炮台对 科普斯 的伤害"
+      "{effects.0}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -506,6 +508,14 @@
     },
     "effectDetailsEn": [
       "x1.41 Turret Damage vs Corpus"
+    ],
+    "effects": [
+      {
+        "stat": "turret-damage-to-corpus",
+        "displayName": "炮台对 Corpus伤害",
+        "value": 1.41,
+        "unit": "x"
+      }
     ]
   }
 ]

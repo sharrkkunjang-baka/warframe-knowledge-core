@@ -11,13 +11,15 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Pirate/KrakenAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "触角肆虐强化：遭触角抓住的敌人有 100% 的几率掉落额外道具 "
+      "触角肆虐强化：遭触角抓住的敌人有 {effects.0-displayname} 的几率掉落额外道具"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -153,7 +155,7 @@
                   "pageId": 664936,
                   "revisionId": 2676570,
                   "section": "Notes",
-                  "excerpt": "If there are enemies that can’t be picked up by the tentacles (e.g. enemies affected by Petrify or immune to crowd control), they need to be killed by the tentacles to drop additional loot."
+                  "excerpt": "If there are enemies that can’t be picked up by the tentacles (e.g. enemies affected by Petrify or invulnerability to crowd control), they need to be killed by the tentacles to drop additional loot."
                 }
               },
               {
@@ -200,6 +202,15 @@
     },
     "effectDetailsEn": [
       "Tentacle Swarm Augment: Enemies held by tentacles have a 100% chance at additional drops."
+    ],
+    "effects": [
+      {
+        "stat": "trigger-chance",
+        "displayName": "触发几率",
+        "value": 100,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

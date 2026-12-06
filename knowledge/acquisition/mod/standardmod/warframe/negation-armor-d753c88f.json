@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "cooldownmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Sandman/SandmanSwarmAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "圣甲虫护壳强化：当 Inaros 受到致命伤害时，消耗圣甲虫护壳来治疗，并获得短暂的无敌效果，然后以致命的 切割异况结束 冷却 30 秒"
+      "圣甲虫护壳强化：当 Inaros 受到致命伤害时，消耗圣甲虫护壳来治疗，并获得短暂的无敌效果，然后以致命的 切割异况结束 冷却 {effects.0-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -201,6 +204,15 @@
     },
     "effectDetailsEn": [
       "Scarab Shell Augment: When Inaros takes fatal damage, he consumes Scarab Shell to heal with a brief invulnerability that ends with a deadly 切割Slash Status Effect. Cooldown 30s."
+    ],
+    "effects": [
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 30,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

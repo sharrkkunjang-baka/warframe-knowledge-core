@@ -9,9 +9,9 @@ const { normalize } = require('./resolver');
 // 合并进别名索引，新增俗称不需要改代码。
 const KNOWLEDGE_ROOT = path.resolve(__dirname, '..', 'knowledge');
 const ALIAS_FACTS_PATH = path.join(KNOWLEDGE_ROOT, 'facts', 'aliases.json');
-const ALIAS_FACTS = (() => {
-  try { return JSON.parse(fs.readFileSync(ALIAS_FACTS_PATH, 'utf8')); } catch (_) { return {}; }
-})();
+const { getAliasSnapshot } = require('./slang-alias-store');
+let aliasSnapshot = getAliasSnapshot();
+let ALIAS_FACTS = aliasSnapshot.facts;
 function sharedCompanionAliases(canonical) {
   const list = ALIAS_FACTS?.companions?.[canonical];
   return Array.isArray(list) ? list : [];
@@ -53,6 +53,10 @@ const TRADABLE_SENTINEL_PRIME_FAMILIES = Object.freeze([
 ]);
 
 const aliasIndex = new Map();
+function refreshCompanionAliases() {
+ const next = getAliasSnapshot();
+ if (aliasIndex.size && next === aliasSnapshot) return;
+ aliasSnapshot = next; ALIAS_FACTS = next.facts; aliasIndex.clear();
 for (const family of TRADABLE_SENTINEL_PRIME_FAMILIES) {
   for (const alias of family.aliases) aliasIndex.set(normalize(alias), family);
   aliasIndex.set(normalize(family.base.canonical), family);
@@ -67,11 +71,14 @@ for (const family of TRADABLE_SENTINEL_PRIME_FAMILIES) {
   if (mainlandName) aliasIndex.set(normalize(mainlandName), family);
 }
 
+}
+refreshCompanionAliases();
 function companionFamilyKey(canonical) {
   return String(canonical || '').replace(/\sPrime$/i, '').trim().toLowerCase().replace(/[^a-z0-9]+/g, '');
 }
 
 function resolveCompanionFamily(query) {
+  refreshCompanionAliases();
   const raw = String(query || '').normalize('NFKC').trim().replace(/^普通/u, '').trim();
   if (!raw) return null;
   return aliasIndex.get(normalize(raw)) || null;

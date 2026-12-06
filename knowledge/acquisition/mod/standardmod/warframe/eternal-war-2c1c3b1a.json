@@ -11,13 +11,15 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Berserker/IntimidateAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "咆哮强化：技能激活时，以近战击杀每个敌人能延长 2 秒持续 "
+      "咆哮强化：技能激活时，以近战击杀每个敌人能延长 {effects.0-displayname}持续"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -234,6 +236,15 @@
     },
     "effectDetailsEn": [
       "Warcry Augment: While active, Warcry's duration is increased by 2s for each Melee Kill."
+    ],
+    "effects": [
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 2,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

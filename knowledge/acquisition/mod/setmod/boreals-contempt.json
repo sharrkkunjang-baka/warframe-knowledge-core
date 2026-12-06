@@ -15,7 +15,10 @@
         "setmod",
         "meleedamagemod",
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "damagemod",
+        "statusdamagemod",
+        "damagereductionmod"
       ]
     },
     "maxRank": 5,
@@ -23,8 +26,8 @@
     "setFamily": "Boreal's Set",
     "tradable": true,
     "effectDetails": [
-      "+90% 近战伤害",
-      "+60% 异况伤害"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "preferredSource": "Earth/Cetus (Level 50 - 70 Cetus Bounty), Rotation C",
     "prerequisites": [],
@@ -56,13 +59,13 @@
     "effects": [
       {
         "stat": "melee-damage",
-        "displayName": "+90% 近战伤害",
+        "displayName": "基伤",
         "value": 90,
         "unit": "%"
       },
       {
-        "stat": "damage",
-        "displayName": "+60% 异况伤害",
+        "stat": "status-damage",
+        "displayName": "异况伤害",
         "value": 60,
         "unit": "%"
       }
@@ -260,19 +263,10 @@
         ]
       }
     },
-    "setBonusDetails": [
-      "在空中时减少 20% 受到的伤害"
-    ],
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Upgrades/BorealSetBonus",
-      "representativeCanonical": "Boreal's Anguish"
-    },
     "effectDetailsEn": [
       "+90% Melee Damage",
       "+60% Status Damage"
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/boreals-set.json"
   }
 ]

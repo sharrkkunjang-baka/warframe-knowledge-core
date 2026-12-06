@@ -10,17 +10,24 @@
       "category": "mod",
       "categoryRefs": [
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "combomod",
+        "combodurationmod",
+        "fireratemod",
+        "elementaldamagemod",
+        "blastdamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/DualSource/Melee/FuraxLauncherMod",
     "maxRank": 5,
     "effectDetails": [
-      "+15 秒连击时间 +45% 次要武器射速 近战击杀的 爆炸会让 15 米内的敌人失衡"
+      "{effects.0} {effects.1}",
+      "近战击杀后：对{effects.2-displayname}内的敌人造成{effects.3-displayname} {effects.4-displayname}与踉跄"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
-    "tradable": true,
+    "tradable": false,
     "prerequisites": [],
     "tips": [],
     "tipKeywords": [
@@ -99,13 +106,50 @@
       "manual": {
         "methods": [],
         "methodRefs": [],
-        "overrides": {},
+        "overrides": {
+          "tradable": false
+        },
         "reviewStatus": "draft",
         "reviewedBy": []
       }
     },
     "effectDetailsEn": [
       "+15s Combo Duration\n+45% Fire Rate for Secondary Weapons\n\nMelee kills 爆炸Blast and stagger enemies in 15m"
+    ],
+    "effects": [
+      {
+        "stat": "combo-duration",
+        "displayName": "连击时间",
+        "value": 15,
+        "unit": "秒"
+      },
+      {
+        "stat": "fire-rate",
+        "displayName": "次要武器射速",
+        "value": 45,
+        "unit": "%"
+      },
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 15,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "stack-count",
+        "displayName": "异况层数",
+        "value": 6,
+        "unit": "层",
+        "mode": "none"
+      },
+      {
+        "stat": "blast",
+        "displayName": "{爆炸伤害图标}伤害",
+        "value": 1,
+        "unit": "点",
+        "mode": "none"
+      }
     ]
   }
 ]

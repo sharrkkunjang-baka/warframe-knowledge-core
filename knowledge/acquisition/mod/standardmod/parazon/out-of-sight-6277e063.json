@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "parazonmod",
-        "standardmod"
+        "standardmod",
+        "crowdcontrolmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/DataSpike/Assassin/OnExecutionBlindMod",
     "maxRank": 0,
     "effectDetails": [
-      "灭骸之刃处决后致盲 18 米范围内的敌人"
+      "灭骸之刃处决后致盲 {effects.0-displayname}范围内的敌人 {effects.1-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "universal",
@@ -162,6 +163,21 @@
     },
     "effectDetailsEn": [
       "Blinds enemies within 18m on Mercy Kill"
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 18,
+        "unit": "米",
+        "mode": "none"
+      },{
+        "stat": "debuff-duration",
+        "displayName": "致盲持续",
+        "value": 5,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

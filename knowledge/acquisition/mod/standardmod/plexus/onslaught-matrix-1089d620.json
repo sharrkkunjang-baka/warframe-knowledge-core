@@ -10,13 +10,18 @@
       "category": "mod",
       "categoryRefs": [
         "plexusmod",
-        "standardmod"
+        "standardmod",
+        "damagemod",
+        "shieldmod",
+        "efficiencymod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Railjack/Gunnery/VidarOffensiveMatrix",
     "maxRank": 5,
     "effectDetails": [
-      "舰体为 100% 的状态时， 炮台伤害 +22% 有 20% 的几率，在护盾为 80% 时反弹 38% 的伤害 战斗 Mod 效率 +9%"
+      "{effects.5}",
+      "航道星舰满血时：{effects.1}",
+      "剩余护盾高于 {effects.3-displayname} 时受伤： {effects.2-displayname} 免疫伤害并对攻击者造成 {effects.4-displayname} 所受伤害"
     ],
     "rarity": "Uncommon",
     "polarity": "madurai",
@@ -574,6 +579,48 @@
     },
     "effectDetailsEn": [
       "+22% Turret Damage while 100% Hull\n20% chance to Reflect 38% Damage while over 80% Shields\n+9% Battle Mod Efficiency"
+    ],
+    "effects": [
+      {
+        "stat": "health-required",
+        "displayName": "所需剩余生命百分比",
+        "value": 100,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "turret-damage",
+        "displayName": "炮台伤害",
+        "value": 22,
+        "unit": "%"
+      },
+      {
+        "stat": "chance",
+        "displayName": "几率",
+        "value": 20,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "shields",
+        "displayName": "最大护盾",
+        "value": 80,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "reflect-damage",
+        "displayName": "反伤",
+        "value": 38,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "ability-efficiency",
+        "displayName": "效率",
+        "value": 9,
+        "unit": "%"
+      }
     ]
   }
 ]

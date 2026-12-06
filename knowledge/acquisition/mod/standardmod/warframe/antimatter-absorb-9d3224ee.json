@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/AntiMatter/AntiMatterDropAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "反物质释放强化：球体会吸收 5 米内的敌方炮火来增加 Nova 反物质粒子爆炸时的伤害"
+      "{反物质释放图标}期间吸收周围 {effects.0-displayname}内的子弹 用以提升球体爆炸时的伤害",
+      "此效果至多提供 {effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -126,6 +129,21 @@
     },
     "effectDetailsEn": [
       "Antimatter Drop Augment: Absorbs enemy bullets within 5m, increasing the power of the explosion from Nova’s particle of antimatter."
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 5,
+        "unit": "米",
+        "mode": "none"
+      },{
+        "stat": "flat-damage",
+        "displayName": "伤害",
+        "value": 25000,
+        "unit": "点",
+        "mode": "none"
+      }
     ]
   }
 ]

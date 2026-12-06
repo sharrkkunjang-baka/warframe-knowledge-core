@@ -10,14 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "archgunmod",
-        "standardmod"
+        "standardmod",
+        "damagemod",
+        "punchthroughmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingRiflePunchthroughMod",
     "maxRank": 5,
     "effectDetails": [
-      "+60% 伤害",
-      "+3 穿透"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -247,6 +249,20 @@
     "effectDetailsEn": [
       "+60% Damage",
       "+3 Punch Through"
+    ],
+    "effects": [
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 60,
+        "unit": "%"
+      },
+      {
+        "stat": "punch-through",
+        "displayName": "穿透",
+        "value": 3,
+        "unit": "米"
+      }
     ]
   }
 ]

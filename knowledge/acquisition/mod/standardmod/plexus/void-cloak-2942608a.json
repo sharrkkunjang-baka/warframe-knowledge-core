@@ -10,13 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "plexusmod",
-        "standardmod"
+        "standardmod",
+        "vehiclemobilitymod",
+        "cooldownmod",
+        "stealthmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Railjack/Tactical/VoidCloak",
     "maxRank": 5,
     "effectDetails": [
-      "在敌人面前隐身 50 秒 引擎速度减少至 50% 冷却 120 秒"
+      "隐身 {effects.0-displayname} 同时 {effects.1-displayname} 冷却 {effects.2-displayname}"
     ],
     "rarity": "Common",
     "polarity": "universal",
@@ -246,6 +249,29 @@
     },
     "effectDetailsEn": [
       "Cloak from Enemies for 50s\nEngine Speed reduced to 50%\nCooldown: 120s"
+    ],
+    "effects": [
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 35,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "ship-speed",
+        "displayName": "航道星舰移速",
+        "value": 30,
+        "unit": "%",
+        "mode": "remove"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 120,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

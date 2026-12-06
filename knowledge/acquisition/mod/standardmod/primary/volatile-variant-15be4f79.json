@@ -10,13 +10,17 @@
       "category": "mod",
       "categoryRefs": [
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "punchthroughmod",
+        "statuschancemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/Event/Nightwave/NightwaveSporothrixAugmentMod",
     "maxRank": 5,
     "effectDetails": [
-      "射击具有 +3 穿透，且倒钩立即爆炸 直接命中敌人的倒钩有 +4 米的范围，并 +50% 触率 "
+      "{effects.0}",
+      "倒钩会产生爆炸 直接命中时倒钩 {effects.1.amount} 并 {effects.2}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -213,6 +217,26 @@
     },
     "effectDetailsEn": [
       "Shots have +3 Punch Through and barbs explode instantly. Barbs that strike enemies directly have +4m radius and +50% Status Chance."
+    ],
+    "effects": [
+      {
+        "stat": "punch-through",
+        "displayName": "穿透",
+        "value": 3,
+        "unit": "米"
+      },
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 4,
+        "unit": "米"
+      },
+      {
+        "stat": "status-chance",
+        "displayName": "触率",
+        "value": 50,
+        "unit": "%"
+      }
     ]
   }
 ]

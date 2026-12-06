@@ -10,13 +10,17 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "kavatclawmod",
+        "beastclawmod",
+        "meleerangemod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/CatbrowPetPrecepts/CatbrowSwipePrecept",
     "maxRank": 3,
     "effectDetails": [
-      "攻击 4 额外敌人，并增加 2 米攻击距离 "
+      "{effects.1}",
+      "攻击由单体转为至多同时命中 {effects.0-displayname}敌人的群体"
     ],
     "rarity": "Uncommon",
     "polarity": "madurai",
@@ -200,6 +204,22 @@
     },
     "effectDetailsEn": [
       "Strikes 4 additional enemies and increases Attack Range by 2m."
+    ],
+    "effects": [
+      {
+        "stat": "enemy-count",
+        "displayName": "敌人数量",
+        "value": 5,
+        "unit": "名",
+        "mode": "none"
+      },
+      {
+        "stat": "attack-range",
+        "displayName": "攻击范围",
+        "value": 2,
+        "unit": "米",
+        "mode": "none"
+      }
     ]
   }
 ]

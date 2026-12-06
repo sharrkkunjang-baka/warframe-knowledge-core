@@ -14,18 +14,18 @@
       "categoryRefs": [
         "setmod",
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "damagemultipliermod",
+        "reloadspeedmod"
       ]
     },
     "maxRank": 3,
     "officialUniqueName": "/Lotus/Upgrades/Mods/Sets/Synth/PistolSynthChargeMod",
     "setFamily": "Synth Set",
-    "setBonusDetails": [
-      "收起主要武器/次要武器时，每秒自动装填 5% 的弹匣 "
-    ],
     "tradable": true,
     "effectDetails": [
-      "弹匣中最后一发子弹带有 +200% 额外伤害需要弹匣容量为 6 及以上的武器 "
+      "弹匣不少于 {effects.1-displayname}时",
+      "最后一发子弹额外造成 {effects.0.value}"
     ],
     "preferredSource": "Venus/Orb Vallis (Level 10 - 30 Orb Vallis Bounty), Rotation A",
     "prerequisites": [],
@@ -56,10 +56,17 @@
     ],
     "effects": [
       {
-        "stat": "damage",
-        "displayName": "弹匣中最后一发子弹带有 +200% 额外伤害需要弹匣容量为 6 及以上的武器 ",
+        "stat": "great-damage",
+        "displayName": "伤害（额外乘区）",
         "value": 200,
         "unit": "%"
+      },
+      {
+        "stat": "required-magazine",
+        "displayName": "需求弹匣",
+        "value": 6,
+        "unit": "发",
+        "mode": "none"
       }
     ],
     "tips": [],
@@ -311,15 +318,9 @@
         ]
       }
     },
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Upgrades/SynthModSetBonus",
-      "representativeCanonical": "Synth Deconstruct"
-    },
     "effectDetailsEn": [
       "+200% Bonus Damage on final shot. Requires Magazine 6 or higher."
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/synth-set.json"
   }
 ]

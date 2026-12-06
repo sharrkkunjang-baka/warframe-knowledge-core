@@ -3,20 +3,22 @@
     "id": "knowledge.acquisition.mod.flawed-bane-of-grineer-e7e4a05c",
     "kind": "knowledge",
     "module": "acquisition",
-    "title": "残缺 灭亡 克隆尼",
+    "title": "残缺 灭亡 Grineer",
     "subject": {
       "canonical": "Flawed Bane Of Grineer",
-      "displayName": "残缺 灭亡 克隆尼",
+      "displayName": "残缺 灭亡 Grineer",
       "category": "mod",
       "categoryRefs": [
         "flawedmod",
-        "primarymod"
+        "primarymod",
+        "factiondamagemod",
+        "damagetogrineermod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/Beginner/WeaponFactionDamageGrineerBeginner",
     "maxRank": 3,
     "effectDetails": [
-      "x1.1 对 克隆尼 的伤害"
+      "{effects.0}"
     ],
     "rarity": "Uncommon",
     "polarity": "madurai",
@@ -57,7 +59,7 @@
         "identity": {
           "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/Beginner/WeaponFactionDamageGrineerBeginner",
           "canonical": "Flawed Bane Of Grineer",
-          "displayName": "残缺 灭亡 克隆尼",
+          "displayName": "残缺 灭亡 Grineer",
           "maxRank": 3,
           "variant": "flawed",
           "typeFolder": "primary"
@@ -91,6 +93,14 @@
     },
     "effectDetailsEn": [
       "x1.1 Damage to Grineer"
+    ],
+    "effects": [
+      {
+        "stat": "damage-to-grineer",
+        "displayName": "对 Grineer伤害",
+        "value": 1.1,
+        "unit": "x"
+      }
     ]
   }
 ]

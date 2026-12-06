@@ -11,13 +11,17 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "meleerangemod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Paladin/ReckoningAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "惩戒清算强化：惩戒清算增加 40% 攻击范围 每个受影响敌人的半径 3 米范围内，额外增加队友护甲并对敌人造成每秒 300 伤害"
+      "惩戒清算强化：惩戒清算增加 {effects.0} 每个受影响敌人的半径 {effects.1-displayname}范围内，额外增加队友护甲并对敌人造成每秒 {effects.2}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -277,6 +281,29 @@
     },
     "effectDetailsEn": [
       "Reckoning Augment: Reckoning gains +40% range. A 3m radius around each affected enemy grants bonus armor to allies and deals 300 damage per second to enemies."
+    ],
+    "effects": [
+      {
+        "stat": "melee-range",
+        "displayName": "攻击范围",
+        "value": 40,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "melee-range",
+        "displayName": "攻击范围",
+        "value": 3,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 300,
+        "unit": "",
+        "mode": "none"
+      }
     ]
   }
 ]

@@ -11,13 +11,18 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "elementaldamagemod",
+        "heatdamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/AntiMatter/NullStarAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "湮灭流星群强化：粒子在 8 米内造成 240 火焰伤害，并必定造成异况 重新施放时，剩余粒子会以双倍的搜索范围寻找敌人 "
+      "{湮灭流星群图标}期间：{effects.0-displayname}内存在敌人时每秒消耗1颗粒子追踪1名敌人，对其造成 {effects.1}与异况",
+      "重新施放时，先前剩余粒子会全部发射，以双倍索敌范围追踪敌人"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -189,6 +194,22 @@
     },
     "effectDetailsEn": [
       "Null Star Augment: Particles deal 240 Heat Damage with guaranteed Status effect in 8m. On recast, remaining particles seek out enemies with doubled search radius."
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 8,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "heat-damage",
+        "displayName": "{火焰伤害图标}伤害",
+        "value": 240,
+        "unit": "",
+        "mode": "none"
+      }
     ]
   }
 ]

@@ -10,13 +10,17 @@
       "category": "mod",
       "categoryRefs": [
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "criticaldamagemod",
+        "tennokaimod",
+        "heavyattackmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/EmpoweredHeavyMelee/FocusedAttack",
     "maxRank": 3,
     "effectDetails": [
-      "解锁气解且获得概率提升50%，气解重击额外获得 32% 暴伤"
+      "解锁气解且获得概率提升{effects.0-displayname}",
+      "气解重击 {effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -176,6 +180,22 @@
     },
     "effectDetailsEn": [
       "Enables Tennokai. Increases opportunity chance by 50% and critical damage by 32% for Tennokai attacks."
+    ],
+    "effects": [
+      {
+        "stat": "chance",
+        "displayName": "气解几率",
+        "value": 50,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "critical-damage",
+        "displayName": "暴伤",
+        "value": 32,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

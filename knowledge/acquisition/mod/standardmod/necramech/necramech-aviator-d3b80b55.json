@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "necramechmod",
-        "standardmod"
+        "standardmod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Necromech/NecromechAvatarDamageReductionInAir",
     "maxRank": 3,
     "effectDetails": [
-      "在空中时受到的伤害降低 40%"
+      "在空中时：{effects.0}"
     ],
     "rarity": "Common",
     "polarity": "vazarin",
@@ -157,6 +158,14 @@
     },
     "effectDetailsEn": [
       "Reduced damage by 40% while airborne"
+    ],
+    "effects": [
+      {
+        "stat": "resistance",
+        "displayName": "减伤",
+        "value": 40,
+        "unit": "%"
+      }
     ]
   }
 ]

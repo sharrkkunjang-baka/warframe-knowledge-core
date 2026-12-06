@@ -11,7 +11,9 @@
       "categoryRefs": [
         "nightmaremod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "shieldmod",
+        "healthmod"
       ]
     },
     "maxRank": 5,
@@ -21,13 +23,13 @@
         "stat": "shield-capacity",
         "value": 50,
         "unit": "%",
-        "displayName": "护盾容量"
+        "displayName": "最大护盾"
       },
       {
         "stat": "health",
         "value": 50,
         "unit": "%",
-        "displayName": "生命值"
+        "displayName": "最大生命"
       }
     ],
     "prerequisites": [],
@@ -188,8 +190,8 @@
       }
     },
     "effectDetails": [
-      "+50% 护盾容量",
-      "+50% 点生命"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "effectDetailsEn": [
       "+50% Shield Capacity",

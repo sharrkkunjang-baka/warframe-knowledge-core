@@ -14,7 +14,9 @@
       "categoryRefs": [
         "pvpmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "healingmod",
+        "shieldrechargemod"
       ]
     },
     "maxRank": 3,
@@ -23,8 +25,8 @@
     "pvpSlot": "WARFRAME",
     "tradable": true,
     "effectDetails": [
-      "每秒 +1 生命恢复",
-      "+50% 护盾恢复延迟"
+      "每秒 {effects.0}",
+      "{effects.1}"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -54,14 +56,14 @@
     ],
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "每秒 +1 生命恢复",
+        "stat": "health-regeneration",
+        "displayName": "生命恢复",
         "value": 1,
         "unit": ""
       },
       {
-        "stat": "effect-2",
-        "displayName": "+50% 护盾恢复延迟",
+        "stat": "shield-recharge-delay",
+        "displayName": "护盾恢复延迟",
         "value": 50,
         "unit": "%"
       }

@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "combomod",
+        "combodurationmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/Event/ComboDurationMod",
     "maxRank": 5,
     "effectDetails": [
-      "+12秒 连击时间"
+      "{effects.0}"
     ],
     "rarity": "Common",
     "polarity": "naramon",
@@ -250,6 +252,14 @@
     },
     "effectDetailsEn": [
       "+12s Combo Duration"
+    ],
+    "effects": [
+      {
+        "stat": "combo-duration",
+        "displayName": "连击时间",
+        "value": 12,
+        "unit": "秒"
+      }
     ]
   }
 ]

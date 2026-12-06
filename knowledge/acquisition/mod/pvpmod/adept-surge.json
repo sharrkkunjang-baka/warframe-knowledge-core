@@ -14,7 +14,9 @@
       "categoryRefs": [
         "pvpmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "parkourmod",
+        "healthmod"
       ]
     },
     "maxRank": 3,
@@ -23,8 +25,8 @@
     "pvpSlot": "WARFRAME",
     "tradable": true,
     "effectDetails": [
-      "+10% 移动力加成",
-      "-25 点生命"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -54,16 +56,16 @@
     "conclaveTier": "Mistral",
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "+10% 移动力加成",
+        "stat": "mobility",
+        "displayName": "移动力加成",
         "value": 10,
         "unit": "%"
       },
       {
-        "stat": "effect-2",
-        "displayName": "-25 点生命",
+        "stat": "health",
+        "displayName": "最大生命",
         "value": -25,
-        "unit": ""
+        "unit": "点"
       }
     ],
     "tips": [],

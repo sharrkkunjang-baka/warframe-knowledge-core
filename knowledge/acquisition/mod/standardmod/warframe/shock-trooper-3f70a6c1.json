@@ -6,18 +6,22 @@
     "title": "电击奇兵",
     "subject": {
       "canonical": "Shock Trooper",
-      "displayName": "电击奇兵",
+      "displayName": "{电击伤害图标}奇兵",
       "category": "mod",
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "elementaldamagemod",
+        "electricitydamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Volt/ShockAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "电击强化：对队友施展技能，能使 15 米范围内队友的攻击增加 100% 电击伤害 持续 40 秒"
+      "电击强化：对队友施展技能，能使 {effects.0-displayname}范围内队友的攻击增加 {effects.1} 持续 {effects.2-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -62,7 +66,7 @@
         "identity": {
           "officialUniqueName": "/Lotus/Powersuits/Volt/ShockAugmentCard",
           "canonical": "Shock Trooper",
-          "displayName": "电击奇兵",
+          "displayName": "{电击伤害图标}奇兵",
           "maxRank": 3,
           "variant": "standard",
           "typeFolder": "warframe"
@@ -255,6 +259,29 @@
     },
     "effectDetailsEn": [
       "Shock Augment: Hold to cast will grant all allies within 15m an additional 100% Electricity Damage to their attacks for 40s."
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 15,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "electricity-damage",
+        "displayName": "电击伤害",
+        "value": 100,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 40,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

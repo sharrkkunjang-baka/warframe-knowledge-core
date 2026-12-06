@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "statuschancemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Nightwave/SobekNightwaveMod",
     "maxRank": 5,
     "effectDetails": [
-      "装弹时：当前弹匣每次射击命中都会增加下一个弹匣的 15% 触率和多重 最多叠加 15 次 "
+      "每次命中 {effects.0} 至多 {effects.1-displayname} 装填后重置命中统计"
     ],
     "rarity": "Rare",
     "polarity": "vazarin",
@@ -213,6 +215,21 @@
     },
     "effectDetailsEn": [
       "On Reload: Next Magazine has Status Chance and Multishot increased by 15% per shot landed with current Magazine. Max 15 stacks."
+    ],
+    "effects": [
+      {
+        "stat": "next-status-chance-and-multishot",
+        "displayName": "下个弹匣子弹的触率与多重",
+        "value": 15,
+        "unit": "%"
+      },
+      {
+        "stat": "max-next-status-chance-and-multishot",
+        "displayName": "最大触率与多重",
+        "value": 225,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

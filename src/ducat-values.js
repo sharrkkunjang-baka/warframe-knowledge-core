@@ -5,14 +5,24 @@ const key = value => String(value || '').normalize('NFKC').trim().toLowerCase();
 const byId = new Map(rules.map(row => [key(row.uniqueName), row]));
 const bySlug = new Map(rules.map(row => [key(row.marketSlug), row]));
 const byName = new Map(rules.map(row => [key(row.canonical), row]));
-function ducatOverride(identity) {
+function effectiveDucatRule(row, now = Date.now()) {
+  if (!row?.effectiveAt) return row || null;
+  const effectiveAt = Date.parse(row.effectiveAt);
+  if (!Number.isFinite(effectiveAt)) throw new Error('Invalid ducat effectiveAt: ' + row.canonical);
+  if (Number(now) < effectiveAt) {
+    if (!Number.isFinite(row.previousDucats)) throw new Error('Missing previous ducat value: ' + row.canonical);
+    return { ...row, ducats: row.previousDucats, pendingDucats: row.ducats };
+  }
+  return row;
+}
+function ducatOverride(identity, now = Date.now()) {
   if (!identity) return null;
-  if (typeof identity === 'string') return byId.get(key(identity)) || bySlug.get(key(identity)) || byName.get(key(identity)) || null;
+  if (typeof identity === 'string') return effectiveDucatRule(byId.get(key(identity)) || bySlug.get(key(identity)) || byName.get(key(identity)), now);
   const stable = identity.uniqueName || identity.gameRef || identity.officialUniqueName;
-  if (stable && byId.has(key(stable))) return byId.get(key(stable));
+  if (stable && byId.has(key(stable))) return effectiveDucatRule(byId.get(key(stable)), now);
   const slug = identity.marketSlug || identity.slug || identity.wfmSlug;
-  if (slug && bySlug.has(key(slug))) return bySlug.get(key(slug));
-  return byName.get(key(identity.canonical || identity.name || identity.i18n?.en?.name)) || null;
+  if (slug && bySlug.has(key(slug))) return effectiveDucatRule(bySlug.get(key(slug)), now);
+  return effectiveDucatRule(byName.get(key(identity.canonical || identity.name || identity.i18n?.en?.name)), now);
 }
 function resolveDucatValue(identity, fallback) {
   const reviewed = ducatOverride(identity);

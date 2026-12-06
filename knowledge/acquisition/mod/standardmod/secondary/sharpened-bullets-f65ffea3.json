@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "criticaldamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Pistol/Event/CritDamageWhileAimingPistolMod",
     "maxRank": 5,
     "effectDetails": [
-      "击杀后： 瞄准时增加 +75% 暴伤 持续 9 秒"
+      "击杀后： 瞄准时增加 {effects.0} 持续 {effects.1-displayname}"
     ],
     "rarity": "Uncommon",
     "polarity": "madurai",
@@ -275,6 +276,21 @@
     },
     "effectDetailsEn": [
       "On Kill:\n+75% Critical Damage when Aiming for 9s"
+    ],
+    "effects": [
+      {
+        "stat": "critical-damage",
+        "displayName": "暴伤",
+        "value": 75,
+        "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 9,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

@@ -10,13 +10,18 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "roboticmod",
+        "sentinelmod",
+        "elementaldamagemod",
+        "heatdamagemod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Sentinel/SentinelOverheatDamageMod",
     "maxRank": 5,
     "effectDetails": [
-      "武器每次击中造成 5% 火焰伤害伤害最多叠加 100% 未命中 5 秒后重置 "
+      "同伴技能与武器命中后： {effects.0} 至多 {effects.1-displayname} 未命中 {effects.2-displayname}后重置"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -245,6 +250,29 @@
     },
     "effectDetailsEn": [
       "5% Heat Damage on weapon per hit. Stacks up to 100%. Resets after 5s with no hits."
+    ],
+    "effects": [
+      {
+        "stat": "heat",
+        "displayName": "{火焰伤害图标}伤害",
+        "value": 5,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 100,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 5,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

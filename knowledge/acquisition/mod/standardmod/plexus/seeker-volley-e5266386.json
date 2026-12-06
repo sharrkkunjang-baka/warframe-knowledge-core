@@ -10,13 +10,28 @@
       "category": "mod",
       "categoryRefs": [
         "plexusmod",
-        "standardmod"
+        "standardmod",
+        "railjackbattlemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Railjack/Abilities/CrewShipAttackAbilityCard",
     "maxRank": 10,
     "effectDetails": [
-      "连续发射一连串制导导弹 "
+      "发射 {effects.0} 每发对敌造成 {effects.1}"
+    ],
+    "effects": [
+      {
+        "stat": "volley-amount",
+        "displayName": "导弹数量",
+        "value": 25,
+        "unit": "%"
+      },
+      {
+        "stat": "volley-damage",
+        "displayName": "伤害",
+        "value": 120,
+        "unit": "点"
+      }
     ],
     "rarity": "Uncommon",
     "polarity": "universal",

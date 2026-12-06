@@ -10,13 +10,15 @@
       "category": "mod",
       "officialUniqueName": "/Lotus/Upgrades/Mods/Antiques/VoidSlingCrateBreaker",
       "categoryRefs": [
-        "standardmod"
+        "standardmod",
+        "lootmod",
+        "operatormod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Antiques/VoidSlingCrateBreaker",
     "maxRank": 5,
     "effectDetails": [
-      "虚空弹射可发射一股脉冲，摧毁 12 米范围内的容器"
+      "虚空弹射可发射一股脉冲，摧毁 {effects.0-displayname}范围内的容器"
     ],
     "rarity": null,
     "polarity": null,
@@ -51,7 +53,7 @@
               "npcId": "npc.marie",
               "locationId": "hub.sanctum-anatomica",
               "sourceCanonical": "Marie at La Cathédrale, Sanctum Anatomica",
-              "sourceDisplayName": "始源星系解剖圣所拉卡瑟德拉勒的玛丽轮换商店",
+              "sourceDisplayName": "{Tau伤害图标}伤害抗性解剖圣所拉卡瑟德拉勒的玛丽轮换商店",
               "availability": "rotating",
               "requirements": {
                 "type": "currency",
@@ -480,6 +482,15 @@
     "generator": {
       "name": "sync-current-wiki-supplements",
       "version": 1
-    }
+    },
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 12,
+        "unit": "米",
+        "mode": "none"
+      }
+    ]
   }
 ]

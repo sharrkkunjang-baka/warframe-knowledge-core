@@ -15,18 +15,16 @@
         "setmod",
         "durationmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "shieldrechargemod"
       ]
     },
     "maxRank": 5,
     "officialUniqueName": "/Lotus/Upgrades/Mods/Sets/Augur/WarframeAugurMessageMod",
     "setFamily": "Augur Set",
-    "setBonusDetails": [
-      "40% 用在技能上的能量将转化成护盾 "
-    ],
     "tradable": true,
     "effectDetails": [
-      "+24% 持续"
+      "{effects.0}"
     ],
     "preferredSource": "Earth/Cetus (Level 30 - 50 Cetus Bounty), Rotation C",
     "prerequisites": [],
@@ -58,7 +56,7 @@
     "effects": [
       {
         "stat": "ability-duration",
-        "displayName": "+24% 持续",
+        "displayName": "持续",
         "value": 24,
         "unit": "%"
       }
@@ -298,15 +296,9 @@
         ]
       }
     },
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Upgrades/WarframeAugurSetDesc",
-      "representativeCanonical": "Augur Accord"
-    },
     "effectDetailsEn": [
       "+24% Ability Duration"
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/augur-set.json"
   }
 ]

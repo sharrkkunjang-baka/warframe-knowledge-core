@@ -10,13 +10,19 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "roboticmod",
+        "houndmod",
+        "trackingmod",
+        "blastareamod",
+        "elementaldamagemod",
+        "blastdamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/ZanukaPets/ZanukaPetPrecepts/ZanukaPetPhotonStrikePrecept",
     "maxRank": 5,
     "effectDetails": [
-      "向 27 米范围内的一名敌人发射一个召唤轨道轰炸的信标，轨道轰炸在 7 米范围内造成 1200 爆炸伤害"
+      "在 {effects.0-displayname} 内的敌人位置引发 {effects.1-displayname} 爆炸 造成 {effects.2}"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -80,6 +86,10 @@
                 "pageTitle": "Hound (Companion)",
                 "section": "Notes",
                 "excerpt": "The Wanz Stabilizer comes with the Aerial Prospectus Precept."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#hound-component",
+              "variables": {
+                "partCanonical": "Wanz Stabilizer"
               }
             }
           ],
@@ -103,6 +113,29 @@
     },
     "effectDetailsEn": [
       "Launches a beacon at an enemy within 27m that calls down an Orbital Strike dealing 1200 爆炸Blast Damage in a 7m radius."
+    ],
+    "effects": [
+      {
+        "stat": "check-range",
+        "displayName": "索敌范围",
+        "value": 27,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "blasxt-range",
+        "displayName": "爆炸半径",
+        "value": 7,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "blast",
+        "displayName": "{爆炸伤害图标}伤害",
+        "value": 1200,
+        "unit": "",
+        "mode": "none"
+      }
     ]
   }
 ]

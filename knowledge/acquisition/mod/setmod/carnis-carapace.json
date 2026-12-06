@@ -14,7 +14,11 @@
       "categoryRefs": [
         "setmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "armormod",
+        "healthmod",
+        "evasionmod",
+        "statusimmunitymod"
       ]
     },
     "maxRank": 5,
@@ -22,8 +26,8 @@
     "setFamily": "Carnis Set",
     "tradable": true,
     "effectDetails": [
-      "+55% 护甲",
-      "+20% 点生命"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "preferredSource": "Deimos/Cambion Drift (Level 25 - 30 Cambion Drift Bounty), Rotation B",
     "prerequisites": [],
@@ -55,13 +59,13 @@
     "effects": [
       {
         "stat": "armor",
-        "displayName": "+55% 护甲",
+        "displayName": "护甲",
         "value": 55,
         "unit": "%"
       },
       {
         "stat": "health",
-        "displayName": "+20% 点生命",
+        "displayName": "最大生命",
         "value": 20,
         "unit": "%"
       }
@@ -343,19 +347,10 @@
         ]
       }
     },
-    "setBonusDetails": [
-      "通过重击击杀敌人可以使敌人对战甲的精准度降低 10%，并免疫异况 持续 2 秒"
-    ],
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Upgrades/HeavyAttackMovementBonusDesc",
-      "representativeCanonical": "Carnis Carapace"
-    },
     "effectDetailsEn": [
       "+55% Armor",
       "+20% Health"
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/carnis-set.json"
   }
 ]

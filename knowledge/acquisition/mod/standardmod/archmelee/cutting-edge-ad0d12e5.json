@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "archmeleemod",
-        "standardmod"
+        "standardmod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Archwing/Melee/ArchwingMeleeDamageMod",
     "maxRank": 10,
     "effectDetails": [
-      "+110% 近战伤害"
+      "{effects.0}"
     ],
     "rarity": "Uncommon",
     "polarity": "madurai",
@@ -57,7 +58,7 @@
         "identity": {
           "officialUniqueName": "/Lotus/Upgrades/Mods/Archwing/Melee/ArchwingMeleeDamageMod",
           "canonical": "Cutting Edge",
-          "displayName": "切割刃缘",
+          "displayName": "{切割伤害图标}刃缘",
           "maxRank": 10,
           "variant": "standard",
           "typeFolder": "archmelee"
@@ -720,6 +721,14 @@
     },
     "effectDetailsEn": [
       "+110% Melee Damage"
+    ],
+    "effects": [
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 110,
+        "unit": "%"
+      }
     ]
   }
 ]

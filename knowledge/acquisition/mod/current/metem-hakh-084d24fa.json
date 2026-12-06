@@ -10,14 +10,16 @@
       "category": "mod",
       "officialUniqueName": "/Lotus/Upgrades/Mods/Antiques/HealthAndShieldSchools",
       "categoryRefs": [
-        "standardmod"
+        "standardmod",
+        "healthmod",
+        "operatormod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Antiques/HealthAndShieldSchools",
     "maxRank": 5,
     "effectDetails": [
-      "30% 指挥官生命值和护盾",
-      "每种独特学派的 Mod 可 +15% 的加成"
+      "{effects.0-displayname} 指挥官生命值和护盾",
+      "每种独特学派的 Mod 可 {effects.1.amount} 的加成"
     ],
     "rarity": null,
     "polarity": null,
@@ -52,7 +54,7 @@
               "npcId": "npc.marie",
               "locationId": "hub.sanctum-anatomica",
               "sourceCanonical": "Marie at La Cathédrale, Sanctum Anatomica",
-              "sourceDisplayName": "始源星系解剖圣所拉卡瑟德拉勒的玛丽轮换商店",
+              "sourceDisplayName": "{Tau伤害图标}伤害抗性解剖圣所拉卡瑟德拉勒的玛丽轮换商店",
               "availability": "rotating",
               "requirements": {
                 "type": "currency",
@@ -458,6 +460,21 @@
     "generator": {
       "name": "sync-current-wiki-supplements",
       "version": 1
-    }
+    },
+    "effects": [
+      {
+        "stat": "health",
+        "displayName": "最大生命",
+        "value": 30,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "school-bonus",
+        "displayName": "学派加成",
+        "value": 15,
+        "unit": "%"
+      }
+    ]
   }
 ]

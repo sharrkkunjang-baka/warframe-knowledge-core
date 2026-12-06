@@ -14,7 +14,12 @@
       "categoryRefs": [
         "setmod",
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastmod",
+        "kavatmod",
+        "revivemod",
+        "invulnerabilitymod",
+        "flatdamagemod"
       ]
     },
     "maxRank": 3,
@@ -22,7 +27,7 @@
     "setFamily": "Tek Set",
     "tradable": true,
     "effectDetails": [
-      "库娃有 60% 几率无视致死伤害，并获得 4 秒无敌 "
+      "野兽有 {effects.0-displayname} 几率免死并进入 {effects.1-displayname}无敌"
     ],
     "preferredSource": "Venus/Orb Vallis (Level 10 - 30 Orb Vallis Bounty), Rotation C",
     "prerequisites": [],
@@ -53,10 +58,18 @@
     ],
     "effects": [
       {
-        "stat": "damage",
-        "displayName": "库娃有 60% 几率无视致死伤害，并获得 4 秒无敌 ",
+        "stat": "revive-chance",
+        "displayName": "免死几率",
         "value": 60,
-        "unit": "%"
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "invulnerability-duration",
+        "displayName": "无敌持续",
+        "value": 4,
+        "unit": "秒",
+        "mode": "none"
       }
     ],
     "tips": [],
@@ -189,18 +202,9 @@
         ]
       }
     },
-    "setBonusDetails": [
-      "每 60 秒创造一个半径 3 米的区域并对敌人造成每秒 50 点伤害"
-    ],
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Upgrades/TekModSetBonus",
-      "representativeCanonical": "Tek Assault"
-    },
     "effectDetailsEn": [
-      "Kavat has 60% chance to ignore Lethal Damage and be immune for 4s."
-    ]
+      "Kavat has 60% chance to ignore Lethal Damage and be invulnerability for 4s."
+    ],
+    "setBonusRef": "knowledge/mod-sets/tek-set.json"
   }
 ]

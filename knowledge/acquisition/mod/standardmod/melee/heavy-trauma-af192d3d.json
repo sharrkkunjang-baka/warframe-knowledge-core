@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "physicaldamagemod",
+        "impactdamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/WeaponImpactDamageMod",
     "maxRank": 5,
     "effectDetails": [
-      "+90% 冲击伤害"
+      "{effects.0}"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -880,6 +882,14 @@
     },
     "effectDetailsEn": [
       "+90% 冲击Impact"
+    ],
+    "effects": [
+      {
+        "stat": "impact",
+        "displayName": "{冲击伤害图标}伤害",
+        "value": 90,
+        "unit": "%"
+      }
     ]
   }
 ]

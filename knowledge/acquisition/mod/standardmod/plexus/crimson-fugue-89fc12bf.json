@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "plexusmod",
-        "standardmod"
+        "standardmod",
+        "durationmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Railjack/Gunnery/LavanDamageOnKill",
     "maxRank": 10,
     "effectDetails": [
-      "每击落一个敌方单位，炮台伤害增加 35% 持续 8 秒（最多叠加 5 次）"
+      "航道星舰击杀时：{effects.0} 至多 {effects.2-displayname} 持续 {effects.1-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -381,6 +382,28 @@
     },
     "effectDetailsEn": [
       "+35% Turret Damage per enemy destroyed, for 8s (Maximum 5 stacks)"
+    ],
+    "effects": [
+      {
+        "stat": "turret-damage",
+        "displayName": "炮台伤害",
+        "value": 35,
+        "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "增益持续",
+        "value": 8,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "max-turret-damage",
+        "displayName": "最大炮台伤害",
+        "value": 175,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

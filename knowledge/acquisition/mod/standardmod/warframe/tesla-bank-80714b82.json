@@ -11,13 +11,15 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Trapper/ZapTrapAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "特斯拉电激强化：当目标被一个电激球附着时，对该目标造成的任何伤害都会被电激球吸收，并且在其死亡时被转换成 8 米范围内的电击爆炸 "
+      "特斯拉电激强化：当目标被一个电激球附着时，对该目标造成的任何伤害都会被电激球吸收，并且在其死亡时被转换成 {effects.0-displayname}范围内的电击爆炸"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -266,6 +268,15 @@
     },
     "effectDetailsEn": [
       "Tesla Nervos Augment: While a target has a Nervos attached, any damage dealt to it will be absorbed by the Nervos and channeled into a 8m burst of Electricity on death."
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 8,
+        "unit": "米",
+        "mode": "none"
+      }
     ]
   }
 ]

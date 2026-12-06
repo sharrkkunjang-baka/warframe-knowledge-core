@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "strengthmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Warframe/AvatarAbilityFourStrengthMod",
     "maxRank": 5,
     "effectDetails": [
-      "第 4 技能 +90% 强度"
+      "第 {effects.0-displayname} 技能 {effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -357,6 +358,21 @@
     },
     "effectDetailsEn": [
       "+90% Ability Strength for your 4th Ability"
+    ],
+    "effects": [
+      {
+        "stat": "ability-strength",
+        "displayName": "强度",
+        "value": 4,
+        "unit": "",
+        "mode": "none"
+      },
+      {
+        "stat": "ability-strength",
+        "displayName": "强度",
+        "value": 90,
+        "unit": "%"
+      }
     ]
   }
 ]

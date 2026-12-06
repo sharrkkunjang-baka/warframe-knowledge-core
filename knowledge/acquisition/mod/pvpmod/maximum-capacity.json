@@ -14,7 +14,9 @@
       "categoryRefs": [
         "pvpmod",
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "magazinemod",
+        "reloadspeedmod"
       ]
     },
     "maxRank": 5,
@@ -23,8 +25,8 @@
     "pvpSlot": "Assault Rifle",
     "tradable": true,
     "effectDetails": [
-      "+30% 弹匣容量",
-      "-15% 装填速度"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -54,14 +56,14 @@
     "conclaveTier": "Mistral",
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "+30% 弹匣容量",
+        "stat": "magazine",
+        "displayName": "弹匣容量",
         "value": 30,
         "unit": "%"
       },
       {
-        "stat": "effect-2",
-        "displayName": "-15% 装填速度",
+        "stat": "reload-speed",
+        "displayName": "装填速度",
         "value": -15,
         "unit": "%"
       }

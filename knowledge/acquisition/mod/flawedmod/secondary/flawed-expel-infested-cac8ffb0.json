@@ -3,20 +3,22 @@
     "id": "knowledge.acquisition.mod.flawed-expel-infested-cac8ffb0",
     "kind": "knowledge",
     "module": "acquisition",
-    "title": "残缺 驱逐 感染者",
+    "title": "残缺 驱逐 Infested",
     "subject": {
       "canonical": "Flawed Expel Infested",
-      "displayName": "残缺 驱逐 感染者",
+      "displayName": "残缺 驱逐 Infested",
       "category": "mod",
       "categoryRefs": [
         "flawedmod",
-        "secondarymod"
+        "secondarymod",
+        "factiondamagemod",
+        "damagetoinfestedmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Pistol/Beginner/WeaponPistolFactionDamageInfestedBeginner",
     "maxRank": 3,
     "effectDetails": [
-      "x1.1 对 感染者 的伤害"
+      "{effects.0}"
     ],
     "rarity": "Uncommon",
     "polarity": "madurai",
@@ -57,7 +59,7 @@
         "identity": {
           "officialUniqueName": "/Lotus/Upgrades/Mods/Pistol/Beginner/WeaponPistolFactionDamageInfestedBeginner",
           "canonical": "Flawed Expel Infested",
-          "displayName": "残缺 驱逐 感染者",
+          "displayName": "残缺 驱逐 Infested",
           "maxRank": 3,
           "variant": "flawed",
           "typeFolder": "secondary"
@@ -91,6 +93,14 @@
     },
     "effectDetailsEn": [
       "x1.1 Damage to Infested"
+    ],
+    "effects": [
+      {
+        "stat": "damage-to-infested",
+        "displayName": "对 Infested伤害",
+        "value": 1.1,
+        "unit": "x"
+      }
     ]
   }
 ]

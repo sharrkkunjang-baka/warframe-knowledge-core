@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "statuschancemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Pacifist/PacifistFistAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "宁静风暴强化：沙漠之风的触率+250%，并且可以改变伤害类型来匹配敌人的弱点 "
+      "宁静风暴强化：沙漠之风的触率{effects.0.amount}，并且可以改变伤害类型来匹配敌人的弱点"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -410,6 +413,14 @@
     },
     "effectDetailsEn": [
       "Serene Storm Augment: Desert Wind is granted +250% Status Chance and changes its damage type to match enemy weaknesses."
+    ],
+    "effects": [
+      {
+        "stat": "status-chance",
+        "displayName": "触率",
+        "value": 250,
+        "unit": "%"
+      }
     ]
   }
 ]

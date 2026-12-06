@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "stickyprojectilemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/WeaponGrenadeStickyMod",
     "maxRank": 5,
     "effectDetails": [
-      "榴弹有 100% 的几率粘在物体表面 "
+      "榴弹着地时不爆炸 而是是粘在物体表面延迟 {effects.1-displayname}后爆炸"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -162,6 +163,21 @@
     },
     "effectDetailsEn": [
       "Grenades have 100% chance to stick to surfaces."
+    ],
+    "effects": [
+      {
+        "stat": "trigger-chance",
+        "displayName": "触发几率",
+        "value": 100,
+        "unit": "%",
+        "mode": "none"
+      },{
+        "stat": "effect-duration",
+        "displayName": "引爆持续",
+        "value": 4,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

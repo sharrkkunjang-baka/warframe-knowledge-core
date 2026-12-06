@@ -14,7 +14,12 @@
       "categoryRefs": [
         "setmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "armormod",
+        "healthmod",
+        "flatdamagemod",
+        "physicaldamagemod",
+        "impactdamagemod"
       ]
     },
     "maxRank": 5,
@@ -22,8 +27,8 @@
     "setFamily": "Saxum Set",
     "tradable": true,
     "effectDetails": [
-      "+55% 护甲",
-      "+20% 点生命"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "preferredSource": "Deimos/Cambion Drift (Level 25 - 30 Cambion Drift Bounty), Rotation B",
     "prerequisites": [],
@@ -55,13 +60,13 @@
     "effects": [
       {
         "stat": "armor",
-        "displayName": "+55% 护甲",
+        "displayName": "护甲",
         "value": 55,
         "unit": "%"
       },
       {
         "stat": "health",
-        "displayName": "+20% 点生命",
+        "displayName": "最大生命",
         "value": 20,
         "unit": "%"
       }
@@ -323,19 +328,10 @@
         ]
       }
     },
-    "setBonusDetails": [
-      "击飞的敌人在死亡时爆炸，对 4 米范围内的敌人造成最大生命值 10% 的冲击伤害冷却 6 秒"
-    ],
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Upgrades/LiftedEnemiesExplodeImpactDamageDesc",
-      "representativeCanonical": "Saxum Carapace"
-    },
     "effectDetailsEn": [
       "+55% Armor",
       "+20% Health"
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/saxum-set.json"
   }
 ]

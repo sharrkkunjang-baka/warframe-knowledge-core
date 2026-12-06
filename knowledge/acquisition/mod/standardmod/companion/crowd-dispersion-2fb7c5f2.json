@@ -10,13 +10,22 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "roboticmod",
+        "sentinelmod",
+        "wyrmmod",
+        "exclusivemod",
+        "elementaldamagemod",
+        "magneticdamagemod",
+        "trackingmod",
+        "cooldownmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/CrowdDispersion",
     "maxRank": 5,
     "effectDetails": [
-      "当周围有复数名敌人时，释放出一道半径 10.0 米的击倒震波，并造成 10.0 伤害"
+      "{effects.2-displayname}内敌人不少于{effects.3-displayname}时",
+      "每 {effects.4-displayname}击倒 {effects.0-displayname} 内敌人 并造成 {effects.1}"
     ],
     "rarity": "Common",
     "polarity": "penjaga",
@@ -89,6 +98,10 @@
                 "revisionId": 2696125,
                 "section": "Acquisition",
                 "excerpt": "Crowd Dispersion is automatically acquired upon obtaining Wyrm or Wyrm Prime ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Wyrm or Wyrm Prime"
               }
             }
           ],
@@ -267,6 +280,43 @@
     },
     "effectDetailsEn": [
       "Unleashes a 10.0m radial knockdown when multiple enemies are nearby, dealing 10.0 Damage."
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 10,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "magnetic",
+        "displayName": "{磁力伤害图标}伤害",
+        "value": 10,
+        "unit": "点",
+        "mode": "none"
+      },
+      {
+        "stat": "check-range",
+        "displayName": "检测范围",
+        "value": 15,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "enemy-count-required",
+        "displayName": "所需敌人数量",
+        "value": 2,
+        "unit": "名",
+        "mode": "none"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 10,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

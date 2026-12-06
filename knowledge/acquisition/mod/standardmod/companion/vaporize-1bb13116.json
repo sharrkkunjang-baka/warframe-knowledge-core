@@ -10,13 +10,21 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "roboticmod",
+        "sentinelmod",
+        "dethcubemod",
+        "exclusivemod",
+        "cooldownmod",
+        "flatdamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/Vaporize",
     "maxRank": 5,
     "effectDetails": [
-      "每隔 10 秒，守护将使 30 米范围内的敌人眩晕并造成 600 点伤害所造成的伤害受守护武器 Mod 影响 "
+      "每 {effects.0-displayname} 仇恨 {effects.1-displayname} 内的随机1名敌人造成 {effects.2}",
+      "伤害受多重 基伤 元素有关的武器/同伴Mod影响 但无法暴击与触发",
+      "默认情况下守护仇恨很稳定 此Mod将带来不稳定的随机仇恨"
     ],
     "rarity": "Common",
     "polarity": "penjaga",
@@ -89,6 +97,10 @@
                 "revisionId": 2696106,
                 "section": "Acquisition",
                 "excerpt": "Vaporize is automatically acquired upon obtaining Dethcube or Dethcube Prime ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Dethcube or Dethcube Prime"
               }
             }
           ],
@@ -253,6 +265,29 @@
     },
     "effectDetailsEn": [
       "Every 10s the sentinel will stun and inflict 600 damage to an enemy within 30m. Damage dealt affected by Sentinel Weapon Mods."
+    ],
+    "effects": [
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 10,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 30,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "flat-damage",
+        "displayName": "{辐射伤害图标}伤害",
+        "value": 600,
+        "unit": "点",
+        "mode": "none"
+      }
     ]
   }
 ]

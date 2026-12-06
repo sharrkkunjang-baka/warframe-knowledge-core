@@ -10,13 +10,18 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "roboticmod",
+        "sentinelmod",
+        "revivemod",
+        "invulnerabilitymod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/Regen",
     "maxRank": 5,
     "effectDetails": [
-      "守护恢复时间减少 20 秒 复活时具有 10 秒的无敌状态 "
+      "{effects.0}",
+      "复活时获得 {effects.1-displayname} 无敌"
     ],
     "rarity": "Common",
     "polarity": "penjaga",
@@ -314,6 +319,22 @@
     },
     "effectDetailsEn": [
       "Sentinel recovery time reduced by 20s. Revives with 10s of invulnerability."
+    ],
+    "effects": [
+      {
+        "stat": "revive-time",
+        "displayName": "同伴恢复时间",
+        "value": 20,
+        "unit": "秒",
+        "mode": "remove"
+      },
+      {
+        "stat": "invulnerability-duration",
+        "displayName": "无敌时间",
+        "value": 10,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

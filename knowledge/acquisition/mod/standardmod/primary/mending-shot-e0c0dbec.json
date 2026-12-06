@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "healthmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/Event/Arbitration/ShootPickUpRifleMod",
     "maxRank": 10,
     "effectDetails": [
-      "通过射击生命球来捡取它们，并 +110% 的额外效果 "
+      "子弹命中生命球时：将其拾取",
+      "通过此手段拾取时 {effects.0}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -481,6 +483,14 @@
     },
     "effectDetailsEn": [
       "Shoot Health Orbs to obtain them with +110% extra effect."
+    ],
+    "effects": [
+      {
+        "stat": "extra-health",
+        "displayName": "恢复效果",
+        "value": 110,
+        "unit": "%"
+      }
     ]
   }
 ]

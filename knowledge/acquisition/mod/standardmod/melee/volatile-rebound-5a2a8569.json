@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "statusapplicationmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/WeaponGlaiveExplodingReflectionIncreaseMod",
     "maxRank": 3,
     "effectDetails": [
-      "+100% 几率在反弹时爆炸（禁用穿透效果）"
+      "战刃不再可以贯穿敌人 但会在弹跳时会引发爆炸"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -346,6 +347,14 @@
     },
     "effectDetailsEn": [
       "+100% Chance to explode on Bounce (Disables Punch Through)"
+    ],
+    "effects": [
+      {
+        "stat": "trigger-chance",
+        "displayName": "触发几率",
+        "value": 100,
+        "unit": "%"
+      }
     ]
   }
 ]

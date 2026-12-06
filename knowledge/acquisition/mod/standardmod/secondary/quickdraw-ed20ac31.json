@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "reloadspeedmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Pistol/WeaponReloadSpeedMod",
     "maxRank": 5,
     "effectDetails": [
-      "+48% 装填速度"
+      "{effects.0}"
     ],
     "rarity": "Common",
     "polarity": "naramon",
@@ -480,7 +481,7 @@
               },
               "sourceCanonical": "Shock Draga",
               "sourceEntityId": "enemy.shock-draga",
-              "sourceDisplayName": "电击疏浚兵"
+              "sourceDisplayName": "{电击伤害图标}疏浚兵"
             },
             {
               "type": "enemy-drop",
@@ -755,6 +756,14 @@
     },
     "effectDetailsEn": [
       "+48% Reload Speed"
+    ],
+    "effects": [
+      {
+        "stat": "reload-speed",
+        "displayName": "装填速度",
+        "value": 48,
+        "unit": "%"
+      }
     ]
   }
 ]

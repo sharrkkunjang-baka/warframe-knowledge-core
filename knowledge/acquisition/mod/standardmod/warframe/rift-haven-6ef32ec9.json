@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "healthmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Magician/BanishAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "放逐强化：被放逐到裂隙的友军每秒会恢复他们最大生命值的 25% "
+      "放逐强化：被放逐到裂隙的友军每秒会恢复他们最大生命值的 {effects.0-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -223,6 +226,15 @@
     },
     "effectDetailsEn": [
       "Banish Augment: Allies banished to the rift will have 25% of their Maximum Health restored every second."
+    ],
+    "effects": [
+      {
+        "stat": "health",
+        "displayName": "最大生命",
+        "value": 25,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

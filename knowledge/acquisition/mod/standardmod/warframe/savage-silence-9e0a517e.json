@@ -11,13 +11,17 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "damagemod",
+        "stealthmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Banshee/SilenceAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "静音强化：静音使敌人失衡且受到的处决伤害增加 300% "
+      "静音强化：静音使敌人失衡且受到的处决伤害增加 {effects.0-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -233,6 +237,15 @@
     },
     "effectDetailsEn": [
       "Silence Augment: Silence staggers enemies and Finisher damage is increased by 300%"
+    ],
+    "effects": [
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 300,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

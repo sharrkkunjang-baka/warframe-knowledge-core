@@ -10,7 +10,9 @@
     "categoryRefs": [
       "syndicatemod",
       "warframemod",
-      "standardmod"
+      "standardmod",
+      "exclusivemod",
+      "abilityaugmentmod"
     ]
   },
   "officialUniqueName": "/Lotus/Powersuits/Oraxia/OraxiaSpidersAugmentCard",
@@ -105,9 +107,25 @@
     }
   },
   "effectDetails": [
-    "蛛心毒裔强化：急行蛛被电击强化 长按可将所有活动中的急行蛛引导至瞄准目标，对目标周围一定范围内的敌人造成2000电击伤害和异况效果 "
+    "{蛛心毒裔图标}：长按以令所有小蜘蛛仇恨你所瞄准的敌人 接近后对 {effects.0-displayname}内的敌人造成 {effects.1}与异况",
+    "但不再造成{毒素伤害图标}伤害"
   ],
   "effectDetailsEn": [
     "Widow's Brood Augment: Active Scuttlers become galvanised with Electricity. Hold to direct them at your target, dealing 2000 Electricity Damage and Status Effects in an area around the target."
+  ],
+  "effects": [
+    {
+      "stat": "",
+      "displayName": "装填比例",
+      "value": 100,
+      "unit": "%",
+      "mode": "none"
+    },{
+      "stat": "electricity",
+      "displayName": "{电击伤害图标}",
+      "value": 2000,
+      "unit": "点",
+      "mode": "none"
+    }
   ]
 }

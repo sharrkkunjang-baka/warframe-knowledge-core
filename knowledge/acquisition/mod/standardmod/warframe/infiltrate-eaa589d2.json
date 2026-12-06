@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "movementspeedmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Ranger/RangerStealAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "潜影猎手强化：Ivara 能够绕过激光障碍并且获得 25% 的移动速度 "
+      "潜影猎手强化：Ivara 能够绕过激光障碍并且获得 {effects.0-displayname} 的移动速度"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -256,6 +259,15 @@
     },
     "effectDetailsEn": [
       "Prowl Augment: Ivara is able to bypass laser barriers and gains 25% Movement Speed."
+    ],
+    "effects": [
+      {
+        "stat": "movement-speed",
+        "displayName": "移速",
+        "value": 25,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "roboticmod",
+        "lootmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Sentinel/SentinelDropChanceMod",
     "maxRank": 5,
     "effectDetails": [
-      "同伴每 15 秒标记一个目标 持续 15 秒 目标被击杀后有额外 200% 几率掉落物品 "
+      "每 {effects.0-displayname}随机标记1名敌人 持续 {effects.1-displayname} 将其击杀会产生 {effects.2-displayname}额外掉落"
     ],
     "rarity": "Uncommon",
     "polarity": "naramon",
@@ -313,6 +315,29 @@
     },
     "effectDetailsEn": [
       "Companion marks a target every 15s for 15s. The target becomes 200% more likely to drop an item when killed."
+    ],
+    "effects": [
+      {
+        "stat": "mark-duration",
+        "displayName": "标记持续",
+        "value": 15,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "mark-duration",
+        "displayName": "标记持续",
+        "value": 15,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "extra-drop",
+        "displayName": "额外掉落次数",
+        "value": 2,
+        "unit": "次",
+        "mode": "none"
+      }
     ]
   }
 ]

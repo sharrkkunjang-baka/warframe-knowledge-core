@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "strengthmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Grimoire/VomeStrikeMod",
     "maxRank": 3,
     "effectDetails": [
-      "次要射击模式每击中一个敌人就会+4% 强度 持续 20 秒 最多可叠加 15 次 "
+      "次要射击模式每击中一个敌人就会{effects.0} 持续 {effects.1-displayname} 最多可叠加 {effects.2-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -167,6 +168,28 @@
     },
     "effectDetailsEn": [
       "Alternate Fire increases Ability Strength by 4% for 20s for each enemy hit. Stacks up to 15 times."
+    ],
+    "effects": [
+      {
+        "stat": "ability-strength",
+        "displayName": "强度",
+        "value": 4,
+        "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 20,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "target-count",
+        "displayName": "目标数量",
+        "value": 15,
+        "unit": "次",
+        "mode": "none"
+      }
     ]
   }
 ]

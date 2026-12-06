@@ -11,13 +11,17 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "damagemultipliermod",
+        "rangemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Werewolf/WerewolfShroudAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "戴拿之幕强化：使敌人增加 50% 的易伤 对该敌人施放亚克什之牙可使其效果范围增加 150% "
+      "戴拿之幕强化：使敌人增加 {effects.0-displayname} 的易伤 对该敌人施放亚克什之牙可使其效果范围增加 {effects.1-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -299,6 +303,22 @@
     },
     "effectDetailsEn": [
       "Shroud of Dynar Augment: Increase an enemy’s Damage Vulnerability by 50%. Using Fang of Raksh on that enemy increases its spread radius by 150%."
+    ],
+    "effects": [
+      {
+        "stat": "damage-vulnerability",
+        "displayName": "易伤",
+        "value": 50,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "ability-range",
+        "displayName": "范围",
+        "value": 150,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

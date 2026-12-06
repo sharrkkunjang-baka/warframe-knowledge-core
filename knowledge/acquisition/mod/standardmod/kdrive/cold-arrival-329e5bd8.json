@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "kdrivemod",
-        "standardmod"
+        "standardmod",
+        "elementaldamagemod",
+        "colddamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Hoverboard/HBColdLeakMod",
     "maxRank": 3,
     "effectDetails": [
-      "卸板时对 4 米内的敌人造成 400 冰冻伤害"
+      "卸板时对 {effects.0-displayname}内的敌人造成 {effects.1}"
     ],
     "rarity": "Uncommon",
     "polarity": "madurai",
@@ -124,6 +126,22 @@
     },
     "effectDetailsEn": [
       "Dismounting deals 400 Cold Damage to enemies within 4m."
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 4,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "cold-damage",
+        "displayName": "冰冻伤害",
+        "value": 400,
+        "unit": "",
+        "mode": "none"
+      }
     ]
   }
 ]

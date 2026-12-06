@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "shieldmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Grimoire/JahuAuraMod",
     "maxRank": 3,
     "effectDetails": [
-      "击杀敌人会使经验共享范围内其他敌人的护甲和护盾降低 5% "
+      "击杀后：降低使经验共享范围内的敌人 {effects.0-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -200,6 +201,15 @@
     },
     "effectDetailsEn": [
       "Killing enemies reduces the Armor and Shields of other enemies within Affinity Range by 5%."
+    ],
+    "effects": [
+      {
+        "stat": "shield-and-armor",
+        "displayName": "护盾与护甲",
+        "value": 5,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

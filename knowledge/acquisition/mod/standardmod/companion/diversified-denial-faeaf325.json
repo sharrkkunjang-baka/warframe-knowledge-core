@@ -10,13 +10,23 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "roboticmod",
+        "houndmod",
+        "trackingmod",
+        "summonmod",
+        "damagemod",
+        "cooldownmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/ZanukaPets/ZanukaPetPrecepts/ZanukaPetClonePrecept",
     "maxRank": 5,
     "effectDetails": [
-      "制造 3 个战斗时间为 30 秒的魅影 每个魅影造成猎犬 85% 的伤害，但不能施放技能 "
+      "{effects.0-displayname}内存在敌人时分裂为{effects.1-displayname}小猎犬分头作战",
+      "小猎犬的武器伤害仅为本体的{effects.2-displayname}且无法施放技能",
+      "小猎犬死亡或时间耗尽后合体为正常猎犬",
+      "若因小猎犬死亡而合体，则损失{effects.3-displayname}最大生命",
+      "正常情况下可保持分裂，因冷却仅{effects.4-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -89,6 +99,10 @@
                 "revisionId": 2696134,
                 "section": "Acquisition",
                 "excerpt": "Diversified Denial is automatically acquired upon obtaining a Hound built with the Urga Bracket ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#hound-component",
+              "variables": {
+                "partCanonical": "Urga Bracket"
               }
             }
           ],
@@ -204,6 +218,50 @@
     },
     "effectDetailsEn": [
       "Fabricate 3 Specters that fight for 30s. Each deals 85% of the Hound's damage and cannot use Abilities."
+    ],
+    "effects": [
+      {
+        "stat": "check-range",
+        "displayName": "检测范围",
+        "value": 40,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "amount",
+        "displayName": "分身数量",
+        "value": 3,
+        "unit": "只",
+        "mode": "none"
+      },
+      {
+        "stat": "weapon-damage",
+        "displayName": "武器伤害",
+        "value": 85,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "health-percent-lost-when-forced",
+        "displayName": "被迫合体时损失的最大生命百分比",
+        "value": 50,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 15,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "alive-duration",
+        "displayName": "魅影存在时间",
+        "value": 30,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

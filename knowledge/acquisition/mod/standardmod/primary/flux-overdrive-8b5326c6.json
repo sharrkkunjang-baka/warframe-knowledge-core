@@ -10,13 +10,17 @@
       "category": "mod",
       "categoryRefs": [
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "statuschancemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/Event/CorpusArena/FluxRifleCorpusArenaMod",
     "maxRank": 5,
     "effectDetails": [
-      "射线发射时，触率在 5 秒内波动于 +150% 和 +250% 之间 "
+      "{effects.1}",
+      "开火后 {effects.2} {effects.3-displayname}",
+      "增益期间每次开火都会是不同的数值"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -676,6 +680,26 @@
     },
     "effectDetailsEn": [
       "Status Chance fluctuates between +150% and +250% over 5s while the beam is fired."
+    ],
+    "effects": [
+      {
+        "stat": "status-chance",
+        "displayName": "触率",
+        "value": 150,
+        "unit": "%"
+      },
+      {
+        "stat": "great-status-chance",
+        "displayName": "触率（独立乘区）",
+        "value": "0~100",
+        "unit": "%"
+      },
+      {
+        "stat": "增益持续",
+        "displayName": "增益持续",
+        "value": 5,
+        "unit": "秒"
+      }
     ]
   }
 ]

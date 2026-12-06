@@ -11,13 +11,17 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "criticalchancemod",
+        "criticaldamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Frost/FrostPassiveAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "被动强化：Frost 攻击被冻住的敌人时 +200% 暴率和 +200% 暴伤 "
+      "武器对被冻结敌人 {effects.0}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -354,6 +358,14 @@
     },
     "effectDetailsEn": [
       "Frost gains +|CHANCE|% Critical Chance and +|DAMAGE|% Critical Damage against frozen enemies."
+    ],
+    "effects": [
+      {
+        "stat": "critical",
+        "displayName": "双暴",
+        "value": 200,
+        "unit": "%"
+      }
     ]
   }
 ]

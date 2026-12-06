@@ -10,14 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "reloadspeedmod",
+        "statusdamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Pistol/PistolStatusDamageDuoMod",
     "maxRank": 5,
     "effectDetails": [
-      "+90% 异况伤害",
-      "+60% 装填速度"
+      "{effects.1}",
+      "{effects.0}"
     ],
     "rarity": "Uncommon",
     "polarity": "vazarin",
@@ -157,6 +159,20 @@
     "effectDetailsEn": [
       "+90% Status Damage",
       "+60% Reload Speed"
+    ],
+    "effects": [
+      {
+        "stat": "reload-speed",
+        "displayName": "装填速度",
+        "value": 60,
+        "unit": "%"
+      },
+      {
+        "stat": "status-damage",
+        "displayName": "异况伤害",
+        "value": 90,
+        "unit": "%"
+      }
     ]
   }
 ]

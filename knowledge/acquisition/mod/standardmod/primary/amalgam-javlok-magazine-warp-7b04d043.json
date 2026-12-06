@@ -10,14 +10,19 @@
       "category": "mod",
       "categoryRefs": [
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "magazinemod",
+        "combomod",
+        "combocountmod",
+        "blockingmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/DualSource/Rifle/JavlokSwordShieldMod",
     "maxRank": 5,
     "effectDetails": [
-      "+45% 弹匣容量",
-      "施放盾牌格挡时 +100% 连击数几率"
+      "{effects.0}",
+      "盾牌格挡时：{effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -108,6 +113,20 @@
     "effectDetailsEn": [
       "+45% Magazine Capacity",
       "+100% Combo Count Chance while Blocking with a Shield"
+    ],
+    "effects": [
+      {
+        "stat": "magazine",
+        "displayName": "弹匣",
+        "value": 45,
+        "unit": "%"
+      },
+      {
+        "stat": "combo-count-chance",
+        "displayName": "连击数几率",
+        "value": 100,
+        "unit": "%"
+      }
     ]
   }
 ]

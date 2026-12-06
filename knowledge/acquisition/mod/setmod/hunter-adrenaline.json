@@ -14,7 +14,9 @@
       "categoryRefs": [
         "setmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "energyrecoverymod",
+        "damagemod"
       ]
     },
     "maxRank": 5,
@@ -22,7 +24,8 @@
     "setFamily": "Hunter Set",
     "tradable": true,
     "effectDetails": [
-      "将生命值所受伤害的 +45% 转换为能量 在没有护盾的情况下，友方超宏防护将充当生命值 "
+      "掉血时恢复所掉血量的 {effects.0.amount} 点能量",
+      "最大护盾为0时队友提供的超宏受损也可触发"
     ],
     "preferredSource": "Earth/Cetus (Level 15 - 25 Ghoul Bounty), Rotation A",
     "prerequisites": [],
@@ -53,8 +56,8 @@
     ],
     "effects": [
       {
-        "stat": "health",
-        "displayName": "将生命值所受伤害的 +45% 转换为能量 在没有护盾的情况下，友方超宏防护将充当生命值 ",
+        "stat": "health-damage-to-energy",
+        "displayName": "转换比例",
         "value": 45,
         "unit": "%"
       }
@@ -356,18 +359,9 @@
         ]
       }
     },
-    "setBonusDetails": [
-      "同伴对有切割异况的敌人额外造成的伤害中，基础伤害额外提升150% "
-    ],
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Upgrades/WarframeHunterSetDesc",
-      "representativeCanonical": "Hunter Adrenaline"
-    },
     "effectDetailsEn": [
       "Convert +45% of Damage on Health to Energy. Without Shields, ally Overguard imitates Health."
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/hunter-set.json"
   }
 ]

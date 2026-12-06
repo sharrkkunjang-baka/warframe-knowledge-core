@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "damagemod",
+        "meleedamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/WeaponPowerDamageMod",
     "maxRank": 3,
     "effectDetails": [
-      "施放技能会将蓝耗的两倍转为下次近战攻击的基伤（最终加算） 至多 200 点"
+      "施放技能会将蓝耗的两倍转为下次近战攻击的基伤（最终加算） 至多 {effects.0-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -658,6 +660,15 @@
     },
     "effectDetailsEn": [
       "Converts 200% of Energy used to up to 200 Bonus Damage on next Melee Attack."
+    ],
+    "effects": [
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 200,
+        "unit": "点",
+        "mode": "none"
+      }
     ]
   }
 ]

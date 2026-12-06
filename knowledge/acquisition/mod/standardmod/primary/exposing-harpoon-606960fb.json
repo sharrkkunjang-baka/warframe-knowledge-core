@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "criticalchancemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/Event/Arbitration/GrnHarpoonGunArbitrationMod",
     "maxRank": 5,
     "effectDetails": [
-      "拉回一名敌人将获得 15 秒的 +300% 暴率 "
+      "拉回敌人后：{effects.1} 持续 {effects.0-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -224,6 +226,21 @@
     },
     "effectDetailsEn": [
       "Pulling an enemy will give +300% Critical Chance for 15s."
+    ],
+    "effects": [
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 15,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "critical-chance",
+        "displayName": "暴率",
+        "value": 300,
+        "unit": "%"
+      }
     ]
   }
 ]

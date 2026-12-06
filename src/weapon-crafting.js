@@ -47,8 +47,16 @@ function renderRecipe(recipe, identity) {
 function renderCraftingUses(entry, graph) {
   const uniqueName = entry.subject.officialUniqueName
   const outgoing = graph.craftTo(uniqueName)
-  const targets = [...new Set(outgoing.map(item => item.result?.subject?.displayName || item.result?.subject?.canonical).filter(Boolean))]
-  return targets.length ? `1把${entry.subject.displayName}可合成为 ${targets.join('、')}` : ''
+  const targetsByQuantity = new Map()
+  for (const item of outgoing) {
+    const target = item.result?.subject?.displayName || item.result?.subject?.canonical
+    if (!target) continue
+    const targets = targetsByQuantity.get(item.quantity) || new Set()
+    targets.add(target)
+    targetsByQuantity.set(item.quantity, targets)
+  }
+  return [...targetsByQuantity].map(([quantity, targets]) =>
+    `${quantity}把${entry.subject.displayName}可合成为 ${[...targets].join('、')}`).join('\n')
 }
 
 function renderCrafting(entry, graph) {

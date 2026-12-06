@@ -14,7 +14,11 @@
       "categoryRefs": [
         "setmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "healingmod",
+        "trackingmod",
+        "durationmod",
+        "summonmod"
       ]
     },
     "maxRank": 3,
@@ -22,7 +26,8 @@
     "setFamily": "Strain Set",
     "tradable": true,
     "effectDetails": [
-      "吸收 10 米内死亡的蛆虫，最大生命值增加 4% 并且生命恢复速率增加 2/秒 持续 45 秒"
+      "吸收 {effects.1-displayname}内死亡的蛆虫",
+      "每吸收1只便 {effects.0} {effects.2} 持续 {effects.3-displayname}"
     ],
     "preferredSource": "Venus/Orb Vallis (Level 50 - 60 PROFIT-TAKER - PHASE 4), Rotation C",
     "prerequisites": [],
@@ -53,10 +58,30 @@
     ],
     "effects": [
       {
-        "stat": "health",
-        "displayName": "吸收 10 米内死亡的蛆虫，最大生命值增加 4% 并且生命恢复速率增加 2/秒 持续 45 秒",
+        "stat": "heal-percent-per-second",
+        "displayName": "每秒回血",
         "value": 4,
         "unit": "%"
+      },
+      {
+        "stat": "check-range",
+        "displayName": "检测范围",
+        "value": 10,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "ability-duration",
+        "displayName": "持续",
+        "value": 2,
+        "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 45,
+        "unit": "秒",
+        "mode": "none"
       }
     ],
     "tips": [],
@@ -373,18 +398,9 @@
         ]
       }
     },
-    "setBonusDetails": [
-      "在 6 秒内生长至多 2 颗包囊，包囊每 25 秒会爆裂并生出一只蛆虫 "
-    ],
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Upgrades/StrainModSetBonus",
-      "representativeCanonical": "Strain Consume"
-    },
     "effectDetailsEn": [
       "Dead Maggots within 10m are consumed, increasing Max Health by 4% and increasing Health Regen by 2/sec for 45sec."
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/strain-set.json"
   }
 ]

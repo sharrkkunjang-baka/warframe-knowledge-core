@@ -3,20 +3,22 @@
     "id": "knowledge.acquisition.mod.flawed-smite-grineer-b3442478",
     "kind": "knowledge",
     "module": "acquisition",
-    "title": "残缺 毁灭 克隆尼",
+    "title": "残缺 毁灭 Grineer",
     "subject": {
       "canonical": "Flawed Smite Grineer",
-      "displayName": "残缺 毁灭 克隆尼",
+      "displayName": "残缺 毁灭 Grineer",
       "category": "mod",
       "categoryRefs": [
         "flawedmod",
-        "meleemod"
+        "meleemod",
+        "factiondamagemod",
+        "damagetogrineermod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/Beginner/WeaponMeleeFactionDamageGrineerBeginner",
     "maxRank": 3,
     "effectDetails": [
-      "x1.2 对 克隆尼 的伤害"
+      "{effects.0}"
     ],
     "rarity": "Uncommon",
     "polarity": "madurai",
@@ -57,7 +59,7 @@
         "identity": {
           "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/Beginner/WeaponMeleeFactionDamageGrineerBeginner",
           "canonical": "Flawed Smite Grineer",
-          "displayName": "残缺 毁灭 克隆尼",
+          "displayName": "残缺 毁灭 Grineer",
           "maxRank": 3,
           "variant": "flawed",
           "typeFolder": "melee"
@@ -91,6 +93,14 @@
     },
     "effectDetailsEn": [
       "x1.2 Damage to Grineer"
+    ],
+    "effects": [
+      {
+        "stat": "damage-to-grineer",
+        "displayName": "对 Grineer伤害",
+        "value": 1.2,
+        "unit": "x"
+      }
     ]
   }
 ]

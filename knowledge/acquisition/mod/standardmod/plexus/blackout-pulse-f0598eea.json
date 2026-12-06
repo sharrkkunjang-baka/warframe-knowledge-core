@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "plexusmod",
-        "standardmod"
+        "standardmod",
+        "railjackbattlemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Railjack/Abilities/CrewShipEMPAbilityCard",
     "maxRank": 10,
     "effectDetails": [
-      "电磁脉冲可对敌人造成伤害并且使它们暂时瘫痪 "
+      "射出球体 命中事物或再次施放均会引爆 对 {effects.0-displayname}内的敌人造成 {effects.1}并瘫痪{effects.2-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "universal",
@@ -636,6 +637,36 @@
     },
     "effectDetailsEn": [
       "Electro-Magnetic Pulse that damages enemies and disables them temporarily."
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 150,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "electricity",
+        "displayName": "{电击伤害图标}伤害",
+        "value": 600,
+        "unit": "点",
+        "mode": "none"
+      },
+      {
+        "stat": "debuff-duration",
+        "displayName": "瘫痪持续",
+        "value": 25,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 240,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

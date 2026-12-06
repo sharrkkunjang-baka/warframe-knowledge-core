@@ -12,7 +12,9 @@
         "nightmaremod",
         "damagemod",
         "shotgunmod",
-        "standardmod"
+        "standardmod",
+        "elementaldamagemod",
+        "heatdamagemod"
       ]
     },
     "maxRank": 3,
@@ -22,13 +24,13 @@
         "stat": "damage",
         "value": 60,
         "unit": "%",
-        "displayName": "伤害"
+        "displayName": "基伤"
       },
       {
         "stat": "heat-damage",
         "value": 60,
         "unit": "%",
-        "displayName": "火焰伤害"
+        "displayName": "{火焰伤害图标}伤害"
       }
     ],
     "prerequisites": [],
@@ -210,8 +212,8 @@
       }
     },
     "effectDetails": [
-      "+60% 伤害",
-      "+60% 火焰伤害"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "effectDetailsEn": [
       "+60% Damage",

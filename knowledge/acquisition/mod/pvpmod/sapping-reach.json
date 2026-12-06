@@ -14,7 +14,10 @@
       "categoryRefs": [
         "pvpmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "energymaxmod"
       ]
     },
     "maxRank": 3,
@@ -23,7 +26,7 @@
     "pvpSlot": "Mag",
     "tradable": true,
     "effectDetails": [
-      "吸引强化：窃取目标 25 点能量 "
+      "吸引强化：窃取目标 {effects.0}"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -53,10 +56,11 @@
     "conclaveTier": "Tempest",
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "吸引强化：窃取目标 25 点能量 ",
+        "stat": "energy",
+        "displayName": "能量",
         "value": 25,
-        "unit": ""
+        "unit": "点",
+        "mode": "none"
       }
     ],
     "tips": [],

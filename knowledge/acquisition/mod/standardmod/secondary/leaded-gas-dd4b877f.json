@@ -10,13 +10,17 @@
       "category": "mod",
       "categoryRefs": [
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "elementaldamagemod",
+        "gasdamagemod",
+        "statusapplicationmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Nightwave/NightwaveLasSilencedPistolAugmentMod",
     "maxRank": 5,
     "effectDetails": [
-      "命中弱点时： +300% 毒气伤害 +300% 毒气触率  持续 6 秒"
+      "命中弱点后： {effects.0} 持续 {effects.1-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -149,7 +153,22 @@
       }
     },
     "effectDetailsEn": [
-      "On Weak Point Hit:\n+300% 毒气Gas Damage and Status Chance for 6s"
+      "On Weak Point Hit:\n+300% Gas Damage and Status Chance for 6s"
+    ],
+    "effects": [
+      {
+        "stat": "gas-and-status-chance",
+        "displayName": "{毒气伤害图标}伤害与触率",
+        "value": 300,
+        "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 6,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

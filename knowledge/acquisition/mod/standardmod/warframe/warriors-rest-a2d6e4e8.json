@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "strengthmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Excalibur/ExcaliburUmbraPassiveAugmentCard",
     "maxRank": 5,
     "effectDetails": [
-      "被动强化：Umbra 的强度增加 +15%，但不再与指挥官并肩战斗 "
+      "被动强化：Umbra 的强度增加 {effects.0.amount}，但不再与指挥官并肩战斗"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -178,6 +181,14 @@
     },
     "effectDetailsEn": [
       "Passive Augment: Umbra's Ability Strength increases by +15% but he no longer fights independently alongside his Operator."
+    ],
+    "effects": [
+      {
+        "stat": "ability-strength",
+        "displayName": "强度",
+        "value": 15,
+        "unit": "%"
+      }
     ]
   }
 ]

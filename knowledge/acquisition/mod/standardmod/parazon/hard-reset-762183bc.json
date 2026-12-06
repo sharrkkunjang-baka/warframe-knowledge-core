@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "parazonmod",
-        "standardmod"
+        "standardmod",
+        "revivemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/DataSpike/Assassin/OnExecutionReviveCompanionMod",
     "maxRank": 0,
     "effectDetails": [
-      "灭骸之刃处决使同伴恢复时间减少 15 秒"
+      "灭骸之刃处决后 {effects.0}"
     ],
     "rarity": "Rare",
     "polarity": "universal",
@@ -269,6 +270,15 @@
     },
     "effectDetailsEn": [
       "Mercy Kills reduce Companion Recovery by 15s"
+    ],
+    "effects": [
+      {
+        "stat": "revive-time",
+        "displayName": "同伴恢复时间",
+        "value": 15,
+        "unit": "秒",
+        "mode": "remove"
+      }
     ]
   }
 ]

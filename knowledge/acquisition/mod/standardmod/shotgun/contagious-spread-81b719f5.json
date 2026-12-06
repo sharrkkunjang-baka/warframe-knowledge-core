@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "shotgunmod",
-        "standardmod"
+        "standardmod",
+        "elementaldamagemod",
+        "toxindamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Shotgun/WeaponToxinDamageMod",
     "maxRank": 5,
     "effectDetails": [
-      "+90% 毒素伤害"
+      "{effects.0}"
     ],
     "rarity": "Uncommon",
     "polarity": "naramon",
@@ -164,7 +166,7 @@
               },
               "sourceCanonical": "Electric Crawler",
               "sourceEntityId": "enemy.electric-crawler",
-              "sourceDisplayName": "电击爬行者"
+              "sourceDisplayName": "{电击伤害图标}爬行者"
             },
             {
               "type": "enemy-drop",
@@ -237,6 +239,14 @@
     },
     "effectDetailsEn": [
       "+90% Toxin"
+    ],
+    "effects": [
+      {
+        "stat": "toxin",
+        "displayName": "{毒素伤害图标}伤害",
+        "value": 90,
+        "unit": "%"
+      }
     ]
   }
 ]

@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "rangemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Sandman/SandmanStormAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "吞天沙暴强化：吞天沙暴增加 50% 范围，且有 100% 几率根据装备的近战武器的伤害类型来造成对应的异况"
+      "吞天沙暴强化：吞天沙暴增加 {effects.0}，且有 {effects.1-displayname} 几率根据装备的近战武器的伤害类型来造成对应的异况"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -211,6 +214,22 @@
     },
     "effectDetailsEn": [
       "Sandstorm Augment: Sandstorm gains 50% Ability Range and has a 100% chance of inflicting Status Effects based on the Damage Types on the equipped Melee Weapon."
+    ],
+    "effects": [
+      {
+        "stat": "ability-range",
+        "displayName": "范围",
+        "value": 50,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "trigger-chance",
+        "displayName": "触发几率",
+        "value": 100,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

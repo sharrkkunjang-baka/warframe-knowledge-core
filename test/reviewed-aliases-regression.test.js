@@ -10,6 +10,7 @@ const core = require(path.join(coreRoot, 'src')).createKnowledgeCore({ root: cor
 const weaponCases = {
   '努寇微波枪': 'Kuva Nukor', '赤毒·努寇微波枪': 'Kuva Nukor', '赤毒努寇微波枪': 'Kuva Nukor',
   '波波': 'Kuva Nukor', 'g波波': 'Kuva Nukor', '波波枪': 'Kuva Nukor', 'g波波枪': 'Kuva Nukor',
+  '啵啵': 'Kuva Nukor', 'g啵啵': 'Kuva Nukor', '啵啵枪': 'Kuva Nukor', '赤毒啵啵': 'Kuva Nukor',
   '循环离子枪': 'Tenet Cycron', '信条·循环离子枪': 'Tenet Cycron', '信条循环离子枪': 'Tenet Cycron',
   'c波波': 'Tenet Cycron', 'c波波枪': 'Tenet Cycron', '循环': 'Tenet Cycron', '循环离子': 'Tenet Cycron',
   '玻之武杖': 'Bo', '波棍': 'Bo', '玻棍': 'Bo', '玻杖': 'Bo', '玻璃杖': 'Bo', '玻璃棍': 'Bo',

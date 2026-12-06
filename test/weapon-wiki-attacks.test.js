@@ -31,7 +31,7 @@ test('已同步 Wiki 攻击页的普通武器显示完整攻击模式与灵化�
   assert.equal(card.kind, 'weapon');
   assert.equal(card.identity.canonical, 'Nami Solo');
   assert.equal(card.weaponInfo.masteryReq, 6);
-  assert.equal(card.weaponInfo.disposition, 1.43);
+  assert.equal(card.weaponInfo.disposition, core.getRivenWeapon(card.identity.canonical).omegaAttenuation);
   assert.equal(card.weaponInfo.panels.length, 2);
   assert.deepEqual(card.weaponInfo.panels.map(panel => panel.title), ['平A', '震地']);
   assert.deepEqual(card.weaponInfo.panels[0].rows.map(row => row.title), ['重击']);
@@ -63,7 +63,7 @@ test('已同步 Wiki 攻击页的普通武器显示完整攻击模式与灵化�
   assert.ok(panel.stats.some(item => item.label === '触发几率' && item.value === '25%'));
 });
 
-test('已同步 wiki attacks 时信条弧电离子枪含辐射伤害面板', () => {
+test('信条弧电离子枪保留 Wiki 辐射直击，不把 export impact 500 伪造成范围攻击', () => {
   const attacksPath = path.join(__dirname, '..', 'knowledge', 'generated', 'weapon-wiki-attacks.json');
   if (!fs.existsSync(attacksPath)) return;
   const core = createKnowledgeCore();
@@ -74,8 +74,7 @@ test('已同步 wiki attacks 时信条弧电离子枪含辐射伤害面板', () 
   assert.match(primary.title, /半自动/);
   assert.ok(primary.damage.some(item => item.canonical === 'Radiation' && item.displayName === '辐射' && item.amount === 760));
   const radial = info.panels.find(panel => panel.title === '范围攻击');
-  assert.ok(radial);
-  assert.ok(radial.damage.some(item => item.canonical === 'Radiation' && item.displayName === '辐射' && item.amount === 500));
+  assert.equal(radial, undefined);
 });
 
 test('复杂战刃面板压缩为六个不同语义模式', () => {
@@ -87,4 +86,16 @@ test('复杂战刃面板压缩为六个不同语义模式', () => {
   ]);
   assert.deepEqual(card.weaponInfo.panels[0].rows.map(row => row.title), ['重击']);
   assert.equal(card.weaponInfo.panels.filter(panel => panel.title === '范围攻击').length, 0);
+});
+
+test("weapon cards share the analysis disposition policy", () => {
+  const { effectiveRivenDisposition } = require("../src/riven-disposition-policy");
+  const core = createKnowledgeCore();
+  for (const name of ["Galatine Prime", "Galatine", "Tenet Arca Plasmor"]) {
+    const card = core.getAcquisitionCard(name);
+    const identity = core.getRivenWeapon(name);
+    assert.equal(card.weaponInfo.disposition, identity.omegaAttenuation, name);
+  }
+  assert.equal(buildWeaponInfo({ weaponIdentity: { disposition: 0.9 } }).disposition, effectiveRivenDisposition(0.9));
+  assert.equal(buildWeaponInfo({ weaponIdentity: { disposition: 0.9 } }, { omegaAttenuation: 1.4 }).disposition, effectiveRivenDisposition(1.4));
 });

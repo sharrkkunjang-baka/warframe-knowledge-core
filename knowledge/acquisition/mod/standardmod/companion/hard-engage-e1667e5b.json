@@ -10,13 +10,20 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "roboticmod",
+        "moamod",
+        "trackingmod",
+        "physicaldamagemod",
+        "impactdamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Sentinel/Moa/MoaMeleeMod",
     "maxRank": 5,
     "effectDetails": [
-      "施放近战攻击 10 米内的敌人，并造成 90 冲击伤害近战攻击的伤害会随着恐鸟武器上装备的 Mod 提升 "
+      "与目标距离短于 {effects.0-displayname} 时",
+      "向其飞踢 造成 {effects.1} 此伤害受冲击Mod与基伤Mod影响",
+      "飞踢视作近战 可触发凶恶连结等近战联动的同伴Mod"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -89,6 +96,10 @@
                 "revisionId": 2716747,
                 "section": "Acquisition",
                 "excerpt": "Hard Engage is automatically acquired upon obtaining a MOA built with the Nychus Model ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#moa-assembly",
+              "variables": {
+                "partCanonical": "Nychus Model"
               }
             }
           ],
@@ -237,6 +248,22 @@
     },
     "effectDetailsEn": [
       "Engages enemies within 10m with melee attacks, dealing 90 冲击Impact Damage. Melee attacks are enhanced by Mods equipped in the Moa's weapon."
+    ],
+    "effects": [
+      {
+        "stat": "check-range",
+        "displayName": "检测范围",
+        "value": 10,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "flat-impact-damage",
+        "displayName": "{冲击伤害图标}伤害",
+        "value": 90,
+        "unit": "点",
+        "mode": "none"
+      }
     ]
   }
 ]

@@ -10,13 +10,19 @@
       "category": "mod",
       "categoryRefs": [
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "damagemod",
+        "meleedamagemod",
+        "heavydamagemod",
+        "heavyattackmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/Event/CorpusArena/ProvaCorpusArenaMod",
     "maxRank": 5,
     "effectDetails": [
-      "重击对附近的敌人造成等同于武器伤害 80% 的 电击伤害"
+      "重击对  {effects.1-displayname}内的敌人造成武器基伤的 {effects.0-displayname} 的{电击伤害图标}伤害并触发异况（伤害为1）",
+      "此效果范围固定不变 伤害享受架势重击倍率"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -731,6 +737,21 @@
     },
     "effectDetailsEn": [
       "Heavy Attacks electrify nearby enemies for Electricity Damage equal to 80% of weapon damage."
+    ],
+    "effects": [
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 80,
+        "unit": "%",
+        "mode": "none"
+      },{
+        "stat": "melee-range",
+        "displayName": "近战范围",
+        "value": 4,
+        "unit": "米",
+        "mode": "none"
+      }
     ]
   }
 ]

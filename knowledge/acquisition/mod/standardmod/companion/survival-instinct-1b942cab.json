@@ -10,13 +10,19 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastmod",
+        "vulpaphylamod",
+        "slyvulpaphylamod",
+        "exclusivemod",
+        "cooldownmod",
+        "stealthmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/CreaturePets/CreaturePrecepts/InfestedCatbrowEvasionBuffPrecept",
     "maxRank": 3,
     "effectDetails": [
-      "旋身飞跃时： 敌人会看不见你 持续 1.5 秒 冷却为 5 秒"
+      "子弹跳起跳后时：隐身{effects.0-displayname} 冷却 {effects.1-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -89,6 +95,10 @@
                 "revisionId": 2789393,
                 "section": "Acquisition",
                 "excerpt": "Survival Instinct is automatically acquired upon obtaining a Sly Vulpaphyla and undergoing revivification."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#revivification",
+              "variables": {
+                "companionCanonical": "Sly Vulpaphyla"
               }
             }
           ],
@@ -138,6 +148,22 @@
     },
     "effectDetailsEn": [
       "On Bullet Jump:\nEnemies lose sight of you for 1.5s. 5s cooldown."
+    ],
+    "effects": [
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 1.5,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 5,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

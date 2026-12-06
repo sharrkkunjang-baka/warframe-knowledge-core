@@ -14,7 +14,10 @@
       "categoryRefs": [
         "pvpmod",
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "damagemod",
+        "meleedamagemod",
+        "blockingmod"
       ]
     },
     "maxRank": 3,
@@ -23,8 +26,8 @@
     "pvpSlot": "Melee",
     "tradable": true,
     "effectDetails": [
-      "+30% 伤害格挡",
-      "-10% 近战伤害"
+      "{effects.0}格挡",
+      "{effects.1}"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -54,14 +57,14 @@
     "conclaveTier": "Whirlwind",
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "+30% 伤害格挡",
+        "stat": "damage",
+        "displayName": "基伤",
         "value": 30,
         "unit": "%"
       },
       {
-        "stat": "effect-2",
-        "displayName": "-10% 近战伤害",
+        "stat": "damage",
+        "displayName": "近战伤害",
         "value": -10,
         "unit": "%"
       }

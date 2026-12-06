@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "energymaxmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Pistol/Event/ShootPickUpPistolMod",
     "maxRank": 10,
     "effectDetails": [
-      "通过射击能量球来捡取它们，并 +110% 的额外效果 "
+      "子弹命中生命球时：将其拾取",
+      "通过此手段拾取时 {effects.0}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -492,6 +494,14 @@
     },
     "effectDetailsEn": [
       "Shoot Energy Orbs to obtain them with +110% extra effect."
+    ],
+    "effects": [
+      {
+        "stat": "energy",
+        "displayName": "回蓝效果",
+        "value": 110,
+        "unit": "%"
+      }
     ]
   }
 ]

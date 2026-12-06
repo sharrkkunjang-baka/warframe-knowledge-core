@@ -10,13 +10,21 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastmod",
+        "kavatmod",
+        "smeetakavatmod",
+        "exclusivemod",
+        "efficiencymod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/CatbrowPetPrecepts/CatbrowLuckPrecept",
     "maxRank": 3,
     "effectDetails": [
-      "笑面型库娃每过 27 秒有 40% 几率给予主人好运 "
+      "每 {effects.0-displayname}有 {effects.1-displayname} 几率为主人提供增益",
+      "不同增益持续时间不同",
+      "一般有用的是3倍经验 不耗蓝",
+      "有争议的是 主人攻击必定且只能造成橙暴"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -89,6 +97,10 @@
                 "revisionId": 2719438,
                 "section": "Acquisition",
                 "excerpt": "Charm is automatically acquired upon obtaining a Smeeta Kavat ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Smeeta Kavat"
               }
             }
           ],
@@ -277,6 +289,22 @@
     },
     "effectDetailsEn": [
       "Smeeta Kavat has a 40% chance every 27s to bestow its owner with good fortune."
+    ],
+    "effects": [
+      {
+        "stat": "trigger-chance",
+        "displayName": "触发几率",
+        "value": 27,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "trigger-chance",
+        "displayName": "触发几率",
+        "value": 40,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

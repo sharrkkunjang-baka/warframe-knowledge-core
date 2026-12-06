@@ -10,13 +10,39 @@
       "category": "mod",
       "categoryRefs": [
         "plexusmod",
-        "standardmod"
+        "standardmod",
+        "railjackbattlemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Railjack/Abilities/CrewShipThumperAbilityCard",
     "maxRank": 5,
     "effectDetails": [
-      "在一大片区域内倾泻爆炸弹幕 "
+      "发射投射物 命中或再次施放时引爆",
+      "引爆时候 在 {effects.0-displayname}内散布 {effects.1}",
+      "每颗炸弹对其周围 {effects.2-displayname}内的敌人与物体造成 {effects.3}"
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "散布范围",
+        "value": 200,
+        "unit": "米"
+      },{
+        "stat": "volley-amount",
+        "displayName": "炸弹数量",
+        "value": 10,
+        "unit": "颗"
+      },{
+        "stat": "volley-ranget",
+        "displayName": "炸弹范围",
+        "value": 120,
+        "unit": "米"
+      },{
+        "stat": "blast",
+        "displayName": "{爆炸伤害图标}伤害",
+        "value": 600,
+        "unit": "点"
+      }
     ],
     "rarity": "Common",
     "polarity": "universal",

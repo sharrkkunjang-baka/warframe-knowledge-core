@@ -15,7 +15,9 @@
         "setmod",
         "exilusmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "enemyradarmod",
+        "criticaltiermod"
       ]
     },
     "maxRank": 5,
@@ -23,7 +25,7 @@
     "setFamily": "Vigilante Set",
     "tradable": true,
     "effectDetails": [
-      "+30 米侦敌雷达"
+      "{effects.0}"
     ],
     "preferredSource": "Earth/Cetus (Level 30 - 50 Cetus Bounty), Rotation C",
     "prerequisites": [],
@@ -55,7 +57,7 @@
     "effects": [
       {
         "stat": "enemy-radar",
-        "displayName": "+30 米侦敌雷达",
+        "displayName": "敌人雷达",
         "value": 30,
         "unit": "米"
       }
@@ -295,18 +297,9 @@
         ]
       }
     },
-    "setBonusDetails": [
-      "5% 的几率强化主要武器的暴击 "
-    ],
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Upgrades/WarframeVigilanteSetDesc",
-      "representativeCanonical": "Vigilante Armaments"
-    },
     "effectDetailsEn": [
       "+30m Enemy Radar"
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/vigilante-set.json"
   }
 ]

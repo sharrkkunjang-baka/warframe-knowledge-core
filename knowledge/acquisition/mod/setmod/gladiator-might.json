@@ -15,7 +15,9 @@
         "setmod",
         "criticaldamagemod",
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "combomod",
+        "criticalchancemod"
       ]
     },
     "maxRank": 5,
@@ -23,7 +25,7 @@
     "setFamily": "Gladiator Set",
     "tradable": true,
     "effectDetails": [
-      "+60% 暴伤"
+      "{effects.0}"
     ],
     "preferredSource": "Earth/Cetus (Level 20 - 40 Cetus Bounty), Rotation B",
     "prerequisites": [],
@@ -55,7 +57,7 @@
     "effects": [
       {
         "stat": "critical-damage",
-        "displayName": "+60% 暴伤",
+        "displayName": "暴伤",
         "value": 60,
         "unit": "%"
       }
@@ -220,18 +222,9 @@
         ]
       }
     },
-    "setBonusDetails": [
-      "连击倍率可叠加 10% 近战暴率 "
-    ],
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Upgrades/WarframeGladiatorSetDesc",
-      "representativeCanonical": "Gladiator Aegis"
-    },
     "effectDetailsEn": [
       "+60% Critical Damage"
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/gladiator-set.json"
   }
 ]

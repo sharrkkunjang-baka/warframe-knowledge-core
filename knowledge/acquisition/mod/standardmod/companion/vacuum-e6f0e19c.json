@@ -10,13 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "roboticmod",
+        "pickuprangemod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/UniversalVacuum",
     "maxRank": 5,
     "effectDetails": [
-      "13.5 米同伴收集链接 探测并收集物品，这包括收集 MOD "
+      "{effects.0}",
+      "同伴死亡后仍生效"
     ],
     "rarity": "Common",
     "polarity": "penjaga",
@@ -89,6 +92,10 @@
                 "revisionId": 2730239,
                 "section": "Acquisition",
                 "excerpt": "Vacuum does not drop from any enemy, and is not obtainable from any mission. Instead, you will be given one copy every time you claim a Sentinel from your Foundry ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Sentinel"
               }
             }
           ],
@@ -226,6 +233,15 @@
     },
     "effectDetailsEn": [
       "13.5m Companion Gather-Link. Detects and collects items, including mods."
+    ],
+    "effects": [
+      {
+        "stat": "pickup-range",
+        "displayName": "拾取半径",
+        "value": 13.5,
+        "unit": "米",
+        "mode": "none"
+      }
     ]
   }
 ]

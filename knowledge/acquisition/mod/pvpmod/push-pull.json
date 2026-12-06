@@ -14,7 +14,9 @@
       "categoryRefs": [
         "pvpmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod"
       ]
     },
     "maxRank": 3,
@@ -23,7 +25,7 @@
     "pvpSlot": "Equinox",
     "tradable": true,
     "effectDetails": [
-      "昼夜交替强化：切换至白昼形态时造成 6 米内的敌人失衡，切换至黑夜形态时则为击倒敌人 "
+      "昼夜交替强化：切换至白昼形态时造成 {effects.0-displayname}内的敌人失衡，切换至黑夜形态时则为击倒敌人"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -53,10 +55,11 @@
     "conclaveTier": "Tempest",
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "昼夜交替强化：切换至白昼形态时造成 6 米内的敌人失衡，切换至黑夜形态时则为击倒敌人 ",
+        "stat": "effect-range",
+        "displayName": "效果范围",
         "value": 6,
-        "unit": ""
+        "unit": "米",
+        "mode": "none"
       }
     ],
     "tips": [],

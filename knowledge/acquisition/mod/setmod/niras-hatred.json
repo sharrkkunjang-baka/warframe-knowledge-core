@@ -15,7 +15,9 @@
         "setmod",
         "durationmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "healthmod",
+        "slamdamagemod"
       ]
     },
     "maxRank": 5,
@@ -23,8 +25,8 @@
     "setFamily": "Nira's Set",
     "tradable": true,
     "effectDetails": [
-      "+35% 点生命",
-      "+15% 持续"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "preferredSource": "Earth/Cetus (Level 50 - 70 Cetus Bounty), Rotation B",
     "prerequisites": [],
@@ -56,13 +58,13 @@
     "effects": [
       {
         "stat": "health",
-        "displayName": "+35% 点生命",
+        "displayName": "最大生命",
         "value": 35,
         "unit": "%"
       },
       {
         "stat": "ability-duration",
-        "displayName": "+15% 持续",
+        "displayName": "持续",
         "value": 15,
         "unit": "%"
       }
@@ -320,19 +322,10 @@
         ]
       }
     },
-    "setBonusDetails": [
-      "增加 100% 震地攻击伤害"
-    ],
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Upgrades/NiraSetBonus",
-      "representativeCanonical": "Nira's Anguish"
-    },
     "effectDetailsEn": [
       "+35% Health",
       "+15% Ability Duration"
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/niras-set.json"
   }
 ]

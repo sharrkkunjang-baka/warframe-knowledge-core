@@ -3,20 +3,23 @@
     "id": "knowledge.acquisition.mod.squad-renew-3d5b4011",
     "kind": "knowledge",
     "module": "acquisition",
-    "title": "治愈",
+    "title": "小队治愈",
     "subject": {
       "canonical": "Squad Renew",
-      "displayName": "治愈",
+      "displayName": "小队治愈",
       "category": "mod",
       "categoryRefs": [
         "plexusmod",
-        "standardmod"
+        "standardmod",
+        "healingmod",
+        "cooldownmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Railjack/Tactical/CrewShipRenewAbilityCard",
     "maxRank": 5,
     "effectDetails": [
-      "所有航道星舰上成员生命恢复 100%. 冷却 300 秒"
+      "为航道星舰内的玩家回复 {effects.0-displayname}生命 冷却 {effects.1-displayname}",
+      "不在船内则无效"
     ],
     "rarity": "Rare",
     "polarity": "universal",
@@ -348,6 +351,22 @@
     },
     "effectDetailsEn": [
       "Heal all Railjack squad members by 100%.\nCooldown: 300s"
+    ],
+    "effects": [
+      {
+        "stat": "heal-percent",
+        "displayName": "生命",
+        "value": 75,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 300,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

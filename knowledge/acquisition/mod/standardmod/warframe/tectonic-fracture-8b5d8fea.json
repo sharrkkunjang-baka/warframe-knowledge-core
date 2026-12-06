@@ -11,13 +11,17 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "summonmod",
+        "healingmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Brawler/BrawlerBarrierAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "大地构筑强化：制造最多 3 堵墙，每堵墙各拥有 100% 血量 但无法变成圆石 "
+      "大地构筑强化：制造最多 {effects.0-displayname} 堵墙，每堵墙各拥有 {effects.1-displayname} 血量 但无法变成圆石"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -167,6 +171,22 @@
     },
     "effectDetailsEn": [
       "Tectonics Augment: Create up to 3 walls with 100% Health. Walls can no longer be turned into boulders."
+    ],
+    "effects": [
+      {
+        "stat": "construct-count",
+        "displayName": "构筑物数量",
+        "value": 3,
+        "unit": "",
+        "mode": "none"
+      },
+      {
+        "stat": "health-restoration",
+        "displayName": "生命恢复比例",
+        "value": 100,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

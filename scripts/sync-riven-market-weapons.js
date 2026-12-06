@@ -6,6 +6,13 @@ const https = require('node:https');
 
 const { policy, applyRivenDispositionPolicy } = require('../src/riven-disposition-policy');
 const ROOT = path.resolve(__dirname, '..');
+const rivenTypeOverrides = require('../knowledge/facts/riven-type-overrides.json').entries;
+function reviewedRivenType(item) {
+  const override = rivenTypeOverrides[item.gameRef];
+  if (!override) return item.rivenType;
+  if (![override.upstreamRivenType, override.rivenType].includes(item.rivenType)) throw new Error('Reviewed riven type conflict: ' + item.gameRef);
+  return override.rivenType;
+}
 const OUTPUT = path.join(ROOT, 'knowledge', 'supplemental', 'riven-market-weapons.json');
 const SOURCE_URL = 'https://api.warframe.market/v2/riven/weapons';
 const DE_EXPORT_URL = 'https://browse.wf/warframe-public-export-plus/ExportWeapons.json';
@@ -28,7 +35,7 @@ function normalize(payload, fetchedAt, deExport = {}) {
     canonical: item.i18n?.en?.name,
     gameRef: item.gameRef,
     group: item.group,
-    rivenType: item.rivenType,
+    rivenType: reviewedRivenType(item),
     disposition: Number.isFinite(Number(item.disposition)) ? Number(item.disposition) : null,
     ...(item.group === 'kitgun' ? { dispositions: (() => {
       const official = deExport[item.gameRef] || {};

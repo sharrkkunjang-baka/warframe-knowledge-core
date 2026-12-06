@@ -11,13 +11,15 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Khora/KhoraKavatAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "薇娜丽强化：薇娜丽代替 Khora 的死亡 其重生计时增加到 150 秒 每杀死一名敌人会减少4秒"
+      "薇娜丽强化：薇娜丽代替 Khora 的死亡 其重生计时增加到 {effects.0-displayname} 每杀死一名敌人会减少{effects.1-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -222,6 +224,22 @@
     },
     "effectDetailsEn": [
       "Venari Augment: Venari dies in Khora's place. Respawn timer increased to 150s. Killing enemies decreases the timer by 4s."
+    ],
+    "effects": [
+      {
+        "stat": "target-count",
+        "displayName": "目标数量",
+        "value": 150,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 4,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

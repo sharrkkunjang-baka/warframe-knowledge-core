@@ -10,13 +10,24 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastmod",
+        "vulpaphylamod",
+        "crescentvulpaphylamod",
+        "exclusivemod",
+        "physicaldamagemod",
+        "puncturedamagemod",
+        "revivemod",
+        "cooldownmod",
+        "statusapplicationmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/CreaturePets/CreaturePrecepts/HornedInfestedCatbrowRespawn",
     "maxRank": 3,
     "effectDetails": [
-      "倒地后化为幼体形态，并冲向敌人造成 100 穿刺伤害在 30 秒后以它的真实形态复活 "
+      "{effects.1}",
+      "倒地后：在恢复之前变为守护 每{effects.2-displayname} 飞向敌人 造成 {effects.0}",
+      "必定触发{冲击伤害图标}异况 偶尔还有{病毒伤害图标}"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -89,6 +100,10 @@
                 "revisionId": 2696219,
                 "section": "Acquisition",
                 "excerpt": "Crescent Devolution is automatically acquired upon obtaining a Crescent Vulpaphyla ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Crescent Vulpaphyla"
               }
             }
           ],
@@ -193,6 +208,29 @@
     },
     "effectDetailsEn": [
       "Devolves into its larval form when downed and charges at enemies, dealing 100 穿刺Puncture Damage. Regains true form after 30s."
+    ],
+    "effects": [
+      {
+        "stat": "flat-puncture",
+        "displayName": "{穿刺伤害图标}伤害",
+        "value": 100,
+        "unit": "点",
+        "mode": "none"
+      },
+      {
+        "stat": "revive-time",
+        "displayName": "同伴恢复时间",
+        "value": 30,
+        "unit": "秒",
+        "mode": "remove"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 13,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "healingmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Saryn/ShedAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "蜕皮强化：Saryn 在施展蜕皮后 10 秒内每秒可恢复 50 的生命值 "
+      "蜕皮强化：Saryn 在施展蜕皮后 {effects.0-displayname}内每秒可恢复 {effects.1-displayname} 的生命值"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -310,6 +313,22 @@
     },
     "effectDetailsEn": [
       "Molt Augment: After casting Molt, Saryn regenerates 50 Health/s for 10s."
+    ],
+    "effects": [
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 10,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "health-restoration",
+        "displayName": "生命恢复比例",
+        "value": 50,
+        "unit": "",
+        "mode": "none"
+      }
     ]
   }
 ]

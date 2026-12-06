@@ -10,13 +10,20 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "roboticmod",
+        "sentinelmod",
+        "djinnmod",
+        "exclusivemod",
+        "revivemod",
+        "shieldmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/RespawnSelf",
     "maxRank": 5,
     "effectDetails": [
-      "能量球可减少 6 秒守护恢复倒计时 每收集一个能量球，引灵会恢复 300 过载护盾 引灵的最大过载护盾增加 900 "
+      "拾取能量球时 {effects.0}",
+      "且为守护提供 {effects.1} 至多 {effects.2-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -124,6 +131,29 @@
     },
     "effectDetailsEn": [
       "Energy Orbs reduce Sentinel Recovery timer by 6s. Djinn recovers with 300 Overshields per Energy Orb collected. Djinn's max Overshields increase by 900."
+    ],
+    "effects": [
+      {
+        "stat": "revive-time",
+        "displayName": "同伴恢复时间",
+        "value": 6,
+        "unit": "秒",
+        "mode": "remove"
+      },
+      {
+        "stat": "overloaded-shield",
+        "displayName": "过载护盾",
+        "value": 300,
+        "unit": "点",
+        "mode": "none"
+      },
+      {
+        "stat": "maximum-overloaded-shield",
+        "displayName": "最大过载护盾",
+        "value": 900,
+        "unit": "点",
+        "mode": "none"
+      }
     ]
   }
 ]

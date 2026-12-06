@@ -10,13 +10,19 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastmod",
+        "kubrowmod",
+        "sunikakubrowmod",
+        "exclusivemod",
+        "cooldownmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Sentinel/Kubrow/KubrowClonedFinisherMod",
     "maxRank": 5,
     "effectDetails": [
-      "库狛冲向 10 米范围内的 8 个敌人，造成伤害并将其击倒 "
+      "高速冲撞 {effects.0-displayname}内的 {effects.1-displayname}敌人造成击倒与近战伤害",
+      "出伤与正常攻击无异 单次施放1名敌人仅可被锁定1次 {effects.2}"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -89,6 +95,10 @@
                 "revisionId": 2696193,
                 "section": "Acquisition",
                 "excerpt": "Savagery is automatically acquired upon obtaining a Sunika Kubrow ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Sunika Kubrow"
               }
             }
           ],
@@ -220,6 +230,29 @@
     },
     "effectDetailsEn": [
       "The Kubrow rushes at 8 enemies within 10m, dealing damage and knocking them over."
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 10,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "target-count",
+        "displayName": "目标数量",
+        "value": 8,
+        "unit": "个",
+        "mode": "none"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 20,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

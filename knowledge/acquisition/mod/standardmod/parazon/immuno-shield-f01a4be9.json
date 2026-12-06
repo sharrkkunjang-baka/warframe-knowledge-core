@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "parazonmod",
-        "standardmod"
+        "standardmod",
+        "scanningmod",
+        "experiencemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/DataSpike/Potency/GainAntivirusOnUseMod",
     "maxRank": 3,
     "effectDetails": [
-      "获得 15% 查杀进度并获得 5000 经验值"
+      "处决I系玄骸时 {effects.0} {effects.1}"
     ],
     "rarity": "Common",
     "polarity": "universal",
@@ -176,6 +178,21 @@
     },
     "effectDetailsEn": [
       "Gain 15% Disinfection and gain 5000 Affinity"
+    ],
+    "effects": [
+      {
+        "stat": "scan-progress",
+        "displayName": "查杀进度",
+        "value": 15,
+        "unit": "%"
+      },
+      {
+        "stat": "experience",
+        "displayName": "经验",
+        "value": 5000,
+        "unit": "点",
+        "mode": "none"
+      }
     ]
   }
 ]

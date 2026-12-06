@@ -9,12 +9,13 @@
     ],
     "subject": {
       "canonical": "Anticipation",
-      "displayName": "冲击预感",
+      "displayName": "{冲击伤害图标}伤害预感",
       "category": "mod",
       "categoryRefs": [
         "pvpmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "knockdownresistancemod"
       ]
     },
     "maxRank": 3,
@@ -23,8 +24,8 @@
     "pvpSlot": "WARFRAME",
     "tradable": true,
     "effectDetails": [
-      "被击倒后额外免疫击倒 +4 秒",
-      "受到失衡攻击后额外免疫失衡状态 +4 秒"
+      "被击倒后额外免疫击倒 {effects.0.amount}",
+      "受到失衡攻击后额外免疫失衡状态 {effects.1.amount}"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -54,16 +55,16 @@
     "conclaveTier": "Mistral",
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "被击倒后额外免疫击倒 +4 秒",
+        "stat": "knockdown-immunity-duration",
+        "displayName": "击倒免疫时间",
         "value": 4,
-        "unit": ""
+        "unit": "秒"
       },
       {
-        "stat": "effect-2",
-        "displayName": "受到失衡攻击后额外免疫失衡状态 +4 秒",
+        "stat": "stagger-immunity-duration",
+        "displayName": "失衡免疫时间",
         "value": 4,
-        "unit": ""
+        "unit": "秒"
       }
     ],
     "tips": [],
@@ -96,7 +97,7 @@
         "identity": {
           "officialUniqueName": "/Lotus/Upgrades/Mods/PvPMods/Warframe/StaggerImmunityMod",
           "canonical": "Anticipation",
-          "displayName": "冲击预感",
+          "displayName": "{冲击伤害图标}伤害预感",
           "maxRank": 3
         }
       },
@@ -113,8 +114,8 @@
       }
     },
     "effectDetailsEn": [
-      "Immune to Knockdown for an additional +4s after being knocked down.",
-      "Immune to Stagger for an additional +4s after being Staggered."
+      "invulnerability to Knockdown for an additional +4s after being knocked down.",
+      "invulnerability to Stagger for an additional +4s after being Staggered."
     ]
   }
 ]

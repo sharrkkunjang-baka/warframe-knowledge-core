@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "archgunmod",
-        "standardmod"
+        "standardmod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingDamageAfterReloadMod",
     "maxRank": 5,
     "effectDetails": [
-      "空弹匣装填时： +120% 伤害 持续 9 秒"
+      "空弹匣装填时： {effects.0} 持续 {effects.1-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -369,6 +370,21 @@
     },
     "effectDetailsEn": [
       "On Reload From Empty:\n+120% Damage for 9s"
+    ],
+    "effects": [
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 120,
+        "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 9,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

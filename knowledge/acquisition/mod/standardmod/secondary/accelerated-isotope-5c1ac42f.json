@@ -10,14 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "fireratemod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Pistol/DualStat/RadiationFireratePistolMod",
     "maxRank": 3,
     "effectDetails": [
-      "+60% 辐射伤害",
-      "+40% 射速"
+      "{effects.1}",
+      "{effects.0}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -122,6 +124,20 @@
     "effectDetailsEn": [
       "+60% 辐射Radiation",
       "+40% Fire Rate"
+    ],
+    "effects": [
+      {
+        "stat": "fire-rate",
+        "displayName": "射速",
+        "value": 40,
+        "unit": "%"
+      },
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 60,
+        "unit": "%"
+      }
     ]
   }
 ]

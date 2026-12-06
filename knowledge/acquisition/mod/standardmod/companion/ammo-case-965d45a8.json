@@ -10,13 +10,20 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "roboticmod",
+        "sentinelmod",
+        "carriermod",
+        "exclusivemod",
+        "ammomaxmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/ItemVacum",
     "maxRank": 5,
     "effectDetails": [
-      "提升弹药携带量 25% 并在捡取弹药后的 2 秒将其转换为目前施放中的武器弹药类型 "
+      "{effects.0}",
+      "拾取弹药 {effects.1-displayname} 后将其转为目前所使用的武器弹药",
+      "两个效果对曲翼枪械无效"
     ],
     "rarity": "Common",
     "polarity": "penjaga",
@@ -120,6 +127,21 @@
     },
     "effectDetailsEn": [
       "Increases Ammo Capacity by 25% and converts Ammo Pickups into ammo for equipped weapons after 2s."
+    ],
+    "effects": [
+      {
+        "stat": "great-maximum-ammo",
+        "displayName": "最终备弹",
+        "value": 25,
+        "unit": "%"
+      },
+      {
+        "stat": "activate-delay",
+        "displayName": "起效延迟",
+        "value": 2,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

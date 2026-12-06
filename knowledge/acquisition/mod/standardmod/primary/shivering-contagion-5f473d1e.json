@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "statusapplicationmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/WeaponSpreadFreezeProcsMod",
     "maxRank": 5,
     "effectDetails": [
-      "触发冰冻后：有 100% 几率将此状态传播给 6 米内的敌人 "
+      "触发{冰冻伤害图标}后 额外丢 {effects.1-displayname}内的其它敌人施加该异况"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -291,6 +292,22 @@
     },
     "effectDetailsEn": [
       "On Cold Status Effect: 100% chance to spread that status to other enemies within 6m."
+    ],
+    "effects": [
+      {
+        "stat": "trigger-chance",
+        "displayName": "触发几率",
+        "value": 100,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 6,
+        "unit": "米",
+        "mode": "none"
+      }
     ]
   }
 ]

@@ -10,14 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "primemod",
-        "companionmod"
+        "companionmod",
+        "lootradarmod",
+        "enemyradarmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Sentinel/SentinelLootRadarEnemyRadarExpertMod",
     "maxRank": 10,
     "effectDetails": [
-      "+55 米寻物雷达",
-      "+33 米侦敌雷达"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "rarity": "Legendary",
     "polarity": "naramon",
@@ -196,6 +198,20 @@
     "effectDetailsEn": [
       "+55m Loot Radar",
       "+33m Enemy Radar"
+    ],
+    "effects": [
+      {
+        "stat": "loot-radar",
+        "displayName": "寻物雷达",
+        "value": 55,
+        "unit": "米"
+      },
+      {
+        "stat": "enemy-radar",
+        "displayName": "侦敌雷达",
+        "value": 33,
+        "unit": "米"
+      }
     ]
   }
 ]

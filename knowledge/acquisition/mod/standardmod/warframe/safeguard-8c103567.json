@@ -11,13 +11,15 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Nezha/NezhaSashAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "混天火绫强化：能将技能的 50% 效果施放在队友身上 "
+      "混天火绫强化：能将技能的 {effects.0-displayname} 效果施放在队友身上"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -266,6 +268,15 @@
     },
     "effectDetailsEn": [
       "Warding Halo Augment: Can now be cast on allies with 50% effectiveness."
+    ],
+    "effects": [
+      {
+        "stat": "buff-effectiveness",
+        "displayName": "技能效果比例",
+        "value": 50,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

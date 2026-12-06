@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "parazonmod",
-        "standardmod"
+        "standardmod",
+        "lootmod",
+        "energyrecoverymod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/DataSpike/Assassin/OnExecutionEnergyDropMod",
     "maxRank": 0,
     "effectDetails": [
-      "灭骸之刃处决后 50% 几率掉落能量球"
+      "灭骸之刃处决后有 {effects.0} 几率额外掉落出能量球"
     ],
     "rarity": "Rare",
     "polarity": "universal",
@@ -155,6 +157,15 @@
     },
     "effectDetailsEn": [
       "50% chance to drop an Energy Orb on Mercy"
+    ],
+    "effects": [
+      {
+        "stat": "chance",
+        "displayName": "几率",
+        "value": 50,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

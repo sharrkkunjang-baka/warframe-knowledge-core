@@ -11,7 +11,9 @@
     "categoryRefs": [
       "consumable.gear",
       "acquisition.mission",
-      "acquisition.crafting"
+      "acquisition.crafting",
+      "acquisition.vendor",
+      "acquisition.enemy"
     ]
   },
   "description": {
@@ -31,7 +33,7 @@
       "routes": [
         {
           "scope": "blueprint",
-          "category": "mission",
+          "category": "vendor",
           "partRefs": [
             "/Lotus/Types/Recipes/Components/AncientHealerBallBlueprint"
           ],
@@ -42,6 +44,44 @@
             "type": "none"
           },
           "methods": [
+            {
+              "type": "syndicate-exchange",
+              "scope": "blueprint",
+              "factionId": "faction.new-loka",
+              "sourceCanonical": "New Loka",
+              "standing": 2500,
+              "requirements": {
+                "type": "standing",
+                "factionId": "faction.new-loka",
+                "rank": 1,
+                "rankName": "人道",
+                "amount": 2500
+              },
+              "reviewStatus": "approved",
+              "provenance": {
+                "source": "DE ExportRecipes + Syndicate Offerings",
+                "recipeUniqueName": "/Lotus/Types/Recipes/Components/AncientHealerBallBlueprint",
+                "field": "syndicate specter offering (Rank 1, 2,500 Standing)"
+              }
+            },
+            {
+              "type": "enemy-drop",
+              "scope": "blueprint",
+              "factionId": "faction.new-loka",
+              "sourceCanonical": "New Loka Death Squad",
+              "variables": {
+                "syndicateAssassin": true
+              },
+              "requirements": {
+                "type": "none"
+              },
+              "reviewStatus": "approved",
+              "provenance": {
+                "source": "Syndicate Death Squad drop",
+                "recipeUniqueName": "/Lotus/Types/Recipes/Components/AncientHealerBallBlueprint",
+                "field": "syndicate assassin drop"
+              }
+            },
             {
               "scope": "blueprint",
               "sourceCanonical": "Hallowed Flame Mission Caches, Rotation A",
@@ -224,7 +264,7 @@
     }
   ],
   "gameVersion": "current",
-  "updatedAt": "2026-07-16",
+  "updatedAt": "2026-11-28",
   "reviewStatus": "approved",
   "status": "complete",
   "coverage": {

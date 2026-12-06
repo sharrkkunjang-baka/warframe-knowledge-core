@@ -10,13 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "healingmod",
+        "heavyattackmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/Channel/ChannelVampireMod",
     "maxRank": 3,
     "effectDetails": [
-      "重击造成 +20% 吸血"
+      "重击命中后：恢复自身所造成伤害总量的 {effects.0}",
+      "每个伤害都会判定一次 但直接击杀时仍会触发回血"
     ],
     "rarity": "Rare",
     "polarity": "vazarin",
@@ -1272,6 +1275,14 @@
     },
     "effectDetailsEn": [
       "+20% Life Steal on Heavy Attack"
+    ],
+    "effects": [
+      {
+        "stat": "life-steal",
+        "displayName": "吸血",
+        "value": 20,
+        "unit": "% 点生命"
+      }
     ]
   }
 ]

@@ -10,15 +10,20 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastclawmod",
+        "elementaldamagemod",
+        "heatdamagemod",
+        "statuschancemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Sentinel/Kubrow/BeastWeapon/KubrowHeatConversionMod",
     "maxRank": 10,
     "effectDetails": [
-      "+330% 火焰伤害",
-      "+330% 触率",
-      "将这些利爪造成的所有元素伤害转换为 火焰伤害"
+      "{effects.0}",
+      "{effects.1}",
+      "将元素Mod所对应的元素全部转为 {火焰伤害图标}伤害",
+      "不影响复合元素Mod"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -195,6 +200,20 @@
       "+330% Heat",
       "+330% Status Chance",
       "Converts all elemental damage from these claws to Heat damage"
+    ],
+    "effects": [
+      {
+        "stat": "heat",
+        "displayName": "{火焰伤害图标}伤害",
+        "value": 330,
+        "unit": "%"
+      },
+      {
+        "stat": "status-chance",
+        "displayName": "触率",
+        "value": 330,
+        "unit": "%"
+      }
     ]
   }
 ]

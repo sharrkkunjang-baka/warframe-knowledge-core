@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastmod",
+        "lootmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/BeastLoyalRetriever",
     "maxRank": 5,
     "effectDetails": [
-      "13% 几率使现金和资源拾取数量翻倍"
+      "拾取现金与资源时有 {effects.0}将其翻倍"
     ],
     "rarity": "Uncommon",
     "polarity": "naramon",
@@ -271,6 +273,15 @@
     },
     "effectDetailsEn": [
       "13% chance to double Credit and Resource pickups"
+    ],
+    "effects": [
+      {
+        "stat": "chance",
+        "displayName": "几率",
+        "value": 13,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

@@ -10,13 +10,17 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "roboticmod",
+        "sentinelmod",
+        "shademod",
+        "exclusivemod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/Revenge",
     "maxRank": 5,
     "effectDetails": [
-      "除非敌人在 10 米范围内攻击其主人，否则守护不会攻击敌人"
+      "同伴仅在主人被 {effects.0-displayname}内的敌人攻击时 才会攻击敌人"
     ],
     "rarity": "Common",
     "polarity": "penjaga",
@@ -89,6 +93,10 @@
                 "revisionId": 2696123,
                 "section": "Acquisition",
                 "excerpt": "Revenge is automatically acquired upon obtaining Shade , Prisma Shade , or Shade Prime ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Shade , Prisma Shade , or Shade Prime"
               }
             }
           ],
@@ -620,6 +628,15 @@
     },
     "effectDetailsEn": [
       "Sentinel will not attack an enemy unless that enemy has attacked the Sentinel's master within 10m."
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 10,
+        "unit": "米",
+        "mode": "none"
+      }
     ]
   }
 ]

@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "flawedmod",
-        "meleemod"
+        "meleemod",
+        "criticalchancemod",
+        "heavyattackmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/Beginner/WeaponCritChanceModBeginner",
     "maxRank": 3,
     "effectDetails": [
-      "+80% 暴率（重击时 x2）"
+      "{effects.0}"
     ],
     "rarity": "Common",
     "polarity": "madurai",
@@ -91,6 +93,14 @@
     },
     "effectDetailsEn": [
       "+80% Critical Chance (x2 for Heavy Attacks)"
+    ],
+    "effects": [
+      {
+        "stat": "critical-chance",
+        "displayName": "暴率（重击时×2）",
+        "value": 80,
+        "unit": "%"
+      }
     ]
   }
 ]

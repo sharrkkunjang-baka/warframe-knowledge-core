@@ -15,7 +15,8 @@
         "setmod",
         "criticaldamagemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "flatdamagemod"
       ]
     },
     "maxRank": 3,
@@ -23,7 +24,7 @@
     "setFamily": "Tek Set",
     "tradable": true,
     "effectDetails": [
-      "站在标记区域中可 +100% 暴伤 "
+      "站在标记区域内 {effects.0}"
     ],
     "preferredSource": "Venus/Orb Vallis (Level 100 - 100 Orb Vallis Bounty), Rotation C",
     "prerequisites": [],
@@ -55,7 +56,7 @@
     "effects": [
       {
         "stat": "critical-damage",
-        "displayName": "站在标记区域中可 +100% 暴伤 ",
+        "displayName": "暴伤",
         "value": 100,
         "unit": "%"
       }
@@ -280,18 +281,9 @@
         ]
       }
     },
-    "setBonusDetails": [
-      "每 60 秒创造一个半径 3 米的区域并对敌人造成每秒 50 点伤害"
-    ],
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Upgrades/TekModSetBonus",
-      "representativeCanonical": "Tek Assault"
-    },
     "effectDetailsEn": [
       "+100% Critical Damage when inside the Marked Zone."
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/tek-set.json"
   }
 ]

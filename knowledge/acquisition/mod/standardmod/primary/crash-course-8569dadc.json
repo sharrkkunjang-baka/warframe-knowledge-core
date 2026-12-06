@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "physicaldamagemod",
+        "impactdamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/WeaponEventRifleImpactDamageMod",
     "maxRank": 5,
     "effectDetails": [
-      "+120% 冲击伤害"
+      "{effects.0}"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -229,6 +231,14 @@
     },
     "effectDetailsEn": [
       "+120% 冲击Impact"
+    ],
+    "effects": [
+      {
+        "stat": "impact",
+        "displayName": "{冲击伤害图标}伤害",
+        "value": 120,
+        "unit": "%"
+      }
     ]
   }
 ]

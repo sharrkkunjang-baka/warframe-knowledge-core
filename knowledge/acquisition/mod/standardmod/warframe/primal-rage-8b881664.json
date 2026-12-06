@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "criticalchancemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/MonkeyKing/MonkeyStaffAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "原始狂怒强化：每杀死一名敌人+15% 暴率 每秒衰减 1%  "
+      "原始狂怒强化：每杀死一名敌人{effects.0} 每秒衰减 {effects.1-displayname} "
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -310,6 +313,21 @@
     },
     "effectDetailsEn": [
       "Primal Fury Augment: Killing an enemy increases Critical Chance by 15%. The increase decays by 1%/s"
+    ],
+    "effects": [
+      {
+        "stat": "critical-chance",
+        "displayName": "暴率",
+        "value": 15,
+        "unit": "%"
+      },
+      {
+        "stat": "critical-chance",
+        "displayName": "暴率",
+        "value": 1,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

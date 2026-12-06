@@ -14,18 +14,18 @@
       "categoryRefs": [
         "setmod",
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "lootmod",
+        "healingmod",
+        "reloadspeedmod"
       ]
     },
     "maxRank": 5,
     "officialUniqueName": "/Lotus/Upgrades/Mods/Sets/Synth/SentinelSynthDeconstructMod",
     "setFamily": "Synth Set",
-    "setBonusDetails": [
-      "收起主要武器/次要武器时，每秒自动装填 5% 的弹匣 "
-    ],
     "tradable": true,
     "effectDetails": [
-      "受到同伴攻击的敌人在被击杀后有 25% 的几率会掉落一个生命球 "
+      "同伴攻击过的敌人死后有 {effects.0-displayname} 的几率会掉落生命球"
     ],
     "preferredSource": "Venus/Orb Vallis (Level 20 - 40 Orb Vallis Bounty), Rotation A",
     "prerequisites": [],
@@ -56,10 +56,11 @@
     ],
     "effects": [
       {
-        "stat": "synth-deconstruct-effect-1",
-        "displayName": "受到同伴攻击的敌人在被击杀后有 25% 的几率会掉落一个生命球 ",
+        "stat": "drop-chance",
+        "displayName": "掉落几率",
         "value": 25,
-        "unit": "%"
+        "unit": "%",
+        "mode": "none"
       }
     ],
     "tips": [],
@@ -212,15 +213,9 @@
         ]
       }
     },
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Upgrades/SynthModSetBonus",
-      "representativeCanonical": "Synth Deconstruct"
-    },
     "effectDetailsEn": [
       "Enemies injured by the Companions have 25% chance to drop a Health Orb when killed."
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/synth-set.json"
   }
 ]

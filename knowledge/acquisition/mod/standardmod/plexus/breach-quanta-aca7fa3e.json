@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "plexusmod",
-        "standardmod"
+        "standardmod",
+        "cooldownmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Railjack/Tactical/BreachRepair",
     "maxRank": 5,
     "effectDetails": [
-      "暂时拖延舰体裂口时间 55 秒 冷却 300 秒"
+      "暂停航道星舰死亡倒计时 {effects.0-displayname} 冷却 {effects.1-displayname}"
     ],
     "rarity": "Common",
     "polarity": "universal",
@@ -268,6 +269,22 @@
     },
     "effectDetailsEn": [
       "Temporarily stall Hull Breach for 55s\nCooldown: 300s"
+    ],
+    "effects": [
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 55,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 300,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

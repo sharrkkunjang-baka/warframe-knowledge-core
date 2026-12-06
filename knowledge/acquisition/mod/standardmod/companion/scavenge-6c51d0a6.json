@@ -10,13 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastmod",
+        "lootmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/KubrowPetPrecepts/KubrowThiefPrecept",
     "maxRank": 5,
     "effectDetails": [
-      "宠物有 +90% 的机会打开锁住的储物柜 "
+      "靠近锁住的储物柜时有 {effects.0.amount} 将其打开",
+      "失败后储物柜不再发光且后续不可能被解锁"
     ],
     "rarity": "Common",
     "polarity": "penjaga",
@@ -257,6 +260,14 @@
     },
     "effectDetailsEn": [
       "+90% chance for the pet to pry open a locked locker."
+    ],
+    "effects": [
+      {
+        "stat": "chance",
+        "displayName": "几率",
+        "value": 90,
+        "unit": "%"
+      }
     ]
   }
 ]

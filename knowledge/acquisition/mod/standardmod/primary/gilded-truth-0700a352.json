@@ -11,14 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "fireratemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Syndicate/BurstonPrimeMod",
     "maxRank": 3,
     "effectDetails": [
-      "+80% 射速",
-      "+1 '真相'"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -149,6 +151,20 @@
     "effectDetailsEn": [
       "+80% Fire Rate",
       "+1 'Truth'"
+    ],
+    "effects": [
+      {
+        "stat": "fire-rate",
+        "displayName": "射速",
+        "value": 80,
+        "unit": "%"
+      },
+      {
+        "stat": "syndicate-effect",
+        "displayName": "'真相'",
+        "value": 1,
+        "unit": ""
+      }
     ]
   }
 ]

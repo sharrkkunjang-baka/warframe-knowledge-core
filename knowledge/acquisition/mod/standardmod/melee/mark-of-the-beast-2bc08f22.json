@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "meleemod",
-        "standardmod"
+        "standardmod",
+        "statuschancemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/WeaponGlaiveOnSixKillsBuffSecondary",
     "maxRank": 5,
     "effectDetails": [
-      "6 秒内用近战武器击杀 6 次： 次要武器 +120% 的触率和暴率 持续 24 秒"
+      "近战再 {effects.0-displayname}内连续击杀 {effects.1-displayname}次后：{effects.2} 持续 {effects.3-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -161,6 +162,35 @@
     },
     "effectDetailsEn": [
       "On 6 Melee Kills within 6s:\n\n+120% Status and Critical Chance for Secondary Weapon for 24s"
+    ],
+    "effects": [
+      {
+        "stat": "timer",
+        "displayName": "连杀时间",
+        "value": 6,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "trigger-count",
+        "displayName": "连杀数量",
+        "value": 6,
+        "unit": "次",
+        "mode": "none"
+      },
+      {
+        "stat": "buff",
+        "displayName": "副手触率和暴率",
+        "value": 120,
+        "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 24,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

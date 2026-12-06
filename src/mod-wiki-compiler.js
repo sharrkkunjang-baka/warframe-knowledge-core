@@ -133,9 +133,9 @@ function repeatedPrice(excerpt, label) {
 }
 function compileAcquisitionProseMethod(excerpt, page, section) {
   let match = excerpt.match(/automatically acquired upon obtaining (?:an? |the )?(.+?)(?:\s*\.|$)/i)
-  if (match) return { type: 'companion-included', sourceItemCanonical: cleanCell(match[1]), chance: null, quantity: 1, availability: 'guaranteed-when-requirements-met', reviewStatus: 'draft', provenance: evidenceProvenance(page, section, excerpt) }
+  if (match) return require('./companion-included-presentation').bindCompanionIncludedMethod({ type: 'companion-included', sourceItemCanonical: cleanCell(match[1]), chance: null, quantity: 1, availability: 'guaranteed-when-requirements-met', reviewStatus: 'draft', provenance: evidenceProvenance(page, section, excerpt) })
   match = excerpt.match(/(?:given one copy every time you claim|automatically acquired upon claiming) (?:an? |the )?(.+?) from your Foundry/i)
-  if (match) return { type: 'companion-included', sourceItemCanonical: cleanCell(match[1]), chance: null, quantity: 1, availability: 'guaranteed-when-requirements-met', reviewStatus: 'draft', provenance: evidenceProvenance(page, section, excerpt) }
+  if (match) return require('./companion-included-presentation').bindCompanionIncludedMethod({ type: 'companion-included', sourceItemCanonical: cleanCell(match[1]), chance: null, quantity: 1, availability: 'guaranteed-when-requirements-met', reviewStatus: 'draft', provenance: evidenceProvenance(page, section, excerpt) })
   const simarisStanding = extractSimarisStandingAmount(excerpt)
   if (Number.isFinite(simarisStanding)) {
     const amount = simarisStanding

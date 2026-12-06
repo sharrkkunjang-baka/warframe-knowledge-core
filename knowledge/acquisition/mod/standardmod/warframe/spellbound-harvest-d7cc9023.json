@@ -11,13 +11,17 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "energymaxmod",
+        "rangemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Fairy/FairyDustAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "迷尘强化：施放迷尘命中至少 4 个敌人会为 Titania 提供 50 能量 下一次施放技能有 +40% 范围 "
+      "迷尘强化：施放迷尘命中至少 {effects.0-displayname}敌人会为 Titania 提供 {effects.1} 下一次施放技能有 {effects.2}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -233,6 +237,28 @@
     },
     "effectDetailsEn": [
       "Spellbind Augment: Hitting at least 4 enemies with Spellbind grants Titania 50. The next cast has +40% Ability Range."
+    ],
+    "effects": [
+      {
+        "stat": "target-count",
+        "displayName": "目标数量",
+        "value": 4,
+        "unit": "个",
+        "mode": "none"
+      },
+      {
+        "stat": "energy",
+        "displayName": "能量",
+        "value": 50,
+        "unit": "",
+        "mode": "none"
+      },
+      {
+        "stat": "ability-range",
+        "displayName": "范围",
+        "value": 40,
+        "unit": "%"
+      }
     ]
   }
 ]

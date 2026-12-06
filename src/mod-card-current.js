@@ -6,6 +6,15 @@ const crypto = require('node:crypto');
 const { spawn } = require('node:child_process');
 const { queryMaintainedModEffect } = require('./mod-effect-query');
 const { resolveModContent } = require('./mod-content');
+const { modDescriptionLines } = require('./mod-description');
+const { resolveModCardFaceLabel } = require('./mod-card-face-label');
+let officialCache;
+function officialMod(uniqueName) {
+  const file = path.join(root, 'knowledge/categories/official.json');
+  const stamp = fs.statSync(file).mtimeMs;
+  if (officialCache?.stamp !== stamp) officialCache = { stamp, rows: new Map(JSON.parse(fs.readFileSync(file, 'utf8')).mods.map(mod => [mod.uniqueName, mod])) };
+  return officialCache.rows.get(uniqueName);
+}
 const pending = new Map();
 const manifestCache = new Map();
 const root = path.resolve(__dirname, '..');
@@ -41,12 +50,17 @@ async function ensureCurrentModCard(payload) {
   const name = payload.identity?.canonical || payload.identity?.displayName;
   if (!name) return payload;
   const match = queryMaintainedModEffect(`${name}的效果是什么`, { root });
-  if (!match) return payload;
+  if (!match) throw Object.assign(new Error('No maintained Mod content document'), {code:'WF_MOD_CONTENT_MISSING'});
   const [relative, id] = match.source.split('#');
   const raw = JSON.parse(fs.readFileSync(path.join(root, relative), 'utf8'));
   const entry = (Array.isArray(raw) ? raw : [raw]).find(item => item.id === id);
-  if (!(entry?.effectDetails || []).some(line => /\{effects(?:\.\d+(?:\.(?:value|absValue|displayName|unit))?)?\}/.test(line))) return payload;
   const uniqueName = entry.officialUniqueName || entry.subject.officialUniqueName;
+  const mod = officialMod(uniqueName);
+  // All Mod faces use installation compatibility, including named weapon augments.
+  // Never substitute effect categories or broad weapon types for a specific weapon.
+  const cardFaceLabel = mod ? resolveModCardFaceLabel(mod) : null;
+  const faceCopy = [...(entry?.effectDetails || []), ...(entry?.setBonusDetails || [])];
+  // 所有 Mod 卡面统一最多两行；不再由占位符或同伴分类决定是否重绘。
   const originalDirectory = path.join(images, 'wiki-mod-card-images');
   const original = manifest(path.join(originalDirectory, 'manifest.json')).get(uniqueName);
   const reviewed = manifest(path.join(images, 'reviewed-mod-card-images/manifest.json')).get(uniqueName)
@@ -55,10 +69,23 @@ async function ensureCurrentModCard(payload) {
   const source = path.join(originalDirectory, original.imageName);
   const sourceHash = crypto.createHash('sha256').update(fs.readFileSync(source)).digest('hex');
   if (sourceHash !== reviewed.sourceSha256) throw new Error('Reviewed Mod card source hash differs');
-  const hydrated = { ...resolveModContent(match.source, root), effectDetails: match.effects };
+  // The face and the surrounding description must use this same fresh snapshot.
+  const hydrated = { ...resolveModContent(match.source, root), ...(cardFaceLabel ? { cardFaceLabel } : {}) };
+  const { digest, storedModCard, saveModCard } = require('./mod-card-store');
+  const artworkSources = JSON.parse(fs.readFileSync(path.join(root, 'knowledge/assets/mod-artwork-sources.json'), 'utf8'));
+  const storedSignature = digest(JSON.stringify({
+    version: 1, hydrated, sourceHash, cardFaceLabel,
+    artwork: artworkSources.items[uniqueName] || null,
+    renderers: [__filename, path.join(root, 'src/mod-card-independent.js'),
+      path.join(root, 'scripts/render-independent-mod-card.py'), renderer].map(file => digest(fs.readFileSync(file)))
+  }));
+  const stored = storedModCard(storedSignature);
+  if (stored) return { ...payload, imagePath: stored, modInfo: { ...payload.modInfo, descriptionLines: modDescriptionLines(hydrated) } };
+  const independent = await require('./mod-card-independent').ensureIndependentModCard(payload, { hydrated, source, sourceHash, cardFaceLabel });
+  if (independent) return { ...independent, imagePath: saveModCard(storedSignature, independent.imagePath, { uniqueName, sourceHash }) };
   const signature = crypto.createHash('sha256').update(JSON.stringify({
     title: hydrated.subject.displayName, effects: hydrated.effectDetails,
-    setBonus: hydrated.setBonusDetails || [], sourceHash,
+    setBonus: hydrated.setBonusDetails || [], cardFaceLabel, sourceHash,
     renderer: fs.statSync(renderer).mtimeMs
   })).digest('hex');
   const work = path.join('D:/Temp/mod-effect-cards', signature);
@@ -72,13 +99,24 @@ async function ensureCurrentModCard(payload) {
       await runPython([renderer, '--source', source, '--knowledge', snapshot, '--out', work]);
       const report = JSON.parse(fs.readFileSync(path.join(work, stem + '-report.json'), 'utf8'));
       const { verifyDerivedCard } = require('D:/qq-bot/scripts/warframe-mod-card-derivation');
-      const verification = await verifyDerivedCard({ sourcePath: source, localizedPath: output, sourceSha256: sourceHash, allowedRegions: report.allowedRegions });
+      const verification = await verifyDerivedCard({ sourcePath: source, localizedPath: output, sourceSha256: sourceHash, allowedRegions: report.allowedRegions,
+        // Reuse only the existing reviewed allowance for this exact source/identity.
+        ...(reviewed.allowedRatioReview?.uniqueName === uniqueName && reviewed.sourceSha256 === sourceHash
+          ? { maxAllowedRatio: reviewed.maxAllowedRatio } : {}),
+        // User explicitly authorizes expanding the artwork inside the card.
+        // The reported artwork rectangle joins the text regions; frame and
+        // header pixels remain protected by the zero-outside-change check.
+        ...(report.adaptiveArtwork?.expanded ? { maxAllowedRatio: 0.8 } : {}) });
       if (!verification.valid || report.outsideChangedPixels !== 0) throw new Error('Mod card derivation rejected: ' + verification.reason);
       fs.writeFileSync(approved, JSON.stringify({ signature, sourceHash, effects: report.effects }));
     })().finally(() => pending.delete(signature)));
     await pending.get(signature);
   }
-  return { ...payload, imagePath: output };
+  return {
+    ...payload,
+    imagePath: saveModCard(storedSignature, output, { uniqueName, sourceHash }),
+    modInfo: { ...payload.modInfo, descriptionLines: modDescriptionLines(hydrated) }
+  };
 }
 
 module.exports = { ensureCurrentModCard };

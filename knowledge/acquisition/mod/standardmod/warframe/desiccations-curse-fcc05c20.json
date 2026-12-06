@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "crowdcontrolmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Sandman/SandmanBlastAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "枯沙竭血强化：处决击杀一名被致盲的敌人会有 100% 的几率召唤一个库娃群来传播圣甲虫群 最多 2 个库娃群 "
+      "枯沙竭血强化：处决击杀一名被致盲的敌人会有 {effects.0-displayname} 的几率召唤一个库娃群来传播圣甲虫群 最多 {effects.1-displayname}库娃群"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -200,6 +203,22 @@
     },
     "effectDetailsEn": [
       "Desiccation Augment: Killing a blinded enemy with a Finisher has a 100% chance to summon a Swarm Kavat that will spread Scarab Swarm. Maximum Swarm Kavats +2."
+    ],
+    "effects": [
+      {
+        "stat": "trigger-chance",
+        "displayName": "触发几率",
+        "value": 100,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "target-count",
+        "displayName": "目标数量",
+        "value": 2,
+        "unit": "个",
+        "mode": "none"
+      }
     ]
   }
 ]

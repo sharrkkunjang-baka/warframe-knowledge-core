@@ -11,14 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "magazinemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Syndicate/EmbolistMod",
     "maxRank": 3,
     "effectDetails": [
-      "+200% 弹匣容量",
-      "+1 '毁坏'"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "vazarin",
@@ -149,6 +151,20 @@
     "effectDetailsEn": [
       "+200% Magazine Capacity",
       "+1 'Blight'"
+    ],
+    "effects": [
+      {
+        "stat": "magazine",
+        "displayName": "弹匣",
+        "value": 200,
+        "unit": "%"
+      },
+      {
+        "stat": "syndicate-effect",
+        "displayName": "'毁坏'",
+        "value": 1,
+        "unit": ""
+      }
     ]
   }
 ]

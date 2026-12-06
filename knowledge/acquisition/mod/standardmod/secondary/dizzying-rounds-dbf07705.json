@@ -10,13 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "secondarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "statuschancemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Nightwave/BroncoNightwaveMod",
     "maxRank": 3,
     "effectDetails": [
-      "8 米内的射击可以震晕敌人，并使他们可以被处决  +200% 触率"
+      "{effects.1}",
+      "命中与自身距离短于 {effects.0-displayname}的敌人会将其眩晕，并使他们可以被处决"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -235,6 +238,21 @@
     },
     "effectDetailsEn": [
       "Shots from less than 8m stun enemies and open them to finishers.\n+200% Status Chance"
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 8,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "status-chance",
+        "displayName": "触率",
+        "value": 200,
+        "unit": "%"
+      }
     ]
   }
 ]

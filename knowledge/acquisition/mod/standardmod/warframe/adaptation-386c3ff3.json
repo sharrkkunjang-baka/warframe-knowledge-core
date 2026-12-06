@@ -10,13 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "damagemod",
+        "durationmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Warframe/AvatarResistanceOnDamageMod",
     "maxRank": 10,
     "effectDetails": [
-      "受伤后： +10% 对该种伤害类型的抗性 持续 20 秒 叠加最高至 90% "
+      "受伤后： {effects.0} 至多 {effects.2-displayname} 持续 {effects.1-displayname}",
+      "敌人的攻击通常都有3物理 每次受伤无需触发异况即可同时增加3种减伤"
     ],
     "rarity": "Rare",
     "polarity": "vazarin",
@@ -120,6 +123,28 @@
     },
     "effectDetailsEn": [
       "When Damaged:\n+10% Resistance to that Damage Type for 20s. Stacks up to 90%."
+    ],
+    "effects": [
+      {
+        "stat": "resistance",
+        "displayName": "对应属性的减伤",
+        "value": 10,
+        "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 20,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "resistance",
+        "displayName": "最高抗性",
+        "value": 90,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

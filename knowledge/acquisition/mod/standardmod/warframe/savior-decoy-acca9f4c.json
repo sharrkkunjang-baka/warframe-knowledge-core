@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "castingspeedmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Loki/DecoyAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "诱饵强化: 如果 Loki 受到致命伤害，诱饵会吸收该伤害并互相调换位置 同时提升了诱饵技能 50% 的施放速度 "
+      "诱饵强化: 如果 Loki 受到致命伤害，诱饵会吸收该伤害并互相调换位置 同时提升了诱饵技能 {effects.0-displayname} 的施放速度"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -189,6 +192,15 @@
     },
     "effectDetailsEn": [
       "Decoy Augment: If Loki takes fatal damage, Decoy absorbs the damage and swaps locations. Also increases Casting Speed of Decoy by 50%"
+    ],
+    "effects": [
+      {
+        "stat": "casting-speed",
+        "displayName": "施放速度",
+        "value": 50,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

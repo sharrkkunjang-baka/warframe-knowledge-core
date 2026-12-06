@@ -1,0 +1,888 @@
+{
+  "schemaVersion": 1,
+  "semantics": "seismic-bond-eligibility",
+  "description": "ischanneled 按用户确认的震撼连结触发名单标记；true 表示可能符合，实际还须满足条件。不是持续耗能技能分类。false 表示不在本次确认名单内。",
+  "updatedAt": "2026-10-24",
+  "provenance": {
+    "source": "user-provided-screenshots",
+    "confirmation": "用户明确选择按截图的震撼连结触发名单，条件另存。",
+    "attachments": [
+      "codex-clipboard-6eecd156-62bb-464f-ad0f-3853b8c63c07.png",
+      "codex-clipboard-348a83fc-c57c-446c-a1c6-c3ca95ecef3b.png",
+      "codex-clipboard-e11f62f8-9969-4a25-9c10-1bab2639ffff.png",
+      "codex-clipboard-9029cfe0-bef3-436a-82e2-b3ac65c5c50c.png"
+    ]
+  },
+  "abilities": [
+    {
+      "canonical": "Tectonics",
+      "nameLanguageKey": "/Lotus/Language/Suits/BrawlerBarrierAbilityName",
+      "abilityIds": [
+        "ability:tectonics-4904df38"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Brawler/Abilities/BrawlerBarrierAbility"
+      ],
+      "conditions": [
+        {
+          "type": "augment",
+          "canonical": "Tectonic Fracture",
+          "equipped": false,
+          "description": "装备 Tectonic Fracture 时不符合。"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "canonical": "Rumblers",
+      "nameLanguageKey": "/Lotus/Language/Suits/BrawlerSummonAbilityName",
+      "abilityIds": [
+        "ability:rumblers-351cd99a"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Brawler/Abilities/BrawlerSummonAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Sound Quake",
+      "nameLanguageKey": "/Lotus/Language/Suits/SoundquakeAbilityName",
+      "abilityIds": [
+        "ability:sound-quake-5394fc76"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Banshee/Abilities/SonicEarthQuakeAbility"
+      ],
+      "conditions": [
+        {
+          "type": "augment",
+          "canonical": "Gaseous Quake",
+          "equipped": true,
+          "description": "仅装备 Gaseous Quake 时符合。"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "canonical": "Elude",
+      "nameLanguageKey": "/Lotus/Language/Suits/PacifistDodgeAbilityName",
+      "abilityIds": [
+        "ability:elude-5711a23b"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Pacifist/Abilities/PacifistDodgeAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Serene Storm",
+      "nameLanguageKey": "/Lotus/Language/Suits/PacifistFistAbilityName",
+      "abilityIds": [
+        "ability:serene-storm-4d655a37"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Pacifist/Abilities/PacifistFistAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Spectral Scream",
+      "nameLanguageKey": "/Lotus/Language/Suits/ElementalAttackAbilityName",
+      "abilityIds": [
+        "ability:spectral-scream-be46ad19"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Dragon/Abilities/DragonBreathAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Effigy",
+      "nameLanguageKey": "/Lotus/Language/Suits/SentientAbilityName",
+      "abilityIds": [
+        "ability:effigy-5c4c8010"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Dragon/Abilities/DragonPeltAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Neutralize",
+      "nameLanguageKey": "/Lotus/Language/Suits/FrumentariusSniperAbilityName",
+      "abilityIds": [
+        "ability:neutralize-e0d98d26"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Frumentarius/Abilities/FrumentariusSniperAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Noctua",
+      "nameLanguageKey": "/Lotus/Language/Suits/PagemasterBookAbilityName",
+      "abilityIds": [
+        "ability:noctua-ef19e40e"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Pagemaster/Abilities/PagemasterBookAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Immolation",
+      "nameLanguageKey": "/Lotus/Language/Suits/EmberImmolationAbilityName",
+      "abilityIds": [
+        "ability:immolation-acde1776"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Ember/Abilities/EmberImmolationAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Pacify & Provoke",
+      "nameLanguageKey": "/Lotus/Language/Suits/YinYangAuraAbilityName",
+      "abilityIds": [
+        "ability:pacify-provoke-60d888b8"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/YinYang/Abilities/YinYangAuraAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Mend & Maim",
+      "nameLanguageKey": "/Lotus/Language/Suits/YinYangBurstAbilityName",
+      "abilityIds": [
+        "ability:mend-maim-3cd754fc"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/YinYang/Abilities/YinYangBurstAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Exalted Blade",
+      "nameLanguageKey": "/Lotus/Language/Suits/SwordOfDoomAbilityName",
+      "abilityIds": [
+        "ability:exalted-blade-c8898d62",
+        "ability:exalted-blade-f6e3ce4f"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Excalibur/Abilities/UmbraSwordOfDoomAbility",
+        "/Lotus/Powersuits/Excalibur/Abilities/SwordOfDoomAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Mass Vitrify",
+      "nameLanguageKey": "/Lotus/Language/Suits/GlassRingAbilityName",
+      "abilityIds": [
+        "ability:mass-vitrify-f7b202e5"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Glass/Abilities/GlassRingAbility"
+      ],
+      "conditions": [
+        {
+          "type": "phase",
+          "value": "wall-expansion",
+          "description": "仅玻璃墙扩张阶段符合。"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "canonical": "Mach Rush",
+      "nameLanguageKey": "/Lotus/Language/Suits/RunnerRushAbilityName",
+      "abilityIds": [
+        "ability:mach-rush-4cf21c9b"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Runner/Abilities/RunnerRushAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Kinetic Plating",
+      "nameLanguageKey": "/Lotus/Language/Suits/RunnerPlatingAbilityName",
+      "abilityIds": [
+        "ability:kinetic-plating-705dc5ae"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Runner/Abilities/RunnerPlatingAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Redline",
+      "nameLanguageKey": "/Lotus/Language/Suits/RunnerRedlineAbilityName",
+      "abilityIds": [
+        "ability:redline-2cc2aab9"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Runner/Abilities/RunnerRedlineAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Pulverize",
+      "nameLanguageKey": "/Lotus/Language/Suits/GrendelBowlAbilityName",
+      "abilityIds": [
+        "ability:pulverize-203a7f83"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Devourer/Abilities/DevourerBowlAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Arcsphere",
+      "nameLanguageKey": "/Lotus/Language/Suits/GyrePulseAbilityName",
+      "abilityIds": [
+        "ability:arcsphere-34cc8fe8"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Gyre/Abilities/GyrePulseAbility"
+      ],
+      "conditions": [
+        {
+          "type": "phase",
+          "value": "sphere-in-motion",
+          "description": "仅球体运动期间符合，部署后不符合。"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "canonical": "Coil Horizon",
+      "nameLanguageKey": "/Lotus/Language/Suits/GyreSphereAbilityName",
+      "abilityIds": [
+        "ability:coil-horizon-99d8f5c0"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Gyre/Abilities/GyreSphereAbility"
+      ],
+      "conditions": [
+        {
+          "type": "phase",
+          "value": "sphere-in-motion",
+          "description": "仅球体运动期间符合，部署后不符合。"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "canonical": "Balefire",
+      "nameLanguageKey": "/Lotus/Language/Suits/IronFrameBlastAbilityName",
+      "abilityIds": [
+        "ability:balefire-f1220f00"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/IronFrame/Abilities/IronFrameBlastAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Pillage",
+      "nameLanguageKey": "/Lotus/Language/Suits/IronFrameStripAbilityName",
+      "abilityIds": [
+        "ability:pillage-52903c42"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/IronFrame/Abilities/IronFrameStripAbility"
+      ],
+      "conditions": [
+        {
+          "type": "phase",
+          "value": "initial-expansion",
+          "description": "仅初始扩张阶段符合。"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "canonical": "Haven",
+      "nameLanguageKey": "/Lotus/Language/Suits/IronFrameAuraAbilityName",
+      "abilityIds": [
+        "ability:haven-12a42e3d"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/IronFrame/Abilities/IronFrameAuraAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Aegis Storm",
+      "nameLanguageKey": "/Lotus/Language/Suits/IronFrameEruptionAbilityName",
+      "abilityIds": [
+        "ability:aegis-storm-42c89bfd"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/IronFrame/Abilities/IronFrameEruptionAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Sandstorm",
+      "nameLanguageKey": "/Lotus/Language/Suits/SandmanStormAbilityName",
+      "abilityIds": [
+        "ability:sandstorm-e1c23579"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Sandman/Abilities/SandmanStormAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Scarab Shell",
+      "nameLanguageKey": "/Lotus/Language/Suits/SandmanArmorAbilityName",
+      "abilityIds": [
+        "ability:scarab-shell-ecdd7a60"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Sandman/Abilities/SandmanArmorAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Quiver",
+      "nameLanguageKey": "/Lotus/Language/Suits/RangerQuiverAbilityName",
+      "abilityIds": [
+        "ability:quiver-0fa62c28"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Ranger/Abilities/RangerQuiverAbility"
+      ],
+      "conditions": [
+        {
+          "type": "phase",
+          "value": "arrow-in-flight",
+          "description": "仅箭矢飞行期间符合。"
+        },
+        {
+          "type": "cast-source",
+          "value": "artemis-bow-alt-fire",
+          "allowed": false,
+          "description": "通过 Artemis Bow 次要开火发射的箭矢不符合。"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "canonical": "Navigator",
+      "nameLanguageKey": "/Lotus/Language/Suits/RangerControlAbilityName",
+      "abilityIds": [
+        "ability:navigator-98ec3b3b"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Ranger/Abilities/RangerControlAbility"
+      ],
+      "conditions": [
+        {
+          "type": "phase",
+          "value": "actively-controlling-projectile",
+          "description": "仅主动操纵投射物期间符合。"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "canonical": "Prowl",
+      "nameLanguageKey": "/Lotus/Language/Suits/RangerStealAbilityName",
+      "abilityIds": [
+        "ability:prowl-d7f8dc7e"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Ranger/Abilities/RangerStealAbility"
+      ],
+      "conditions": [],
+      "notes": [
+        "技能激活期间短暂显形不会取消触发资格。"
+      ]
+    },
+    {
+      "canonical": "Artemis Bow",
+      "nameLanguageKey": "/Lotus/Language/Suits/RangerBowAbilityName",
+      "abilityIds": [
+        "ability:artemis-bow-b0227139"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Ranger/Abilities/RangerBowAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Glory on High",
+      "nameLanguageKey": "/Lotus/Language/Suits/ChoirEruptAbilityName",
+      "abilityIds": [
+        "ability:glory-on-high-790209c9"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Choir/Abilities/ChoirEruptAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Vial Rush",
+      "nameLanguageKey": "/Lotus/Language/Suits/AlchemistVial_AbilityName",
+      "abilityIds": [
+        "ability:vial-rush-0e854536"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Alchemist/Abilities/AlchemistVialAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Stasis",
+      "nameLanguageKey": "/Lotus/Language/Suits/StatisAbilityName",
+      "abilityIds": [
+        "ability:stasis-d2f17829"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Magician/Abilities/MagicianStasisAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Cataclysm",
+      "nameLanguageKey": "/Lotus/Language/Suits/TearInSpaceAbilityName",
+      "abilityIds": [
+        "ability:cataclysm-91a3540c"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Magician/Abilities/TearInSpaceAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Magnetize",
+      "nameLanguageKey": "/Lotus/Language/Suits/BulletAttractorAbilityName",
+      "abilityIds": [
+        "ability:magnetize-9058c46f"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Mag/Abilities/BulletAttractorAbility"
+      ],
+      "conditions": [
+        {
+          "type": "cast-mode",
+          "value": "hold",
+          "description": "仅长按施放的防护形态符合。"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "canonical": "Ballistic Battery",
+      "nameLanguageKey": "/Lotus/Language/Suits/BallisticBatteryAbilityName",
+      "abilityIds": [
+        "ability:ballistic-battery-8fd41d1a"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Cowgirl/Abilities/BallisticBatteryAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Peacemaker",
+      "nameLanguageKey": "/Lotus/Language/Suits/GunFuAbilityName",
+      "abilityIds": [
+        "ability:peacemaker-e3270f34"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Cowgirl/Abilities/GunFuAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Prism",
+      "nameLanguageKey": "/Lotus/Language/Suits/GrandFinaleName",
+      "abilityIds": [
+        "ability:prism-4ed5c19a"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Harlequin/Abilities/Prism"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Hakchum",
+      "nameLanguageKey": "/Lotus/Language/Suits/HakchumAbilityName",
+      "abilityIds": [
+        "/Lotus/Powersuits/Duelist/Abilities/HakchumAbility"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Duelist/Abilities/HakchumAbility"
+      ],
+      "conditions": [
+        {
+          "type": "state",
+          "value": "airborne",
+          "description": "仅滞空期间符合。"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "canonical": "Nurinarim",
+      "nameLanguageKey": "/Lotus/Language/Suits/NurinarimAbilityName",
+      "abilityIds": [
+        "/Lotus/Powersuits/Duelist/Abilities/NurinarimAbility"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Duelist/Abilities/NurinarimAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Desecrate",
+      "nameLanguageKey": "/Lotus/Language/Suits/SearchTheDeadAbilityName",
+      "abilityIds": [
+        "ability:desecrate-644deb4f"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Necro/Abilities/SearchTheDeadAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Divine Spears",
+      "nameLanguageKey": "/Lotus/Language/Suits/NezhaSpearAbilityName",
+      "abilityIds": [
+        "ability:divine-spears-27bc81e4"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Nezha/Abilities/NezhaSpearAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Mind Control",
+      "nameLanguageKey": "/Lotus/Language/Suits/MindControlAbilityName",
+      "abilityIds": [
+        "ability:mind-control-df8dc21d"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Jade/Abilities/MindControlAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Absorb",
+      "nameLanguageKey": "/Lotus/Language/Suits/AbsorbAbilityName",
+      "abilityIds": [
+        "ability:absorb-41cde105"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Jade/Abilities/SelfBulletAttractorAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Hallowed Ground",
+      "nameLanguageKey": "/Lotus/Language/Suits/StairwayToHeavenAbilityName",
+      "abilityIds": [
+        "ability:hallowed-ground-dd85d6e4"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Paladin/Abilities/StairwayToHeavenAbility"
+      ],
+      "conditions": [
+        {
+          "type": "augment",
+          "canonical": "Hallowed Eruption",
+          "equipped": true,
+          "description": "仅装备 Hallowed Eruption 时符合。"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "canonical": "Renewal",
+      "nameLanguageKey": "/Lotus/Language/Suits/RegenerationAbilityName",
+      "abilityIds": [
+        "ability:renewal-5f731642"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Paladin/Abilities/RegenerationAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Silken Stride",
+      "nameLanguageKey": "/Lotus/Language/Oraxia/OraxiaClimbAbilityName",
+      "abilityIds": [
+        "ability:silken-stride-2322bb39"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Oraxia/Abilities/OraxiaClimbAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Crucible Blast",
+      "nameLanguageKey": "/Lotus/Language/Suits/QorvexLaserAbilityName",
+      "abilityIds": [
+        "ability:crucible-blast-2dc5aa97"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/ConcreteFrame/Abilities/ConcreteLaserAbility"
+      ],
+      "conditions": [
+        {
+          "type": "phase",
+          "value": "casting-animation",
+          "description": "仅施法动画期间符合。"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "canonical": "Reave",
+      "nameLanguageKey": "/Lotus/Language/Suits/RevenantAfflictionAbilityName",
+      "abilityIds": [
+        "ability:reave-bb5dad01"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Revenant/Abilities/RevenantAfflictionAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Danse Macabre",
+      "nameLanguageKey": "/Lotus/Language/Suits/RevenantRebornAbilityName",
+      "abilityIds": [
+        "ability:danse-macabre-e93166a8"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Revenant/Abilities/RevenantRebornAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Iron Skin",
+      "nameLanguageKey": "/Lotus/Language/Suits/IronSkinAbilityName",
+      "abilityIds": [
+        "ability:iron-skin-a95515af"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Rhino/Abilities/IronSkinAbility"
+      ],
+      "conditions": [
+        {
+          "type": "augment",
+          "canonical": "Iron Shrapnel",
+          "equipped": true,
+          "description": "仅装备 Iron Shrapnel 时符合。"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "canonical": "Gloom",
+      "nameLanguageKey": "/Lotus/Language/Suits/WraithGloomAbilityName",
+      "abilityIds": [
+        "ability:gloom-eaf83503"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Wraith/Abilities/WraithGloomAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Celestial Clash",
+      "nameLanguageKey": "/Lotus/Language/Suits/SiriusOrionUltimateName",
+      "abilityIds": [
+        "ability:celestial-clash-2772870b"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/SiriusOrion/Abilities/SiriusOrionUltimateAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Exalted Solo",
+      "nameLanguageKey": "/Lotus/Language/Suits/TempleExaltedGuitarAbilityName",
+      "abilityIds": [
+        "ability:exalted-solo-813fbc25"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Temple/Abilities/TempleGuitarAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Razorwing",
+      "nameLanguageKey": "/Lotus/Language/Suits/FairyFlightAbilityName",
+      "abilityIds": [
+        "ability:razorwing-0ab39d4a"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Fairy/Abilities/FairyFlightAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Hysteria",
+      "nameLanguageKey": "/Lotus/Language/Suits/LastStandAbilityName",
+      "abilityIds": [
+        "ability:hysteria-0e5055b2"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Berserker/Abilities/LastStandAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Wil-O-Wisp",
+      "nameLanguageKey": "/Lotus/Language/Suits/WispFrameLightAbilityName",
+      "abilityIds": [
+        "ability:wil-o-wisp-8196f166"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Wisp/Abilities/WispLightAbility"
+      ],
+      "conditions": [
+        {
+          "type": "cast-mode",
+          "value": "tap",
+          "description": "仅短按施放时符合。"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "canonical": "Sol Gate",
+      "nameLanguageKey": "/Lotus/Language/Suits/WispFrameSunAbilityName",
+      "abilityIds": [
+        "ability:sol-gate-a92349bf"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Wisp/Abilities/WispSunAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Cloud Walker",
+      "nameLanguageKey": "/Lotus/Language/Suits/MonkeyCloudAbilityName",
+      "abilityIds": [
+        "ability:cloud-walker-6770074e"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/MonkeyKing/Abilities/MonkeyCloudAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Defy",
+      "nameLanguageKey": "/Lotus/Language/Suits/MonkeyDeathAbilityName",
+      "abilityIds": [
+        "ability:defy-127e1f43"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/MonkeyKing/Abilities/MonkeyDeathNewAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Primal Fury",
+      "nameLanguageKey": "/Lotus/Language/Suits/MonkeyStaffAbilityName",
+      "abilityIds": [
+        "ability:primal-fury-566ced2e"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/MonkeyKing/Abilities/MonkeyStaffAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Merulina",
+      "nameLanguageKey": "/Lotus/Language/Suits/YareliBoardAbilityName",
+      "abilityIds": [
+        "ability:merulina-a66e09ab"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Yareli/Abilities/YareliBoardAbility"
+      ],
+      "conditions": [],
+      "notes": []
+    },
+    {
+      "canonical": "Riptide",
+      "nameLanguageKey": "/Lotus/Language/Suits/YareliSpoutAbilityName",
+      "abilityIds": [
+        "ability:riptide-1571044c"
+      ],
+      "officialUniqueNames": [
+        "/Lotus/Powersuits/Yareli/Abilities/YareliSpoutAbility"
+      ],
+      "conditions": [
+        {
+          "type": "cast-mode",
+          "value": "tap",
+          "description": "仅短按施放时符合。"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "canonical": "Parasitic Armor",
+      "nameLanguageKey": "/Lotus/Language/Suits/HelminthShieldArmorName",
+      "abilityIds": [
+        "ability:helminth-parasitic-armor"
+      ],
+      "officialUniqueNames": [],
+      "conditions": [],
+      "notes": []
+    }
+  ]
+}

@@ -14,7 +14,9 @@
       "categoryRefs": [
         "pvpmod",
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "accuracymod"
       ]
     },
     "maxRank": 3,
@@ -23,7 +25,7 @@
     "pvpSlot": "Grinlok",
     "tradable": true,
     "effectDetails": [
-      "瞄准时增加 +60% 精准度"
+      "瞄准时增加 {effects.0}"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -53,8 +55,8 @@
     ],
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "瞄准时增加 +60% 精准度",
+        "stat": "accuracy",
+        "displayName": "精准度",
         "value": 60,
         "unit": "%"
       }

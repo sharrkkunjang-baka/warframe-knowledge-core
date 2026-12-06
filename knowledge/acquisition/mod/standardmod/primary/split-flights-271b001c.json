@@ -10,13 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "multishotmod",
+        "accuracymod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/BowMultiShotOnHitMod",
     "maxRank": 5,
     "effectDetails": [
-      "击中后： +100% 多重 -180% 精准度 持续 2 秒 最多叠加到 4 层  (非范围伤害弓箭)"
+      "击中后： {effects.0} {effects.1} 持续 {effects.2-displayname} 至多 {effects.3-displayname} ",
+      "具有范围伤害的弓无效"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -326,6 +329,34 @@
     },
     "effectDetailsEn": [
       "On Hit:\n+100% Multishot\n-180% Accuracy for 2s. Stacks up to 4x.\n(Non-AOE Bows)"
+    ],
+    "effects": [
+      {
+        "stat": "multishot",
+        "displayName": "多重",
+        "value": 100,
+        "unit": "%"
+      },
+      {
+        "stat": "accuracy",
+        "displayName": "精准度",
+        "value": -180,
+        "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 2,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "max-multishot-and-accuracy",
+        "displayName": "最大多重与精准",
+        "value": 720,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

@@ -11,13 +11,17 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "invulnerabilitymod",
+        "teleportmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Loki/SwitchAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "移形换位强化：与敌人换位后自身将拥有 3 秒的无敌时间 与队友换位后，这名队友将拥有 6 秒的无敌时间 换位也会移除 Loki 及其队友身上负面异况"
+      "移形换位强化：与敌人换位后自身将拥有 {effects.0-displayname}的无敌时间 与队友换位后，这名队友将拥有 {effects.1-displayname}的无敌时间 换位也会移除 Loki 及其队友身上负面异况"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -354,6 +358,22 @@
     },
     "effectDetailsEn": [
       "Switch Teleport Augment: Switch with an enemy for 3s invulnerability. Switch with an ally to give ally 6s invulnerability. Switch also removes negative status effects on Loki and allies."
+    ],
+    "effects": [
+      {
+        "stat": "invulnerability-duration",
+        "displayName": "无敌时间",
+        "value": 3,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "invulnerability-duration",
+        "displayName": "无敌时间",
+        "value": 6,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

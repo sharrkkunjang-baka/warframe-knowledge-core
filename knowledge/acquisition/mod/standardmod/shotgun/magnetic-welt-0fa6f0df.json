@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "shotgunmod",
-        "standardmod"
+        "standardmod",
+        "fireratemod",
+        "statuschancemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Shotgun/WeaponMagneticOnImpactShotgunMod",
     "maxRank": 5,
     "effectDetails": [
-      "冲击异况有 35% 的几率施加1层 磁力异况（射速低于 2.5 时 x2） "
+      "触发{冲击伤害图标}后：{effects.0-displayname} 几率施加{磁力伤害图标}异况（射速低于 {effects.2-displayname} 时 x{effects.3.value}）"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -222,6 +224,35 @@
     },
     "effectDetailsEn": [
       "冲击Impact Status Effects have 35% chance to apply a 磁力Magnetic Status Effect (x2 when Fire Rate is below 2.5)"
+    ],
+    "effects": [
+      {
+        "stat": "chance",
+        "displayName": "几率",
+        "value": 35,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "stack-count",
+        "displayName": "层数",
+        "value": 1,
+        "unit": "层",
+        "mode": "none"
+      },
+      {
+        "stat": "fire-rate-required",
+        "displayName": "射速要求",
+        "value": 2.5,
+        "unit": "",
+        "mode": "none"
+      },
+      {
+        "stat": "proc-chance-multiplier",
+        "displayName": "异况施加几率倍率",
+        "value": 2,
+        "unit": "x"
+      }
     ]
   }
 ]

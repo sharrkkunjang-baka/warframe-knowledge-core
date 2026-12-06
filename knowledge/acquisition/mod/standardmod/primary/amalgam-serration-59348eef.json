@@ -10,14 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "damagemod",
+        "movementspeedmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/DualSource/Rifle/SerratedRushMod",
     "maxRank": 10,
     "effectDetails": [
-      "+155% 伤害",
-      "+25% 冲刺速度"
+      "{effects.0}",
+      "{effects.1}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -104,6 +106,20 @@
     "effectDetailsEn": [
       "+155% Damage",
       "+25% Sprint Speed"
+    ],
+    "effects": [
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 155,
+        "unit": "%"
+      },
+      {
+        "stat": "utility-sprint-speed",
+        "displayName": "冲刺",
+        "value": 25,
+        "unit": "%"
+      }
     ]
   }
 ]

@@ -10,14 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastclawmod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Sentinel/Kubrow/BeastWeapon/BeastCullTheWeakMod",
     "maxRank": 5,
     "effectDetails": [
-      "目标身上的每种异况可增加 +60% 近战伤害",
-      "非暴击攻击造成 +240% 伤害"
+      "同伴近战暴击时：敌人每有1种异况就额外对其造成 {effects.0}",
+      "反之为 {effects.1-displayname}/种"
     ],
     "rarity": "Uncommon",
     "polarity": "madurai",
@@ -159,6 +161,21 @@
     "effectDetailsEn": [
       "+60% Melee Damage per Status Type affecting the target",
       "Non-Critical hits deal +240% damage"
+    ],
+    "effects": [
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 60,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "no-crit-damage",
+        "displayName": "非暴击时基伤",
+        "value": 240,
+        "unit": "%"
+      }
     ]
   }
 ]

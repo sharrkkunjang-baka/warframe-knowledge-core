@@ -19,6 +19,7 @@ const { normalizeArcaneEffectLine, ARCANE_REVIVE_LINE } = require('../src/arcane
 const { appendAscensionArcaneVestigialExchange, collapseAscensionSisterDropVariants } = require('../src/ascension-arcane-acquisition');
 const { renderGameText } = require('../src/game-text');
 const { finalizeArcaneContent } = require('../src/arcane-content');
+const { appendDescendiaArcaneRewards } = require('../src/descendia-arcane-acquisition');
 const WARFRAME_ITEMS_DROP_LOCATION_FIXES = Object.freeze({
   'H-09 Apex': '1999 Exterminate Cache'
 });
@@ -29,7 +30,7 @@ const ARCANE_SOURCE_OVERRIDES = Object.freeze({
   ],
   '/Lotus/Upgrades/CosmeticEnhancers/Utility/GolemArcaneRadialEnergyOnEnergyPickup': [
     { type: 'mission-reward', locationId: 'region.veil-proxima', locationDisplayName: '面纱比邻星域', missionTypeId: 'mission-type.orphix', missionTypeDisplayName: '奥影', rotation: 'C', probability: 0.0141, chancePercent: 1.41, quantity: 1, sourceCanonical: 'Veil Proxima Orphix, Rotation C' },
-    { type: 'enemy-drop', sourceEntityId: sourceId('Eidolon Hydrolyst'), sourceCanonical: 'Eidolon Hydrolyst', probability: 0.05, chancePercent: 5, quantity: 1 }
+    { type: 'enemy-drop', sourceEntityId: sourceId('Eidolon Hydrolyst (Capture)'), sourceCanonical: 'Eidolon Hydrolyst (Capture)', probability: 0.05, chancePercent: 5, quantity: 1 }
   ]
 });
 const CATEGORIES = Object.freeze(['warframe', 'primary', 'bow', 'shotgun', 'secondary', 'melee', 'operator', 'amp', 'kitgun', 'zaw', 'tektolyst', 'legacy']);
@@ -520,7 +521,8 @@ function existingEntries() {
 }
 
 function buildSupplementEntry(item, previous, languages = loadLanguages()) {
-  const methods = (item.methods || []).map(method => ({ ...method, sourceEntityId: sourceId(method.sourceCanonical), sourceDisplayName: displaySource(method.sourceCanonical), requirements: method.requirements || supplementRequirements(method.sourceCanonical), provenance: { source: 'official-wiki-supplement', pageTitle: item.source.wiki.pageTitle, revisionId: item.source.wiki.revisionId, patchNotesUrl: item.source.patchNotesUrl } }))
+  let methods = (item.methods || []).map(method => ({ ...method, sourceEntityId: sourceId(method.sourceCanonical), sourceDisplayName: displaySource(method.sourceCanonical), requirements: method.requirements || supplementRequirements(method.sourceCanonical), provenance: { source: 'official-wiki-supplement', pageTitle: item.source.wiki.pageTitle, revisionId: item.source.wiki.revisionId, patchNotesUrl: item.source.patchNotesUrl } }))
+  methods = appendDescendiaArcaneRewards(methods, item.canonical)
   const manualPrevious = previous?.arcaneAcquisition?.manual || {}
   const manual = { aliases: Array.isArray(manualPrevious.aliases) ? manualPrevious.aliases : [], methods: Array.isArray(manualPrevious.methods) ? manualPrevious.methods : [], methodRefs: Array.isArray(manualPrevious.methodRefs) ? manualPrevious.methodRefs : [], notes: Array.isArray(manualPrevious.notes) ? manualPrevious.notes : [], overrides: manualPrevious.overrides && typeof manualPrevious.overrides === 'object' ? manualPrevious.overrides : {}, reviewStatus: manualPrevious.reviewStatus || 'draft', reviewedBy: Array.isArray(manualPrevious.reviewedBy) ? manualPrevious.reviewedBy : [] }
   const officialStats = officialSupplementStats(item, languages)
@@ -533,7 +535,7 @@ function buildSupplementEntry(item, previous, languages = loadLanguages()) {
 function buildEntry(item, previous, languages = loadLanguages()) {
   const localized = I18N[item.uniqueName]?.zh || {};
   const category = categoryFor(item);
-  const methods = structuredAcquisition(item, languages, previous);
+  const methods = appendDescendiaArcaneRewards(structuredAcquisition(item, languages, previous), item.name);
   const status = category === 'legacy' ? 'review-required' : methods.length ? 'structured' : 'review-required';
   const manualPrevious = previous?.arcaneAcquisition?.manual || {};
   const manual = {

@@ -10,13 +10,20 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastmod",
+        "kubrowmod",
+        "predasitemod",
+        "vizierpredasitemod",
+        "exclusivemod",
+        "cooldownmod",
+        "healingmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/CreaturePets/CreaturePrecepts/InfestedPredatorHealingSporesPrecept",
     "maxRank": 3,
     "effectDetails": [
-      "每 8 秒释放一股孢子，并在 5 秒内为同伴及其友军恢复 300 点生命 "
+      "每 {effects.0-displayname}创造持续{effects.1-displayname}秒的区域 每秒为其中的友军 {effects.2-displayname}生命"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -89,6 +96,10 @@
                 "revisionId": 2728602,
                 "section": "Acquisition",
                 "excerpt": "Iatric Mycelium is automatically acquired upon obtaining a Vizier Predasite ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Vizier Predasite"
               }
             }
           ],
@@ -204,6 +215,29 @@
     },
     "effectDetailsEn": [
       "Release a trail of spores every 8s that heal the companion and its allies for 300 health over 5s."
+    ],
+    "effects": [
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 23,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 5,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "heal",
+        "displayName": "回血",
+        "value": 300,
+        "unit": "点",
+        "mode": "none"
+      }
     ]
   }
 ]

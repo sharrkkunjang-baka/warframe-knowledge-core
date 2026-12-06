@@ -14,7 +14,9 @@
       "categoryRefs": [
         "setmod",
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "statusdurationmod",
+        "damagemod"
       ]
     },
     "maxRank": 5,
@@ -22,7 +24,7 @@
     "setFamily": "Hunter Set",
     "tradable": true,
     "effectDetails": [
-      "+90% 触发时间"
+      "{effects.0}"
     ],
     "preferredSource": "Earth/Cetus (Level 15 - 25 Ghoul Bounty), Rotation A",
     "prerequisites": [],
@@ -54,7 +56,7 @@
     "effects": [
       {
         "stat": "status-duration",
-        "displayName": "+90% 触发时间",
+        "displayName": "利爪异况持续",
         "value": 90,
         "unit": "%"
       }
@@ -264,18 +266,9 @@
         ]
       }
     },
-    "setBonusDetails": [
-      "同伴对有切割异况的敌人额外造成的伤害中，基础伤害额外提升150% "
-    ],
-    "setBonusReviewStatus": "approved",
-    "setBonusEvidence": {
-      "reviewStatus": "approved",
-      "source": "DE Languages.bin + official full English Mod card",
-      "languageKey": "/Lotus/Language/Upgrades/WarframeHunterSetDesc",
-      "representativeCanonical": "Hunter Adrenaline"
-    },
     "effectDetailsEn": [
       "+90% Status Duration"
-    ]
+    ],
+    "setBonusRef": "knowledge/mod-sets/hunter-set.json"
   }
 ]

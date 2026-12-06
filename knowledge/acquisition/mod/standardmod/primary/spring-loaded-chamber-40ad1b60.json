@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "fireratemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/Event/FireRateWhileAimingRifleMod",
     "maxRank": 5,
     "effectDetails": [
-      "装弹时： 瞄准时增加 +75% 射速 持续 9 秒"
+      "装填后： {effects.0} 持续 {effects.1-displayname}"
     ],
     "rarity": "Uncommon",
     "polarity": "madurai",
@@ -239,6 +240,21 @@
     },
     "effectDetailsEn": [
       "On Reload:\n+75% Fire Rate when Aiming for 9s"
+    ],
+    "effects": [
+      {
+        "stat": "aim-fire-rate",
+        "displayName": "射速",
+        "value": 75,
+        "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 9,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

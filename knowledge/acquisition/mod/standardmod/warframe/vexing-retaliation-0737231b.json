@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Dragon/DragonScalesAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "怨怒护甲强化：受到 150 伤害后会触发9 米的震波 掉盾造成穿刺异况，而生命受损则会造成爆炸异况"
+      "怨怒护甲强化：受到 {effects.0}后会触发{effects.1-displayname}的震波 掉盾造成穿刺异况，而生命受损则会造成爆炸异况"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -200,6 +203,22 @@
     },
     "effectDetailsEn": [
       "Vex Armor Augment: Taking 150 Damage will trigger a 9m burst. Shield damage will cause a 穿刺Puncture Status effect while Health damage will cause a 爆炸Blast Status effect."
+    ],
+    "effects": [
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 150,
+        "unit": "",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 9,
+        "unit": "米",
+        "mode": "none"
+      }
     ]
   }
 ]

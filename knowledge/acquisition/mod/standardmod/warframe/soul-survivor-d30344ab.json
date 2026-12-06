@@ -11,13 +11,17 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "healthmod",
+        "heavyattackmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Necro/SoulPunchAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "灵魂重击强化：复活倒地的友军并恢复其 30% 的生命值 "
+      "灵魂重击强化：复活倒地的友军并恢复其 {effects.0-displayname} 的生命值"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -222,6 +226,15 @@
     },
     "effectDetailsEn": [
       "Soul Punch Augment: Use on a downed ally to revive them with 30% Health."
+    ],
+    "effects": [
+      {
+        "stat": "health",
+        "displayName": "最大生命",
+        "value": 30,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

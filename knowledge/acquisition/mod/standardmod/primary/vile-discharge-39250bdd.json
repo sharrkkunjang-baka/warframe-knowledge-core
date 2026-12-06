@@ -10,13 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/Event/Nightwave/NightwaveEmbolistAugmentMod",
     "maxRank": 5,
     "effectDetails": [
-      "伤害能累积到至多 30,000 施放次要射击会发射一个爆炸性的邪恶包囊，造成累积的伤害并重置该伤害数值 "
+      "累计所造成伤害值 至多 {effects.0-displayname}",
+      "次要射击命中时 以{毒素伤害图标}伤害的形式 造成累积的伤害并重置累计"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -305,6 +308,15 @@
     },
     "effectDetailsEn": [
       "Damage is accumulated up to 30,000. Use Alt-fire to launch an explosive vile sac dealing and resetting the accumulated damage."
+    ],
+    "effects": [
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 30000,
+        "unit": "",
+        "mode": "none"
+      }
     ]
   }
 ]

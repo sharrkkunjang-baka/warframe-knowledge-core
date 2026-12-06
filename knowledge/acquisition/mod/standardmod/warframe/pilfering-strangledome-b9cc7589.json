@@ -11,13 +11,15 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Khora/KhoraCageAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "绞杀穹顶强化：被悬吊在穹顶内的敌人有 65% 的几率掉落额外战利品 "
+      "绞杀穹顶强化：被悬吊在穹顶内的敌人有 {effects.0-displayname} 的几率掉落额外战利品"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -178,6 +180,15 @@
     },
     "effectDetailsEn": [
       "Strangledome Augment: Enemies held in Strangledome have a 65% chance of dropping additional loot."
+    ],
+    "effects": [
+      {
+        "stat": "trigger-chance",
+        "displayName": "触发几率",
+        "value": 65,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

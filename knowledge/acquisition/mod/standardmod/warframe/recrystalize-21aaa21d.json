@@ -11,13 +11,15 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Geode/GeodeGrowthsAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "晶化生长强化：被晶化生长击杀的敌人会使 16 米内的敌人失衡并对他们散播晶石 "
+      "晶化生长强化：被晶化生长击杀的敌人会使 {effects.0-displayname}内的敌人失衡并对他们散播晶石"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -244,6 +246,15 @@
     },
     "effectDetailsEn": [
       "Crystallize Augment: Enemies killed by crystalline growths stagger and spread the crystals to enemies within 16m."
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 16,
+        "unit": "米",
+        "mode": "none"
+      }
     ]
   }
 ]

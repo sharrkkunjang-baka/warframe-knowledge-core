@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "armormod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Rhino/RhinoChargeAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "犀牛冲锋强化：每撞击到一位敌人，增加护甲 50% 并持续 10 秒"
+      "犀牛冲锋强化：每撞击到一位敌人，增加护甲 {effects.0-displayname} 并持续 {effects.1-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -212,6 +215,22 @@
     },
     "effectDetailsEn": [
       "Rhino Charge Augment: Each enemy hit increases Rhino's Armor Rating by 50% for 10s."
+    ],
+    "effects": [
+      {
+        "stat": "armor",
+        "displayName": "护甲",
+        "value": 50,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 10,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

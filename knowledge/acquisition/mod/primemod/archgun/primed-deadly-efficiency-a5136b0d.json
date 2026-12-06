@@ -10,13 +10,14 @@
       "category": "mod",
       "categoryRefs": [
         "primemod",
-        "archgunmod"
+        "archgunmod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Archwing/Rifle/PrimedArchwingDamageOnReloadMod",
     "maxRank": 10,
     "effectDetails": [
-      "空弹匣装填时： +220% 伤害 持续 17 秒"
+      "空弹匣时装填： {effects.0} 持续 {effects.1-displayname}"
     ],
     "rarity": "Legendary",
     "polarity": "madurai",
@@ -183,6 +184,21 @@
     },
     "effectDetailsEn": [
       "On Reload From Empty:\n+220% Damage for 17s"
+    ],
+    "effects": [
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 220,
+        "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 17,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

@@ -11,7 +11,8 @@
       "categoryRefs": [
         "exilusmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "lootmod"
       ],
       "officialUniqueName": "/Lotus/Upgrades/Mods/Warframe/AvatarChanceToLoot"
     },
@@ -21,7 +22,8 @@
         "stat": "locked-locker-unlock-chance",
         "displayName": "打开锁住储物柜的几率",
         "value": 40,
-        "unit": "%"
+        "unit": "%",
+        "mode": "none"
       }
     ],
     "prerequisites": [],
@@ -607,7 +609,9 @@
       }
     },
     "effectDetails": [
-      "+40% 几率打开锁住的储物柜"
+      "野兽靠近被锁住的储物箱时有 {effects.0-displayname} 令其解锁",
+      "解锁成功后仍需玩家交互以开启",
+      "解锁失败则储物箱原有红光灭掉 不再有解锁的可能"
     ],
     "effectDetailsEn": [
       "+40% chance to unlock locked lockers."

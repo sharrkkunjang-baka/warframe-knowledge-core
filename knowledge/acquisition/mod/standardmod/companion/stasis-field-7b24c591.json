@@ -10,13 +10,19 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "roboticmod",
+        "moamod",
+        "projectilespeedmod",
+        "damagemultipliermod",
+        "cooldownmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/MoaPets/MoaPetPrecept/MoaStasisFieldPrecept",
     "maxRank": 5,
     "effectDetails": [
-      "创造持续 30秒的静态力场 敌方投射物于力场内的飞行速度减缓90% 并降低 60% 伤害"
+      "战斗时：每 {effects.3-displayname}创造 {effects.3-displayname}力场 持续 持续 {effects.0-displayname} 敌人子弹进入力场时 {effects.1} 且 {effects.2}",
+      "被Nyx控制的敌人子弹也会被影响"
     ],
     "rarity": "Common",
     "polarity": "penjaga",
@@ -89,6 +95,10 @@
                 "revisionId": 2698906,
                 "section": "Acquisition",
                 "excerpt": "Stasis Field is automatically acquired upon obtaining a MOA built with the Lambeo Model ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#moa-assembly",
+              "variables": {
+                "partCanonical": "Lambeo Model"
               }
             }
           ],
@@ -226,6 +236,43 @@
     },
     "effectDetailsEn": [
       "Creates a stasis field for 30s. While inside the field, all enemy projectiles move 90% slower and deal 60% less Damage."
+    ],
+    "effects": [
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 30,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "flight-speed",
+        "displayName": "飞行速度",
+        "value": 90,
+        "unit": "%",
+        "mode": "remove"
+      },
+      {
+        "stat": "great-damage",
+        "displayName": "伤害",
+        "value": 60,
+        "unit": "%",
+        "mode": "remove"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 45,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-range",
+        "displayName": "力场范围",
+        "value": 10,
+        "unit": "米",
+        "mode": "none"
+      }
     ]
   }
 ]

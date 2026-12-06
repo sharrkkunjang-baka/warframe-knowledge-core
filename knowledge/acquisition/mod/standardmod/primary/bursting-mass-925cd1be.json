@@ -10,13 +10,18 @@
       "category": "mod",
       "categoryRefs": [
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/Event/Arbitration/InfCrpShockSwarmRifleArbitrationMod",
     "maxRank": 5,
     "effectDetails": [
-      "感染物会积累 200% 的伤害，在到期后造成 15 米的范围伤害次要射击模式会爆破所有现有的感染物 "
+      "球体会吸收穿过球体的子弹 {effects.0-displayname}",
+      "球体在结束后额外对周围 {effects.2-displayname}内的敌人造成所吸收伤害",
+      "此次额外伤害相比已有范围伤害 无法暴击 触发异况 吸收子弹时也不会看子弹的双暴",
+      "次要模式开火会引爆球体 而非堆叠球体质量"
     ],
     "rarity": "Rare",
     "polarity": "naramon",
@@ -400,6 +405,22 @@
     },
     "effectDetailsEn": [
       "The infested mass accumulates 200% of the damage that goes through it and deals it in 15m radius when it expires. Secondary fire will manually detonate an existing mass."
+    ],
+    "effects": [
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 200,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 15,
+        "unit": "米",
+        "mode": "none"
+      }
     ]
   }
 ]

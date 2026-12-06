@@ -10,13 +10,15 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "roboticmod",
+        "healingmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/HealBot",
     "maxRank": 3,
     "effectDetails": [
-      "壁面蹬冲每 3 米后即可在 4 秒内恢复 +40 点生命 此效果最多可叠加 3 倍 "
+      "攀墙时每通过跳跃位移 {effects.0-displayname} 内 {effects.2}至多 {effects.3.value}持续 {effects.1-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -379,6 +381,35 @@
     },
     "effectDetailsEn": [
       "Every 3m traversed by Wall Running regenerates +40 Health over 4s. This effect can stack up to 3x."
+    ],
+    "effects": [
+      {
+        "stat": "move-range",
+        "displayName": "位移",
+        "value": 3,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-duration",
+        "displayName": "增益持续",
+        "value": 4,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "heal-per-second",
+        "displayName": "每秒回血",
+        "value": 40,
+        "unit": ""
+      },
+      {
+        "stat": "maxinum-heal-per-second",
+        "displayName": "每秒回血",
+        "value": 120,
+        "unit": "",
+        "mode": "none"
+      }
     ]
   }
 ]

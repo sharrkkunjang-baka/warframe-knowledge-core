@@ -10,13 +10,22 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastmod",
+        "kubrowmod",
+        "predasitemod",
+        "medjaypredasitemod",
+        "exclusivemod",
+        "damagemultipliermod",
+        "summonmod",
+        "statusapplicationmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/CreaturePets/CreaturePrecepts/InfestedPredatorInfectiousBitePrecept",
     "maxRank": 3,
     "effectDetails": [
-      "造成一次 +200% 伤害的处决攻击，并让目标感染病毒，使其长出 4 个对伤害有反应的挥发性脓疱 "
+      "对目标造成 {effects.0} 的攻击 施加1层{病毒异况图标}并使目标长出 {effects.1-displayname}脓包",
+      "脓包持续 {effects.2-displayname} 期间会吸收伤害 结束或吸够伤害会对 {effects.3-displayname} 内的敌人造成所容纳的伤害量"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -89,6 +98,10 @@
                 "revisionId": 2696210,
                 "section": "Acquisition",
                 "excerpt": "Infectious Bite is automatically acquired upon obtaining a Medjay Predasite ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Medjay Predasite"
               }
             }
           ],
@@ -138,6 +151,36 @@
     },
     "effectDetailsEn": [
       "An attack that deals +200% Finisher Damage and infects the target with a Virus that grows 4 volatile pustules that react to damage and explode."
+    ],
+    "effects": [
+      {
+        "stat": "great-damage",
+        "displayName": "伤害（独立乘区）",
+        "value": 300,
+        "unit": "%",
+        "mode": "null"
+      },
+      {
+        "stat": "pustule-amont",
+        "displayName": "颗",
+        "value": 4,
+        "unit": "个",
+        "mode": "none"
+      },
+      {
+        "stat": "pustule-duration",
+        "displayName": "脓包持续",
+        "value": 3,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "pustule-damage-radius",
+        "displayName": "脓包伤害范围",
+        "value": 3,
+        "unit": "米",
+        "mode": "none"
+      }
     ]
   }
 ]

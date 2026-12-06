@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "attackspeedmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Pacifist/PacifistDodgeAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "巧躲强化：Baruuk 每次通过巧躲来躲避攻击都会增加 5% 近战攻击速度和近战暴伤，最多 6 层 持续 6 秒"
+      "巧躲强化：Baruuk 每次通过巧躲来躲避攻击都会增加 {effects.0-displayname} 近战攻击速度和近战暴伤，最多 {effects.1-displayname} 持续 {effects.2-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -200,6 +203,29 @@
     },
     "effectDetailsEn": [
       "Elude Augment: Every attack Baruuk Eludes increases his Melee Attack Speed and Melee Critical Damage by 5% up to 6 stacks. Stacks last 6s."
+    ],
+    "effects": [
+      {
+        "stat": "attack-speed",
+        "displayName": "攻速",
+        "value": 5,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "stack-count",
+        "displayName": "层数",
+        "value": 6,
+        "unit": "层",
+        "mode": "none"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 6,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "cooldownmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Yareli/YareliBoardAugmentTwoCard",
     "maxRank": 3,
     "effectDetails": [
-      "浪漪珊瑚强化：Yareli 不再骑乘浪漪珊瑚 浪漪珊瑚会跟随她并对附近的敌人施放深海诱陷 冷却 2 秒"
+      "浪漪珊瑚强化：Yareli 不再骑乘浪漪珊瑚 浪漪珊瑚会跟随她并对附近的敌人施放深海诱陷 冷却 {effects.0-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -175,7 +178,7 @@
                   "pageId": 1583857,
                   "revisionId": 2795111,
                   "section": "Notes",
-                  "excerpt": "Yareli will lose her immunity to stagger status effects from enemy targets (such as Knockdown); however she will still be immune from self-inflicted stagger by weapons she uses. It's unclear if this is intentional or not, as riding Merulina normally provides complete status immunity, including knockdown immunity from enemies."
+                  "excerpt": "Yareli will lose her immunity to stagger status effects from enemy targets (such as Knockdown); however she will still be invulnerability from self-inflicted stagger by weapons she uses. It's unclear if this is intentional or not, as riding Merulina normally provides complete status immunity, including knockdown immunity from enemies."
                 }
               },
               {
@@ -288,6 +291,15 @@
     },
     "effectDetailsEn": [
       "Merulina Augment: Yareli no longer rides Merulina. Instead, Merulina follows her and casts Sea Snare on nearby enemies. 2s cooldown."
+    ],
+    "effects": [
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 2,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

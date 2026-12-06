@@ -14,7 +14,8 @@
       "categoryRefs": [
         "pvpmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "parkourmod"
       ]
     },
     "maxRank": 3,
@@ -23,7 +24,7 @@
     "pvpSlot": "WARFRAME",
     "tradable": true,
     "effectDetails": [
-      "在低血量时：；+10% 移动力加成 持续 4 秒"
+      "在低血量时：；{effects.0} 持续 {effects.1-displayname}"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -53,10 +54,17 @@
     ],
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "在低血量时：；+10% 移动力加成 持续 4 秒",
+        "stat": "mobility",
+        "displayName": "移动力加成",
         "value": 10,
         "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 4,
+        "unit": "秒",
+        "mode": "none"
       }
     ],
     "tips": [],

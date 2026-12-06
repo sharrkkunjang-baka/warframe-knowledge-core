@@ -14,7 +14,9 @@
       "categoryRefs": [
         "pvpmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod"
       ]
     },
     "maxRank": 3,
@@ -23,7 +25,7 @@
     "pvpSlot": "Oberon",
     "tradable": true,
     "effectDetails": [
-      "惩戒清算强化：使敌人在 10 秒内无法施放生命球 "
+      "惩戒清算强化：使敌人在 {effects.0-displayname}内无法施放生命球"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -53,10 +55,11 @@
     "conclaveTier": "Tempest",
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "惩戒清算强化：使敌人在 10 秒内无法施放生命球 ",
+        "stat": "effect-duration",
+        "displayName": "效果时间",
         "value": 10,
-        "unit": ""
+        "unit": "秒",
+        "mode": "none"
       }
     ],
     "tips": [],

@@ -10,13 +10,19 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastmod",
+        "kavatmod",
+        "damagemultipliermod",
+        "armormod",
+        "cooldownmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/CatbrowPetPrecepts/CatbrowShredPrecept",
     "maxRank": 3,
     "effectDetails": [
-      "造成 300% 伤害并破除 120% 护甲和撕裂肉体的一次恶毒攻击 "
+      "每 {effects.2-displayname} 使下次攻击对攻击范围内的敌人造成 {effects.0}并移除仇恨目标的护甲",
+      "对机甲 玄骸等免疫扒皮的敌人无效"
     ],
     "rarity": "Uncommon",
     "polarity": "madurai",
@@ -233,6 +239,29 @@
     },
     "effectDetailsEn": [
       "A vicious attack dealing 300% damage that sunders armor by 120% and rends flesh."
+    ],
+    "effects": [
+      {
+        "stat": "great-damage",
+        "displayName": "伤害（独立乘区）",
+        "value": 300,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "armor",
+        "displayName": "护甲",
+        "value": 120,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 4,
+        "unit": "秒",
+        "mode": "none"
+      }
     ]
   }
 ]

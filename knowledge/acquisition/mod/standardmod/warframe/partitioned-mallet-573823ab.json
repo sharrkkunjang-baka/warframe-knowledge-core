@@ -11,13 +11,16 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "rangemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Bard/BardMusicAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "槌音铮鏦强化：额外增加一个槌音铮鏦，但范围减少 20% "
+      "槌音铮鏦强化：额外增加一个槌音铮鏦，但范围减少 {effects.0-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -222,6 +225,15 @@
     },
     "effectDetailsEn": [
       "Mallet Augment: Create an additional Mallet with 20% reduced range."
+    ],
+    "effects": [
+      {
+        "stat": "ability-range",
+        "displayName": "范围",
+        "value": 20,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

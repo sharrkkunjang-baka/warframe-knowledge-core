@@ -10,13 +10,19 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "beastmod",
+        "kavatmod",
+        "vascakavatmod",
+        "exclusivemod",
+        "healthmod",
+        "cooldownmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/CatbrowPetPrecepts/CatbrowTransfusionPrecept",
     "maxRank": 3,
     "effectDetails": [
-      "当主人出血濒死时，噬血型库娃会牺牲它 20% 的生命值来救起他们 "
+      "主人倒地时野兽消耗 {effects.0-displayname}生命将其救起 并提供 {effects.1-displayname}无敌 冷却 {effects.2-displayname}"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -89,6 +95,10 @@
                 "revisionId": 2759725,
                 "section": "Acquisition",
                 "excerpt": "Transfusion is automatically acquired upon obtaining a Vasca Kavat ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Vasca Kavat"
               }
             }
           ],
@@ -182,6 +192,29 @@
     },
     "effectDetailsEn": [
       "When its Master is bleeding out, the Vasca Kavat sacrifices 20% of its Health to raise them."
+    ],
+    "effects": [
+      {
+        "stat": "health",
+        "displayName": "最大生命",
+        "value": 20,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "无敌持续",
+        "value": 5,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 2,
+        "unit": "分钟",
+        "mode": "none"
+      }
     ]
   }
 ]

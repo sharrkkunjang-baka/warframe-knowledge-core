@@ -10,14 +10,17 @@
       "category": "mod",
       "categoryRefs": [
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "damagemod",
+        "punchthroughmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/RifleSemiAutoFantasyMod",
     "maxRank": 5,
     "effectDetails": [
-      "+240% 伤害",
-      "+1.5 穿透"
+      "{effects.0}",
+      "{effects.1}",
+      "射速无法改变"
     ],
     "rarity": "Uncommon",
     "polarity": "vazarin",
@@ -190,6 +193,20 @@
     "effectDetailsEn": [
       "+240% Damage",
       "+1.5 Punch Through"
+    ],
+    "effects": [
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 240,
+        "unit": "%"
+      },
+      {
+        "stat": "punch-through",
+        "displayName": "穿透",
+        "value": 1.5,
+        "unit": ""
+      }
     ]
   }
 ]

@@ -10,14 +10,16 @@
       "category": "mod",
       "officialUniqueName": "/Lotus/Upgrades/Mods/Antiques/AmmoSchool",
       "categoryRefs": [
-        "standardmod"
+        "standardmod",
+        "energymaxmod",
+        "energyrecoverymod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Antiques/AmmoSchool",
     "maxRank": 5,
     "effectDetails": [
-      "30% 最大增幅器能量",
-      "每个 Madurai 学派 Mod 增加 5% 增幅器能量恢复速率"
+      "{effects.0-displayname} 最大增幅器能量",
+      "每个 Madurai 学派 Mod 增加 {effects.1-displayname} 增幅器能量恢复速率"
     ],
     "rarity": null,
     "polarity": null,
@@ -52,7 +54,7 @@
               "npcId": "npc.marie",
               "locationId": "hub.sanctum-anatomica",
               "sourceCanonical": "Marie at La Cathédrale, Sanctum Anatomica",
-              "sourceDisplayName": "始源星系解剖圣所拉卡瑟德拉勒的玛丽轮换商店",
+              "sourceDisplayName": "{Tau伤害图标}伤害抗性解剖圣所拉卡瑟德拉勒的玛丽轮换商店",
               "availability": "rotating",
               "requirements": {
                 "type": "currency",
@@ -361,6 +363,22 @@
     "generator": {
       "name": "sync-current-wiki-supplements",
       "version": 1
-    }
+    },
+    "effects": [
+      {
+        "stat": "energy",
+        "displayName": "能量",
+        "value": 30,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "energy-regeneration",
+        "displayName": "每秒回蓝",
+        "value": 5,
+        "unit": "%",
+        "mode": "none"
+      }
+    ]
   }
 ]

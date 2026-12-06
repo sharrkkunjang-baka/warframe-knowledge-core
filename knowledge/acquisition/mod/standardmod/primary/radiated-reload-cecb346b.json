@@ -10,14 +10,16 @@
       "category": "mod",
       "categoryRefs": [
         "primarymod",
-        "standardmod"
+        "standardmod",
+        "reloadspeedmod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/DualStat/RadiationReloadRifleMod",
     "maxRank": 3,
     "effectDetails": [
-      "+60% 辐射伤害",
-      "+40% 装填速度"
+      "{effects.1}",
+      "{effects.0}"
     ],
     "rarity": "Rare",
     "polarity": "madurai",
@@ -290,6 +292,20 @@
     "effectDetailsEn": [
       "+60% 辐射Radiation",
       "+40% Reload Speed"
+    ],
+    "effects": [
+      {
+        "stat": "reload-speed",
+        "displayName": "装填速度",
+        "value": 40,
+        "unit": "%"
+      },
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 60,
+        "unit": "%"
+      }
     ]
   }
 ]

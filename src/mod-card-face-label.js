@@ -5,6 +5,7 @@ const { getTypeDisplayName } = require('./playable-mod-filter')
 
 const COMPAT_ZH = Object.freeze(require(path.join(__dirname, '..', 'knowledge', 'facts', 'mod-compat-zh.json')).items)
 const WARFRAME_CARD_LABEL = 'WARFRAME'
+const COMPAT_OVERRIDES = require('../knowledge/facts/mod-compatibility-overrides.json').items
 
 const GENERIC_COMPAT_KEYS = new Set([
   'AURA', 'Aura', 'Parazon', 'Railjack', 'Plexus', 'Crewship',
@@ -121,6 +122,15 @@ function resolveModCardFaceLabel(mod, options = {}) {
   const type = resolveEffectiveModType(mod)
   const compat = normalizeCompatKey(mod?.compatName)
 
+  // Companion compatibility must be resolved before generic weapon Claws and
+  // broad type fallbacks. Keep the upstream installation slot (e.g. Kubrow Claws).
+  if (type === 'Companion Mod') {
+    const reviewed = COMPAT_OVERRIDES[mod?.uniqueName]?.compatName || compat
+    if (reviewed === 'Claws') return '野兽利爪'
+    if (reviewed && COMPAT_ZH[reviewed]) return localizeCompat(reviewed)
+    // Future named companions may arrive before the reviewed translation table.
+    return resolveWeaponItemCardLabel(reviewed) || reviewed || '同伴'
+  }
   if (compat === 'WARFRAME' || compat === 'Warframe') return WARFRAME_CARD_LABEL
   if (type === 'Stance Mod' && compat) return localizeCompat(compat)
   if (type === 'Archwing Mod' && compat) return localizeCompat(compat)

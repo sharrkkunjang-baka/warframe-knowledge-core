@@ -3,20 +3,22 @@
     "id": "knowledge.acquisition.mod.flawed-expel-grineer-25c97d97",
     "kind": "knowledge",
     "module": "acquisition",
-    "title": "残缺 驱逐 克隆尼",
+    "title": "残缺 驱逐 Grineer",
     "subject": {
       "canonical": "Flawed Expel Grineer",
-      "displayName": "残缺 驱逐 克隆尼",
+      "displayName": "残缺 驱逐 Grineer",
       "category": "mod",
       "categoryRefs": [
         "flawedmod",
-        "secondarymod"
+        "secondarymod",
+        "factiondamagemod",
+        "damagetogrineermod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Pistol/Beginner/WeaponPistolFactionDamageGrineerBeginner",
     "maxRank": 3,
     "effectDetails": [
-      "x1.1 对 克隆尼 的伤害"
+      "{effects.0}"
     ],
     "rarity": "Uncommon",
     "polarity": "madurai",
@@ -57,7 +59,7 @@
         "identity": {
           "officialUniqueName": "/Lotus/Upgrades/Mods/Pistol/Beginner/WeaponPistolFactionDamageGrineerBeginner",
           "canonical": "Flawed Expel Grineer",
-          "displayName": "残缺 驱逐 克隆尼",
+          "displayName": "残缺 驱逐 Grineer",
           "maxRank": 3,
           "variant": "flawed",
           "typeFolder": "secondary"
@@ -91,6 +93,14 @@
     },
     "effectDetailsEn": [
       "x1.1 Damage to Grineer"
+    ],
+    "effects": [
+      {
+        "stat": "damage-to-grineer",
+        "displayName": "对 Grineer伤害",
+        "value": 1.1,
+        "unit": "x"
+      }
     ]
   }
 ]

@@ -11,13 +11,15 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Cowgirl/RicochetArmourAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "破碎护盾强化：反射的子弹有 50% 的几率使敌人失衡，通过强度可增加此几率的基础数值 "
+      "破碎护盾强化：反射的子弹有 {effects.0-displayname} 的几率使敌人失衡，通过强度可增加此几率的基础数值"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -178,6 +180,15 @@
     },
     "effectDetailsEn": [
       "Shatter Shield Augment: Reflected bullets have a chance to stagger enemies. The base 50% chance increases with power strength."
+    ],
+    "effects": [
+      {
+        "stat": "trigger-chance",
+        "displayName": "触发几率",
+        "value": 50,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

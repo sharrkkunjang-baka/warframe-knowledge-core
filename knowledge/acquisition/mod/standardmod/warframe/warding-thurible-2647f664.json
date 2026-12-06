@@ -11,13 +11,17 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "damagemod",
+        "energymaxmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Priest/PriestRavageAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "聚能焚炉强化：导引聚能焚炉时，范围内的友军受到的伤害将减少 50%，并且在被伤害时获得 1.0 额外能量补充 "
+      "聚能焚炉强化：导引聚能焚炉时，范围内的友军受到的伤害将减少 {effects.0-displayname}，并且在被伤害时获得 {effects.1-displayname} 额外能量补充"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -211,6 +215,22 @@
     },
     "effectDetailsEn": [
       "Thurible Augment: Allies in range take 50% less Damage while channeling Thurible and grant 1.0 additional Energy charge whenever damaged."
+    ],
+    "effects": [
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 50,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "energy",
+        "displayName": "能量",
+        "value": 1,
+        "unit": "",
+        "mode": "none"
+      }
     ]
   }
 ]

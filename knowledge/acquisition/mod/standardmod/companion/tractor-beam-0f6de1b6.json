@@ -10,13 +10,17 @@
       "category": "mod",
       "categoryRefs": [
         "companionmod",
-        "standardmod"
+        "standardmod",
+        "roboticmod",
+        "moamod",
+        "parkourmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/MoaPets/MoaPetPrecept/MoaTractorBeamPrecept",
     "maxRank": 3,
     "effectDetails": [
-      "+100% 空中瞄准时间 -50% 重力"
+      "{effects.0}",
+      "处在空中时瞄准：{effects.1}"
     ],
     "rarity": "Common",
     "polarity": "penjaga",
@@ -89,6 +93,10 @@
                 "revisionId": 2696131,
                 "section": "Acquisition",
                 "excerpt": "Tractor Beam is automatically acquired upon obtaining a MOA built with the Oloro Model ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#moa-assembly",
+              "variables": {
+                "partCanonical": "Oloro Model"
               }
             }
           ],
@@ -204,6 +212,20 @@
     },
     "effectDetailsEn": [
       "+100% Aim Glide Duration\n-50% Gravity"
+    ],
+    "effects": [
+      {
+        "stat": "aim-glide-duration",
+        "displayName": "悬浮时间",
+        "value": 3,
+        "unit": "秒"
+      },
+      {
+        "stat": "gravity",
+        "displayName": "重力",
+        "value": -50,
+        "unit": "%"
+      }
     ]
   }
 ]

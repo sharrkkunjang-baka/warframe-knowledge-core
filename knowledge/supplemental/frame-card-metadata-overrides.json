@@ -34,7 +34,10 @@
           "imageName": "neote-3d235d68e2.png",
           "helminthSubsumable": true,
           "description": "以迅捷刺击快速叠加冰冻与穿刺异常状态",
-          "renderStyle": "dark-alpha-mask"
+          "renderStyle": "dark-alpha-mask",
+          "ischanneled": false,
+          "channeledConditions": [],
+          "channeledNotes": []
         },
         {
           "slot": 2,
@@ -46,7 +49,10 @@
           "imageName": "naraemagi-3971c883d1.png",
           "helminthSubsumable": false,
           "description": "汲取敌人身上的冰冻效果，以恢复护盾并获得超宏防",
-          "renderStyle": "dark-alpha-mask"
+          "renderStyle": "dark-alpha-mask",
+          "ischanneled": false,
+          "channeledConditions": [],
+          "channeledNotes": []
         },
         {
           "slot": 3,
@@ -58,7 +64,16 @@
           "imageName": "hakchum-e4b501d711.png",
           "helminthSubsumable": false,
           "description": "腾空后俯冲轰击，形成冰霜穹顶并施加冰冻伤害易伤",
-          "renderStyle": "dark-alpha-mask"
+          "renderStyle": "dark-alpha-mask",
+          "ischanneled": true,
+          "channeledConditions": [
+            {
+              "type": "state",
+              "value": "airborne",
+              "description": "仅滞空期间符合。"
+            }
+          ],
+          "channeledNotes": []
         },
         {
           "slot": 4,
@@ -70,7 +85,10 @@
           "imageName": "nurinarim-0a789df6fb.png",
           "helminthSubsumable": false,
           "description": "施展剑舞并形成冰冻光环，同时释放强力的破甲能量波",
-          "renderStyle": "dark-alpha-mask"
+          "renderStyle": "dark-alpha-mask",
+          "ischanneled": true,
+          "channeledConditions": [],
+          "channeledNotes": []
         }
       ],
       "helminth": {

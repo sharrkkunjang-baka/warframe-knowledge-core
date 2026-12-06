@@ -11,13 +11,17 @@
       "categoryRefs": [
         "syndicatemod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Gyre/GyreEnergizedAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "阴极泰来强化：在阴极泰来激活期间消灭敌人会额外释放一道具有 200% 伤害的超旋链波电击，并同时延长超旋链波的持续时间 "
+      "{阴极泰来图标}：技能期间击杀敌人以令{超旋链波图标} 发出双倍（不受强度影响）伤害的电击",
+      "此技能的击杀延长现也作用于 {超旋链波图标}"
     ],
     "rarity": "Rare",
     "polarity": "zenurik",
@@ -178,6 +182,15 @@
     },
     "effectDetailsEn": [
       "Cathode Grace Augment: Eliminating an enemy while Cathode Grace is active will release an additional discharge from Rotorswell with 200% Damage and extend its duration by the same amount."
+    ],
+    "effects": [
+      {
+        "stat": "damage",
+        "displayName": "基伤",
+        "value": 200,
+        "unit": "%",
+        "mode": "none"
+      }
     ]
   }
 ]

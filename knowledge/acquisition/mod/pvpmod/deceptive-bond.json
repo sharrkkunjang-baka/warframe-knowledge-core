@@ -14,7 +14,10 @@
       "categoryRefs": [
         "pvpmod",
         "warframemod",
-        "standardmod"
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "damagemod"
       ]
     },
     "maxRank": 3,
@@ -23,7 +26,7 @@
     "pvpSlot": "Loki",
     "tradable": true,
     "effectDetails": [
-      "诱饵强化：50% 本体受到的伤害会转移给诱饵，反之亦然 "
+      "诱饵强化：{effects.0-displayname} 本体受到的伤害会转移给诱饵，反之亦然"
     ],
     "prerequisites": [],
     "methodRefs": [
@@ -53,10 +56,11 @@
     "conclaveTier": "Tempest",
     "effects": [
       {
-        "stat": "effect-1",
-        "displayName": "诱饵强化：50% 本体受到的伤害会转移给诱饵，反之亦然 ",
+        "stat": "damage",
+        "displayName": "基伤",
         "value": 50,
-        "unit": "%"
+        "unit": "%",
+        "mode": "none"
       }
     ],
     "tips": [],
