@@ -22,9 +22,9 @@
     "maxRank": 3,
     "effectDetails": [
       "{旋爆视界图标}：大幅延长球体持续 期间再次按下技能不再引爆而是将其拉向自身",
-      "每 {effects.1-displayname} 电击1名敌人 随后连锁至多{effects.3-displayanme} 对他们造成 {effects.0}",
-      "期间球体每移动15米 放电间隔便缩短0.25秒 至多 {effects.2.value}",
-      "引爆时，每移动过15米便放1次电 最少1次",
+      "每 {effects.1-displayname} 电击{effects.4-displayname}名敌人 随后连锁至多{effects.3-displayanme} 对他们造成 {effects.0}",
+      "期间球体每移动{effects.5-displayname} 放电间隔便缩短{effects.6-displayname} 至多 {effects.2.value}",
+      "引爆时，每移动过{effects.5-displayname}便放{effects.7-displayname}电 最少{effects.7-displayname}",
       "球体可被近战打飞 长按技能以提前引爆球体"
     ],
     "rarity": "Rare",
@@ -48,7 +48,7 @@
       }
     ],
     "gameVersion": "warframe-items@1.1269.87",
-    "updatedAt": "2026-07-31",
+    "updatedAt": "2026-12-09",
     "reviewStatus": "approved",
     "reviewedBy": [
       "local-wiki-cross-page-sync",
@@ -227,25 +227,56 @@
         "value": 500,
         "unit": "点",
         "mode": "none"
-      },{
+      },
+      {
         "stat": "damage-interval",
         "displayName": "伤害频率",
         "value": 4,
         "unit": "秒",
         "mode": "none"
-      },{
+      },
+      {
         "stat": "max-damage-interval",
         "displayName": "最短伤害频率",
         "value": 0.25,
         "unit": "秒",
         "mode": "none"
-      },{
+      },
+      {
         "stat": "electricity",
         "displayName": "{电击伤害图标}伤害",
         "value": 500,
         "unit": "点",
         "mode": "none"
-      } 
+      },
+      {
+        "stat": "target-count",
+        "displayName": "目标数量",
+        "value": 1,
+        "unit": "",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 15,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 0.25,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "target-count",
+        "displayName": "目标数量",
+        "value": 1,
+        "unit": "次",
+        "mode": "none"
+      }
     ]
   }
 ]

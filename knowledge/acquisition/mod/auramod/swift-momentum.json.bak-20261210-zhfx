@@ -1,0 +1,238 @@
+[
+  {
+    "id": "knowledge.acquisition.swift-momentum",
+    "kind": "knowledge",
+    "module": "acquisition",
+    "title": "迅敏动量",
+    "subject": {
+      "canonical": "Swift Momentum",
+      "displayName": "迅敏动量",
+      "category": "mod",
+      "categoryRefs": [
+        "auramod",
+        "warframemod",
+        "standardmod",
+        "heavyattackspeedmod",
+        "combomod",
+        "combodurationmod",
+        "heavyattackmod"
+      ],
+      "officialUniqueName": "/Lotus/Upgrades/Mods/Aura/WarframeAuraWickedStrikesMod"
+    },
+    "maxRank": 5,
+    "effects": [
+      {
+        "stat": "heavy-attack-speed",
+        "displayName": "重击速度",
+        "value": 30,
+        "unit": "%"
+      },
+      {
+        "stat": "melee-combo-duration",
+        "displayName": "连击时间",
+        "value": 6,
+        "unit": "秒"
+      }
+    ],
+    "prerequisites": [],
+    "methodRefs": [
+      "gameplay.arbitrations"
+    ],
+    "sources": [
+      {
+        "url": "https://wiki.warframe.com/w/Swift_Momentum",
+        "label": "Warframe Wiki - Swift Momentum"
+      },
+      {
+        "url": "https://wiki.warframe.com/w/Arbitrations",
+        "label": "Warframe Wiki - 仲裁"
+      }
+    ],
+    "gameVersion": "warframe-items@1.1269.87",
+    "updatedAt": "2026-07-26",
+    "reviewStatus": "approved",
+    "reviewedBy": [
+      "sharrkkunjang-baka"
+    ],
+    "tags": [
+      "acquisition",
+      "mod",
+      "aura-mod"
+    ],
+    "tips": [],
+    "tipKeywords": [
+      "本质机制",
+      "具体计算公式",
+      "加成层级",
+      "与同类效果的叠加方式",
+      "适用限制"
+    ],
+    "modAcquisition": {
+      "generated": {
+        "wiki": {
+          "wiki": {
+            "pageTitle": "Swift Momentum",
+            "pageId": 1449740,
+            "revisionId": 2683013,
+            "pageTimestamp": "2025-05-29T09:10:12Z",
+            "compiledAt": "2026-07-26T11:07:17.986Z",
+            "sourceDatabase": {
+              "sha256": "3146B0E72AF648442064198BBDE9EB275A0601F087CFF66E8C4798A6CE183F35",
+              "size": 2337439744
+            }
+          },
+          "methods": [
+            {
+              "type": "vendor-or-syndicate-exchange",
+              "sourceEntityId": "acquisition-source.arbitration-honors",
+              "locationId": "hub.any-relay",
+              "currency": [
+                {
+                  "currencyId": "currency.vitus-essence",
+                  "amount": 20
+                }
+              ],
+              "chance": null,
+              "quantity": 1,
+              "availability": "guaranteed-when-requirements-met",
+              "reviewStatus": "approved",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Swift Momentum",
+                "pageId": 1449740,
+                "revisionId": 2683013,
+                "section": "Acquisition",
+                "excerpt": "Can be purchased from the Arbitrations vendor in the Arbiters of Hexis room in Relays for 20 Vitus Essence ."
+              }
+            },
+            {
+              "type": "mission-reward",
+              "rotation": "C",
+              "chance": 0.035,
+              "quantity": 1,
+              "nodes": [
+                {
+                  "nodeCanonical": "See alerts tab in in-game World State Window",
+                  "planetCanonical": "must unlock from Eris Junction on Pluto"
+                }
+              ],
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Swift Momentum",
+                "pageId": 1449740,
+                "revisionId": 2683013,
+                "section": "Mission Drop Tables",
+                "excerpt": "Arbitrations | Arbitrations | C | 3.5% | 1 | 0.035 See alerts tab in in-game World State Window , must unlock from Eris Junction on Pluto | | See alerts tab in in-game World State Window , must unlock from Eris Junction on Pluto"
+              },
+              "missionTypeCanonical": "Arbitrations",
+              "missionTypeEntityId": "mission-type.arbitrations",
+              "missionTypeDisplayName": "仲裁",
+              "sourceCanonical": "Arbitrations"
+            }
+          ],
+          "evidence": [
+            {
+              "type": "acquisition-prose",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Swift Momentum",
+                "pageId": 1449740,
+                "revisionId": 2683013,
+                "section": "Acquisition",
+                "excerpt": "Awarded from Arbitrations missions."
+              }
+            },
+            {
+              "type": "acquisition-prose",
+              "reviewStatus": "approved",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Swift Momentum",
+                "pageId": 1449740,
+                "revisionId": 2683013,
+                "section": "Acquisition",
+                "excerpt": "Can be purchased from the Arbitrations vendor in the Arbiters of Hexis room in Relays for 20 Vitus Essence ."
+              }
+            }
+          ],
+          "mechanicsEvidence": {
+            "status": "draft",
+            "notes": [
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Swift Momentum",
+                  "pageId": 1449740,
+                  "revisionId": 2683013,
+                  "section": "Notes",
+                  "excerpt": "Heavy Attack Wind Up Speed is calculated similarly to Reload speed [ citation needed ] :"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Swift Momentum",
+                  "pageId": 1449740,
+                  "revisionId": 2683013,
+                  "section": "Notes",
+                  "excerpt": "Modified Wind Up Speed = Base Wind Up Speed ÷ (1 + Wind Up Speed Bonus)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Swift Momentum",
+                  "pageId": 1449740,
+                  "revisionId": 2683013,
+                  "section": "Notes",
+                  "excerpt": "This mod does not affect the Heavy Attack Windup Speed of Exalted Ironbride . Whether it affects the Combo Duration is unclear; while Ironbride does have a listed combo duration of 5.0 seconds in the Arsenal's panel, there is no combo counter displayed in the UI while using Ironbride, and thus no way to easily check."
+                }
+              }
+            ],
+            "usage": []
+          },
+          "unresolvedEntities": [
+            {
+              "kind": "node",
+              "canonical": "See alerts tab in in-game World State Window"
+            },
+            {
+              "kind": "location",
+              "canonical": "must unlock from Eris Junction on Pluto"
+            }
+          ],
+          "status": "partial"
+        },
+        "identity": {
+          "officialUniqueName": "/Lotus/Upgrades/Mods/Aura/WarframeAuraWickedStrikesMod",
+          "canonical": "Swift Momentum",
+          "displayName": "迅敏动量",
+          "maxRank": 5
+        }
+      },
+      "manual": {
+        "methods": [],
+        "methodRefs": [
+          "gameplay.arbitrations"
+        ],
+        "overrides": {},
+        "reviewStatus": "approved",
+        "reviewedBy": [
+          "sharrkkunjang-baka"
+        ]
+      }
+    },
+    "effectDetails": [
+      "{effects}"
+    ],
+    "effectDetailsEn": [
+      "Squad receives +30% Heavy Attack Wind Up Speed and +6s Melee Combo Duration"
+    ]
+  }
+]

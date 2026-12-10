@@ -1,0 +1,340 @@
+[
+  {
+    "id": "knowledge.acquisition.mod.primary-acuity-26275768",
+    "kind": "knowledge",
+    "module": "acquisition",
+    "title": "敏锐主武",
+    "subject": {
+      "canonical": "Primary Acuity",
+      "displayName": "敏锐主武",
+      "category": "mod",
+      "categoryRefs": [
+        "primarymod",
+        "standardmod",
+        "weakpointdamagemod",
+        "criticalchancemod",
+        "multishotmod",
+        "damagemod"
+      ]
+    },
+    "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/WeaponWeakpointCriticalChanceMod",
+    "maxRank": 10,
+    "effectDetails": [
+      "{effects.0}",
+      "{effects.1}",
+      "多重固定为 {effects.2-displayname}"
+    ],
+    "rarity": "Rare",
+    "polarity": "naramon",
+    "tradable": true,
+    "prerequisites": [],
+    "tips": [],
+    "tipKeywords": [
+      "本质机制",
+      "具体计算公式",
+      "加成层级",
+      "与同类效果的叠加方式",
+      "适用限制"
+    ],
+    "methodRefs": [],
+    "acquisitionStatus": "complete",
+    "sources": [
+      {
+        "url": "https://wiki.warframe.com/w/Primary_Acuity",
+        "label": "Warframe Wiki - Primary Acuity"
+      }
+    ],
+    "gameVersion": "warframe-items@1.1269.87",
+    "updatedAt": "2026-12-09",
+    "reviewStatus": "approved",
+    "reviewedBy": [
+      "recent-mod-evidence-audit",
+      "local-wiki-cross-page-sync",
+      "structured-wiki-acquisition-audit"
+    ],
+    "tags": [
+      "acquisition",
+      "mod",
+      "standard-mod",
+      "primary-mod"
+    ],
+    "generator": {
+      "name": "sync-mods",
+      "version": 4
+    },
+    "modAcquisition": {
+      "generated": {
+        "identity": {
+          "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/WeaponWeakpointCriticalChanceMod",
+          "canonical": "Primary Acuity",
+          "displayName": "敏锐主武",
+          "maxRank": 10,
+          "variant": "standard",
+          "typeFolder": "primary"
+        },
+        "wiki": {
+          "wiki": {
+            "pageTitle": "Primary Acuity",
+            "pageId": 1589153,
+            "revisionId": 2789466,
+            "pageTimestamp": "2026-06-27T01:03:45Z",
+            "compiledAt": "2026-07-26T11:07:25.517Z",
+            "sourceDatabase": {
+              "sha256": "3146B0E72AF648442064198BBDE9EB275A0601F087CFF66E8C4798A6CE183F35",
+              "size": 2337439744
+            }
+          },
+          "methods": [
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.02,
+              "itemChance": 0.09519999999999999,
+              "chance": 0.001904,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "approved",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Primary Acuity",
+                "pageId": 1589153,
+                "revisionId": 2789466,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Scaldra Dedicant | 2% | 9.52% | 0.1904% | 525 | 1 | 0.001904"
+              },
+              "sourceCanonical": "Scaldra Dedicant",
+              "sourceEntityId": "enemy.scaldra-dedicant",
+              "sourceDisplayName": "炽蛇军献身者"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.03,
+              "itemChance": 0.0346,
+              "chance": 0.001038,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "approved",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Primary Acuity",
+                "pageId": 1589153,
+                "revisionId": 2789466,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Scaldra Jaeger | 3% | 3.46% | 0.1038% | 963 | 1 | 0.001038"
+              },
+              "sourceCanonical": "Scaldra Jaeger",
+              "sourceEntityId": "enemy.scaldra-jaeger",
+              "sourceDisplayName": "炽蛇军神枪手"
+            }
+          ],
+          "evidence": [],
+          "mechanicsEvidence": {
+            "status": "draft",
+            "notes": [
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Primary Acuity",
+                  "pageId": 1589153,
+                  "revisionId": 2789466,
+                  "section": "Notes",
+                  "excerpt": "Equipping this mod will set weapon's Multishot to its default ignoring other bonuses, even negative effects (e.g. Rifle Riven Mod )."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Primary Acuity",
+                  "pageId": 1589153,
+                  "revisionId": 2789466,
+                  "section": "Notes",
+                  "excerpt": "The Weak Point Damage is additive with the Weak Point Multiplier on enemies."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Primary Acuity",
+                  "pageId": 1589153,
+                  "revisionId": 2789466,
+                  "section": "Notes",
+                  "excerpt": "The values described on the mod are misleading, the actual damage bonus being 1.5x of the listed value."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Primary Acuity",
+                  "pageId": 1589153,
+                  "revisionId": 2789466,
+                  "section": "Notes",
+                  "excerpt": "For example, a typical humanoid enemy such as a Butcher has a 3x Weak Point Multiplier on its head. A rank 10 Acuity will increase this value to 3 + (3.5 * 1.5) = 8.25x"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Primary Acuity",
+                  "pageId": 1589153,
+                  "revisionId": 2789466,
+                  "section": "Notes",
+                  "excerpt": "This is a relative damage increase of +175%"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Primary Acuity",
+                  "pageId": 1589153,
+                  "revisionId": 2789466,
+                  "section": "Notes",
+                  "excerpt": "MOA 's backpack is one exception to this, accurately adding the listed damage bonus to its Weak Point Multiplier ."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Primary Acuity",
+                  "pageId": 1589153,
+                  "revisionId": 2789466,
+                  "section": "Notes",
+                  "excerpt": "Note that damage increase may vary between different types of enemies, since not all enemies will receive \"Headcrit\" damage, for example MOA and Lumbering Fragment ."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Primary Acuity",
+                  "pageId": 1589153,
+                  "revisionId": 2789466,
+                  "section": "Notes",
+                  "excerpt": "Weapons with Area of Effect damage or other special projectiles that inherently do not deal increased weakpoint damage will not gain increased damage from this mod."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Primary Acuity",
+                  "pageId": 1589153,
+                  "revisionId": 2789466,
+                  "section": "Notes",
+                  "excerpt": "The Weak Point Damage is multiplicative with bonuses to Headshot Multiplier, such as from Primary Deadhead ."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Primary Acuity",
+                  "pageId": 1589153,
+                  "revisionId": 2789466,
+                  "section": "Notes",
+                  "excerpt": "For example, equipping both Primary Acuity and Primary Deadhead and hitting a 3x weakpoint yields a 1.3*(3+(3.5*1.5))=10.725x multiplier."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Primary Acuity",
+                  "pageId": 1589153,
+                  "revisionId": 2789466,
+                  "section": "Notes",
+                  "excerpt": "The bonus Critical Chance stacks additively with other mods like Point Strike ."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Primary Acuity",
+                  "pageId": 1589153,
+                  "revisionId": 2789466,
+                  "section": "Notes",
+                  "excerpt": "Weakspots created by Banshee 's Sonar and Citrine 's Crystallize do not count as weak points."
+                }
+              }
+            ],
+            "usage": []
+          },
+          "unresolvedEntities": [],
+          "status": "complete"
+        },
+        "officialDrops": [
+          {
+            "type": "official-drop",
+            "sourceCanonical": "Scaldra Jaeger",
+            "chance": 0.001,
+            "quantity": 1,
+            "rarity": "Rare",
+            "reviewStatus": "draft",
+            "provenance": {
+              "source": "warframe-items",
+              "input": "Mods.json",
+              "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/WeaponWeakpointCriticalChanceMod",
+              "itemCanonical": "Primary Acuity"
+            }
+          },
+          {
+            "type": "official-drop",
+            "sourceCanonical": "Scaldra Dedicant",
+            "chance": 0.0019,
+            "quantity": 1,
+            "rarity": "Rare",
+            "reviewStatus": "draft",
+            "provenance": {
+              "source": "warframe-items",
+              "input": "Mods.json",
+              "officialUniqueName": "/Lotus/Upgrades/Mods/Rifle/WeaponWeakpointCriticalChanceMod",
+              "itemCanonical": "Primary Acuity"
+            }
+          }
+        ]
+      },
+      "manual": {
+        "methods": [],
+        "methodRefs": [],
+        "overrides": {},
+        "reviewStatus": "approved",
+        "reviewedBy": [
+          "recent-mod-evidence-audit",
+          "local-wiki-cross-page-sync",
+          "structured-wiki-acquisition-audit"
+        ]
+      }
+    },
+    "effectDetailsEn": [
+      "+350% Weak Point Damage",
+      "+350% Weak Point Critical Chance. Multishot cannot be modified."
+    ],
+    "effects": [
+      {
+        "stat": "weak-point-multiplier",
+        "displayName": "弱点倍率",
+        "value": 350,
+        "unit": "%"
+      },
+      {
+        "stat": "critical-chance",
+        "displayName": "命中弱点时的暴率",
+        "value": 350,
+        "unit": "%"
+      },
+      {
+        "stat": "multishot",
+        "displayName": "多重",
+        "value": 1,
+        "unit": "",
+        "mode": "none"
+      }
+    ]
+  }
+]

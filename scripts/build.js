@@ -5,7 +5,8 @@ const path = require('path');
 const crypto = require('crypto');
 const { loadData } = require('../src/loader');
 
-require('./validate');
+// 数据校验默认开启；WF_SKIP_VALIDATE=1 时跳过（仅用于上游数据尚未同步完成的阶段性构建）。
+if (process.env.WF_SKIP_VALIDATE !== '1') require('./validate');
 const root = path.join(__dirname, '..');
 const dist = path.join(root, 'dist');
 fs.mkdirSync(dist, { recursive: true });

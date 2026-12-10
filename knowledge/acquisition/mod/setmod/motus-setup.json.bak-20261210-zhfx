@@ -1,0 +1,573 @@
+[
+  {
+    "id": "knowledge.acquisition.motus-setup",
+    "kind": "knowledge",
+    "module": "acquisition",
+    "title": "跃动 设局",
+    "aliases": [
+      "Motus Setup"
+    ],
+    "subject": {
+      "canonical": "Motus Setup",
+      "displayName": "跃动 设局",
+      "category": "mod",
+      "categoryRefs": [
+        "setmod",
+        "primarymod",
+        "standardmod",
+        "criticalchancemod",
+        "statuschancemod",
+        "parkourmod",
+        "knockdownresistancemod"
+      ]
+    },
+    "maxRank": 3,
+    "officialUniqueName": "/Lotus/Upgrades/Mods/Sets/Raptor/RaptorModB",
+    "setFamily": "Motus Set",
+    "tradable": true,
+    "effectDetails": [
+      "二段跳或子弹跳落地后 {effects.0} 持续 {effects.1-displayname}"
+    ],
+    "preferredSource": "Jupiter/Ganymede (Disruption), Rotation C",
+    "prerequisites": [],
+    "methodRefs": [
+      "gameplay.jupiter-disruption-amalgam"
+    ],
+    "sources": [
+      {
+        "url": "https://wiki.warframe.com/w/Motus_Setup",
+        "label": "Warframe Wiki - Motus Setup"
+      },
+      {
+        "url": "https://wiki.warframe.com/w/Disruption",
+        "label": "Warframe Wiki - Disruption"
+      }
+    ],
+    "gameVersion": "current",
+    "updatedAt": "2026-07-26",
+    "reviewStatus": "approved",
+    "reviewedBy": [
+      "sharrkkunjang-baka"
+    ],
+    "tags": [
+      "acquisition",
+      "mod",
+      "set-mod",
+      "motus-set"
+    ],
+    "effects": [
+      {
+        "stat": "status-and-crit-chance",
+        "displayName": "暴率与触率",
+        "value": 100,
+        "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 4,
+        "unit": "秒",
+        "mode": "none"
+      }
+    ],
+    "tips": [],
+    "tipKeywords": [
+      "本质机制",
+      "具体计算公式",
+      "加成层级",
+      "与同类效果的叠加方式",
+      "适用限制"
+    ],
+    "modAcquisition": {
+      "generated": {
+        "wiki": {
+          "wiki": {
+            "pageTitle": "Motus Setup",
+            "pageId": 1422092,
+            "revisionId": 2729302,
+            "pageTimestamp": "2026-02-08T22:24:27Z",
+            "compiledAt": "2026-07-26T11:07:22.062Z",
+            "sourceDatabase": {
+              "sha256": "3146B0E72AF648442064198BBDE9EB275A0601F087CFF66E8C4798A6CE183F35",
+              "size": 2337439744
+            }
+          },
+          "methods": [
+            {
+              "type": "mission-reward",
+              "rotation": "C",
+              "chance": 0.1,
+              "quantity": 1,
+              "nodes": [
+                {
+                  "nodeCanonical": "Ganymede",
+                  "nodeEntityId": "node.SolNode87",
+                  "planetCanonical": "Jupiter",
+                  "planetEntityId": "planet.jupiter",
+                  "planetDisplayName": "木星"
+                }
+              ],
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Motus Setup",
+                "pageId": 1422092,
+                "revisionId": 2729302,
+                "section": "Mission Drop Tables",
+                "excerpt": "Disruption | Jupiter Disruption | C | 10% | 1 | 0.1 Ganymede , Jupiter | | Ganymede , Jupiter"
+              },
+              "missionTypeCanonical": "Disruption",
+              "missionTypeEntityId": "mission-type.disruption",
+              "missionTypeDisplayName": "中断",
+              "sourceCanonical": "Jupiter Disruption"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.15,
+              "itemChance": 0.0097,
+              "chance": 0.001455,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Motus Setup",
+                "pageId": 1422092,
+                "revisionId": 2729302,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Amalgam Alkonost | 15% | 0.97% | 0.1455% | 687 | 1 | 0.001455"
+              },
+              "sourceCanonical": "Amalgam Alkonost",
+              "sourceEntityId": "enemy.amalgam-alkonost",
+              "sourceDisplayName": "并合翠莺"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.15,
+              "itemChance": 0.0097,
+              "chance": 0.001455,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Motus Setup",
+                "pageId": 1422092,
+                "revisionId": 2729302,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Amalgam Arca Heqet | 15% | 0.97% | 0.1455% | 687 | 1 | 0.001455"
+              },
+              "sourceCanonical": "Amalgam Arca Heqet",
+              "sourceEntityId": "enemy.amalgam-arca-heqet",
+              "sourceDisplayName": "并合弧电灵蛙"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.15,
+              "itemChance": 0.0097,
+              "chance": 0.001455,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Motus Setup",
+                "pageId": 1422092,
+                "revisionId": 2729302,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Amalgam Arca Kucumatz | 15% | 0.97% | 0.1455% | 687 | 1 | 0.001455"
+              },
+              "sourceCanonical": "Amalgam Arca Kucumatz",
+              "sourceEntityId": "enemy.amalgam-arca-kucumatz",
+              "sourceDisplayName": "并合弧电羽蛇"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.15,
+              "itemChance": 0.0097,
+              "chance": 0.001455,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Motus Setup",
+                "pageId": 1422092,
+                "revisionId": 2729302,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Amalgam Cinder Machinist | 15% | 0.97% | 0.1455% | 687 | 1 | 0.001455"
+              },
+              "sourceCanonical": "Amalgam Cinder Machinist",
+              "sourceEntityId": "enemy.amalgam-cinder-machinist",
+              "sourceDisplayName": "并合熔渣机械师"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.15,
+              "itemChance": 0.0097,
+              "chance": 0.001455,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Motus Setup",
+                "pageId": 1422092,
+                "revisionId": 2729302,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Amalgam Heqet | 15% | 0.97% | 0.1455% | 687 | 1 | 0.001455"
+              },
+              "sourceCanonical": "Amalgam Heqet",
+              "sourceEntityId": "enemy.amalgam-heqet",
+              "sourceDisplayName": "并合灵蛙"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.15,
+              "itemChance": 0.0097,
+              "chance": 0.001455,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Motus Setup",
+                "pageId": 1422092,
+                "revisionId": 2729302,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Amalgam Kucumatz | 15% | 0.97% | 0.1455% | 687 | 1 | 0.001455"
+              },
+              "sourceCanonical": "Amalgam Kucumatz",
+              "sourceEntityId": "enemy.amalgam-kucumatz",
+              "sourceDisplayName": "并合羽蛇"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.15,
+              "itemChance": 0.0097,
+              "chance": 0.001455,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Motus Setup",
+                "pageId": 1422092,
+                "revisionId": 2729302,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Amalgam MOA | 15% | 0.97% | 0.1455% | 687 | 1 | 0.001455"
+              },
+              "sourceCanonical": "Amalgam MOA",
+              "sourceEntityId": "enemy.amalgam-moa",
+              "sourceDisplayName": "并合恐鸟"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.15,
+              "itemChance": 0.0097,
+              "chance": 0.001455,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Motus Setup",
+                "pageId": 1422092,
+                "revisionId": 2729302,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Amalgam Machinist | 15% | 0.97% | 0.1455% | 687 | 1 | 0.001455"
+              },
+              "sourceCanonical": "Amalgam Machinist",
+              "sourceEntityId": "enemy.amalgam-machinist",
+              "sourceDisplayName": "并合机械师"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.15,
+              "itemChance": 0.0097,
+              "chance": 0.001455,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Motus Setup",
+                "pageId": 1422092,
+                "revisionId": 2729302,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Amalgam Osprey | 15% | 0.97% | 0.1455% | 687 | 1 | 0.001455"
+              },
+              "sourceCanonical": "Amalgam Osprey",
+              "sourceEntityId": "enemy.amalgam-osprey",
+              "sourceDisplayName": "并合鱼鹰"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.15,
+              "itemChance": 0.0097,
+              "chance": 0.001455,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Motus Setup",
+                "pageId": 1422092,
+                "revisionId": 2729302,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Amalgam Phase MOA | 15% | 0.97% | 0.1455% | 687 | 1 | 0.001455"
+              },
+              "sourceCanonical": "Amalgam Phase MOA",
+              "sourceEntityId": "enemy.amalgam-phase-moa",
+              "sourceDisplayName": "并合相位恐鸟"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.15,
+              "itemChance": 0.0097,
+              "chance": 0.001455,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Motus Setup",
+                "pageId": 1422092,
+                "revisionId": 2729302,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Amalgam Satyr | 15% | 0.97% | 0.1455% | 687 | 1 | 0.001455"
+              },
+              "sourceCanonical": "Amalgam Satyr",
+              "sourceEntityId": "enemy.amalgam-satyr",
+              "sourceDisplayName": "并合半羊兽"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.15,
+              "itemChance": 0.0097,
+              "chance": 0.001455,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Motus Setup",
+                "pageId": 1422092,
+                "revisionId": 2729302,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Amalgam Swarm Satyr | 15% | 0.97% | 0.1455% | 687 | 1 | 0.001455"
+              },
+              "sourceCanonical": "Amalgam Swarm Satyr",
+              "sourceEntityId": "enemy.amalgam-swarm-satyr",
+              "sourceDisplayName": "并合群集半羊兽"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.15,
+              "itemChance": 0.0144,
+              "chance": 0.00216,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Motus Setup",
+                "pageId": 1422092,
+                "revisionId": 2729302,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Aurax Culveri MOA | 15% | 1.44% | 0.216% | 463 | 1 | 0.00216"
+              },
+              "sourceCanonical": "Aurax Culveri MOA",
+              "sourceEntityId": "enemy.aurax-culveri-moa",
+              "sourceDisplayName": "傲金重火恐鸟"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.15,
+              "itemChance": 0.0144,
+              "chance": 0.00216,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Motus Setup",
+                "pageId": 1422092,
+                "revisionId": 2729302,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Aurax Polaris MOA | 15% | 1.44% | 0.216% | 463 | 1 | 0.00216"
+              },
+              "sourceCanonical": "Aurax Polaris MOA",
+              "sourceEntityId": "enemy.aurax-polaris-moa",
+              "sourceDisplayName": "傲金极冻恐鸟"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.15,
+              "itemChance": 0.0097,
+              "chance": 0.001455,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Motus Setup",
+                "pageId": 1422092,
+                "revisionId": 2729302,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Demolyst Heqet | 15% | 0.97% | 0.1455% | 687 | 1 | 0.001455"
+              },
+              "sourceCanonical": "Demolyst Heqet",
+              "sourceEntityId": "enemy.demolyst-heqet",
+              "sourceDisplayName": "爆破使灵蛙"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.15,
+              "itemChance": 0.0097,
+              "chance": 0.001455,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Motus Setup",
+                "pageId": 1422092,
+                "revisionId": 2729302,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Demolyst MOA | 15% | 0.97% | 0.1455% | 687 | 1 | 0.001455"
+              },
+              "sourceCanonical": "Demolyst MOA",
+              "sourceEntityId": "enemy.demolyst-moa",
+              "sourceDisplayName": "爆破使恐鸟"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.15,
+              "itemChance": 0.0097,
+              "chance": 0.001455,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Motus Setup",
+                "pageId": 1422092,
+                "revisionId": 2729302,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Demolyst Machinist | 15% | 0.97% | 0.1455% | 687 | 1 | 0.001455"
+              },
+              "sourceCanonical": "Demolyst Machinist",
+              "sourceEntityId": "enemy.demolyst-machinist",
+              "sourceDisplayName": "爆破使机械师"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.15,
+              "itemChance": 0.0097,
+              "chance": 0.001455,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Motus Setup",
+                "pageId": 1422092,
+                "revisionId": 2729302,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Demolyst Osprey | 15% | 0.97% | 0.1455% | 687 | 1 | 0.001455"
+              },
+              "sourceCanonical": "Demolyst Osprey",
+              "sourceEntityId": "enemy.demolyst-osprey",
+              "sourceDisplayName": "爆破使鱼鹰"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.15,
+              "itemChance": 0.0097,
+              "chance": 0.001455,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Motus Setup",
+                "pageId": 1422092,
+                "revisionId": 2729302,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Demolyst Satyr | 15% | 0.97% | 0.1455% | 687 | 1 | 0.001455"
+              },
+              "sourceCanonical": "Demolyst Satyr",
+              "sourceEntityId": "enemy.demolyst-satyr",
+              "sourceDisplayName": "爆破使半羊兽"
+            }
+          ],
+          "evidence": [],
+          "mechanicsEvidence": {
+            "status": "draft",
+            "notes": [
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Motus Setup",
+                  "pageId": 1422092,
+                  "revisionId": 2729302,
+                  "section": "Notes",
+                  "excerpt": "Motus Setup is additive with similar mods. For example, a Strun with a max rank Motus Setup and Shotgun Savvy and Blunderbuss will have a 5% × (1 + 100% + 90%) = 14.5% Status Chance and 7.5% × (1 + 100% + 90%) = 21.75% Critical Chance ."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Motus Setup",
+                  "pageId": 1422092,
+                  "revisionId": 2729302,
+                  "section": "Notes",
+                  "excerpt": "Performing a Double Jump or Bullet Jump while the buff is active will refresh its duration."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Motus Setup",
+                  "pageId": 1422092,
+                  "revisionId": 2729302,
+                  "section": "Notes",
+                  "excerpt": "Garuda triggers this mod's buff when landing from Dread Mirror 's lunge or Bloodletting 's jump."
+                }
+              }
+            ],
+            "usage": []
+          },
+          "unresolvedEntities": [],
+          "status": "complete"
+        },
+        "identity": {
+          "officialUniqueName": "/Lotus/Upgrades/Mods/Sets/Raptor/RaptorModB",
+          "canonical": "Motus Setup",
+          "displayName": "跃动 设局",
+          "maxRank": 3
+        }
+      },
+      "manual": {
+        "methods": [],
+        "methodRefs": [
+          "gameplay.jupiter-disruption-amalgam"
+        ],
+        "overrides": {},
+        "reviewStatus": "approved",
+        "reviewedBy": [
+          "sharrkkunjang-baka"
+        ]
+      }
+    },
+    "effectDetailsEn": [
+      "100% Critical and Status Chance for 4s after landing from a Double or Bullet Jump."
+    ],
+    "setBonusRef": "knowledge/mod-sets/motus-set.json"
+  }
+]

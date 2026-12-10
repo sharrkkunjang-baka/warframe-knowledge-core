@@ -1,0 +1,497 @@
+[
+  {
+    "id": "knowledge.acquisition.warframe.brysko",
+    "kind": "knowledge",
+    "module": "acquisition",
+    "title": "Brysko",
+    "subject": {
+      "canonical": "Brysko",
+      "displayName": "Brysko",
+      "category": "frame",
+      "officialUniqueName": "/Lotus/Powersuits/Brysko/Brysko",
+      "categoryRefs": [
+        "frame-bounty"
+      ]
+    },
+    "prerequisites": [],
+    "methodRefs": [],
+    "frameAcquisition": {
+      "generated": {
+        "officialUniqueName": "/Lotus/Powersuits/Brysko/Brysko",
+        "canonical": "Brysko",
+        "displayName": "Brysko",
+        "isPrime": false,
+        "productCategory": "Suits",
+        "introducedAt": null,
+        "components": [
+          {
+            "part": "Blueprint",
+            "officialUniqueName": "/Lotus/Types/Recipes/WarframeRecipes/Brysko/BryskoBlueprint"
+          },
+          {
+            "part": "Neuroptics",
+            "officialUniqueName": "/Lotus/Types/Recipes/WarframeRecipes/Brysko/BryskoHelmetBlueprint"
+          },
+          {
+            "part": "Chassis",
+            "officialUniqueName": "/Lotus/Types/Recipes/WarframeRecipes/Brysko/BryskoChassisBlueprint"
+          },
+          {
+            "part": "Systems",
+            "officialUniqueName": "/Lotus/Types/Recipes/WarframeRecipes/Brysko/BryskoSystemsBlueprint"
+          }
+        ],
+        "routing": {
+          "componentCategory": "frame-bounty",
+          "blueprintCategory": "mixed-missions",
+          "blueprintSource": "reviewed-update-45-tau",
+          "blueprintVariables": {
+            "sourceText": "总图：燃城（FORNAX）赏金按档位概率获得"
+          },
+          "requirements": {
+            "type": "none"
+          },
+          "componentVariables": {
+            "hubs": [
+              {
+                "locationId": "acquisition-source.fornax-bounty"
+              }
+            ],
+            "bountyName": "燃城（FORNAX）赏金",
+            "presentation": {
+              "layout": "component-route-cards",
+              "introText": [
+                "全套：完成燃城（FORNAX）赏金任务按档位概率获得部件蓝图与部件",
+                "部件制作材料见下方配方"
+              ]
+            },
+            "sourceText": "部件：完成燃城（FORNAX）赏金按档位概率获得部件蓝图与部件"
+          },
+          "methods": [
+            {
+              "type": "reward-or-drop",
+              "sourceKind": "mission-reward",
+              "sourceEntityId": "planet.fornax",
+              "sourceCanonical": "Fornax Bounty",
+              "sourceDisplayName": "燃城赏金",
+              "quantity": 1,
+              "reviewStatus": "approved",
+              "provenance": {
+                "source": "user-provided",
+                "pageTitle": "Update 45: Tau"
+              }
+            }
+          ]
+        }
+      },
+      "manual": {
+        "recipes": [
+          {
+            "part": "Blueprint",
+            "credits": 25000,
+            "buildTimeSeconds": 259200,
+            "outputQuantity": 1,
+            "ingredients": [
+              {
+                "uniqueName": "/Lotus/Types/Recipes/WarframeRecipes/Brysko/BryskoHelmetComponent",
+                "quantity": 1,
+                "displayName": "头部蓝图",
+                "canonical": "",
+                "parentCanonical": "Brysko",
+                "part": "",
+                "stableEntityId": "",
+                "assetRole": "resource-inventory-icon"
+              },
+              {
+                "uniqueName": "/Lotus/Types/Recipes/WarframeRecipes/Brysko/BryskoChassisComponent",
+                "quantity": 1,
+                "displayName": "机体蓝图",
+                "canonical": "",
+                "parentCanonical": "Brysko",
+                "part": "",
+                "stableEntityId": "",
+                "assetRole": "resource-inventory-icon"
+              },
+              {
+                "uniqueName": "/Lotus/Types/Recipes/WarframeRecipes/Brysko/BryskoSystemsComponent",
+                "quantity": 1,
+                "displayName": "系统蓝图",
+                "canonical": "",
+                "parentCanonical": "Brysko",
+                "part": "",
+                "stableEntityId": "",
+                "assetRole": "resource-inventory-icon"
+              },
+              {
+                "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceChimericDistillate",
+                "quantity": 10,
+                "displayName": "嵌合蒸馏液",
+                "canonical": "",
+                "parentCanonical": "Brysko",
+                "part": "",
+                "stableEntityId": "",
+                "assetRole": "resource-inventory-icon"
+              }
+            ]
+          },
+          {
+            "part": "Neuroptics",
+            "credits": 15000,
+            "buildTimeSeconds": 43200,
+            "outputQuantity": 1,
+            "ingredients": [
+              {
+                "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceSentientVitalizer",
+                "quantity": 1010,
+                "displayName": "Sentient 活化剂",
+                "canonical": "",
+                "parentCanonical": "Brysko",
+                "part": "",
+                "stableEntityId": "",
+                "assetRole": "resource-inventory-icon"
+              },
+              {
+                "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceLastbloomSignet",
+                "quantity": 150,
+                "displayName": "终绽图章",
+                "canonical": "",
+                "parentCanonical": "Brysko",
+                "part": "",
+                "stableEntityId": "",
+                "assetRole": "resource-inventory-icon"
+              },
+              {
+                "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceUniversalAmniotika",
+                "quantity": 50,
+                "displayName": "通用羊水",
+                "canonical": "",
+                "parentCanonical": "Brysko",
+                "part": "",
+                "stableEntityId": "",
+                "assetRole": "resource-inventory-icon"
+              },
+              {
+                "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHiveDrownedCore",
+                "quantity": 250,
+                "displayName": "巢溺核心",
+                "canonical": "",
+                "parentCanonical": "Brysko",
+                "part": "",
+                "stableEntityId": "",
+                "assetRole": "resource-inventory-icon"
+              }
+            ]
+          },
+          {
+            "part": "Chassis",
+            "credits": 15000,
+            "buildTimeSeconds": 43200,
+            "outputQuantity": 1,
+            "ingredients": [
+              {
+                "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHydraulysticFluid",
+                "quantity": 80,
+                "displayName": "液压流体",
+                "canonical": "",
+                "parentCanonical": "Brysko",
+                "part": "",
+                "stableEntityId": "",
+                "assetRole": "resource-inventory-icon"
+              },
+              {
+                "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceLastbloomSignet",
+                "quantity": 40,
+                "displayName": "终绽图章",
+                "canonical": "",
+                "parentCanonical": "Brysko",
+                "part": "",
+                "stableEntityId": "",
+                "assetRole": "resource-inventory-icon"
+              },
+              {
+                "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHiveDrownedCore",
+                "quantity": 150,
+                "displayName": "巢溺核心",
+                "canonical": "",
+                "parentCanonical": "Brysko",
+                "part": "",
+                "stableEntityId": "",
+                "assetRole": "resource-inventory-icon"
+              },
+              {
+                "uniqueName": "/Lotus/Types/Gameplay/TauPerita/Resources/TauPeritaResourceUncommon",
+                "quantity": 80,
+                "displayName": "提纯拉沙利",
+                "canonical": "",
+                "parentCanonical": "Brysko",
+                "part": "",
+                "stableEntityId": "",
+                "assetRole": "resource-inventory-icon"
+              }
+            ]
+          },
+          {
+            "part": "Systems",
+            "credits": 15000,
+            "buildTimeSeconds": 43200,
+            "outputQuantity": 1,
+            "ingredients": [
+              {
+                "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceSentientVitalizer",
+                "quantity": 300,
+                "displayName": "Sentient 活化剂",
+                "canonical": "",
+                "parentCanonical": "Brysko",
+                "part": "",
+                "stableEntityId": "",
+                "assetRole": "resource-inventory-icon"
+              },
+              {
+                "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceUniversalAmniotika",
+                "quantity": 120,
+                "displayName": "通用羊水",
+                "canonical": "",
+                "parentCanonical": "Brysko",
+                "part": "",
+                "stableEntityId": "",
+                "assetRole": "resource-inventory-icon"
+              },
+              {
+                "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHiveDrownedCore",
+                "quantity": 200,
+                "displayName": "巢溺核心",
+                "canonical": "",
+                "parentCanonical": "Brysko",
+                "part": "",
+                "stableEntityId": "",
+                "assetRole": "resource-inventory-icon"
+              },
+              {
+                "uniqueName": "/Lotus/Types/Gameplay/TauPerita/Resources/TauPeritaResourceUncommon",
+                "quantity": 80,
+                "displayName": "提纯拉沙利",
+                "canonical": "",
+                "parentCanonical": "Brysko",
+                "part": "",
+                "stableEntityId": "",
+                "assetRole": "resource-inventory-icon"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "sources": [
+      {
+        "url": "https://browse.wf/warframe-public-export-plus/ExportWarframes.json",
+        "label": "Warframe Public Export - Suits"
+      }
+    ],
+    "gameVersion": "current",
+    "updatedAt": "2026-12-10",
+    "reviewStatus": "approved",
+    "reviewedBy": [
+      "official-sync"
+    ],
+    "tags": [
+      "acquisition",
+      "warframe",
+      "official-generated"
+    ],
+    "summary": "Brysko 的官方战甲身份、熔城赏金来源与部件配方",
+    "recipes": [
+      {
+        "part": "Blueprint",
+        "credits": 25000,
+        "buildTimeSeconds": 259200,
+        "outputQuantity": 1,
+        "ingredients": [
+          {
+            "uniqueName": "/Lotus/Types/Recipes/WarframeRecipes/Brysko/BryskoHelmetComponent",
+            "quantity": 1,
+            "displayName": "头部蓝图",
+            "canonical": "",
+            "parentCanonical": "Brysko",
+            "part": "",
+            "stableEntityId": "",
+            "assetRole": "resource-inventory-icon"
+          },
+          {
+            "uniqueName": "/Lotus/Types/Recipes/WarframeRecipes/Brysko/BryskoChassisComponent",
+            "quantity": 1,
+            "displayName": "机体蓝图",
+            "canonical": "",
+            "parentCanonical": "Brysko",
+            "part": "",
+            "stableEntityId": "",
+            "assetRole": "resource-inventory-icon"
+          },
+          {
+            "uniqueName": "/Lotus/Types/Recipes/WarframeRecipes/Brysko/BryskoSystemsComponent",
+            "quantity": 1,
+            "displayName": "系统蓝图",
+            "canonical": "",
+            "parentCanonical": "Brysko",
+            "part": "",
+            "stableEntityId": "",
+            "assetRole": "resource-inventory-icon"
+          },
+          {
+            "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceChimericDistillate",
+            "quantity": 10,
+            "displayName": "嵌合蒸馏液",
+            "canonical": "",
+            "parentCanonical": "Brysko",
+            "part": "",
+            "stableEntityId": "",
+            "assetRole": "resource-inventory-icon"
+          }
+        ]
+      },
+      {
+        "part": "Neuroptics",
+        "credits": 15000,
+        "buildTimeSeconds": 43200,
+        "outputQuantity": 1,
+        "ingredients": [
+          {
+            "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceSentientVitalizer",
+            "quantity": 1010,
+            "displayName": "Sentient 活化剂",
+            "canonical": "",
+            "parentCanonical": "Brysko",
+            "part": "",
+            "stableEntityId": "",
+            "assetRole": "resource-inventory-icon"
+          },
+          {
+            "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceLastbloomSignet",
+            "quantity": 150,
+            "displayName": "终绽图章",
+            "canonical": "",
+            "parentCanonical": "Brysko",
+            "part": "",
+            "stableEntityId": "",
+            "assetRole": "resource-inventory-icon"
+          },
+          {
+            "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceUniversalAmniotika",
+            "quantity": 50,
+            "displayName": "通用羊水",
+            "canonical": "",
+            "parentCanonical": "Brysko",
+            "part": "",
+            "stableEntityId": "",
+            "assetRole": "resource-inventory-icon"
+          },
+          {
+            "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHiveDrownedCore",
+            "quantity": 250,
+            "displayName": "巢溺核心",
+            "canonical": "",
+            "parentCanonical": "Brysko",
+            "part": "",
+            "stableEntityId": "",
+            "assetRole": "resource-inventory-icon"
+          }
+        ]
+      },
+      {
+        "part": "Chassis",
+        "credits": 15000,
+        "buildTimeSeconds": 43200,
+        "outputQuantity": 1,
+        "ingredients": [
+          {
+            "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHydraulysticFluid",
+            "quantity": 80,
+            "displayName": "液压流体",
+            "canonical": "",
+            "parentCanonical": "Brysko",
+            "part": "",
+            "stableEntityId": "",
+            "assetRole": "resource-inventory-icon"
+          },
+          {
+            "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceLastbloomSignet",
+            "quantity": 40,
+            "displayName": "终绽图章",
+            "canonical": "",
+            "parentCanonical": "Brysko",
+            "part": "",
+            "stableEntityId": "",
+            "assetRole": "resource-inventory-icon"
+          },
+          {
+            "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHiveDrownedCore",
+            "quantity": 150,
+            "displayName": "巢溺核心",
+            "canonical": "",
+            "parentCanonical": "Brysko",
+            "part": "",
+            "stableEntityId": "",
+            "assetRole": "resource-inventory-icon"
+          },
+          {
+            "uniqueName": "/Lotus/Types/Gameplay/TauPerita/Resources/TauPeritaResourceUncommon",
+            "quantity": 80,
+            "displayName": "提纯拉沙利",
+            "canonical": "",
+            "parentCanonical": "Brysko",
+            "part": "",
+            "stableEntityId": "",
+            "assetRole": "resource-inventory-icon"
+          }
+        ]
+      },
+      {
+        "part": "Systems",
+        "credits": 15000,
+        "buildTimeSeconds": 43200,
+        "outputQuantity": 1,
+        "ingredients": [
+          {
+            "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceSentientVitalizer",
+            "quantity": 300,
+            "displayName": "Sentient 活化剂",
+            "canonical": "",
+            "parentCanonical": "Brysko",
+            "part": "",
+            "stableEntityId": "",
+            "assetRole": "resource-inventory-icon"
+          },
+          {
+            "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceUniversalAmniotika",
+            "quantity": 120,
+            "displayName": "通用羊水",
+            "canonical": "",
+            "parentCanonical": "Brysko",
+            "part": "",
+            "stableEntityId": "",
+            "assetRole": "resource-inventory-icon"
+          },
+          {
+            "uniqueName": "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceHiveDrownedCore",
+            "quantity": 200,
+            "displayName": "巢溺核心",
+            "canonical": "",
+            "parentCanonical": "Brysko",
+            "part": "",
+            "stableEntityId": "",
+            "assetRole": "resource-inventory-icon"
+          },
+          {
+            "uniqueName": "/Lotus/Types/Gameplay/TauPerita/Resources/TauPeritaResourceUncommon",
+            "quantity": 80,
+            "displayName": "提纯拉沙利",
+            "canonical": "",
+            "parentCanonical": "Brysko",
+            "part": "",
+            "stableEntityId": "",
+            "assetRole": "resource-inventory-icon"
+          }
+        ]
+      }
+    ]
+  }
+]

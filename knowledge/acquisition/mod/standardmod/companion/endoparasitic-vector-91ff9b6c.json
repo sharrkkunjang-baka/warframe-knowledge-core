@@ -24,8 +24,7 @@
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/CreaturePets/CreaturePrecepts/InfestedPredatorSpitParasitePrecept",
     "maxRank": 3,
     "effectDetails": [
-      "锁定 {effects.0-displayname}内的1名敌人 随后减速该敌人与周围 {effects.1-displayname}内的其它敌人",
-      "并每秒造成 {effects.3} {effects.2-displayname}"
+      "将内寄生虫传至 30 米内的一名敌人。触须会从其中生成，缠住 10 米范围内敌人，敌人离寄生虫越远则速度越慢，并且在 5 秒内，以每秒 20 病毒伤害的频率造成伤害。"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -48,7 +47,7 @@
       }
     ],
     "gameVersion": "warframe-items@1.1269.87",
-    "updatedAt": "2026-07-26",
+    "updatedAt": "2026-12-09",
     "reviewStatus": "draft",
     "reviewedBy": [],
     "tags": [
@@ -278,6 +277,13 @@
         "displayName": "{病毒伤害图标}伤害",
         "value": 20,
         "unit": "点"
+      },
+      {
+        "stat": "target-count",
+        "displayName": "目标数量",
+        "value": 1,
+        "unit": "",
+        "mode": "none"
       }
     ]
   }

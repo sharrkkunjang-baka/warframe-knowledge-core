@@ -14,7 +14,7 @@
   },
   "description": {
     "canonical": "The Dakra Prime is a Tenno forged weapon, crafted during the time of the Orokin. It is renowned for speed, power and the ability to hit multiple targets.",
-    "display": "达克拉 Prime 是一把由 Tenno 锻造的武器，在奥罗金时代被制作出来，并且以其速度，威力跟多目标打击的能力著名 ",
+    "display": "达克拉 Prime 是一把由 Tenno 锻造的武器，在奥罗金时代被制作出来，并且以其速度，威力跟多目标打击的能力著名。",
     "localizationStatus": "official-zh"
   },
   "classification": {
@@ -52,8 +52,79 @@
     ],
     "prime": {
       "kind": "prime-relic",
-      "status": "已入库",
-      "methods": []
+      "status": "当前出库",
+      "methods": [
+        {
+          "type": "relic-reward",
+          "scope": "blueprint",
+          "partRefs": [
+            "/Lotus/Types/Recipes/Weapons/PrimeCronusLongSwordBlueprint"
+          ],
+          "relicCanonical": "Lith N27",
+          "active": true,
+          "resurgence": false,
+          "chance": 0.11,
+          "rarity": "Uncommon",
+          "variables": {},
+          "requirements": {
+            "type": "none"
+          },
+          "reviewStatus": "approved",
+          "provenance": {
+            "source": "DE Official Drop Tables",
+            "section": "Relics"
+          },
+          "category": "prime-relic"
+        },
+        {
+          "type": "relic-reward",
+          "scope": "component",
+          "partRefs": [
+            "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeCronusLongSwordBlade"
+          ],
+          "relicCanonical": "Neo D11",
+          "active": true,
+          "resurgence": false,
+          "chance": 0.02,
+          "rarity": "Rare",
+          "variables": {
+            "partName": "达克拉 Prime 刀刃"
+          },
+          "requirements": {
+            "type": "none"
+          },
+          "reviewStatus": "approved",
+          "provenance": {
+            "source": "DE Official Drop Tables",
+            "section": "Relics"
+          },
+          "category": "prime-relic"
+        },
+        {
+          "type": "relic-reward",
+          "scope": "component",
+          "partRefs": [
+            "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeCronusLongSwordHandle"
+          ],
+          "relicCanonical": "Meso V19",
+          "active": true,
+          "resurgence": false,
+          "chance": 0.25329999999999997,
+          "rarity": "Common",
+          "variables": {
+            "partName": "达克拉 Prime 握柄"
+          },
+          "requirements": {
+            "type": "none"
+          },
+          "reviewStatus": "approved",
+          "provenance": {
+            "source": "DE Official Drop Tables",
+            "section": "Relics"
+          },
+          "category": "prime-relic"
+        }
+      ]
     },
     "routes": [
       {
@@ -100,6 +171,28 @@
             ],
             "relicCanonical": "Lith M1",
             "active": false,
+            "resurgence": false,
+            "chance": 0.11,
+            "rarity": "Uncommon",
+            "variables": {},
+            "requirements": {
+              "type": "none"
+            },
+            "reviewStatus": "approved",
+            "provenance": {
+              "source": "DE Official Drop Tables",
+              "section": "Relics"
+            },
+            "category": "prime-relic"
+          },
+          {
+            "type": "relic-reward",
+            "scope": "blueprint",
+            "partRefs": [
+              "/Lotus/Types/Recipes/Weapons/PrimeCronusLongSwordBlueprint"
+            ],
+            "relicCanonical": "Lith N27",
+            "active": true,
             "resurgence": false,
             "chance": 0.11,
             "rarity": "Uncommon",
@@ -269,6 +362,30 @@
               "section": "Relics"
             },
             "category": "prime-relic"
+          },
+          {
+            "type": "relic-reward",
+            "scope": "component",
+            "partRefs": [
+              "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeCronusLongSwordBlade"
+            ],
+            "relicCanonical": "Neo D11",
+            "active": true,
+            "resurgence": false,
+            "chance": 0.02,
+            "rarity": "Rare",
+            "variables": {
+              "partName": "达克拉 Prime 刀刃"
+            },
+            "requirements": {
+              "type": "none"
+            },
+            "reviewStatus": "approved",
+            "provenance": {
+              "source": "DE Official Drop Tables",
+              "section": "Relics"
+            },
+            "category": "prime-relic"
           }
         ],
         "status": "complete"
@@ -388,6 +505,30 @@
             "partRefs": [
               "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeCronusLongSwordHandle"
             ],
+            "relicCanonical": "Meso V19",
+            "active": true,
+            "resurgence": false,
+            "chance": 0.25329999999999997,
+            "rarity": "Common",
+            "variables": {
+              "partName": "达克拉 Prime 握柄"
+            },
+            "requirements": {
+              "type": "none"
+            },
+            "reviewStatus": "approved",
+            "provenance": {
+              "source": "DE Official Drop Tables",
+              "section": "Relics"
+            },
+            "category": "prime-relic"
+          },
+          {
+            "type": "relic-reward",
+            "scope": "component",
+            "partRefs": [
+              "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeCronusLongSwordHandle"
+            ],
             "relicCanonical": "Neo N9",
             "active": false,
             "resurgence": false,
@@ -476,7 +617,7 @@
         {
           "uniqueName": "/Lotus/Types/Items/MiscItems/OrokinCell",
           "canonical": "Orokin Cell",
-          "displayName": "奥罗金电池",
+          "displayName": "Orokin 电池",
           "languageKey": null,
           "localizationStatus": "official-zh",
           "quantity": 15
@@ -490,7 +631,7 @@
   ],
   "prerequisites": [],
   "methodRefs": [],
-  "summary": "达克拉 Prime 是一把由 Tenno 锻造的武器，在奥罗金时代被制作出来，并且以其速度，威力跟多目标打击的能力著名 ",
+  "summary": "达克拉 Prime 是一把由 Tenno 锻造的武器，在奥罗金时代被制作出来，并且以其速度，威力跟多目标打击的能力著名。",
   "sources": [
     {
       "url": "https://browse.wf/warframe-public-export-plus/ExportWeapons.json",
@@ -506,7 +647,7 @@
     }
   ],
   "gameVersion": "current",
-  "updatedAt": "2026-07-28",
+  "updatedAt": "2026-12-09",
   "reviewStatus": "approved",
   "reviewedBy": [
     "official-evidence-closure"

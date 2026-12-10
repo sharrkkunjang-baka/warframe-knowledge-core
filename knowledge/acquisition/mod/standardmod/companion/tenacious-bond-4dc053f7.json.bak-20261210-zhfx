@@ -1,0 +1,3551 @@
+[
+  {
+    "id": "knowledge.acquisition.mod.tenacious-bond-4dc053f7",
+    "kind": "knowledge",
+    "module": "acquisition",
+    "title": "坚韧连结",
+    "subject": {
+      "canonical": "Tenacious Bond",
+      "displayName": "坚韧连结",
+      "category": "mod",
+      "categoryRefs": [
+        "companionmod",
+        "standardmod",
+        "bondmod",
+        "revivemod",
+        "criticaldamagemod",
+        "criticalchancemod"
+      ]
+    },
+    "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/VoidBond/TenaciousPartner",
+    "maxRank": 5,
+    "effectDetails": [
+      "同伴武器暴率超过 {effects.1-displayname}时：{effects.2}",
+      "爆头击杀 {effects.0} 不包括弱点击杀"
+    ],
+    "rarity": "Rare",
+    "polarity": "vazarin",
+    "tradable": true,
+    "prerequisites": [],
+    "tips": [],
+    "tipKeywords": [
+      "本质机制",
+      "具体计算公式",
+      "加成层级",
+      "与同类效果的叠加方式",
+      "适用限制"
+    ],
+    "methodRefs": [],
+    "acquisitionStatus": "complete",
+    "sources": [
+      {
+        "url": "https://wiki.warframe.com/w/Tenacious_Bond",
+        "label": "Warframe Wiki - Tenacious Bond"
+      }
+    ],
+    "gameVersion": "warframe-items@1.1269.87",
+    "updatedAt": "2026-12-09",
+    "reviewStatus": "draft",
+    "reviewedBy": [],
+    "tags": [
+      "acquisition",
+      "mod",
+      "standard-mod",
+      "companion-mod"
+    ],
+    "generator": {
+      "name": "sync-mods",
+      "version": 4
+    },
+    "modAcquisition": {
+      "generated": {
+        "identity": {
+          "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/VoidBond/TenaciousPartner",
+          "canonical": "Tenacious Bond",
+          "displayName": "坚韧连结",
+          "maxRank": 5,
+          "variant": "standard",
+          "typeFolder": "companion"
+        },
+        "wiki": {
+          "wiki": {
+            "pageTitle": "Tenacious Bond",
+            "pageId": 1581005,
+            "revisionId": 2777022,
+            "pageTimestamp": "2026-05-16T06:55:01Z",
+            "compiledAt": "2026-07-26T11:07:23.424Z",
+            "sourceDatabase": {
+              "sha256": "3146B0E72AF648442064198BBDE9EB275A0601F087CFF66E8C4798A6CE183F35",
+              "size": 2337439744
+            }
+          },
+          "methods": [
+            {
+              "type": "vendor-or-syndicate-exchange",
+              "pattern": {},
+              "sourceEntityId": "npc.the-business",
+              "locationId": "hub.fortuna",
+              "requirements": {
+                "type": "standing",
+                "npcId": "npc.the-business",
+                "locationId": "hub.fortuna",
+                "rank": 3,
+                "rankName": "实践者"
+              },
+              "standing": 20000,
+              "requirementsEvidence": [],
+              "chance": null,
+              "quantity": 1,
+              "availability": "guaranteed-when-requirements-met",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Tenacious Bond",
+                "pageId": 1581005,
+                "revisionId": 2777022,
+                "section": "Acquisition",
+                "excerpt": "The mod can be bought from The Business for 20,000 Standing 20,000 after reaching Rank 3 - Doer with Solaris United ."
+              }
+            }
+          ],
+          "evidence": [
+            {
+              "type": "acquisition-prose",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Tenacious Bond",
+                "pageId": 1581005,
+                "revisionId": 2777022,
+                "section": "Acquisition",
+                "excerpt": "The mod can be bought from The Business for 20,000 Standing 20,000 after reaching Rank 3 - Doer with Solaris United ."
+              }
+            }
+          ],
+          "mechanicsEvidence": {
+            "status": "draft",
+            "notes": [
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "Despite the mod's description reading \"over 50%\", the buff will still be applied when the companion's crit chance is at 50% . In other words, the companion's crit chance needs to be ≥ 50%."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "Does not affect Amp damage."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "Critical damage multiplier is a flat final and follows the formula 1 + (tier * (crit multi - 1 + final)) where the first tier is yellow (eg. skana multi is 1.5x which is brought to 2.7x (2.7x on yellow, 4.4x on orange, 6.1x on red and so on) the impact lessens depending on modded critical multiplier)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "The Robotic Weapons that can satisfy the critical chance requirements without Riven Mods are:"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "Prime Laser Rifle , Vulcax and Vulklok with Point Strike , Laser Rifle with Critical Delay ."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "Burst Laser Prime and Prisma Burst Laser with Primed Pistol Gambit or Creeping Bullseye ."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "The Beast Companions that can satisfy the critical chance requirements are:"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "All Kavats and Vulpaphylas with Bite ."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "Huras Kubrow and Chesa Kubrow with Bite ."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "The requirement can be satisfied by other Kubrows and Predasites using Hunter Synergy and a primary weapon with sufficient critical chance, depending on the breed."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Name |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Type |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Slot |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Crit Chance |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Required Bonus % |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Riven Disposition"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "Last updated: Update 37.0 (2024-10-02)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Artax |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Rifle |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Robotic |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 2% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 2,400% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| ●●●○○ (1.00x)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Burst Laser |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Pistol |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Robotic |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 15% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 233.33% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| ●●●●● (1.45x)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Burst Laser Prime |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Pistol |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Robotic |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 20% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 150% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| ●●●●● (1.45x)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Cryotra |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Rifle |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Robotic |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 10% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 400% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| ●●●○○ (1.00x)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Deconstructor |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Melee |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Robotic |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 0% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| N/A |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| ●●●●○ (1.25x)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Deconstructor Prime |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Melee |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Robotic |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 0% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| N/A |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| ●●●●○ (1.25x)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Deth Machine Rifle |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Rifle |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Robotic |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 5% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 900% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| ●●●●● (1.46x)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Deth Machine Rifle Prime |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Rifle |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Robotic |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 10% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 400% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| ●●●●● (1.46x)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Helstrum |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Rifle |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Robotic |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 5% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 900% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| ●●●○○ (1.00x)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Laser Rifle |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Rifle |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Robotic |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 17% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 194.12% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| ●●●●○ (1.21x)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Multron |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Rifle |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Robotic |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 15% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 233.33% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| ●●●○○ (1.00x)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Prime Laser Rifle |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Rifle |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Robotic |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 20% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 150% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| ●●●●○ (1.21x)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Prisma Burst Laser |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Pistol |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Robotic |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 18% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 177.78% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| ●●●●● (1.45x)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Stinger |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Rifle |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Robotic |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 2.5% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 1,900% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| ●●●●● (1.31x)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Sweeper |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Shotgun |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Robotic |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 10% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 400% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| ●●●○○ (1.00x)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Sweeper Prime |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Shotgun |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Robotic |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 10% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 400% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| ●●●○○ (1.00x)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Tazicor |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Rifle |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Robotic |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 5% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 900% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| ●●●○○ (1.00x)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Verglas |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Rifle |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Robotic |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 8% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 525% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| ●●●●○ (1.30x)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Verglas Prime |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Rifle |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Robotic |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 14% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 257.14% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| ●●●●○ (1.30x)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Vulcax |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Rifle |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Robotic |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 20% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 150% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| ●●●○○ (1.00x)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Vulklok |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Rifle |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Robotic |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 35% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 42.86% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| ●●●●○ (1.25x)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Akaten |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Melee |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Hound |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 10% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 400% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| ●●●○○ (1.00x)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Batoten |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Melee |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Hound |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 10% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 400% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| ●●●○○ (1.00x)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Lacerten |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Melee |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Hound |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 10% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 400% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| ●●●○○ (1.00x)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Adarza Claws |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Melee |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Beast |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 30% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 66.67% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| ××××× (0.00x)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Chesa Claws |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Melee |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Beast |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 15% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 233.33% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| ××××× (0.00x)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Crescent Claws |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Melee |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Beast |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 22.5% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 122.22% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| ××××× (0.00x)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Helminth Claws |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Melee |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Beast |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 7.5% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 566.67% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| ××××× (0.00x)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Huras Claws |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Melee |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Beast |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 20% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 150% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| ××××× (0.00x)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Medjay Claws |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Melee |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Beast |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 10% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 400% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| ××××× (0.00x)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Panzer Claws |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Melee |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Beast |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 25% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 100% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| ××××× (0.00x)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Pharaoh Claws |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Melee |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Beast |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 7.5% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 566.67% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| ××××× (0.00x)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Raksa Claws |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Melee |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Beast |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 7.5% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 566.67% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| ××××× (0.00x)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Sahasa Claws |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Melee |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Beast |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 10% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 400% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| ××××× (0.00x)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Sly Claws |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Melee |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Beast |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 20% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 150% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| ××××× (0.00x)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Smeeta Claws |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Melee |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Beast |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 20% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 150% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| ××××× (0.00x)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Sunika Claws |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Melee |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Beast |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 7.5% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 566.67% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| ××××× (0.00x)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Vasca Claws |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Melee |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Beast |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 15% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 233.33% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| ××××× (0.00x)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Venari Claws |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Melee |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Beast |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 20% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 150% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| ××××× (0.00x)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Venari Prime Claws |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Melee |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Beast |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 20% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 150% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| ××××× (0.00x)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Vizier Claws |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Melee |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| Beast |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 5% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| 900% |"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "| ××××× (0.00x)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Tenacious Bond",
+                  "pageId": 1581005,
+                  "revisionId": 2777022,
+                  "section": "Notes",
+                  "excerpt": "|"
+                }
+              }
+            ],
+            "usage": []
+          },
+          "unresolvedEntities": [],
+          "status": "complete"
+        },
+        "officialDrops": [
+          {
+            "type": "vendor-or-syndicate-exchange",
+            "sourceEntityId": "npc.the-business",
+            "locationId": "hub.fortuna",
+            "availability": "guaranteed-when-requirements-met",
+            "quantity": 1,
+            "rarity": "Common",
+            "requirements": {
+              "type": "standing",
+              "npcId": "npc.the-business",
+              "locationId": "hub.fortuna",
+              "rank": 2,
+              "rankName": "实践者"
+            },
+            "reviewStatus": "approved",
+            "provenance": {
+              "source": "warframe-items",
+              "input": "Mods.json",
+              "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/VoidBond/TenaciousPartner",
+              "rawChance": 1,
+              "sourceCanonical": "Solaris United (The Business), Doer",
+              "note": "上游 chance=1 表示满足声望条件后可兑换，不是随机掉落。"
+            }
+          }
+        ]
+      },
+      "manual": {
+        "methods": [],
+        "methodRefs": [],
+        "overrides": {},
+        "reviewStatus": "draft",
+        "reviewedBy": []
+      }
+    },
+    "effectDetailsEn": [
+      "Headshot kills reduce Companion Recovery timer by 3s. If the Companion’s Critical Chance is over 50% then you gain +1.2x Final Critical Damage Multiplier."
+    ],
+    "effects": [
+      {
+        "stat": "revive-time",
+        "displayName": "同伴恢复时间",
+        "value": 3,
+        "unit": "秒",
+        "mode": "remove"
+      },
+      {
+        "stat": "critical-chance-required",
+        "displayName": "所需暴率",
+        "value": 50,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "great-critical-damage",
+        "displayName": "最终暴伤",
+        "value": 1.2,
+        "unit": "×",
+        "mode": "add"
+      }
+    ]
+  }
+]

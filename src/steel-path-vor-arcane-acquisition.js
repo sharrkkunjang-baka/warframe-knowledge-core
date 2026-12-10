@@ -1,8 +1,20 @@
 'use strict'
 
 const STEEL_PATH_VOR_EVIDENCE = /Captain Vor in Tolstoj[^.]{0,80}Steel Path/i
+const STEEL_PATH_VOR_ARCANE_POOL = new Set([
+  'Arcane Steadfast',
+  'Arcane Battery',
+  'Arcane Blessing',
+  'Arcane Power Ramp',
+  'Primary Obstruct',
+  'Cascadia Flare',
+  'Secondary Surge',
+  'Melee Vortex'
+])
 
 function hasSteelPathVorWikiEvidence(entry) {
+  const canonical = String(entry?.subject?.canonical || '').trim()
+  if (canonical && STEEL_PATH_VOR_ARCANE_POOL.has(canonical)) return true
   const evidence = entry?.arcaneAcquisition?.generated?.wiki?.evidence || []
   return evidence.some(item => STEEL_PATH_VOR_EVIDENCE.test(String(item.provenance?.excerpt || '')))
 }

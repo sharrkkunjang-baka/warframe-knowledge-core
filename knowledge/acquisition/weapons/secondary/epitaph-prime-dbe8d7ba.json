@@ -14,7 +14,7 @@
   },
   "description": {
     "canonical": "Send shivers down your enemies' spines with this wrist-mounted sidearm. As the signature weapon of Sevagoth Prime, it deals additional headshot damage when wielded by him.",
-    "display": "这把腕式次要武器让你的敌人不寒而栗 作为 Sevagoth Prime 的标志性武器，由他施放时可造成额外的爆头伤害",
+    "display": "这把腕式次要武器让你的敌人不寒而栗。作为 Sevagoth Prime 的标志性武器，由他使用时可造成额外的爆头伤害。",
     "localizationStatus": "official-zh"
   },
   "classification": {
@@ -44,6 +44,14 @@
       "medium": "review-required"
     }
   },
+  "weaponTraits": [
+    {
+      "name": "速射挂异常 / 蓄力高暴击直击",
+      "summary": "点按速射发射高触发范围冲击波（必定触发冰冻，直击必定触发冲击），适合群体挂异常；蓄力射击发射高暴率高暴伤高速投射物（必定触发冲击与冰冻）；由 Sevagoth / Sevagoth Prime 装备时获得 +20% 额外爆头伤害加成。",
+      "source": "https://wiki.warframe.com/w/Epitaph_Prime",
+      "reviewStatus": "approved"
+    }
+  ],
   "acquisition": {
     "routeCategoryRefs": [
       "prime-relic",
@@ -245,6 +253,28 @@
               "section": "Relics"
             },
             "category": "prime-relic"
+          },
+          {
+            "type": "relic-reward",
+            "scope": "blueprint",
+            "partRefs": [
+              "/Lotus/Types/Recipes/Weapons/EpitaphPrimeBlueprint"
+            ],
+            "relicCanonical": "Neo H5",
+            "active": false,
+            "resurgence": false,
+            "chance": 0.25329999999999997,
+            "rarity": "Common",
+            "variables": {},
+            "requirements": {
+              "type": "none"
+            },
+            "reviewStatus": "approved",
+            "provenance": {
+              "source": "DE Official Drop Tables",
+              "section": "Relics"
+            },
+            "category": "prime-relic"
           }
         ],
         "status": "complete"
@@ -317,6 +347,30 @@
               "/Lotus/Types/Recipes/Weapons/WeaponParts/EpitaphPrimeBarrel"
             ],
             "relicCanonical": "Lith Q2",
+            "active": false,
+            "resurgence": false,
+            "chance": 0.11,
+            "rarity": "Uncommon",
+            "variables": {
+              "partName": "葬铭 Prime 枪管"
+            },
+            "requirements": {
+              "type": "none"
+            },
+            "reviewStatus": "approved",
+            "provenance": {
+              "source": "DE Official Drop Tables",
+              "section": "Relics"
+            },
+            "category": "prime-relic"
+          },
+          {
+            "type": "relic-reward",
+            "scope": "component",
+            "partRefs": [
+              "/Lotus/Types/Recipes/Weapons/WeaponParts/EpitaphPrimeBarrel"
+            ],
+            "relicCanonical": "Lith S20",
             "active": false,
             "resurgence": false,
             "chance": 0.11,
@@ -500,6 +554,30 @@
             "partRefs": [
               "/Lotus/Types/Recipes/Weapons/WeaponParts/EpitaphPrimeReceiver"
             ],
+            "relicCanonical": "Meso E8",
+            "active": false,
+            "resurgence": false,
+            "chance": 0.02,
+            "rarity": "Rare",
+            "variables": {
+              "partName": "葬铭 Prime 枪机"
+            },
+            "requirements": {
+              "type": "none"
+            },
+            "reviewStatus": "approved",
+            "provenance": {
+              "source": "DE Official Drop Tables",
+              "section": "Relics"
+            },
+            "category": "prime-relic"
+          },
+          {
+            "type": "relic-reward",
+            "scope": "component",
+            "partRefs": [
+              "/Lotus/Types/Recipes/Weapons/WeaponParts/EpitaphPrimeReceiver"
+            ],
             "relicCanonical": "Neo E4",
             "active": false,
             "resurgence": false,
@@ -588,7 +666,7 @@
         {
           "uniqueName": "/Lotus/Types/Items/MiscItems/OrokinCell",
           "canonical": "Orokin Cell",
-          "displayName": "奥罗金电池",
+          "displayName": "Orokin 电池",
           "languageKey": null,
           "localizationStatus": "official-zh",
           "quantity": 10
@@ -602,7 +680,7 @@
   ],
   "prerequisites": [],
   "methodRefs": [],
-  "summary": "这把腕式次要武器让你的敌人不寒而栗 作为 Sevagoth Prime 的标志性武器，由他施放时可造成额外的爆头伤害",
+  "summary": "这把腕式次要武器让你的敌人不寒而栗。作为 Sevagoth Prime 的标志性武器，由他使用时可造成额外的爆头伤害。",
   "sources": [
     {
       "url": "https://browse.wf/warframe-public-export-plus/ExportWeapons.json",
@@ -618,7 +696,7 @@
     }
   ],
   "gameVersion": "current",
-  "updatedAt": "2026-07-28",
+  "updatedAt": "2026-12-09",
   "reviewStatus": "approved",
   "reviewedBy": [
     "official-evidence-closure"

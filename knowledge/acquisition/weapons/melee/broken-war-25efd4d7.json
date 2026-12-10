@@ -14,7 +14,7 @@
   },
   "description": {
     "canonical": "A fragment of Stalker's War sword, a symbol of his defeat.",
-    "display": "追猎者的战争之剑的碎片，是其落败的象征 ",
+    "display": "追猎者的战争之剑的碎片，是其落败的象征。",
     "localizationStatus": "official-zh"
   },
   "classification": {
@@ -152,6 +152,31 @@
             "section": "Blueprint/Item Drops by Blueprint/Item"
           },
           "sourceEntityId": "enemy.summulyst"
+        },
+        {
+          "type": "enemy-drop",
+          "scope": "component",
+          "partRefs": [
+            "/Lotus/Types/Recipes/Weapons/WeaponParts/WarHilt"
+          ],
+          "sourceCanonical": "Dorakk",
+          "sourceDisplayName": "",
+          "sourceLocalizationStatus": "official-zh-unavailable",
+          "locationId": null,
+          "missionTypeId": null,
+          "chance": 0.005,
+          "sourceDropChance": 0.01,
+          "conditionalChance": 0.5,
+          "rotation": null,
+          "stage": null,
+          "requirements": {
+            "type": "none"
+          },
+          "reviewStatus": "review-required",
+          "provenance": {
+            "source": "DE Official Drop Tables",
+            "section": "Blueprint/Item Drops by Blueprint/Item"
+          }
         },
         {
           "type": "enemy-drop",
@@ -353,6 +378,31 @@
             "section": "Blueprint/Item Drops by Blueprint/Item"
           },
           "sourceEntityId": "enemy.summulyst"
+        },
+        {
+          "type": "enemy-drop",
+          "scope": "component",
+          "partRefs": [
+            "/Lotus/Types/Recipes/Weapons/WeaponParts/WarBlade"
+          ],
+          "sourceCanonical": "Dorakk",
+          "sourceDisplayName": "",
+          "sourceLocalizationStatus": "official-zh-unavailable",
+          "locationId": null,
+          "missionTypeId": null,
+          "chance": 0.005,
+          "sourceDropChance": 0.01,
+          "conditionalChance": 0.5,
+          "rotation": null,
+          "stage": null,
+          "requirements": {
+            "type": "none"
+          },
+          "reviewStatus": "review-required",
+          "provenance": {
+            "source": "DE Official Drop Tables",
+            "section": "Blueprint/Item Drops by Blueprint/Item"
+          }
         },
         {
           "type": "enemy-drop",
@@ -657,6 +707,31 @@
             "partRefs": [
               "/Lotus/Types/Recipes/Weapons/WeaponParts/WarHilt"
             ],
+            "sourceCanonical": "Dorakk",
+            "sourceDisplayName": "",
+            "sourceLocalizationStatus": "official-zh-unavailable",
+            "locationId": null,
+            "missionTypeId": null,
+            "chance": 0.005,
+            "sourceDropChance": 0.01,
+            "conditionalChance": 0.5,
+            "rotation": null,
+            "stage": null,
+            "requirements": {
+              "type": "none"
+            },
+            "reviewStatus": "review-required",
+            "provenance": {
+              "source": "DE Official Drop Tables",
+              "section": "Blueprint/Item Drops by Blueprint/Item"
+            }
+          },
+          {
+            "type": "enemy-drop",
+            "scope": "component",
+            "partRefs": [
+              "/Lotus/Types/Recipes/Weapons/WeaponParts/WarHilt"
+            ],
             "sourceCanonical": "Ortholyst",
             "sourceLocalizationStatus": "official-zh",
             "locationId": null,
@@ -803,7 +878,7 @@
             }
           }
         ],
-        "status": "complete"
+        "status": "review-required"
       },
       {
         "scope": "component",
@@ -867,6 +942,31 @@
               "section": "Blueprint/Item Drops by Blueprint/Item"
             },
             "sourceEntityId": "enemy.summulyst"
+          },
+          {
+            "type": "enemy-drop",
+            "scope": "component",
+            "partRefs": [
+              "/Lotus/Types/Recipes/Weapons/WeaponParts/WarBlade"
+            ],
+            "sourceCanonical": "Dorakk",
+            "sourceDisplayName": "",
+            "sourceLocalizationStatus": "official-zh-unavailable",
+            "locationId": null,
+            "missionTypeId": null,
+            "chance": 0.005,
+            "sourceDropChance": 0.01,
+            "conditionalChance": 0.5,
+            "rotation": null,
+            "stage": null,
+            "requirements": {
+              "type": "none"
+            },
+            "reviewStatus": "review-required",
+            "provenance": {
+              "source": "DE Official Drop Tables",
+              "section": "Blueprint/Item Drops by Blueprint/Item"
+            }
           },
           {
             "type": "enemy-drop",
@@ -1020,7 +1120,7 @@
             }
           }
         ],
-        "status": "complete"
+        "status": "review-required"
       },
       {
         "scope": "components",
@@ -1112,7 +1212,7 @@
   ],
   "prerequisites": [],
   "methodRefs": [],
-  "summary": "追猎者的战争之剑的碎片，是其落败的象征 ",
+  "summary": "追猎者的战争之剑的碎片，是其落败的象征。",
   "sources": [
     {
       "url": "https://browse.wf/warframe-public-export-plus/ExportWeapons.json",
@@ -1128,26 +1228,24 @@
     }
   ],
   "gameVersion": "current",
-  "updatedAt": "2026-07-28",
-  "reviewStatus": "approved",
-  "reviewedBy": [
-    "official-evidence-closure"
-  ],
-  "status": "complete",
+  "updatedAt": "2026-12-09",
+  "reviewStatus": "review",
+  "reviewedBy": [],
+  "status": "review-required",
   "coverage": {
-    "autoComplete": true,
-    "auditedComplete": true,
+    "autoComplete": false,
+    "auditedComplete": false,
     "description": true,
     "directItem": true,
     "blueprint": true,
     "components": [
       {
         "partRef": "/Lotus/Types/Recipes/Weapons/WeaponParts/WarHilt",
-        "complete": true
+        "complete": false
       },
       {
         "partRef": "/Lotus/Types/Recipes/Weapons/WeaponParts/WarBlade",
-        "complete": true
+        "complete": false
       }
     ],
     "crafting": true

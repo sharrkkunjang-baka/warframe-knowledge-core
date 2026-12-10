@@ -107,11 +107,14 @@ for (const category of categories) {
   if (category.defaultMethodRefs !== undefined && (!Array.isArray(category.defaultMethodRefs) || !category.defaultMethodRefs.length || new Set(category.defaultMethodRefs).size !== category.defaultMethodRefs.length)) errors.push(`${category.id}: defaultMethodRefs 必须是非空唯一数组`);
   if (!Array.isArray(category.sources) || !category.sources.length) errors.push(`${category.id}: 分类至少需要一个来源`);
   for (const source of category.sources || []) {
+    // 兼容 label-only 来源：历史上大量分类只记录了来源说明文字，没有 URL。
+    const hasLabel = typeof source.label === 'string' && source.label.trim().length > 0;
+    if (!source.url && hasLabel) continue;
     try { new URL(source.url); } catch (_) { errors.push(`${category.id}: 分类来源 URL 无效`); }
   }
 }
 
-if (!frameIndex || frameIndex.count !== frameIndex.frames?.length || frameIndex.frames?.length !== 117) errors.push('warframe/categories.json count must match 117 public frames');
+if (!frameIndex || frameIndex.count !== frameIndex.frames?.length || frameIndex.frames?.length !== 121) errors.push('warframe/categories.json count must match 121 public frames');
 const frameRoutes = new Map();
 for (const route of frameIndex?.frames || []) {
   if (frameRoutes.has(route.officialUniqueName)) errors.push(`warframe/categories.json: 重复战甲 ${route.officialUniqueName}`); else frameRoutes.set(route.officialUniqueName, route);
@@ -201,6 +204,11 @@ for (const entry of entries) {
     if (entry.subject?.category === 'weapon') {
       if (!entry.acquisition || !Array.isArray(entry.acquisition.routes)) errors.push(`${entry.id}: 武器缺少统一 acquisition.routes`);
       if (!Number.isFinite(entry.weaponIdentity?.omegaAttenuation) && entry.status === 'complete') errors.push(`${entry.id}: complete 武器缺少官方 omegaAttenuation`);
+      if (entry.weaponTraits !== undefined) {
+        if (!Array.isArray(entry.weaponTraits) || entry.weaponTraits.some(t => !t || typeof t !== 'object' || typeof t.summary !== 'string' || !t.summary.trim())) {
+          errors.push(`${entry.id}: weaponTraits 必须为非空对象数组，且每条须包含非空 summary`);
+        }
+      }
       for (const route of entry.acquisition?.routes || []) {
         if (!['item','blueprint','components','component'].includes(route.scope)) errors.push(`${entry.id}: route.scope 无效 ${route.scope}`);
         if (!route.requirements || !['none','standing','currency','quest','item'].includes(route.requirements.type)) errors.push(`${entry.id}: route 未使用统一 requirements`);

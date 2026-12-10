@@ -2,6 +2,9 @@
 
 const path = require('path');
 const fs = require('fs');
+// 赋能交易税只由稀有度决定：普通 2,000 / 罕见 4,000 / 稀有 8,000 / 传说 100,000。
+// 来源：generated/arcane-market-metadata.json 里 173 条赋能的 (rarity → tradingTax) 一一对应。
+const ARCANE_TRADING_TAX_BY_RARITY = Object.freeze({ common: 2000, uncommon: 4000, rare: 8000, legendary: 100000 });
 const { loadData } = require('./loader');
 const { CAMBION_CYCLE_TERMS } = require('./cambion-cycles');
 const { normalizeAliasFacts } = require('./alias-facts');
@@ -228,8 +231,18 @@ function createKnowledgeCore(options = {}) {
       modLookupAliases.set(key, targets);
     }
   }
+  // 显赫武器等「非官方导出」的武器只在获取记录里，别称也必须能被身份解析看到，
+  // 否则会被同音/近形的道具（如鱼「诺格」）抢先命中。
+  const acquisitionWeaponAliasCandidates = (data.weapons || []).flatMap(entry => {
+    const canonical = entry?.subject?.canonical;
+    if (!canonical) return [];
+    const displayName = entry?.subject?.displayName;
+    const names = [canonical, displayName, ...(entry?.aliases || []), ...weaponAliasForms(canonical, data.aliases?.weapons?.[canonical] || [])];
+    return names.filter(Boolean).map(alias => ({ alias, canonical, category: 'weapon', priority: 36, nameRole: [canonical, displayName].some(name => normalize(name) === normalize(alias)) ? 'name' : 'alias' }));
+  });
   const weaponNameCandidates = officialWeapons.flatMap(weapon => [weapon.canonical, weapon.displayName, ...weaponAliasForms(weapon.canonical, data.aliases?.weapons?.[weapon.canonical] || [])]
-    .filter(Boolean).map(alias => ({ alias, canonical: weapon.canonical, category: 'weapon', priority: 35, nameRole: [weapon.canonical, weapon.displayName].some(name => normalize(name) === normalize(alias)) ? 'name' : 'alias' })));
+    .filter(Boolean).map(alias => ({ alias, canonical: weapon.canonical, category: 'weapon', priority: 35, nameRole: [weapon.canonical, weapon.displayName].some(name => normalize(name) === normalize(alias)) ? 'name' : 'alias' })))
+    .concat(acquisitionWeaponAliasCandidates);
   const resolveReviewedWeaponAlias = query => {
     const key = normalize(query);
     if (!key) return null;
@@ -341,9 +354,21 @@ function createKnowledgeCore(options = {}) {
   }
   const resolveStablePrimeVariant = stableId => stablePrimeVariantByBaseId.get(String(stableId || '').trim()) || null;
   const rivenWeaponResolver = createRivenWeaponResolver(data.officialWeapons, Object.fromEntries(Object.entries(data.aliases?.weapons || {}).map(([canonical, names]) => [canonical, weaponAliasForms(canonical, names)])), data.rivenMarketWeapons);
+  const frameCanonicalSet = new Set(allKnowledge.filter(entry => entry.subject?.category === 'frame').map(entry => entry.subject?.canonical).filter(Boolean));
   const frameNameCandidates = allKnowledge.filter(entry => entry.subject?.category === 'frame')
-    .flatMap(frame => [frame.subject?.canonical, frame.subject?.displayName, data.aliases?.frameMainlandNames?.[frame.subject?.canonical], ...(data.aliases?.frames?.[frame.subject?.canonical] || [])]
-      .filter(Boolean).map(alias => ({ alias, canonical: frame.subject.canonical, category: 'frame', priority: 35 })));
+    .flatMap(frame => {
+      const names = [frame.subject?.canonical, frame.subject?.displayName, data.aliases?.frameMainlandNames?.[frame.subject?.canonical], ...(data.aliases?.frames?.[frame.subject?.canonical] || [])].filter(Boolean);
+      const rows = names.map(alias => ({ alias, canonical: frame.subject.canonical, category: 'frame', priority: 35 }));
+      // 「电男p」这类口语：别名 + p/P 指向对应 Prime 战甲（只有 Prime 真存在时才登记）。
+      const primeCanonical = `${frame.subject.canonical} Prime`;
+      if (!/\s+Prime$/i.test(frame.subject.canonical) && frameCanonicalSet.has(primeCanonical)) {
+        for (const alias of names) {
+          rows.push({ alias: `${alias}p`, canonical: primeCanonical, category: 'frame', priority: 36 });
+          rows.push({ alias: `${alias}P`, canonical: primeCanonical, category: 'frame', priority: 36 });
+        }
+      }
+      return rows;
+    });
   const weaponCraftingGraph = createCraftingGraph(data.weapons || []);
   const weaponComponents = new Map();
   for (const weapon of data.weapons || []) {
@@ -816,9 +841,13 @@ function createKnowledgeCore(options = {}) {
       requiredCopies: rankFusion.requiredCopies,
       rankFusion,
       rarity: market?.rarity || entry.rarity || generated.stats?.rarity || null,
-      tradingTax: Number.isInteger(market?.tradingTax) ? market.tradingTax : null,
-      tradingTaxStatus: market?.tradingTaxStatus || 'missing',
-      tradable: market ? market.tradable : Boolean(entry.tradable),
+      // 赋能的交易税只看稀有度（社区/官方一致）：普通 2,000 / 罕见 4,000 / 稀有 8,000 / 传说 100,000。
+      // market 元数据缺失时按稀有度推导，且赋能一律可交易，绝不回退成「历史不可用 / 不可交易」。
+      tradingTax: Number.isInteger(market?.tradingTax)
+        ? market.tradingTax
+        : (ARCANE_TRADING_TAX_BY_RARITY[String(market?.rarity || entry.rarity || generated.stats?.rarity || '').toLowerCase()] ?? null),
+      tradingTaxStatus: market?.tradingTaxStatus || (ARCANE_TRADING_TAX_BY_RARITY[String(market?.rarity || entry.rarity || generated.stats?.rarity || '').toLowerCase()] ? 'derived-by-rarity' : 'missing'),
+      tradable: market ? market.tradable : true,
       descriptionLines,
       descriptionStatus: descriptionLines.length ? generated.stats?.localizationStatus || 'reviewed' : 'missing'
     };
@@ -2398,7 +2427,7 @@ function createKnowledgeCore(options = {}) {
     if (kind === 'companion' && entry.subject?.categoryRefs?.includes('companion.sentinel')) {
       return require('./sentinel-card').buildSentinelCard(result);
     }
-    if (!result || !['mod', 'arcane', 'weapon', 'resource', 'material', 'currency', 'item', 'consumable'].includes(kind)) return null;
+    if (!result || !['mod', 'arcane', 'weapon', 'resource', 'material', 'currency', 'item', 'consumable', 'companion'].includes(kind)) return null;
     const uniqueName = entry.officialUniqueName || entry.subject?.officialUniqueName;
     const family = acquisitionVariantFamilyByMember.get(uniqueName);
     const acquisitionVariants = (family?.members || []).map(member => acquisitionIdentityByUniqueName.get(member)).filter(Boolean).map(variant => ({

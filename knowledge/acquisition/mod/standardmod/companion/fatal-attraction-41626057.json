@@ -17,15 +17,16 @@
         "exclusivemod",
         "flatdamagemod",
         "trackingmod",
-        "cooldownmod"
+        "cooldownmod",
+        "rangemod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/Bait",
     "maxRank": 5,
     "effectDetails": [
       "{effects.0-displayname}内存在至少 {effects.4-displayname} 敌人时吸引并缴械该范围内的所有敌人",
-      "{effects.5-displayname} 若 {effects.1-displayname}内有敌人则在 {effects.3-displayname}后对其造成 {effects.2} 与1层{腐蚀伤害图标}异况",
-      "激活时每有1名新的敌人进入范围 都会重置 {effects.5-displayname}检测倒计时 但已被影响过的敌人效果结束后无法再次被影响",
+      "{effects.5-displayname} 若 {effects.1-displayname}内有敌人则在 {effects.3-displayname}后对其造成 {effects.2} 与{effects.7-displayname}{腐蚀伤害图标}异况",
+      "激活时每有{effects.8-displayname}名新的敌人进入范围 都会重置 {effects.5-displayname}检测倒计时 但已被影响过的敌人效果结束后无法再次被影响",
       "检测结束时若{effects.0-displayname}内被吸引的敌人少于 {effects.4-displayname} 则进入 （{effects.7.value}×(范围内剩余被影响敌人量÷此次总影响敌人量)）{effects.7.unit}冷却"
     ],
     "rarity": "Common",
@@ -49,7 +50,7 @@
       }
     ],
     "gameVersion": "warframe-items@1.1269.87",
-    "updatedAt": "2026-07-26",
+    "updatedAt": "2026-12-09",
     "reviewStatus": "draft",
     "reviewedBy": [],
     "tags": [
@@ -368,6 +369,20 @@
         "displayName": "冷却",
         "value": 30,
         "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "stack-count",
+        "displayName": "层数",
+        "value": 1,
+        "unit": "层",
+        "mode": "none"
+      },
+      {
+        "stat": "ability-range",
+        "displayName": "范围",
+        "value": 1,
+        "unit": "",
         "mode": "none"
       }
     ]

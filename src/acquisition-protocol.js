@@ -321,6 +321,12 @@ function normalizeVisibleLine(value) {
     .trim()
 }
 
+function weeklyExchangeLimit(method) {
+  return method.availability === 'weekly' && Number.isInteger(method.quantity) && method.quantity > 0
+    ? `（每周限兑换 ${method.quantity} 个）`
+    : ''
+}
+
 function mergeMethodPresentationLines(method, headline, requirementLines = []) {
   const output = []
   const add = line => {
@@ -342,7 +348,7 @@ function mergeMethodPresentationLines(method, headline, requirementLines = []) {
       const isMaphicaExchange = (method?.requirements?.currency || []).some(item => item.currencyId === 'currency.maphica')
         && method?.requirements?.npcId === 'npc.roathe'
       const scopePrefix = isMaphicaExchange ? '' : (String(mergedHeadline).match(/^([^：]+：)/)?.[1] || '')
-      mergedHeadline = `${scopePrefix}${line}`
+      mergedHeadline = `${scopePrefix}${line}${weeklyExchangeLimit(method)}`
       continue
     }
     add(line)
@@ -601,6 +607,9 @@ function renderStructuredMethod(method, options = {}) {
   if (method.type === 'companion-included') {
     return prefix + require('./companion-included-presentation').renderCompanionIncludedMethod(method)
   }
+  if (method.type === 'ability-equipment' && source && variables.abilityName) {
+    return `${prefix}装备${source}，解锁并施放第 ${variables.abilitySlot} 技能「${variables.abilityName}」`
+  }
   if (method.type === 'included-with-equipment') {
     const equipmentOptions = (variables.equipmentOptions || []).filter(Boolean)
     const upgrades = (variables.includedUpgrades || []).filter(Boolean)
@@ -658,7 +667,7 @@ function renderStructuredMethod(method, options = {}) {
         return `${prefix}${exchangePrefix}于中枢SIMARIS处花费${Number(amount).toLocaleString('zh-CN')}声望兑换`
       }
     }
-    return `${prefix}${exchangeSource ? `在${exchangeSource}处兑换` : '向指定 NPC 兑换'}`
+    return `${prefix}${exchangeSource ? `在${exchangeSource}处兑换` : '向指定 NPC 兑换'}${weeklyExchangeLimit(method)}`
   }
   if (method.type === 'syndicate-exchange') {
     if (isSimarisExchange(method)) {
@@ -1301,7 +1310,7 @@ const ACQUISITION_CARD_GROUPS = Object.freeze({
     'mission-reward', 'circuit-reward', 'bounty-reward', 'heist-reward', 'daily-tribute',
     'anniversary-reward', 'invasion-reward', 'relic-reward', 'quest-reward', 'open-world-gathering',
     'open-world-conservation', 'vendor-purchase', 'vendor-processing', 'resource-processing', 'route',
-    'reward-or-drop', 'currency-acquisition', 'included-with-equipment', 'object-drop', 'enemy-group-drop',
+    'reward-or-drop', 'currency-acquisition', 'included-with-equipment', 'ability-equipment', 'object-drop', 'enemy-group-drop',
     'event-milestone-reward', 'companion-included', 'adversary-reward', 'legacy-nightwave-reward', 'gameplay-route'
   ])
 })

@@ -21,14 +21,15 @@
         "healthmod",
         "armormod",
         "cooldownmod",
-        "statusapplicationmod"
+        "statusapplicationmod",
+        "flatdamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/KubrowPetPrecepts/ChargerChargePrecept",
     "maxRank": 5,
     "effectDetails": [
       "每 {effects.3-displayname}向前冲刺 {effects.4-displayname} 期间碰撞会对对方造成 {effects.0}",
-      "技能每命中1名敌人便提升野兽 {effects.1} 持续 {effects.2-displayname}",
+      "技能每命中{effects.5-displayname}名敌人便提升野兽 {effects.1} 持续 {effects.2-displayname}",
       "不断碰撞敌人可对其造成多次伤害 造成伤害时施加{毒素伤害图标}异况",
       "所造成伤害与异况仅受基伤Mod影响"
     ],
@@ -53,7 +54,7 @@
       }
     ],
     "gameVersion": "warframe-items@1.1269.87",
-    "updatedAt": "2026-07-26",
+    "updatedAt": "2026-12-09",
     "reviewStatus": "draft",
     "reviewedBy": [],
     "tags": [
@@ -212,6 +213,13 @@
         "displayName": "冲刺持续",
         "value": 2.5,
         "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "target-count",
+        "displayName": "目标数量",
+        "value": 1,
+        "unit": "",
         "mode": "none"
       }
     ]

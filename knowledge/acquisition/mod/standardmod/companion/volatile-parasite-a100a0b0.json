@@ -17,14 +17,15 @@
         "elementaldamagemod",
         "viraldamagemod",
         "damagemultipliermod",
-        "crowdcontrolmod"
+        "crowdcontrolmod",
+        "damagemod",
+        "flatdamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/CreaturePets/CreaturePrecepts/InfestedPredatorMaggotSummonerPrecept",
     "maxRank": 3,
     "effectDetails": [
-      "每 {effects.0-displayname}秒召唤1只蛆虫 蛆虫会吸附在最近的敌人身上，嘲讽 {effects.1-displayname}内的其他敌人对其攻击",
-      "蛆虫死亡会对 {effects.2-displayname}内的敌人造成所累积伤害的 {effects.4}（若宿主死亡则自身也死亡 但伤害总量 {effects.5-displayname}）"
+      "每隔 15 秒吐出一条蛆虫。蛆虫会吸附在最近的敌人身上，吸引 40 米内的其他敌人对其进行攻击。蛆虫死亡时会爆炸，在 10 米范围内造成等于其积累伤害 100% 的 100 病毒伤害（如果敌人在被吸附期间死亡则 +40 伤害）。"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -47,7 +48,7 @@
       }
     ],
     "gameVersion": "warframe-items@1.1269.87",
-    "updatedAt": "2026-07-26",
+    "updatedAt": "2026-12-09",
     "reviewStatus": "draft",
     "reviewedBy": [],
     "tags": [

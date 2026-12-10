@@ -1,0 +1,164 @@
+{
+  "id": "knowledge.acquisition.arcane.b41b75d9",
+  "kind": "knowledge",
+  "module": "acquisition",
+  "title": "赋能·热火",
+  "subject": {
+    "canonical": "Arcane Hot Shot",
+    "displayName": "赋能·热火",
+    "category": "arcane",
+    "officialUniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/AbilityHeatProcsGiveCritChance"
+  },
+  "officialUniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/AbilityHeatProcsGiveCritChance",
+  "arcaneType": "Warframe Arcane",
+  "equipmentClass": "Warframe",
+  "rarity": "Rare",
+  "maxRank": 5,
+  "levelStats": [
+    {
+      "stats": [
+        "技能对敌人造成火焰异况时 +1% 武器暴率 至多 50% 持续 10 秒"
+      ]
+    },
+    {
+      "stats": [
+        "技能对敌人造成火焰异况时 +2% 武器暴率 至多 100% 持续 10 秒"
+      ]
+    },
+    {
+      "stats": [
+        "技能对敌人造成火焰异况时 +3% 武器暴率 至多 150% 持续 10 秒"
+      ]
+    },
+    {
+      "stats": [
+        "技能对敌人造成火焰异况时 +4% 武器暴率 至多 200% 持续 10 秒"
+      ]
+    },
+    {
+      "stats": [
+        "技能对敌人造成火焰异况时 +5% 武器暴率 至多 250% 持续 10 秒"
+      ]
+    },
+    {
+      "stats": [
+        "技能造成 火焰 伤害时：+6% 副手暴击几率 持续 10 秒（最多 +300%）"
+      ]
+    }
+  ],
+  "tradable": true,
+  "prerequisites": [],
+  "methodRefs": [],
+  "arcaneAcquisition": {
+    "generated": {
+      "identity": {
+        "officialUniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/AbilityHeatProcsGiveCritChance",
+        "canonical": "Arcane Hot Shot",
+        "displayName": "赋能·热火",
+        "localizationStatus": "official-zh"
+      },
+      "classification": {
+        "category": "warframe",
+        "arcaneType": "Warframe Arcane",
+        "equipmentClass": "Warframe"
+      },
+      "stats": {
+        "rarity": "Rare",
+        "maxRank": 5,
+        "localizationStatus": "official-zh"
+      },
+      "acquisition": {
+        "status": "structured",
+        "methods": [
+          {
+            "type": "reward-or-drop",
+            "sourceEntityId": "arcane-source.8f0bc4be7ae3",
+            "sourceCanonical": "Temporal Archimedea",
+            "sourceDisplayName": "时光科研奖励",
+            "quantity": 1,
+            "provenance": {
+              "source": "warframe-items",
+              "input": "Arcanes.json",
+              "officialUniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/AbilityHeatProcsGiveCritChance"
+            },
+            "displayGroupId": "temporal-archimedea-arcane-reward",
+            "displaySummary": "时光科研奖励（概率）"
+          }
+        ],
+        "requirements": {
+          "type": "none"
+        }
+      },
+      "tradable": true,
+      "sourceFile": "Arcanes.json"
+    },
+    "manual": {
+      "aliases": [],
+      "methods": [
+        {
+          "type": "vendor-or-syndicate-exchange",
+          "sourceEntityId": "npc.kaya",
+          "sourceCanonical": "Kaya Velasco, Höllvania Central Mall",
+          "quantity": 1,
+          "availability": "guaranteed-when-requirements-met",
+          "locationId": "hub.hollvania-central-mall",
+          "requirements": {
+            "type": "currency",
+            "usage": "exchange",
+            "npcId": "npc.kaya",
+            "locationId": "hub.hollvania-central-mall",
+            "currency": [
+              {
+                "currencyId": "currency.pix-chip"
+              }
+            ],
+            "isBuffUseless": true
+          },
+          "reviewStatus": "approved",
+          "provenance": {
+            "source": "user-provided",
+            "url": null,
+            "revisionId": null,
+            "excerpt": "Temporal Archimedea arcanes are also sold by Kaya Velasco in the Höllvania Central Mall in exchange for Pix Chips; no standing requirement."
+          }
+        }
+      ],
+      "methodRefs": [],
+      "notes": [],
+      "overrides": {},
+      "reviewStatus": "approved",
+      "reviewedBy": []
+    }
+  },
+  "acquisitionStatus": "complete",
+  "summary": "赋能·热火的官方赋能身份与结构化获取来源 ",
+  "sources": [
+    {
+      "url": "https://github.com/WFCD/warframe-items",
+      "label": "warframe-items / Warframe Public Export"
+    }
+  ],
+  "gameVersion": "warframe-items@1.1269.87",
+  "updatedAt": "2026-07-15",
+  "reviewStatus": "draft",
+  "reviewedBy": [],
+  "tags": [
+    "acquisition",
+    "arcane",
+    "warframe",
+    "official-generated"
+  ],
+  "generator": {
+    "name": "sync-arcanes",
+    "version": 1
+  },
+  "effects": [
+    {
+      "id": "secondary-critchance",
+      "zh": "副手暴击几率",
+      "value": 6,
+      "duration": 10,
+      "maxBonus": 300
+    }
+  ]
+}

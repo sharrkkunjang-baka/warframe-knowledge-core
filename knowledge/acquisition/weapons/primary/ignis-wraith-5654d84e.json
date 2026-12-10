@@ -14,7 +14,7 @@
   },
   "description": {
     "canonical": "A blood-red variant of this destructive flamethrower.",
-    "display": "这款破坏性火焰喷射器的血红变体 ",
+    "display": "这款破坏性火焰喷射器的血红变体。",
     "localizationStatus": "official-zh"
   },
   "classification": {
@@ -46,7 +46,8 @@
   },
   "acquisition": {
     "routeCategoryRefs": [
-      "dojo-research",
+      "vendor",
+      "market",
       "crafting"
     ],
     "prime": {
@@ -54,32 +55,208 @@
       "status": null,
       "methods": [
         {
-          "type": "dojo-research",
+          "type": "vendor-exchange",
+          "scope": "item",
+          "npcId": "npc.baro-ki-teer",
+          "locationId": "hub.any-relay",
+          "sourceCanonical": "Baro Ki'Teer",
+          "availability": "rotating",
+          "requirements": {
+            "type": "currency",
+            "usage": "exchange",
+            "npcId": "npc.baro-ki-teer",
+            "locationId": "hub.any-relay",
+            "currency": [
+              {
+                "currencyId": "currency.credits",
+                "amount": 250000
+              },
+              {
+                "currencyId": "currency.orokin-ducats",
+                "amount": 550
+              }
+            ]
+          },
+          "reviewStatus": "approved",
+          "provenance": {
+            "source": "local-wiki-sqlite",
+            "url": "https://wiki.warframe.com/w/Ignis_Wraith?oldid=2785426",
+            "pageTitle": "Ignis Wraith",
+            "revisionId": 2785426
+          },
+          "partRefs": [],
+          "variables": {}
+        },
+        {
+          "type": "mission-reward",
           "scope": "blueprint",
+          "partRefs": [
+            "/Lotus/Weapons/ClanTech/Chemical/FlamethrowerWraithBlueprint"
+          ],
+          "sourceCanonical": "Veil Proxima/Flexa (Caches)",
+          "sourceDisplayName": "面纱比邻星域/弗雷沙",
+          "sourceLocalizationStatus": "official-zh",
+          "locationId": "mission.flexa-crewbattlenode553",
+          "missionTypeId": "mission-type.caches",
+          "chance": 0.087,
+          "sourceDropChance": null,
+          "conditionalChance": null,
+          "rotation": "B",
+          "stage": null,
           "requirements": {
             "type": "none"
           },
           "reviewStatus": "approved",
           "provenance": {
-            "source": "local-wiki-sqlite",
-            "url": "https://wiki.warframe.com/w/Ignis?oldid=2785425",
-            "pageTitle": "Ignis",
-            "revisionId": 2785425
-          },
+            "source": "DE Official Drop Tables",
+            "section": "Missions"
+          }
+        },
+        {
+          "type": "mission-reward",
+          "scope": "blueprint",
           "partRefs": [
             "/Lotus/Weapons/ClanTech/Chemical/FlamethrowerWraithBlueprint"
           ],
-          "variables": {
-            "presentationText": "ESC→氏族→道场→化学实验室复制"
+          "sourceCanonical": "Veil Proxima/H-2 Cloud (Caches)",
+          "sourceDisplayName": "面纱比邻星域/H-2 星云",
+          "sourceLocalizationStatus": "official-zh",
+          "locationId": "mission.h-2-cloud-crewbattlenode554",
+          "missionTypeId": "mission-type.caches",
+          "chance": 0.087,
+          "sourceDropChance": null,
+          "conditionalChance": null,
+          "rotation": "B",
+          "stage": null,
+          "requirements": {
+            "type": "none"
           },
-          "sourceEntityId": "dojo.chem-lab"
+          "reviewStatus": "approved",
+          "provenance": {
+            "source": "DE Official Drop Tables",
+            "section": "Missions"
+          }
+        },
+        {
+          "type": "mission-reward",
+          "scope": "blueprint",
+          "partRefs": [
+            "/Lotus/Weapons/ClanTech/Chemical/FlamethrowerWraithBlueprint"
+          ],
+          "sourceCanonical": "Veil Proxima/R-9 Cloud (Caches)",
+          "sourceDisplayName": "面纱比邻星域/R-9 星云",
+          "sourceLocalizationStatus": "official-zh",
+          "locationId": "mission.r-9-cloud-crewbattlenode555",
+          "missionTypeId": "mission-type.caches",
+          "chance": 0.087,
+          "sourceDropChance": null,
+          "conditionalChance": null,
+          "rotation": "B",
+          "stage": null,
+          "requirements": {
+            "type": "none"
+          },
+          "reviewStatus": "approved",
+          "provenance": {
+            "source": "DE Official Drop Tables",
+            "section": "Missions"
+          }
+        },
+        {
+          "type": "mission-reward",
+          "scope": "blueprint",
+          "partRefs": [
+            "/Lotus/Weapons/ClanTech/Chemical/FlamethrowerWraithBlueprint"
+          ],
+          "sourceCanonical": "Veil Proxima/Nsu Grid (Caches)",
+          "sourceDisplayName": "面纱比邻星域/恩斯尤区格",
+          "sourceLocalizationStatus": "official-zh",
+          "locationId": "mission.nsu-grid-crewbattlenode550",
+          "missionTypeId": "mission-type.caches",
+          "chance": 0.087,
+          "sourceDropChance": null,
+          "conditionalChance": null,
+          "rotation": "B",
+          "stage": null,
+          "requirements": {
+            "type": "none"
+          },
+          "reviewStatus": "approved",
+          "provenance": {
+            "source": "DE Official Drop Tables",
+            "section": "Missions"
+          }
+        },
+        {
+          "type": "market-purchase",
+          "scope": "blueprint",
+          "partRefs": [
+            "/Lotus/Weapons/ClanTech/Chemical/FlamethrowerWraithBlueprint"
+          ],
+          "requirements": {
+            "type": "none"
+          },
+          "reviewStatus": "approved",
+          "provenance": {
+            "source": "installed-warframe-items",
+            "field": "bpCost"
+          },
+          "variables": {},
+          "sourceEntityId": "interface.market"
         }
       ]
     },
     "routes": [
       {
+        "scope": "item",
+        "category": "vendor",
+        "partRefs": [],
+        "variables": {
+          "weaponName": "伊格尼斯·亡魂"
+        },
+        "requirements": {
+          "type": "none"
+        },
+        "methods": [
+          {
+            "type": "vendor-exchange",
+            "scope": "item",
+            "npcId": "npc.baro-ki-teer",
+            "locationId": "hub.any-relay",
+            "sourceCanonical": "Baro Ki'Teer",
+            "availability": "rotating",
+            "requirements": {
+              "type": "currency",
+              "usage": "exchange",
+              "npcId": "npc.baro-ki-teer",
+              "locationId": "hub.any-relay",
+              "currency": [
+                {
+                  "currencyId": "currency.credits",
+                  "amount": 250000
+                },
+                {
+                  "currencyId": "currency.orokin-ducats",
+                  "amount": 550
+                }
+              ]
+            },
+            "reviewStatus": "approved",
+            "provenance": {
+              "source": "local-wiki-sqlite",
+              "url": "https://wiki.warframe.com/w/Ignis_Wraith?oldid=2785426",
+              "pageTitle": "Ignis Wraith",
+              "revisionId": 2785426
+            },
+            "partRefs": [],
+            "variables": {}
+          }
+        ],
+        "status": "complete"
+      },
+      {
         "scope": "blueprint",
-        "category": "dojo-research",
+        "category": "market",
         "partRefs": [
           "/Lotus/Weapons/ClanTech/Chemical/FlamethrowerWraithBlueprint"
         ],
@@ -92,25 +269,121 @@
         },
         "methods": [
           {
-            "type": "dojo-research",
+            "type": "mission-reward",
             "scope": "blueprint",
+            "partRefs": [
+              "/Lotus/Weapons/ClanTech/Chemical/FlamethrowerWraithBlueprint"
+            ],
+            "sourceCanonical": "Veil Proxima/Flexa (Caches)",
+            "sourceDisplayName": "面纱比邻星域/弗雷沙",
+            "sourceLocalizationStatus": "official-zh",
+            "locationId": "mission.flexa-crewbattlenode553",
+            "missionTypeId": "mission-type.caches",
+            "chance": 0.087,
+            "sourceDropChance": null,
+            "conditionalChance": null,
+            "rotation": "B",
+            "stage": null,
             "requirements": {
               "type": "none"
             },
             "reviewStatus": "approved",
             "provenance": {
-              "source": "local-wiki-sqlite",
-              "url": "https://wiki.warframe.com/w/Ignis?oldid=2785425",
-              "pageTitle": "Ignis",
-              "revisionId": 2785425
-            },
+              "source": "DE Official Drop Tables",
+              "section": "Missions"
+            }
+          },
+          {
+            "type": "mission-reward",
+            "scope": "blueprint",
             "partRefs": [
               "/Lotus/Weapons/ClanTech/Chemical/FlamethrowerWraithBlueprint"
             ],
-            "variables": {
-              "presentationText": "ESC→氏族→道场→化学实验室复制"
+            "sourceCanonical": "Veil Proxima/H-2 Cloud (Caches)",
+            "sourceDisplayName": "面纱比邻星域/H-2 星云",
+            "sourceLocalizationStatus": "official-zh",
+            "locationId": "mission.h-2-cloud-crewbattlenode554",
+            "missionTypeId": "mission-type.caches",
+            "chance": 0.087,
+            "sourceDropChance": null,
+            "conditionalChance": null,
+            "rotation": "B",
+            "stage": null,
+            "requirements": {
+              "type": "none"
             },
-            "sourceEntityId": "dojo.chem-lab"
+            "reviewStatus": "approved",
+            "provenance": {
+              "source": "DE Official Drop Tables",
+              "section": "Missions"
+            }
+          },
+          {
+            "type": "mission-reward",
+            "scope": "blueprint",
+            "partRefs": [
+              "/Lotus/Weapons/ClanTech/Chemical/FlamethrowerWraithBlueprint"
+            ],
+            "sourceCanonical": "Veil Proxima/R-9 Cloud (Caches)",
+            "sourceDisplayName": "面纱比邻星域/R-9 星云",
+            "sourceLocalizationStatus": "official-zh",
+            "locationId": "mission.r-9-cloud-crewbattlenode555",
+            "missionTypeId": "mission-type.caches",
+            "chance": 0.087,
+            "sourceDropChance": null,
+            "conditionalChance": null,
+            "rotation": "B",
+            "stage": null,
+            "requirements": {
+              "type": "none"
+            },
+            "reviewStatus": "approved",
+            "provenance": {
+              "source": "DE Official Drop Tables",
+              "section": "Missions"
+            }
+          },
+          {
+            "type": "mission-reward",
+            "scope": "blueprint",
+            "partRefs": [
+              "/Lotus/Weapons/ClanTech/Chemical/FlamethrowerWraithBlueprint"
+            ],
+            "sourceCanonical": "Veil Proxima/Nsu Grid (Caches)",
+            "sourceDisplayName": "面纱比邻星域/恩斯尤区格",
+            "sourceLocalizationStatus": "official-zh",
+            "locationId": "mission.nsu-grid-crewbattlenode550",
+            "missionTypeId": "mission-type.caches",
+            "chance": 0.087,
+            "sourceDropChance": null,
+            "conditionalChance": null,
+            "rotation": "B",
+            "stage": null,
+            "requirements": {
+              "type": "none"
+            },
+            "reviewStatus": "approved",
+            "provenance": {
+              "source": "DE Official Drop Tables",
+              "section": "Missions"
+            }
+          },
+          {
+            "type": "market-purchase",
+            "scope": "blueprint",
+            "partRefs": [
+              "/Lotus/Weapons/ClanTech/Chemical/FlamethrowerWraithBlueprint"
+            ],
+            "requirements": {
+              "type": "none"
+            },
+            "reviewStatus": "approved",
+            "provenance": {
+              "source": "installed-warframe-items",
+              "field": "bpCost"
+            },
+            "variables": {},
+            "sourceEntityId": "interface.market"
           }
         ],
         "status": "complete"
@@ -205,7 +478,7 @@
   ],
   "prerequisites": [],
   "methodRefs": [],
-  "summary": "这款破坏性火焰喷射器的血红变体 ",
+  "summary": "这款破坏性火焰喷射器的血红变体。",
   "sources": [
     {
       "url": "https://browse.wf/warframe-public-export-plus/ExportWeapons.json",
@@ -221,7 +494,7 @@
     }
   ],
   "gameVersion": "current",
-  "updatedAt": "2026-07-28",
+  "updatedAt": "2026-12-09",
   "reviewStatus": "approved",
   "reviewedBy": [
     "official-evidence-closure"

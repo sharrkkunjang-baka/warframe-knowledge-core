@@ -1,0 +1,192 @@
+[
+  {
+    "id": "knowledge.acquisition.mod.quick-return-7c8693d8",
+    "kind": "knowledge",
+    "module": "acquisition",
+    "title": "快速收回",
+    "subject": {
+      "canonical": "Quick Return",
+      "displayName": "快速收回",
+      "category": "mod",
+      "categoryRefs": [
+        "meleemod",
+        "standardmod",
+        "bouncemod"
+      ]
+    },
+    "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/WeaponGlaiveReflectionDecreaseMod",
+    "maxRank": 3,
+    "effectDetails": [
+      "{effects.0}"
+    ],
+    "rarity": "Common",
+    "polarity": "naramon",
+    "tradable": true,
+    "prerequisites": [],
+    "tips": [],
+    "tipKeywords": [
+      "本质机制",
+      "具体计算公式",
+      "加成层级",
+      "与同类效果的叠加方式",
+      "适用限制"
+    ],
+    "methodRefs": [],
+    "acquisitionStatus": "complete",
+    "sources": [
+      {
+        "url": "https://wiki.warframe.com/w/Quick_Return",
+        "label": "Warframe Wiki - Quick Return"
+      }
+    ],
+    "gameVersion": "warframe-items@1.1269.87",
+    "updatedAt": "2026-07-26",
+    "reviewStatus": "draft",
+    "reviewedBy": [],
+    "tags": [
+      "acquisition",
+      "mod",
+      "standard-mod",
+      "melee-mod"
+    ],
+    "generator": {
+      "name": "sync-mods",
+      "version": 4
+    },
+    "modAcquisition": {
+      "generated": {
+        "identity": {
+          "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/WeaponGlaiveReflectionDecreaseMod",
+          "canonical": "Quick Return",
+          "displayName": "快速收回",
+          "maxRank": 3,
+          "variant": "standard",
+          "typeFolder": "melee"
+        },
+        "wiki": {
+          "wiki": {
+            "pageTitle": "Quick Return",
+            "pageId": 195518,
+            "revisionId": 2695212,
+            "pageTimestamp": "2025-08-26T17:02:32Z",
+            "compiledAt": "2026-07-26T11:07:23.931Z",
+            "sourceDatabase": {
+              "sha256": "3146B0E72AF648442064198BBDE9EB275A0601F087CFF66E8C4798A6CE183F35",
+              "size": 2337439744
+            }
+          },
+          "methods": [
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.03,
+              "itemChance": 0.3247,
+              "chance": 0.009741,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Quick Return",
+                "pageId": 195518,
+                "revisionId": 2695212,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Corrupted Crewman | 3% | 32.47% | 0.9741% | 103 | 1 | 0.009741"
+              },
+              "sourceCanonical": "Corrupted Crewman",
+              "sourceEntityId": "enemy.corrupted-crewman",
+              "sourceDisplayName": "堕落船员"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 1,
+              "itemChance": 0.37939999999999996,
+              "chance": 0.37939999999999996,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Quick Return",
+                "pageId": 195518,
+                "revisionId": 2695212,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Lephantis | 100% | 37.94% | 37.94% | 3 | 1 | 0.3794"
+              },
+              "sourceCanonical": "Lephantis",
+              "sourceEntityId": "enemy.lephantis",
+              "sourceDisplayName": "雷凡魔像"
+            }
+          ],
+          "evidence": [],
+          "mechanicsEvidence": {
+            "status": "draft",
+            "notes": [
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Quick Return",
+                  "pageId": 195518,
+                  "revisionId": 2695212,
+                  "section": "Notes",
+                  "excerpt": "Seems to have a faster return speed after bouncing off a surface at max rank."
+                }
+              }
+            ],
+            "usage": []
+          },
+          "unresolvedEntities": [],
+          "status": "complete"
+        },
+        "officialDrops": [
+          {
+            "type": "official-drop",
+            "sourceCanonical": "Corrupted Crewman",
+            "chance": 0.0097,
+            "quantity": 1,
+            "rarity": "Uncommon",
+            "reviewStatus": "draft",
+            "provenance": {
+              "source": "warframe-items",
+              "input": "Mods.json",
+              "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/WeaponGlaiveReflectionDecreaseMod",
+              "itemCanonical": "Quick Return"
+            }
+          },
+          {
+            "type": "official-drop",
+            "sourceCanonical": "Lephantis",
+            "chance": 0.3794,
+            "quantity": 1,
+            "rarity": "Common",
+            "reviewStatus": "draft",
+            "provenance": {
+              "source": "warframe-items",
+              "input": "Mods.json",
+              "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/WeaponGlaiveReflectionDecreaseMod",
+              "itemCanonical": "Quick Return"
+            }
+          }
+        ]
+      },
+      "manual": {
+        "methods": [],
+        "methodRefs": [],
+        "overrides": {},
+        "reviewStatus": "draft",
+        "reviewedBy": []
+      }
+    },
+    "effectDetailsEn": [
+      "-4 Bounce"
+    ],
+    "effects": [
+      {
+        "stat": "bounce-count",
+        "displayName": "弹跳",
+        "value": -4,
+        "unit": "次"
+      }
+    ]
+  }
+]

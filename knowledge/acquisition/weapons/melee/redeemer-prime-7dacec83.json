@@ -14,7 +14,7 @@
   },
   "description": {
     "canonical": "Deal double-bladed, double-barreled death with this primed gunblade.",
-    "display": "以这把 Prime 枪刃制造出双重刀刃、双重口径伤口的死亡 ",
+    "display": "以这把 Prime 枪刃制造出双重刀刃、双重口径伤口的死亡。",
     "localizationStatus": "official-zh"
   },
   "classification": {
@@ -52,8 +52,79 @@
     ],
     "prime": {
       "kind": "prime-relic",
-      "status": "已入库",
-      "methods": []
+      "status": "当前出库",
+      "methods": [
+        {
+          "type": "relic-reward",
+          "scope": "blueprint",
+          "partRefs": [
+            "/Lotus/Types/Recipes/Weapons/RedeemerPrimeBlueprint"
+          ],
+          "relicCanonical": "Axi F6",
+          "active": true,
+          "resurgence": false,
+          "chance": 0.11,
+          "rarity": "Uncommon",
+          "variables": {},
+          "requirements": {
+            "type": "none"
+          },
+          "reviewStatus": "approved",
+          "provenance": {
+            "source": "DE Official Drop Tables",
+            "section": "Relics"
+          },
+          "category": "prime-relic"
+        },
+        {
+          "type": "relic-reward",
+          "scope": "component",
+          "partRefs": [
+            "/Lotus/Types/Recipes/Weapons/WeaponParts/RedeemerPrimeHandle"
+          ],
+          "relicCanonical": "Neo R7",
+          "active": true,
+          "resurgence": false,
+          "chance": 0.02,
+          "rarity": "Rare",
+          "variables": {
+            "partName": "救赎者 Prime 握柄"
+          },
+          "requirements": {
+            "type": "none"
+          },
+          "reviewStatus": "approved",
+          "provenance": {
+            "source": "DE Official Drop Tables",
+            "section": "Relics"
+          },
+          "category": "prime-relic"
+        },
+        {
+          "type": "relic-reward",
+          "scope": "component",
+          "partRefs": [
+            "/Lotus/Types/Recipes/Weapons/WeaponParts/RedeemerPrimeBlade"
+          ],
+          "relicCanonical": "Lith O8",
+          "active": true,
+          "resurgence": false,
+          "chance": 0.25329999999999997,
+          "rarity": "Common",
+          "variables": {
+            "partName": "救赎者 Prime 刀刃"
+          },
+          "requirements": {
+            "type": "none"
+          },
+          "reviewStatus": "approved",
+          "provenance": {
+            "source": "DE Official Drop Tables",
+            "section": "Relics"
+          },
+          "category": "prime-relic"
+        }
+      ]
     },
     "routes": [
       {
@@ -70,6 +141,28 @@
           "type": "none"
         },
         "methods": [
+          {
+            "type": "relic-reward",
+            "scope": "blueprint",
+            "partRefs": [
+              "/Lotus/Types/Recipes/Weapons/RedeemerPrimeBlueprint"
+            ],
+            "relicCanonical": "Axi F6",
+            "active": true,
+            "resurgence": false,
+            "chance": 0.11,
+            "rarity": "Uncommon",
+            "variables": {},
+            "requirements": {
+              "type": "none"
+            },
+            "reviewStatus": "approved",
+            "provenance": {
+              "source": "DE Official Drop Tables",
+              "section": "Relics"
+            },
+            "category": "prime-relic"
+          },
           {
             "type": "relic-reward",
             "scope": "blueprint",
@@ -405,6 +498,30 @@
               "section": "Relics"
             },
             "category": "prime-relic"
+          },
+          {
+            "type": "relic-reward",
+            "scope": "component",
+            "partRefs": [
+              "/Lotus/Types/Recipes/Weapons/WeaponParts/RedeemerPrimeHandle"
+            ],
+            "relicCanonical": "Neo R7",
+            "active": true,
+            "resurgence": false,
+            "chance": 0.02,
+            "rarity": "Rare",
+            "variables": {
+              "partName": "救赎者 Prime 握柄"
+            },
+            "requirements": {
+              "type": "none"
+            },
+            "reviewStatus": "approved",
+            "provenance": {
+              "source": "DE Official Drop Tables",
+              "section": "Relics"
+            },
+            "category": "prime-relic"
           }
         ],
         "status": "complete"
@@ -502,6 +619,30 @@
             ],
             "relicCanonical": "Lith N9",
             "active": false,
+            "resurgence": false,
+            "chance": 0.25329999999999997,
+            "rarity": "Common",
+            "variables": {
+              "partName": "救赎者 Prime 刀刃"
+            },
+            "requirements": {
+              "type": "none"
+            },
+            "reviewStatus": "approved",
+            "provenance": {
+              "source": "DE Official Drop Tables",
+              "section": "Relics"
+            },
+            "category": "prime-relic"
+          },
+          {
+            "type": "relic-reward",
+            "scope": "component",
+            "partRefs": [
+              "/Lotus/Types/Recipes/Weapons/WeaponParts/RedeemerPrimeBlade"
+            ],
+            "relicCanonical": "Lith O8",
+            "active": true,
             "resurgence": false,
             "chance": 0.25329999999999997,
             "rarity": "Common",
@@ -732,7 +873,7 @@
         {
           "uniqueName": "/Lotus/Types/Items/MiscItems/OrokinCell",
           "canonical": "Orokin Cell",
-          "displayName": "奥罗金电池",
+          "displayName": "Orokin 电池",
           "languageKey": null,
           "localizationStatus": "official-zh",
           "quantity": 15
@@ -746,7 +887,7 @@
   ],
   "prerequisites": [],
   "methodRefs": [],
-  "summary": "以这把 Prime 枪刃制造出双重刀刃、双重口径伤口的死亡 ",
+  "summary": "以这把 Prime 枪刃制造出双重刀刃、双重口径伤口的死亡。",
   "sources": [
     {
       "url": "https://browse.wf/warframe-public-export-plus/ExportWeapons.json",
@@ -762,7 +903,7 @@
     }
   ],
   "gameVersion": "current",
-  "updatedAt": "2026-07-28",
+  "updatedAt": "2026-12-09",
   "reviewStatus": "approved",
   "reviewedBy": [
     "official-evidence-closure"

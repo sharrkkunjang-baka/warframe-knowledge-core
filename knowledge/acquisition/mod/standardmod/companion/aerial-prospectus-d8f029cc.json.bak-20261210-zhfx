@@ -1,0 +1,141 @@
+[
+  {
+    "id": "knowledge.acquisition.mod.aerial-prospectus-d8f029cc",
+    "kind": "knowledge",
+    "module": "acquisition",
+    "title": "空中招股",
+    "subject": {
+      "canonical": "Aerial Prospectus",
+      "displayName": "空中招股",
+      "category": "mod",
+      "categoryRefs": [
+        "companionmod",
+        "standardmod",
+        "roboticmod",
+        "houndmod",
+        "trackingmod",
+        "blastareamod",
+        "elementaldamagemod",
+        "blastdamagemod"
+      ]
+    },
+    "officialUniqueName": "/Lotus/Types/Friendly/Pets/ZanukaPets/ZanukaPetPrecepts/ZanukaPetPhotonStrikePrecept",
+    "maxRank": 5,
+    "effectDetails": [
+      "在 {effects.0-displayname} 内的敌人位置引发 {effects.1-displayname} 爆炸 造成 {effects.2}"
+    ],
+    "rarity": "Rare",
+    "polarity": "penjaga",
+    "tradable": true,
+    "prerequisites": [],
+    "tips": [],
+    "tipKeywords": [
+      "本质机制",
+      "具体计算公式",
+      "加成层级",
+      "与同类效果的叠加方式",
+      "适用限制"
+    ],
+    "methodRefs": [],
+    "acquisitionStatus": "complete",
+    "sources": [
+      {
+        "url": "https://wiki.warframe.com/w/Aerial_Prospectus",
+        "label": "Warframe Wiki - Aerial Prospectus"
+      }
+    ],
+    "gameVersion": "warframe-items@1.1269.87",
+    "updatedAt": "2026-07-31",
+    "reviewStatus": "approved",
+    "reviewedBy": [
+      "local-wiki-cross-page-sync",
+      "structured-wiki-acquisition-audit"
+    ],
+    "tags": [
+      "acquisition",
+      "mod",
+      "standard-mod",
+      "companion-mod"
+    ],
+    "generator": {
+      "name": "sync-mods",
+      "version": 4
+    },
+    "modAcquisition": {
+      "generated": {
+        "identity": {
+          "officialUniqueName": "/Lotus/Types/Friendly/Pets/ZanukaPets/ZanukaPetPrecepts/ZanukaPetPhotonStrikePrecept",
+          "canonical": "Aerial Prospectus",
+          "displayName": "空中招股",
+          "maxRank": 5,
+          "variant": "standard",
+          "typeFolder": "companion"
+        },
+        "wiki": {
+          "status": "complete",
+          "methods": [
+            {
+              "type": "companion-included",
+              "sourceItemCanonical": "Hound built with the Wanz Stabilizer",
+              "chance": null,
+              "quantity": 1,
+              "availability": "guaranteed-when-requirements-met",
+              "reviewStatus": "approved",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Hound (Companion)",
+                "section": "Notes",
+                "excerpt": "The Wanz Stabilizer comes with the Aerial Prospectus Precept."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#hound-component",
+              "variables": {
+                "partCanonical": "Wanz Stabilizer"
+              }
+            }
+          ],
+          "evidence": [],
+          "mechanicsEvidence": {},
+          "unresolvedEntities": [],
+          "wiki": null
+        },
+        "officialDrops": []
+      },
+      "manual": {
+        "methods": [],
+        "methodRefs": [],
+        "overrides": {},
+        "reviewStatus": "approved",
+        "reviewedBy": [
+          "local-wiki-cross-page-sync",
+          "structured-wiki-acquisition-audit"
+        ]
+      }
+    },
+    "effectDetailsEn": [
+      "Launches a beacon at an enemy within 27m that calls down an Orbital Strike dealing 1200 爆炸Blast Damage in a 7m radius."
+    ],
+    "effects": [
+      {
+        "stat": "check-range",
+        "displayName": "索敌范围",
+        "value": 27,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "blasxt-range",
+        "displayName": "爆炸半径",
+        "value": 7,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "blast",
+        "displayName": "{爆炸伤害图标}伤害",
+        "value": 1200,
+        "unit": "",
+        "mode": "none"
+      }
+    ]
+  }
+]

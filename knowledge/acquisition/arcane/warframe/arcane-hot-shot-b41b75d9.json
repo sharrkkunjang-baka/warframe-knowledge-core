@@ -42,8 +42,7 @@
     },
     {
       "stats": [
-        "技能对敌人造成火焰异况时 +6% 武器暴率 至多 300% 持续 10 秒",
-        "持续结束后需要重新叠"
+        "技能造成 火焰 伤害时：+6% 副手暴击几率 持续 10 秒（最多 +300%）"
       ]
     }
   ],
@@ -99,9 +98,9 @@
         {
           "type": "vendor-or-syndicate-exchange",
           "sourceEntityId": "npc.kaya",
-          "sourceCanonical": "Kaya Velasco, Höllvania Central Mall",
+          "sourceCanonical": "Kaya Velasco, Höllvania Central Mall (weekly)",
           "quantity": 1,
-          "availability": "guaranteed-when-requirements-met",
+          "availability": "weekly",
           "locationId": "hub.hollvania-central-mall",
           "requirements": {
             "type": "currency",
@@ -110,18 +109,22 @@
             "locationId": "hub.hollvania-central-mall",
             "currency": [
               {
-                "currencyId": "currency.pix-chip"
+                "currencyId": "currency.pix-chip",
+                "amount": 5
               }
             ],
             "isBuffUseless": true
           },
           "reviewStatus": "approved",
           "provenance": {
-            "source": "user-provided",
-            "url": null,
+            "source": "wiki.warframe.com",
+            "url": "https://wiki.warframe.com/w/Arcane_Hot_Shot",
             "revisionId": null,
-            "excerpt": "Temporal Archimedea arcanes are also sold by Kaya Velasco in the Höllvania Central Mall in exchange for Pix Chips; no standing requirement."
-          }
+            "excerpt": "A single copy can be bought each week from Kaya Velasco in Höllvania Central Mall for 5 Pix Chip."
+          },
+          "sourceDisplayName": "六人组的卡娅",
+          "note": "每周限兑换 1 个",
+          "npcId": "npc.kaya"
         }
       ],
       "methodRefs": [],
@@ -152,5 +155,14 @@
   "generator": {
     "name": "sync-arcanes",
     "version": 1
-  }
+  },
+  "effects": [
+    {
+      "id": "secondary-critchance",
+      "zh": "副手暴击几率",
+      "value": 6,
+      "duration": 10,
+      "maxBonus": 300
+    }
+  ]
 }

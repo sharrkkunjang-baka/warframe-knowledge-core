@@ -14,14 +14,15 @@
         "roboticmod",
         "houndmod",
         "elementaldamagemod",
-        "magneticdamagemod"
+        "magneticdamagemod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/ZanukaPets/ZanukaPetPrecepts/ZanukaPetMagneticRepulsePrecept",
     "maxRank": 5,
     "effectDetails": [
       "产生 {effects.2-displayname}护罩 期间受伤免疫伤害并对 {effects.0-displayname}造成伤害量 的{effects.1}",
-      "实际出伤是记录1秒内所受伤害后据此出伤并重置记录"
+      "实际出伤是记录{effects.3-displayname}内所受伤害后据此出伤并重置记录"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -44,7 +45,7 @@
       }
     ],
     "gameVersion": "warframe-items@1.1269.87",
-    "updatedAt": "2026-07-26",
+    "updatedAt": "2026-12-09",
     "reviewStatus": "draft",
     "reviewedBy": [],
     "tags": [
@@ -211,6 +212,13 @@
         "stat": "buff-duration",
         "displayName": "增益持续",
         "value": 10,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 1,
         "unit": "秒",
         "mode": "none"
       }

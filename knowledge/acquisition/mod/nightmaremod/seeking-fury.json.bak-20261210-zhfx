@@ -1,0 +1,245 @@
+[
+  {
+    "id": "knowledge.acquisition.seeking-fury",
+    "kind": "knowledge",
+    "module": "acquisition",
+    "title": "狂暴追猎",
+    "subject": {
+      "canonical": "Seeking Fury",
+      "displayName": "狂暴追猎",
+      "category": "mod",
+      "categoryRefs": [
+        "nightmaremod",
+        "reloadspeedmod",
+        "shotgunmod",
+        "standardmod",
+        "punchthroughmod"
+      ]
+    },
+    "maxRank": 5,
+    "rewardTier": "B",
+    "effects": [
+      {
+        "stat": "reload-speed",
+        "value": 15,
+        "unit": "%",
+        "displayName": "装填速度"
+      },
+      {
+        "stat": "punch-through",
+        "value": 1.2,
+        "unit": "",
+        "displayName": "穿透"
+      }
+    ],
+    "prerequisites": [],
+    "methodRefs": [
+      "gameplay.nightmare-mode"
+    ],
+    "sources": [
+      {
+        "url": "https://wiki.warframe.com/w/Seeking_Fury",
+        "label": "Warframe Wiki - Seeking Fury"
+      },
+      {
+        "url": "https://wiki.warframe.com/w/Nightmare_Mode",
+        "label": "Warframe Wiki - Nightmare Mode"
+      }
+    ],
+    "gameVersion": "current",
+    "updatedAt": "2026-07-26",
+    "reviewStatus": "approved",
+    "reviewedBy": [
+      "sharrkkunjang-baka"
+    ],
+    "tags": [
+      "acquisition",
+      "mod",
+      "nightmare-mod"
+    ],
+    "officialUniqueName": "/Lotus/Upgrades/Mods/Shotgun/DualStat/ReloadSpeedPunchThroughMod",
+    "tips": [],
+    "tipKeywords": [
+      "本质机制",
+      "具体计算公式",
+      "加成层级",
+      "与同类效果的叠加方式",
+      "适用限制"
+    ],
+    "modAcquisition": {
+      "generated": {
+        "wiki": {
+          "wiki": {
+            "pageTitle": "Seeking Fury",
+            "pageId": 756357,
+            "revisionId": 2617743,
+            "pageTimestamp": "2024-05-23T22:55:49Z",
+            "compiledAt": "2026-07-26T11:07:20.958Z",
+            "sourceDatabase": {
+              "sha256": "3146B0E72AF648442064198BBDE9EB275A0601F087CFF66E8C4798A6CE183F35",
+              "size": 2337439744
+            }
+          },
+          "methods": [
+            {
+              "type": "mission-reward",
+              "rotation": "B",
+              "chance": 0.1549,
+              "quantity": 1,
+              "nodes": [],
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Seeking Fury",
+                "pageId": 756357,
+                "revisionId": 2617743,
+                "section": "Mission Drop Tables",
+                "excerpt": "Nightmare Mode | Nightmare Mode Missions | B | 15.49% | 1 | 0.1549 See in-game World State Window for active Nightmare Mode nodes | | See in-game World State Window for active Nightmare Mode nodes"
+              },
+              "missionTypeCanonical": "Nightmare Mode",
+              "missionTypeEntityId": "mission-type.nightmare-mode",
+              "missionTypeDisplayName": "噩梦模式",
+              "sourceCanonical": "Nightmare Mode Missions"
+            },
+            {
+              "type": "mission-reward",
+              "rotation": "B",
+              "chance": 0.1549,
+              "quantity": 1,
+              "nodes": [],
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Seeking Fury",
+                "pageId": 756357,
+                "revisionId": 2617743,
+                "section": "Mission Drop Tables",
+                "excerpt": "Nightmare Mode | Nightmare Mode Rescue | B | 15.49% | 1 | 0.1549 See in-game World State Window for active Nightmare Mode nodes | | See in-game World State Window for active Nightmare Mode nodes"
+              },
+              "missionTypeCanonical": "Nightmare Mode",
+              "missionTypeEntityId": "mission-type.nightmare-mode",
+              "missionTypeDisplayName": "噩梦模式",
+              "sourceCanonical": "Nightmare Mode Rescue"
+            }
+          ],
+          "evidence": [
+            {
+              "type": "acquisition-prose",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Seeking Fury",
+                "pageId": 756357,
+                "revisionId": 2617743,
+                "section": "Acquisition",
+                "excerpt": "Seeking Fury can be acquired as a random reward from completing Nightmare Mode missions."
+              }
+            },
+            {
+              "type": "acquisition-prose",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Seeking Fury",
+                "pageId": 756357,
+                "revisionId": 2617743,
+                "section": "Acquisition",
+                "excerpt": "This mod is available as part of the 1000 , 2100 and 4300 Platinum purchase packs."
+              }
+            }
+          ],
+          "mechanicsEvidence": {
+            "status": "draft",
+            "notes": [
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Seeking Fury",
+                  "pageId": 756357,
+                  "revisionId": 2617743,
+                  "section": "Notes",
+                  "excerpt": "The calculation of reload time using reload speed is:"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Seeking Fury",
+                  "pageId": 756357,
+                  "revisionId": 2617743,
+                  "section": "Notes",
+                  "excerpt": "Reload Time = Base Reload Time ÷ (1 + Reload Speed Bonus)"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Seeking Fury",
+                  "pageId": 756357,
+                  "revisionId": 2617743,
+                  "section": "Notes",
+                  "excerpt": "At max rank, this mod reduces reload time by an estimated ~13%."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Seeking Fury",
+                  "pageId": 756357,
+                  "revisionId": 2617743,
+                  "section": "Notes",
+                  "excerpt": "Can be combined with Tactical Pump and Chilling Reload for a maximum 85% reload speed bonus, granting an approximate ~46% reduction of reload time."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Seeking Fury",
+                  "pageId": 756357,
+                  "revisionId": 2617743,
+                  "section": "Notes",
+                  "excerpt": "Can be combined with Seeking Force for a maximum 3.3-meter punch through ."
+                }
+              }
+            ],
+            "usage": []
+          },
+          "unresolvedEntities": [],
+          "status": "complete"
+        },
+        "identity": {
+          "officialUniqueName": "/Lotus/Upgrades/Mods/Shotgun/DualStat/ReloadSpeedPunchThroughMod",
+          "canonical": "Seeking Fury",
+          "displayName": "狂暴追猎",
+          "maxRank": 5
+        }
+      },
+      "manual": {
+        "methods": [],
+        "methodRefs": [
+          "gameplay.nightmare-mode"
+        ],
+        "overrides": {},
+        "reviewStatus": "approved",
+        "reviewedBy": [
+          "sharrkkunjang-baka"
+        ]
+      }
+    },
+    "effectDetails": [
+      "{effects.0}",
+      "{effects.1}"
+    ],
+    "effectDetailsEn": [
+      "+15% Reload Speed",
+      "+1.2 Punch Through"
+    ]
+  }
+]

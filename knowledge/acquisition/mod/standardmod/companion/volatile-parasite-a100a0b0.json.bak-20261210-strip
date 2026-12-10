@@ -1,0 +1,206 @@
+[
+  {
+    "id": "knowledge.acquisition.mod.volatile-parasite-a100a0b0",
+    "kind": "knowledge",
+    "module": "acquisition",
+    "title": "暴怒寄生",
+    "subject": {
+      "canonical": "Volatile Parasite",
+      "displayName": "暴怒寄生",
+      "category": "mod",
+      "categoryRefs": [
+        "companionmod",
+        "standardmod",
+        "beastmod",
+        "kubrowmod",
+        "predasitemod",
+        "elementaldamagemod",
+        "viraldamagemod",
+        "damagemultipliermod",
+        "crowdcontrolmod",
+        "damagemod",
+        "flatdamagemod"
+      ]
+    },
+    "officialUniqueName": "/Lotus/Types/Friendly/Pets/CreaturePets/CreaturePrecepts/InfestedPredatorMaggotSummonerPrecept",
+    "maxRank": 3,
+    "effectDetails": [
+      "每隔 <LOWER_IS_BETTER>15 秒吐出一条蛆虫。蛆虫会吸附在最近的敌人身上，吸引 40 米内的其他敌人对其进行攻击。蛆虫死亡时会爆炸，在 10 米范围内造成等于其积累伤害 100% 的 <DT_VIRAL_COLOR>100 病毒伤害（如果敌人在被吸附期间死亡则 +40 伤害）。"
+    ],
+    "rarity": "Rare",
+    "polarity": "penjaga",
+    "tradable": true,
+    "prerequisites": [],
+    "tips": [],
+    "tipKeywords": [
+      "本质机制",
+      "具体计算公式",
+      "加成层级",
+      "与同类效果的叠加方式",
+      "适用限制"
+    ],
+    "methodRefs": [],
+    "acquisitionStatus": "complete",
+    "sources": [
+      {
+        "url": "https://wiki.warframe.com/w/Volatile_Parasite",
+        "label": "Warframe Wiki - Volatile Parasite"
+      }
+    ],
+    "gameVersion": "warframe-items@1.1269.87",
+    "updatedAt": "2026-12-09",
+    "reviewStatus": "draft",
+    "reviewedBy": [],
+    "tags": [
+      "acquisition",
+      "mod",
+      "standard-mod",
+      "companion-mod"
+    ],
+    "generator": {
+      "name": "sync-mods",
+      "version": 4
+    },
+    "modAcquisition": {
+      "generated": {
+        "identity": {
+          "officialUniqueName": "/Lotus/Types/Friendly/Pets/CreaturePets/CreaturePrecepts/InfestedPredatorMaggotSummonerPrecept",
+          "canonical": "Volatile Parasite",
+          "displayName": "暴怒寄生",
+          "maxRank": 3,
+          "variant": "standard",
+          "typeFolder": "companion"
+        },
+        "wiki": {
+          "wiki": {
+            "pageTitle": "Volatile Parasite",
+            "pageId": 1543723,
+            "revisionId": 2696209,
+            "pageTimestamp": "2025-09-01T14:50:00Z",
+            "compiledAt": "2026-07-26T11:07:23.470Z",
+            "sourceDatabase": {
+              "sha256": "3146B0E72AF648442064198BBDE9EB275A0601F087CFF66E8C4798A6CE183F35",
+              "size": 2337439744
+            }
+          },
+          "methods": [
+            {
+              "type": "vendor-or-syndicate-exchange",
+              "pattern": {},
+              "sourceEntityId": "npc.son",
+              "locationId": "hub.necralisk",
+              "requirements": {
+                "type": "none"
+              },
+              "standing": 10000,
+              "requirementsEvidence": [],
+              "chance": null,
+              "quantity": 1,
+              "availability": "guaranteed-when-requirements-met",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Volatile Parasite",
+                "pageId": 1543723,
+                "revisionId": 2696209,
+                "section": "Acquisition",
+                "excerpt": "The mod can be bought from Son for 10,000 Standing 10,000 after reaching Friend with the Entrati ."
+              }
+            }
+          ],
+          "evidence": [
+            {
+              "type": "acquisition-prose",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Volatile Parasite",
+                "pageId": 1543723,
+                "revisionId": 2696209,
+                "section": "Acquisition",
+                "excerpt": "The mod can be bought from Son for 10,000 Standing 10,000 after reaching Friend with the Entrati ."
+              }
+            }
+          ],
+          "mechanicsEvidence": {
+            "status": "draft",
+            "notes": [
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Volatile Parasite",
+                  "pageId": 1543723,
+                  "revisionId": 2696209,
+                  "section": "Notes",
+                  "excerpt": "Maggots have increased Threat Level , drawing fire away from both the Predasite and its master."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Volatile Parasite",
+                  "pageId": 1543723,
+                  "revisionId": 2696209,
+                  "section": "Notes",
+                  "excerpt": "If maggots are not latched onto enemies, they will explode after a period of time."
+                }
+              }
+            ],
+            "usage": []
+          },
+          "unresolvedEntities": [],
+          "status": "complete"
+        },
+        "officialDrops": []
+      },
+      "manual": {
+        "methods": [],
+        "methodRefs": [],
+        "overrides": {},
+        "reviewStatus": "draft",
+        "reviewedBy": []
+      }
+    },
+    "effectDetailsEn": [
+      "Every 15s spits out a maggot that latches onto the nearest enemy, drawing fire from those within 40m. On death, the maggot bursts, dealing 100% of accumulated damage Viral Damage (+40% damage if the enemy dies while latched) to those within 10m."
+    ],
+    "effects": [
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 15,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 40,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 10,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "viral",
+        "displayName": "{病毒伤害图标}伤害",
+        "value": 100,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "great-damage",
+        "displayName": "伤害（独立乘区）",
+        "value": 40,
+        "unit": "%"
+      }
+    ]
+  }
+]

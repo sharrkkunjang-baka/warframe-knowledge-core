@@ -1,0 +1,179 @@
+[
+  {
+    "id": "knowledge.acquisition.mod.melee-elementalist-f338cfe4",
+    "kind": "knowledge",
+    "module": "acquisition",
+    "title": "近战元素师",
+    "subject": {
+      "canonical": "Melee Elementalist",
+      "displayName": "近战元素师",
+      "category": "mod",
+      "categoryRefs": [
+        "meleemod",
+        "standardmod",
+        "statusdamagemod",
+        "heavyattackspeedmod",
+        "heavyattackmod"
+      ]
+    },
+    "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/MeleeStatusDamageDuoMod",
+    "maxRank": 5,
+    "effectDetails": [
+      "{effects.0}",
+      "{effects.1}"
+    ],
+    "rarity": "Uncommon",
+    "polarity": "vazarin",
+    "tradable": true,
+    "prerequisites": [],
+    "tips": [],
+    "tipKeywords": [
+      "本质机制",
+      "具体计算公式",
+      "加成层级",
+      "与同类效果的叠加方式",
+      "适用限制"
+    ],
+    "methodRefs": [],
+    "acquisitionStatus": "complete",
+    "sources": [
+      {
+        "url": "https://wiki.warframe.com/w/Melee_Elementalist",
+        "label": "Warframe Wiki - Melee Elementalist"
+      }
+    ],
+    "gameVersion": "warframe-items@1.1269.87",
+    "updatedAt": "2026-07-26",
+    "reviewStatus": "draft",
+    "reviewedBy": [],
+    "tags": [
+      "acquisition",
+      "mod",
+      "standard-mod",
+      "melee-mod"
+    ],
+    "generator": {
+      "name": "sync-mods",
+      "version": 4
+    },
+    "modAcquisition": {
+      "generated": {
+        "identity": {
+          "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/MeleeStatusDamageDuoMod",
+          "canonical": "Melee Elementalist",
+          "displayName": "近战元素师",
+          "maxRank": 5,
+          "variant": "standard",
+          "typeFolder": "melee"
+        },
+        "wiki": {
+          "wiki": {
+            "pageTitle": "Melee Elementalist",
+            "pageId": 1585466,
+            "revisionId": 2737404,
+            "pageTimestamp": "2026-03-02T19:05:31Z",
+            "compiledAt": "2026-07-26T11:07:23.874Z",
+            "sourceDatabase": {
+              "sha256": "3146B0E72AF648442064198BBDE9EB275A0601F087CFF66E8C4798A6CE183F35",
+              "size": 2337439744
+            }
+          },
+          "methods": [
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.03,
+              "itemChance": 0.1429,
+              "chance": 0.004287,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Melee Elementalist",
+                "pageId": 1585466,
+                "revisionId": 2737404,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Juno Sapper MOA | 3% | 14.29% | 0.4287% | 233 | 1 | 0.004287"
+              },
+              "sourceCanonical": "Juno Sapper MOA",
+              "sourceEntityId": "enemy.juno-sapper-moa",
+              "sourceDisplayName": "朱诺工兵恐鸟"
+            }
+          ],
+          "evidence": [],
+          "mechanicsEvidence": {
+            "status": "draft",
+            "notes": [
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Melee Elementalist",
+                  "pageId": 1585466,
+                  "revisionId": 2737404,
+                  "section": "Notes",
+                  "excerpt": "Status Damage increase is multiplicative to other types of bonus damage, like Bane of Grineer and Roar ."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Melee Elementalist",
+                  "pageId": 1585466,
+                  "revisionId": 2737404,
+                  "section": "Notes",
+                  "excerpt": "This mod's Status Damage is additive with other sources of increased status damage such as the \" Toxin Status Effects deal +30% (+45%) more damage\" bonus from the Emerald Archon Shard and the bonus Status Damage from Boreal's Contempt ."
+                }
+              }
+            ],
+            "usage": []
+          },
+          "unresolvedEntities": [],
+          "status": "complete"
+        },
+        "officialDrops": [
+          {
+            "type": "official-drop",
+            "sourceCanonical": "Juno Sapper Moa",
+            "chance": 0.0043,
+            "quantity": 1,
+            "rarity": "Uncommon",
+            "reviewStatus": "draft",
+            "provenance": {
+              "source": "warframe-items",
+              "input": "Mods.json",
+              "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/MeleeStatusDamageDuoMod",
+              "itemCanonical": "Melee Elementalist"
+            }
+          }
+        ]
+      },
+      "manual": {
+        "methods": [],
+        "methodRefs": [],
+        "overrides": {},
+        "reviewStatus": "draft",
+        "reviewedBy": []
+      }
+    },
+    "effectDetailsEn": [
+      "+90% Status Damage",
+      "+60% Heavy Attack Wind Up Speed"
+    ],
+    "effects": [
+      {
+        "stat": "status-damage",
+        "displayName": "异况伤害",
+        "value": 90,
+        "unit": "%"
+      },
+      {
+        "stat": "heavy-attack-speed",
+        "displayName": "重击前摇",
+        "value": 60,
+        "unit": "%"
+      }
+    ]
+  }
+]

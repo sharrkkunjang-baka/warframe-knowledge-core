@@ -49,7 +49,8 @@ async function ensureCurrentModCard(payload) {
   if (payload?.kind !== 'mod' || !payload.fullCard) return payload;
   const name = payload.identity?.canonical || payload.identity?.displayName;
   if (!name) return payload;
-  const match = queryMaintainedModEffect(`${name}的效果是什么`, { root });
+  const identity = payload.identity?.uniqueName || payload.assetIdentity?.uniqueName;
+  const match = queryMaintainedModEffect(`${name}的效果是什么`, { root, uniqueName: identity });
   if (!match) throw Object.assign(new Error('No maintained Mod content document'), {code:'WF_MOD_CONTENT_MISSING'});
   const [relative, id] = match.source.split('#');
   const raw = JSON.parse(fs.readFileSync(path.join(root, relative), 'utf8'));
@@ -65,12 +66,31 @@ async function ensureCurrentModCard(payload) {
   const original = manifest(path.join(originalDirectory, 'manifest.json')).get(uniqueName);
   const reviewed = manifest(path.join(images, 'reviewed-mod-card-images/manifest.json')).get(uniqueName)
     || manifest(path.join(images, 'mod-card-images/manifest.json')).get(uniqueName);
-  if (!original || !reviewed?.sourceSha256) throw new Error('Reviewed Mod card source is missing');
+  const hydrated = { ...resolveModContent(match.source, root), ...(cardFaceLabel ? { cardFaceLabel } : {}) };
+  if (!original || !reviewed?.sourceSha256) {
+    // 没有官方原图/审核记录的 Mod 不报错：照常出卡，图片位写「还没有官方图」（用户 2026-12 裁决）。
+    return {
+      ...payload,
+      imageReviewMessage: '还没有官方图',
+      modInfo: { ...payload.modInfo, descriptionLines: modDescriptionLines(hydrated) }
+    };
+  }
   const source = path.join(originalDirectory, original.imageName);
   const sourceHash = crypto.createHash('sha256').update(fs.readFileSync(source)).digest('hex');
   if (sourceHash !== reviewed.sourceSha256) throw new Error('Reviewed Mod card source hash differs');
+  // Reviewed faces are pinned to their localized copy and original source image.
+  const faceCopyHash = crypto.createHash('sha256').update(JSON.stringify([
+    hydrated.subject?.displayName, hydrated.effectDetails || [], hydrated.setBonusDetails || []
+  ])).digest('hex');
+  if (reviewed.reviewStatus === 'approved' && reviewed.reviewedFaceCopySha256 === faceCopyHash && reviewed.imageName) {
+    const directory = path.join(images, 'mod-card-images');
+    const imagePath = path.join(directory, path.basename(reviewed.imageName));
+    const storedImage = fs.existsSync(imagePath) && fs.readFileSync(imagePath);
+    if (storedImage && crypto.createHash('sha256').update(storedImage).digest('hex') === reviewed.sha256) {
+      return { ...payload, imagePath, modInfo: { ...payload.modInfo, descriptionLines: modDescriptionLines(hydrated) } };
+    }
+  }
   // The face and the surrounding description must use this same fresh snapshot.
-  const hydrated = { ...resolveModContent(match.source, root), ...(cardFaceLabel ? { cardFaceLabel } : {}) };
   const { digest, storedModCard, saveModCard } = require('./mod-card-store');
   const artworkSources = JSON.parse(fs.readFileSync(path.join(root, 'knowledge/assets/mod-artwork-sources.json'), 'utf8'));
   const storedSignature = digest(JSON.stringify({

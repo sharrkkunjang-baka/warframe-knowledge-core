@@ -18,13 +18,14 @@
         "exclusivemod",
         "damagemultipliermod",
         "summonmod",
-        "statusapplicationmod"
+        "statusapplicationmod",
+        "damagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/CreaturePets/CreaturePrecepts/InfestedPredatorInfectiousBitePrecept",
     "maxRank": 3,
     "effectDetails": [
-      "对目标造成 {effects.0} 的攻击 施加1层{病毒异况图标}并使目标长出 {effects.1-displayname}脓包",
+      "对目标造成 {effects.0} 的攻击 施加{effects.4-displayname}{病毒异况图标}并使目标长出 {effects.1-displayname}脓包",
       "脓包持续 {effects.2-displayname} 期间会吸收伤害 结束或吸够伤害会对 {effects.3-displayname} 内的敌人造成所容纳的伤害量"
     ],
     "rarity": "Rare",
@@ -48,7 +49,7 @@
       }
     ],
     "gameVersion": "warframe-items@1.1269.87",
-    "updatedAt": "2026-07-26",
+    "updatedAt": "2026-12-09",
     "reviewStatus": "draft",
     "reviewedBy": [],
     "tags": [
@@ -179,6 +180,13 @@
         "displayName": "脓包伤害范围",
         "value": 3,
         "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "stack-count",
+        "displayName": "层数",
+        "value": 1,
+        "unit": "层",
         "mode": "none"
       }
     ]

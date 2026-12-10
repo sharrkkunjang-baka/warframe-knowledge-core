@@ -22,7 +22,7 @@
     "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/Vaporize",
     "maxRank": 5,
     "effectDetails": [
-      "每 {effects.0-displayname} 仇恨 {effects.1-displayname} 内的随机1名敌人造成 {effects.2}",
+      "每 {effects.0-displayname} 仇恨 {effects.1-displayname} 内的随机{effects.3-displayname}名敌人造成 {effects.2}",
       "伤害受多重 基伤 元素有关的武器/同伴Mod影响 但无法暴击与触发",
       "默认情况下守护仇恨很稳定 此Mod将带来不稳定的随机仇恨"
     ],
@@ -47,7 +47,7 @@
       }
     ],
     "gameVersion": "warframe-items@1.1269.87",
-    "updatedAt": "2026-07-26",
+    "updatedAt": "2026-12-09",
     "reviewStatus": "draft",
     "reviewedBy": [],
     "tags": [
@@ -286,6 +286,13 @@
         "displayName": "{辐射伤害图标}伤害",
         "value": 600,
         "unit": "点",
+        "mode": "none"
+      },
+      {
+        "stat": "target-count",
+        "displayName": "目标数量",
+        "value": 1,
+        "unit": "",
         "mode": "none"
       }
     ]

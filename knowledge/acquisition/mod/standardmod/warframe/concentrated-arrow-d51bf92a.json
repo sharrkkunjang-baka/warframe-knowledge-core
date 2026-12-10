@@ -14,13 +14,15 @@
         "standardmod",
         "exclusivemod",
         "abilityaugmentmod",
-        "criticalchancemod"
+        "criticalchancemod",
+        "punchthroughmod",
+        "statusapplicationmod"
       ]
     },
     "officialUniqueName": "/Lotus/Powersuits/Ranger/RangerBowAugmentCard",
     "maxRank": 3,
     "effectDetails": [
-      "{月神狩弓图标}：显赫的多重锁定为1 无法穿透 {effects.2}（爆头时 {effects.0-displayname}）",
+      "{月神狩弓图标}：显赫的多重锁定为{effects.4-displayname} 无法穿透 {effects.2}（爆头时 {effects.0-displayname}）",
       "显赫爆头时对 {effects.1-displayname}内敌人造成{爆炸伤害图标}与{冲击伤害图标}异况 {effects.3-displayname}几率触发{爆炸伤害图标}异况"
     ],
     "rarity": "Rare",
@@ -44,7 +46,7 @@
       }
     ],
     "gameVersion": "warframe-items@1.1269.87",
-    "updatedAt": "2026-07-31",
+    "updatedAt": "2026-12-09",
     "reviewStatus": "approved",
     "reviewedBy": [
       "official-sync:syndicate-exchange",
@@ -363,6 +365,13 @@
         "displayName": "爆炸触发几率",
         "value": 20,
         "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "punch-through",
+        "displayName": "穿透",
+        "value": 1,
+        "unit": "",
         "mode": "none"
       }
     ]

@@ -1,0 +1,147 @@
+[
+  {
+    "id": "knowledge.acquisition.mod.ammo-case-965d45a8",
+    "kind": "knowledge",
+    "module": "acquisition",
+    "title": "弹药储转箱",
+    "subject": {
+      "canonical": "Ammo Case",
+      "displayName": "弹药储转箱",
+      "category": "mod",
+      "categoryRefs": [
+        "companionmod",
+        "standardmod",
+        "roboticmod",
+        "sentinelmod",
+        "carriermod",
+        "exclusivemod",
+        "ammomaxmod"
+      ]
+    },
+    "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/ItemVacum",
+    "maxRank": 5,
+    "effectDetails": [
+      "{effects.0}",
+      "拾取弹药 {effects.1-displayname} 后将其转为目前所使用的武器弹药",
+      "两个效果对曲翼枪械无效"
+    ],
+    "rarity": "Common",
+    "polarity": "penjaga",
+    "tradable": true,
+    "prerequisites": [],
+    "tips": [],
+    "tipKeywords": [
+      "本质机制",
+      "具体计算公式",
+      "加成层级",
+      "与同类效果的叠加方式",
+      "适用限制"
+    ],
+    "methodRefs": [],
+    "acquisitionStatus": "stub",
+    "sources": [
+      {
+        "url": "https://wiki.warframe.com/w/Ammo_Case",
+        "label": "Warframe Wiki - Ammo Case"
+      }
+    ],
+    "gameVersion": "warframe-items@1.1269.87",
+    "updatedAt": "2026-07-18",
+    "reviewStatus": "draft",
+    "reviewedBy": [],
+    "tags": [
+      "acquisition",
+      "mod",
+      "standard-mod",
+      "companion-mod"
+    ],
+    "generator": {
+      "name": "sync-mods",
+      "version": 4
+    },
+    "modAcquisition": {
+      "generated": {
+        "identity": {
+          "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/ItemVacum",
+          "canonical": "Ammo Case",
+          "displayName": "弹药储转箱",
+          "maxRank": 5,
+          "variant": "standard",
+          "typeFolder": "companion"
+        },
+        "wiki": {
+          "wiki": null,
+          "methods": [],
+          "evidence": [],
+          "mechanicsEvidence": {
+            "status": "draft",
+            "notes": [],
+            "usage": []
+          },
+          "unresolvedEntities": [
+            {
+              "kind": "wiki-page",
+              "canonical": "Ammo Case"
+            }
+          ],
+          "status": "unresolved"
+        },
+        "officialDrops": [
+          {
+            "type": "official-drop",
+            "sourceCanonical": "Corrupted Butcher",
+            "chance": 0.0114,
+            "quantity": 1,
+            "rarity": "Common",
+            "reviewStatus": "draft",
+            "provenance": {
+              "source": "warframe-items",
+              "input": "Mods.json",
+              "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/ItemVacum",
+              "itemCanonical": "Ammo Case"
+            }
+          },
+          {
+            "type": "official-drop",
+            "sourceCanonical": "Corrupted Lancer",
+            "chance": 0.0114,
+            "quantity": 1,
+            "rarity": "Common",
+            "reviewStatus": "draft",
+            "provenance": {
+              "source": "warframe-items",
+              "input": "Mods.json",
+              "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/ItemVacum",
+              "itemCanonical": "Ammo Case"
+            }
+          }
+        ]
+      },
+      "manual": {
+        "methods": [],
+        "methodRefs": [],
+        "overrides": {},
+        "reviewStatus": "draft",
+        "reviewedBy": []
+      }
+    },
+    "effectDetailsEn": [
+      "Increases Ammo Capacity by 25% and converts Ammo Pickups into ammo for equipped weapons after 2s."
+    ],
+    "effects": [
+      {
+        "stat": "great-maximum-ammo",
+        "displayName": "最终备弹",
+        "value": 25,
+        "unit": "%"
+      },
+      {
+        "stat": "activate-delay",
+        "displayName": "起效延迟",
+        "value": 2,
+        "unit": "秒",
+        "mode": "none"
+      }
+    ]
+  }
+]

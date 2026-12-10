@@ -1,0 +1,226 @@
+[
+  {
+    "id": "knowledge.acquisition.rifle-scavenger",
+    "kind": "knowledge",
+    "module": "acquisition",
+    "title": "步枪弹药搜集者",
+    "subject": {
+      "canonical": "Rifle Scavenger",
+      "displayName": "步枪弹药搜集者",
+      "category": "mod",
+      "categoryRefs": [
+        "auramod",
+        "warframemod",
+        "standardmod",
+        "ammopickupmod"
+      ],
+      "officialUniqueName": "/Lotus/Upgrades/Mods/Aura/PlayerRifleAmmoAuraMod"
+    },
+    "maxRank": 5,
+    "effects": [
+      {
+        "stat": "rifle-ammo-recovery",
+        "displayName": "步枪弹药拾取量",
+        "value": 150,
+        "unit": "%"
+      }
+    ],
+    "prerequisites": [],
+    "methodRefs": [
+      "gameplay.nightwave-cred-offerings",
+      "gameplay.duviri-endless"
+    ],
+    "sources": [
+      {
+        "url": "https://wiki.warframe.com/w/Rifle_Scavenger",
+        "label": "Warframe Wiki - Rifle Scavenger"
+      },
+      {
+        "url": "https://wiki.warframe.com/w/Nightwave/Cred_Offerings",
+        "label": "Warframe Wiki - 午夜电波奖赏币供品"
+      },
+      {
+        "url": "https://wiki.warframe.com/w/The_Circuit",
+        "label": "Warframe Wiki - 双衍王境无尽回廊奖励"
+      }
+    ],
+    "gameVersion": "warframe-items@1.1269.87",
+    "updatedAt": "2026-07-31",
+    "reviewStatus": "approved",
+    "reviewedBy": [
+      "sharrkkunjang-baka"
+    ],
+    "tags": [
+      "acquisition",
+      "mod",
+      "aura-mod"
+    ],
+    "tips": [],
+    "tipKeywords": [
+      "本质机制",
+      "具体计算公式",
+      "加成层级",
+      "与同类效果的叠加方式",
+      "适用限制"
+    ],
+    "modAcquisition": {
+      "generated": {
+        "wiki": {
+          "wiki": {
+            "pageTitle": "Rifle Scavenger",
+            "pageId": 87675,
+            "revisionId": 2784037,
+            "pageTimestamp": "2026-06-07T18:16:43Z",
+            "compiledAt": "2026-07-26T11:07:17.945Z",
+            "sourceDatabase": {
+              "sha256": "3146B0E72AF648442064198BBDE9EB275A0601F087CFF66E8C4798A6CE183F35",
+              "size": 2337439744
+            }
+          },
+          "methods": [
+            {
+              "type": "vendor-or-syndicate-exchange",
+              "locationId": "interface.nightwave",
+              "requirements": {
+                "type": "currency",
+                "usage": "exchange",
+                "npcId": null,
+                "locationId": "interface.nightwave",
+                "currency": [
+                  {
+                    "currencyCanonical": "Nightwave Cred",
+                    "amount": 20
+                  }
+                ]
+              },
+              "chance": null,
+              "quantity": 1,
+              "availability": "rotating",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Rifle Scavenger",
+                "pageId": 87675,
+                "revisionId": 2784037,
+                "section": "Acquisition",
+                "excerpt": "Available for 20 x Cred creds from the Nightwave Cred Offerings store on a rotational basis."
+              }
+            }
+          ],
+          "evidence": [
+            {
+              "type": "acquisition-prose",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Rifle Scavenger",
+                "pageId": 87675,
+                "revisionId": 2784037,
+                "section": "Acquisition",
+                "excerpt": "Available for 20 x Cred creds from the Nightwave Cred Offerings store on a rotational basis."
+              }
+            }
+          ],
+          "mechanicsEvidence": {
+            "status": "draft",
+            "notes": [
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Rifle Scavenger",
+                  "pageId": 87675,
+                  "revisionId": 2784037,
+                  "section": "Notes",
+                  "excerpt": "Applies to all primary weapons, not just rifles."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Rifle Scavenger",
+                  "pageId": 87675,
+                  "revisionId": 2784037,
+                  "section": "Notes",
+                  "excerpt": "Does not apply to Kuva Bramma ."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Rifle Scavenger",
+                  "pageId": 87675,
+                  "revisionId": 2784037,
+                  "section": "Notes",
+                  "excerpt": "Applies to ammo converted by ammo mutation mods, such as Rifle Ammo Mutation ."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Rifle Scavenger",
+                  "pageId": 87675,
+                  "revisionId": 2784037,
+                  "section": "Notes",
+                  "excerpt": "Converted ammo always rounds down and preserves no decimals, unlike ammo efficiency bonuses."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Rifle Scavenger",
+                  "pageId": 87675,
+                  "revisionId": 2784037,
+                  "section": "Notes",
+                  "excerpt": "For example, Kuva Zarr getting two ammo pickups will get 1 × 250% = 2.5 = 2 rounded down from each, rather than 1 extra ammo on every other pickup from the 0.5 remainder."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Rifle Scavenger",
+                  "pageId": 87675,
+                  "revisionId": 2784037,
+                  "section": "Notes",
+                  "excerpt": "Can be stacked with other teammates' to increase the amount of primary ammo gained by up to 600%."
+                }
+              }
+            ],
+            "usage": []
+          },
+          "unresolvedEntities": [],
+          "status": "complete"
+        },
+        "identity": {
+          "officialUniqueName": "/Lotus/Upgrades/Mods/Aura/PlayerRifleAmmoAuraMod",
+          "canonical": "Rifle Scavenger",
+          "displayName": "步枪弹药搜集者",
+          "maxRank": 5
+        }
+      },
+      "manual": {
+        "methods": [],
+        "methodRefs": [
+          "gameplay.nightwave-cred-offerings",
+          "gameplay.duviri-endless"
+        ],
+        "overrides": {},
+        "reviewStatus": "approved",
+        "reviewedBy": [
+          "sharrkkunjang-baka"
+        ]
+      }
+    },
+    "effectDetails": [
+      "{effects}"
+    ],
+    "effectDetailsEn": [
+      "Squad receives +150% Rifle Ammo Recovery"
+    ]
+  }
+]

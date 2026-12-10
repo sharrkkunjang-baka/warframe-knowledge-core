@@ -1,4 +1,4 @@
-﻿'use strict';
+'use strict';
 
 const MOD_EFFECT_MODES = Object.freeze(['add', 'none', 'remove', 'multiply']);
 function resolveModEffectValue(effect) {
@@ -16,7 +16,14 @@ function resolveModEffectValue(effect) {
     throw new Error('Mod effect value must be a finite number, signed numeric string or numeric range');
   }
   if (!Number.isFinite(number) || (end !== undefined && !Number.isFinite(end))) throw new Error('Mod effect value must be finite');
-  const configured = effect.mode === undefined ? 'add' : effect.mode;
+  const rawMode = effect.mode === undefined || effect.mode === null ? '' : String(effect.mode).trim();
+  const declaredMode = ['', 'null', 'undefined'].includes(rawMode.toLowerCase()) ? 'add' : rawMode;
+  // Official exports sometimes carry a symbolic mode ("+", "-", "x") instead of the
+  // canonical enum; normalize it before validation instead of aborting the whole sync.
+  const configured = declaredMode === '+' ? 'add'
+    : declaredMode === '-' || declaredMode === '\u2212' ? 'remove'
+      : declaredMode === '\u00d7' || declaredMode === 'x' || declaredMode === 'X' ? 'multiply'
+        : declaredMode;
   if (!MOD_EFFECT_MODES.includes(configured)) throw new Error('Invalid Mod effect mode: ' + configured);
   const explicit = prefix === '-' || prefix === '−' ? 'remove'
     : prefix === '+' ? 'add' : /^[×xX]$/u.test(prefix) ? 'multiply' : null;

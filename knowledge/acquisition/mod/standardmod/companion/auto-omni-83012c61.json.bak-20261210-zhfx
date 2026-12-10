@@ -1,0 +1,161 @@
+[
+  {
+    "id": "knowledge.acquisition.mod.auto-omni-83012c61",
+    "kind": "knowledge",
+    "module": "acquisition",
+    "title": "万用自修",
+    "subject": {
+      "canonical": "Auto Omni",
+      "displayName": "万用自修",
+      "category": "mod",
+      "categoryRefs": [
+        "companionmod",
+        "standardmod",
+        "roboticmod",
+        "sentinelmod",
+        "nautilusmod",
+        "exclusivemod",
+        "cooldownmod"
+      ]
+    },
+    "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/RepairShip",
+    "maxRank": 5,
+    "effectDetails": [
+      "自动修复航道星舰的故障（火灾 濒死等） 冷却 {effects.0-displayname}"
+    ],
+    "rarity": "Common",
+    "polarity": "penjaga",
+    "tradable": true,
+    "prerequisites": [],
+    "tips": [],
+    "tipKeywords": [
+      "本质机制",
+      "具体计算公式",
+      "加成层级",
+      "与同类效果的叠加方式",
+      "适用限制"
+    ],
+    "methodRefs": [],
+    "acquisitionStatus": "complete",
+    "sources": [
+      {
+        "url": "https://wiki.warframe.com/w/Auto_Omni",
+        "label": "Warframe Wiki - Auto Omni"
+      }
+    ],
+    "gameVersion": "warframe-items@1.1269.87",
+    "updatedAt": "2026-07-26",
+    "reviewStatus": "draft",
+    "reviewedBy": [],
+    "tags": [
+      "acquisition",
+      "mod",
+      "standard-mod",
+      "companion-mod"
+    ],
+    "generator": {
+      "name": "sync-mods",
+      "version": 4
+    },
+    "modAcquisition": {
+      "generated": {
+        "identity": {
+          "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/RepairShip",
+          "canonical": "Auto Omni",
+          "displayName": "万用自修",
+          "maxRank": 5,
+          "variant": "standard",
+          "typeFolder": "companion"
+        },
+        "wiki": {
+          "wiki": {
+            "pageTitle": "Auto Omni",
+            "pageId": 1545084,
+            "revisionId": 2696116,
+            "pageTimestamp": "2025-09-01T14:28:18Z",
+            "compiledAt": "2026-07-26T11:07:22.637Z",
+            "sourceDatabase": {
+              "sha256": "3146B0E72AF648442064198BBDE9EB275A0601F087CFF66E8C4798A6CE183F35",
+              "size": 2337439744
+            }
+          },
+          "methods": [
+            {
+              "type": "companion-included",
+              "sourceItemCanonical": "Nautilus or Nautilus Prime",
+              "chance": null,
+              "quantity": 1,
+              "availability": "guaranteed-when-requirements-met",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Auto Omni",
+                "pageId": 1545084,
+                "revisionId": 2696116,
+                "section": "Acquisition",
+                "excerpt": "Auto Omni is automatically acquired upon obtaining Nautilus or Nautilus Prime ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Nautilus or Nautilus Prime"
+              }
+            }
+          ],
+          "evidence": [
+            {
+              "type": "acquisition-prose",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Auto Omni",
+                "pageId": 1545084,
+                "revisionId": 2696116,
+                "section": "Acquisition",
+                "excerpt": "Auto Omni is automatically acquired upon obtaining Nautilus or Nautilus Prime ."
+              }
+            }
+          ],
+          "mechanicsEvidence": {
+            "status": "draft",
+            "notes": [
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Auto Omni",
+                  "pageId": 1545084,
+                  "revisionId": 2696116,
+                  "section": "Notes",
+                  "excerpt": "Does not consume the owner's Revolite."
+                }
+              }
+            ],
+            "usage": []
+          },
+          "unresolvedEntities": [],
+          "status": "complete"
+        },
+        "officialDrops": []
+      },
+      "manual": {
+        "methods": [],
+        "methodRefs": [],
+        "overrides": {},
+        "reviewStatus": "draft",
+        "reviewedBy": []
+      }
+    },
+    "effectDetailsEn": [
+      "Nautilus has 100% chance to repair nearby Railjack hull damages and extinguishes fires on Railjack. Cooldown: 20s."
+    ],
+    "effects": [
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 20,
+        "unit": "秒",
+        "mode": "none"
+      }
+    ]
+  }
+]

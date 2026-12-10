@@ -2,6 +2,7 @@
 
 const fs = require('node:fs');
 const path = require('node:path');
+const { describePermanentLines } = require('./perita-relics');
 
 const ITEMS_ROOT = path.dirname(require.resolve('warframe-items'));
 const CORE_ROOT = path.resolve(__dirname, '..');
@@ -407,12 +408,20 @@ function recipesWithAuditedFrameProtocol(frame, recipes) {
 function stripFrameNameFromCraftingLabel(label, frame) {
   const raw = String(label || '').trim();
   if (!raw || !frame) return raw;
-  const names = [...new Set([frame.zhName, frame.displayName, frame.name].filter(Boolean).map(value => String(value).trim()))]
-    .sort((a, b) => b.length - a.length);
+  // 配方里的部件名应是「头部/机体/系统」这类部件名：既要去掉完整战甲名，也要去掉
+  // Prime/变体后缀之后的基名（官方中文名常写成「Kullervo头」而战甲名是「Kullervo Prime」）。
+  const candidates = [frame.zhName, frame.displayName, frame.name]
+    .filter(Boolean)
+    .map(value => String(value).trim());
+  const baseNames = candidates.map(value => value.replace(/\s+Prime$/iu, '').trim()).filter(Boolean);
+  const names = [...new Set([...candidates, ...baseNames])].sort((a, b) => b.length - a.length);
   for (const name of names) {
     const escaped = name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    const match = raw.match(new RegExp(`^${escaped}(?:\\s*[-·:：]?\\s*)?(.+)$`, 'i'));
-    if (match?.[1]?.trim()) return match[1].trim();
+    const match = raw.match(new RegExp(`^${escaped}(?:\\s*[-·:：]?\\s*)?(.+)$`, 'iu'));
+    if (match?.[1]?.trim()) {
+      const tail = match[1].trim();
+      return tail === '头' ? '头部' : tail;
+    }
   }
   return raw;
 }
@@ -563,7 +572,7 @@ function getPrimeRelics(frameOrName, varziaManifest, missionRewards) {
   const current = all.filter(relic => generatedHasActivity ? relic.active : activePaths.has(normalizeRelicPath(relic.uniqueName)));
   const manifest = normalizeVarziaManifest(varziaManifest);
   const resurgence = all.filter(relic => relic.vaulted && manifest.has(normalize(relic.name)));
-  const classified = classifyPrimeAcquisition({ isPrime: true, relicMethods: all.map(relic => ({ ...relic, active: current.includes(relic), resurgence: resurgence.includes(relic) })) });
+  const classified = classifyPrimeAcquisition({ isPrime: true, canonical: frame.name, relicMethods: all.map(relic => ({ ...relic, active: current.includes(relic), resurgence: resurgence.includes(relic) })) });
   const status = classified.status, selected = classified.methods;
   return {
     status, relics: selected,
@@ -1162,6 +1171,12 @@ function renderAcquisition(data) {
   const prime = data.prime || null;
   const lines = [];
   if (prime?.status) lines.push(`当前状态：${prime.status}`);
+  // Prime Legends 永久出库：不再走遗物轮换，逐个部件列历史遗物会误导，直接给取得方式。
+  if (prime?.status === '永久出库') {
+    // 只列「这个战甲自己的、且在佩里塔节点表里的」遗物；历史遗物与整表都不显示。
+    lines.push(...describePermanentLines(frame?.name || frame?.canonical || ''));
+    return lines.join('\n');
+  }
   const partSources = PARTS.map(part => {
     let text;
     if (prime) {

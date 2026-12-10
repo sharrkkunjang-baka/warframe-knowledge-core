@@ -14,13 +14,14 @@
         "bondmod",
         "summonmod",
         "lootmod",
-        "energyrecoverymod"
+        "energyrecoverymod",
+        "energymaxmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/VoidBond/VoidClone",
     "maxRank": 5,
     "effectDetails": [
-      "累计蓝耗 {effects.0} 时召唤1个同伴分身各自作战 持续 {effects.2-displayname} 同时至多存在 {effects.1-displayname} 名分身",
+      "累计蓝耗 {effects.0} 时召唤{effects.4-displayname}同伴分身各自作战 持续 {effects.2-displayname} 同时至多存在 {effects.1-displayname} 名分身",
       "分身无法施放技能但杀敌有 {effects.3-displayname} 的几率额外掉落能量球"
     ],
     "rarity": "Rare",
@@ -44,7 +45,7 @@
       }
     ],
     "gameVersion": "warframe-items@1.1269.87",
-    "updatedAt": "2026-07-26",
+    "updatedAt": "2026-12-09",
     "reviewStatus": "draft",
     "reviewedBy": [],
     "tags": [
@@ -382,7 +383,7 @@
               "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/VoidBond/VoidClone",
               "rawChance": 1,
               "sourceCanonical": "Entrati (Son), Associate",
-              "note": "上游 chance=1 表示满足声望条件后可兑换，不是随机掉落 "
+              "note": "上游 chance=1 表示满足声望条件后可兑换，不是随机掉落。"
             }
           }
         ]
@@ -425,6 +426,13 @@
         "displayName": "额外掉落能量球几率",
         "value": 50,
         "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "target-count",
+        "displayName": "目标数量",
+        "value": 1,
+        "unit": "个",
         "mode": "none"
       }
     ]

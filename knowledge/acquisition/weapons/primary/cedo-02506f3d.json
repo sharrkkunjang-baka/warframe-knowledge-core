@@ -14,7 +14,7 @@
   },
   "description": {
     "canonical": "Launch a glaive that ricochets off surfaces in bursts of elemental damage, then perforate enemies with primary fire’s precision buck-shot. Damage increases with each Status Effect afflicting a target. Lavos will transmute a small portion of any ammo pickup to Primary Ammo when wielding his signature Cedo.",
-    "display": "发射能在表面弹跳并爆发出元素伤害的战刃，然后通过主要射击的精准鹿弹来击穿敌人 伤害会随着目标所受到的每个异况而增加 当 Lavos 持有他标志性的塞多时，他会将一小部分拾取到的任意弹药转化为主手弹药 ",
+    "display": "发射能在表面弹跳并爆发出元素伤害的战刃，然后通过主要射击的精准鹿弹来击穿敌人。伤害会随着目标所受到的每个异常状态而增加。当 Lavos 持有他标志性的塞多时，他会将一小部分拾取到的任意弹药转化为主要武器弹药。",
     "localizationStatus": "official-zh"
   },
   "classification": {
@@ -44,6 +44,14 @@
       "medium": "review-required"
     }
   },
+  "weaponTraits": [
+    {
+      "name": "内置异况增伤与副射击战刃",
+      "summary": "主要射击对目标身上每存在 1 种不同异常状态额外造成 +60% 伤害（类似异况超量）；副射击发射不耗弹药的追踪回旋战刃，弹跳命中与范围爆炸必定附加多种元素异常；由 Lavos 装备时额外自带霰弹弹药转换效果。",
+      "source": "https://wiki.warframe.com/w/Cedo",
+      "reviewStatus": "approved"
+    }
+  ],
   "acquisition": {
     "routeCategoryRefs": [
       "official-drop",
@@ -439,7 +447,7 @@
   ],
   "prerequisites": [],
   "methodRefs": [],
-  "summary": "发射能在表面弹跳并爆发出元素伤害的战刃，然后通过主要射击的精准鹿弹来击穿敌人 伤害会随着目标所受到的每个异况而增加 当 Lavos 持有他标志性的塞多时，他会将一小部分拾取到的任意弹药转化为主手弹药 ",
+  "summary": "发射能在表面弹跳并爆发出元素伤害的战刃，然后通过主要射击的精准鹿弹来击穿敌人。伤害会随着目标所受到的每个异常状态而增加。当 Lavos 持有他标志性的塞多时，他会将一小部分拾取到的任意弹药转化为主要武器弹药。",
   "sources": [
     {
       "url": "https://browse.wf/warframe-public-export-plus/ExportWeapons.json",
@@ -455,7 +463,7 @@
     }
   ],
   "gameVersion": "current",
-  "updatedAt": "2026-07-28",
+  "updatedAt": "2026-12-09",
   "reviewStatus": "approved",
   "reviewedBy": [
     "official-evidence-closure"

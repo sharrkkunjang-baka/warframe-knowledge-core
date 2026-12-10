@@ -14,7 +14,7 @@
   },
   "description": {
     "canonical": "Depend on Higasa when it rains bullets. Aiming creates a shield that blocks weapon fire. Kills and blocked shots charge a beam released by Alternate Fire.",
-    "display": "依靠晴日伞抵御如雨倾泻的子弹 瞄准可形成一面盾牌，阻挡敌方武器的射击 击杀和阻挡射击将为次要射击充能，以释放光束 ",
+    "display": "依靠晴日伞抵御如雨倾泻的子弹。瞄准可形成一面盾牌，阻挡敌方武器的射击。击杀和阻挡射击将为次要射击充能，以释放光束。",
     "localizationStatus": "official-zh"
   },
   "classification": {
@@ -77,7 +77,9 @@
           "provenance": {
             "source": "DE Official Drop Tables",
             "section": "Missions"
-          }
+          },
+          "displayGroupId": "/Lotus/Weapons/Tenno/LongGuns/Gunbrella/ShrineMaidenGunbrellaWeapon:mission-full-set",
+          "displaySummary": "全套：地球——萨娅的异象结算概率获得"
         },
         {
           "type": "mission-reward",
@@ -102,7 +104,9 @@
           "provenance": {
             "source": "DE Official Drop Tables",
             "section": "Missions"
-          }
+          },
+          "displayGroupId": "/Lotus/Weapons/Tenno/LongGuns/Gunbrella/ShrineMaidenGunbrellaWeapon:mission-full-set",
+          "displaySummary": "全套：地球——萨娅的异象结算概率获得"
         },
         {
           "type": "mission-reward",
@@ -127,7 +131,9 @@
           "provenance": {
             "source": "DE Official Drop Tables",
             "section": "Missions"
-          }
+          },
+          "displayGroupId": "/Lotus/Weapons/Tenno/LongGuns/Gunbrella/ShrineMaidenGunbrellaWeapon:mission-full-set",
+          "displaySummary": "全套：地球——萨娅的异象结算概率获得"
         },
         {
           "type": "mission-reward",
@@ -152,7 +158,41 @@
           "provenance": {
             "source": "DE Official Drop Tables",
             "section": "Missions"
-          }
+          },
+          "displayGroupId": "/Lotus/Weapons/Tenno/LongGuns/Gunbrella/ShrineMaidenGunbrellaWeapon:mission-full-set",
+          "displaySummary": "全套：地球——萨娅的异象结算概率获得"
+        },
+        {
+          "type": "vendor-exchange",
+          "scope": "blueprint-and-components",
+          "partRefs": [
+            "/Lotus/Types/Recipes/Weapons/GunbrellaBlueprint",
+            "/Lotus/Types/Recipes/Weapons/WeaponParts/GunbrellaBarrel",
+            "/Lotus/Types/Recipes/Weapons/WeaponParts/GunbrellaReceiver",
+            "/Lotus/Types/Recipes/Weapons/WeaponParts/GunbrellaStock"
+          ],
+          "sourceEntityId": "acquisition-source.koumei-shrine",
+          "locationId": "hub.cetus",
+          "requirements": {
+            "type": "currency",
+            "usage": "exchange",
+            "npcId": "acquisition-source.koumei-shrine",
+            "locationId": "hub.cetus",
+            "currency": [
+              {
+                "currencyId": "currency.fate-pearl",
+                "amount": 225
+              }
+            ],
+            "isBuffUseless": true
+          },
+          "reviewStatus": "approved",
+          "provenance": {
+            "source": "user-reviewed-acquisition",
+            "reviewedAt": "2026-10-07"
+          },
+          "displayGroupId": "/Lotus/Weapons/Tenno/LongGuns/Gunbrella/ShrineMaidenGunbrellaWeapon:exchange-full-set",
+          "displaySummary": "兑换：地球——希图斯——Koumei——\"献上命定之珠\"处 花费225命运之珠兑换"
         }
       ]
     },
@@ -471,7 +511,7 @@
   ],
   "prerequisites": [],
   "methodRefs": [],
-  "summary": "依靠晴日伞抵御如雨倾泻的子弹 瞄准可形成一面盾牌，阻挡敌方武器的射击 击杀和阻挡射击将为次要射击充能，以释放光束 ",
+  "summary": "依靠晴日伞抵御如雨倾泻的子弹。瞄准可形成一面盾牌，阻挡敌方武器的射击。击杀和阻挡射击将为次要射击充能，以释放光束。",
   "sources": [
     {
       "url": "https://browse.wf/warframe-public-export-plus/ExportWeapons.json",
@@ -487,7 +527,7 @@
     }
   ],
   "gameVersion": "current",
-  "updatedAt": "2026-07-28",
+  "updatedAt": "2026-12-09",
   "reviewStatus": "approved",
   "reviewedBy": [
     "official-evidence-closure"

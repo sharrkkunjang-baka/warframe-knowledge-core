@@ -15,14 +15,15 @@
         "meleerangemod",
         "damagemod",
         "efficiencymod",
-        "heavyattackmod"
+        "heavyattackmod",
+        "durationmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/VoidBond/BondedExaltation",
     "maxRank": 5,
     "effectDetails": [
       "战甲导引技能激活时: 同伴造成伤害 {effects.2} 至多 {effects.3-displayname}",
-      "战甲重击后：同伴近战攻击额外造成1次 {effects.2-displayname}米的攻击 额外攻击有 {effects.1.amount} 基伤加成",
+      "战甲重击后：同伴近战攻击额外造成{effects.5-displayname} {effects.2-displayname}米的攻击 额外攻击有 {effects.1}加成",
       "二者各自起效 效率为叠层的形式 每一层有独立的持续时间"
     ],
     "rarity": "Rare",
@@ -46,7 +47,7 @@
       }
     ],
     "gameVersion": "warframe-items@1.1269.87",
-    "updatedAt": "2026-07-26",
+    "updatedAt": "2026-12-09",
     "reviewStatus": "draft",
     "reviewedBy": [],
     "tags": [
@@ -4223,7 +4224,7 @@
               "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/VoidBond/BondedExaltation",
               "rawChance": 1,
               "sourceCanonical": "Entrati (Son), Associate",
-              "note": "上游 chance=1 表示满足声望条件后可兑换，不是随机掉落 "
+              "note": "上游 chance=1 表示满足声望条件后可兑换，不是随机掉落。"
             }
           }
         ]
@@ -4272,6 +4273,13 @@
         "displayName": "最大效率",
         "value": 30,
         "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "target-count",
+        "displayName": "目标数量",
+        "value": 1,
+        "unit": "次",
         "mode": "none"
       }
     ]

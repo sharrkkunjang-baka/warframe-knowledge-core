@@ -17,7 +17,7 @@
     "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/WeaponHealOnHitEnemyWithProc",
     "maxRank": 10,
     "effectDetails": [
-      "近战命中后：敌人每有1种异况就回复自身 {effects.0}",
+      "近战命中后：敌人每有{effects.1-displayname}种异况就回复自身 {effects.0}",
       "这也包括踉跄和击倒 且由于是命中后，实际敌人会先被击倒再进行判定",
       "每个伤害都会判定一次 这就导致攻击有多次伤害时 造成击杀的那次与后续伤害都不会触发回血",
       "对分离有效 可用于治疗赫利俄斯"
@@ -43,7 +43,7 @@
       }
     ],
     "gameVersion": "warframe-items@1.1269.87",
-    "updatedAt": "2026-07-26",
+    "updatedAt": "2026-12-09",
     "reviewStatus": "draft",
     "reviewedBy": [],
     "tags": [
@@ -363,6 +363,13 @@
         "displayName": "生命",
         "value": 11,
         "unit": "点生命",
+        "mode": "none"
+      },
+      {
+        "stat": "status-count",
+        "displayName": "异况种类数",
+        "value": 1,
+        "unit": "",
         "mode": "none"
       }
     ]

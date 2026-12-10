@@ -51,8 +51,8 @@ function queryMaintainedModEffect(question, options = {}) {
   const started = performance.now();
   const root = options.root || path.resolve(__dirname, '..');
   const matches = loadIndex(root).get(normalize(subject));
-  if (matches?.size !== 1) return null;
-  const mod = matches.values().next().value;
+  const mod = options.uniqueName ? matches?.get(options.uniqueName) : matches?.size === 1 ? matches.values().next().value : null;
+  if (!mod) return null;
   // Always read the authoritative document: edits become visible immediately.
   const document = resolveModDocument(mod.contentRef, root, mod.uniqueName);
   const entry = resolveModContent(document.ref, root, mod.uniqueName);

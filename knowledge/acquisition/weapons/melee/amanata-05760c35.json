@@ -14,7 +14,7 @@
   },
   "description": {
     "canonical": "Roll Koumei's die with every 30 hits from Amanata to empower yourself with 1 of 5 Koumei blessings. Roll a 6 to receive all blessings at once.",
-    "display": "天薙刀每命中敌人 30 次，就掷一次 Koumei 的骰子 掷出 1 到 5 的结果各赋予一种增益，而掷出 6 则一次性赋予所有增益 ",
+    "display": "天薙刀每命中敌人 30 次，就掷一次 Koumei 的骰子。掷出 1 到 5 的结果各赋予一种增益，而掷出 6 则一次性赋予所有增益。",
     "localizationStatus": "official-zh"
   },
   "classification": {
@@ -77,7 +77,9 @@
           "provenance": {
             "source": "DE Official Drop Tables",
             "section": "Missions"
-          }
+          },
+          "displayGroupId": "/Lotus/Weapons/Tenno/Melee/Polearms/Naginata/ShrineMaidenNaginataWeapon:mission-full-set",
+          "displaySummary": "全套：地球——萨娅的异象结算概率获得"
         },
         {
           "type": "mission-reward",
@@ -102,7 +104,9 @@
           "provenance": {
             "source": "DE Official Drop Tables",
             "section": "Missions"
-          }
+          },
+          "displayGroupId": "/Lotus/Weapons/Tenno/Melee/Polearms/Naginata/ShrineMaidenNaginataWeapon:mission-full-set",
+          "displaySummary": "全套：地球——萨娅的异象结算概率获得"
         },
         {
           "type": "mission-reward",
@@ -127,7 +131,40 @@
           "provenance": {
             "source": "DE Official Drop Tables",
             "section": "Missions"
-          }
+          },
+          "displayGroupId": "/Lotus/Weapons/Tenno/Melee/Polearms/Naginata/ShrineMaidenNaginataWeapon:mission-full-set",
+          "displaySummary": "全套：地球——萨娅的异象结算概率获得"
+        },
+        {
+          "type": "vendor-exchange",
+          "scope": "blueprint-and-components",
+          "partRefs": [
+            "/Lotus/Types/Recipes/Weapons/NaginataBlueprint",
+            "/Lotus/Types/Recipes/Weapons/WeaponParts/NaginataBlade",
+            "/Lotus/Types/Recipes/Weapons/WeaponParts/NaginataHandle"
+          ],
+          "sourceEntityId": "acquisition-source.koumei-shrine",
+          "locationId": "hub.cetus",
+          "requirements": {
+            "type": "currency",
+            "usage": "exchange",
+            "npcId": "acquisition-source.koumei-shrine",
+            "locationId": "hub.cetus",
+            "currency": [
+              {
+                "currencyId": "currency.fate-pearl",
+                "amount": 270
+              }
+            ],
+            "isBuffUseless": true
+          },
+          "reviewStatus": "approved",
+          "provenance": {
+            "source": "user-reviewed-acquisition",
+            "reviewedAt": "2026-10-07"
+          },
+          "displayGroupId": "/Lotus/Weapons/Tenno/Melee/Polearms/Naginata/ShrineMaidenNaginataWeapon:exchange-full-set",
+          "displaySummary": "兑换：地球——希图斯——Koumei——\"献上命定之珠\"处 花费270命运之珠兑换"
         }
       ]
     },
@@ -392,7 +429,7 @@
   ],
   "prerequisites": [],
   "methodRefs": [],
-  "summary": "天薙刀每命中敌人 30 次，就掷一次 Koumei 的骰子 掷出 1 到 5 的结果各赋予一种增益，而掷出 6 则一次性赋予所有增益 ",
+  "summary": "天薙刀每命中敌人 30 次，就掷一次 Koumei 的骰子。掷出 1 到 5 的结果各赋予一种增益，而掷出 6 则一次性赋予所有增益。",
   "sources": [
     {
       "url": "https://browse.wf/warframe-public-export-plus/ExportWeapons.json",
@@ -408,7 +445,7 @@
     }
   ],
   "gameVersion": "current",
-  "updatedAt": "2026-07-28",
+  "updatedAt": "2026-12-09",
   "reviewStatus": "approved",
   "reviewedBy": [
     "official-evidence-closure"

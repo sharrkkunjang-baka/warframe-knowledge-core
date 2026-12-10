@@ -9,65 +9,54 @@
     "category": "weapon",
     "officialUniqueName": "/Lotus/Weapons/Sentients/SentOctaMiniGun/SentOctaMiniGun",
     "categoryRefs": [
-      "weapon.primary",
-      "weapon.limited-event"
+      "weapon.primary"
     ]
   },
   "description": {
     "canonical": "Deliver a ruthless barrage of Sentient artillery from this instrument of death. Alt-fire splits the weapon apart into separate rifles, expanding its devastation by tracking up to 4 targets at once, while consuming more ammo per shot.",
-    "display": "通过这件死亡利器释放无情的 Sentient 炮火 次要射击可将武器拆分为 8 把独立的步枪，同时锁定最多 4 个目标，进一步扩展其毁灭威力，但每发射击将消耗更多弹药 ",
+    "display": "通过这件死亡利器释放无情的 Sentient 炮火。次要射击可将武器拆分为 8 把独立的步枪，同时锁定最多 4 个目标，进一步扩展其毁灭威力，但每发射击将消耗更多弹药。",
     "localizationStatus": "official-zh"
   },
   "classification": {
     "categoryRefs": [
-      "weapon.primary",
-      "weapon.limited-event"
+      "weapon.primary"
     ]
   },
   "weaponIdentity": {
     "equipmentType": "primary",
-    "omegaAttenuation": null,
+    "omegaAttenuation": 0.5,
     "disposition": null,
     "attackClassification": {
+      "modes": [
+        {
+          "trigger": "AUTO",
+          "projectileSpeed": null,
+          "totalDamage": 90,
+          "range": null
+        }
+      ],
       "hitscan": "unknown",
       "projectile": "unknown",
       "aoe": "unknown",
       "punchThrough": "unknown",
       "lockOn": "review-required",
       "tracking": "review-required",
-      "medium": "review-required",
-      "modes": []
+      "medium": "review-required"
     }
   },
   "acquisition": {
     "routeCategoryRefs": [
-      "limited-event"
+      "unresolved"
     ],
     "prime": {
       "kind": "standard",
       "status": null,
-      "methods": [
-        {
-          "type": "route",
-          "scope": "item",
-          "variables": {
-            "text": "TennoCon 2026 官方直播掉宝期间可领取；该活动现已结束，当前没有常驻获取方式 "
-          },
-          "requirements": {
-            "type": "none"
-          },
-          "reviewStatus": "approved",
-          "provenance": {
-            "source": "DE official event announcement",
-            "url": "https://www.warframe.com/en/news/tennocon-2026-giveaways-and-digital-extras"
-          }
-        }
-      ]
+      "methods": []
     },
     "routes": [
       {
         "scope": "item",
-        "category": "limited-event",
+        "category": "unresolved",
         "partRefs": [],
         "variables": {
           "weaponName": "哈尔武"
@@ -75,31 +64,15 @@
         "requirements": {
           "type": "none"
         },
-        "methods": [
-          {
-            "type": "route",
-            "scope": "item",
-            "variables": {
-              "text": "TennoCon 2026 官方直播掉宝期间可领取；该活动现已结束，当前没有常驻获取方式 "
-            },
-            "requirements": {
-              "type": "none"
-            },
-            "reviewStatus": "approved",
-            "provenance": {
-              "source": "DE official event announcement",
-              "url": "https://www.warframe.com/en/news/tennocon-2026-giveaways-and-digital-extras"
-            }
-          }
-        ],
-        "status": "complete"
+        "methods": [],
+        "status": "review-required"
       }
     ]
   },
   "recipes": [],
   "prerequisites": [],
   "methodRefs": [],
-  "summary": "通过这件死亡利器释放无情的 Sentient 炮火 次要射击可将武器拆分为 8 把独立的步枪，同时锁定最多 4 个目标，进一步扩展其毁灭威力，但每发射击将消耗更多弹药 ",
+  "summary": "通过这件死亡利器释放无情的 Sentient 炮火。次要射击可将武器拆分为 8 把独立的步枪，同时锁定最多 4 个目标，进一步扩展其毁灭威力，但每发射击将消耗更多弹药。",
   "sources": [
     {
       "url": "https://browse.wf/warframe-public-export-plus/ExportWeapons.json",
@@ -115,17 +88,15 @@
     }
   ],
   "gameVersion": "current",
-  "updatedAt": "2026-07-28",
-  "reviewStatus": "approved",
-  "reviewedBy": [
-    "official-evidence-closure"
-  ],
-  "status": "complete",
+  "updatedAt": "2026-12-09",
+  "reviewStatus": "review",
+  "reviewedBy": [],
+  "status": "review-required",
   "coverage": {
-    "autoComplete": true,
-    "auditedComplete": true,
+    "autoComplete": false,
+    "auditedComplete": false,
     "description": true,
-    "directItem": true,
+    "directItem": false,
     "blueprint": false,
     "components": [],
     "crafting": false

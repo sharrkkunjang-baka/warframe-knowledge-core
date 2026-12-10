@@ -8,7 +8,8 @@ const SOURCE = path.join(ROOT, 'knowledge', 'generated', 'official-quests.json')
 const TARGET = path.join(ROOT, 'knowledge', 'quests')
 const MANUAL = Object.freeze([
   { id: 'quest.jade-shadows-constellations', canonical: 'Jade Shadows: Constellations', displayName: 'Jade 之影：众星', kind: 'quest', aliases: [], officialSource: 'wf_en_cn_full.json' },
-  { id: 'quest.the-teacher', canonical: 'The Teacher', displayName: '导师', kind: 'quest', aliases: [], officialSource: 'Warframe Wiki acquisition evidence' }
+  { id: 'quest.the-teacher', canonical: 'The Teacher', displayName: '导师', kind: 'quest', aliases: [], officialSource: 'Warframe Wiki acquisition evidence' },
+  { id: 'quest.tau', canonical: 'Tau', displayName: 'Tau', kind: 'quest', aliases: ['Tau 主线', '熔城系列任务'], officialUniqueName: '/Lotus/Types/Keys/TauFornaxQuest/TauFornaxQuestKeyChain', officialSource: 'DE PublicExport ExportKeys_zh.json' }
 ])
 function slug(value) { return String(value).normalize('NFKD').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') }
 function categoryOf(entry) { return /MainQuest|NewWar|ZarimanQuest|SecondDream|WarWithin|Sacrifice|Apostasy|Chimera/i.test(entry.officialUniqueName || '') ? 'main' : entry.officialSource === 'wf_en_cn_full.json' ? 'manual-audited' : 'side' }

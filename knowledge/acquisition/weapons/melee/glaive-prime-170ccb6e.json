@@ -14,7 +14,7 @@
   },
   "description": {
     "canonical": "The Glaive Prime is a deadly and beautiful weapon from the Orokin era. The blades are as effective in close quarters as they are when thrown at distant enemies.",
-    "display": "战刃 Prime 在奥罗金时代是一把致命和优美的武器，其刀刃在近距离战斗时也与对远距离敌人掷出时一样有效 ",
+    "display": "战刃 Prime 在奥罗金时代是一把致命和优美的武器，其刀刃在近距离战斗时也与对远距离敌人掷出时一样有效。",
     "localizationStatus": "official-zh"
   },
   "classification": {
@@ -52,8 +52,79 @@
     ],
     "prime": {
       "kind": "prime-relic",
-      "status": "已入库",
-      "methods": []
+      "status": "当前出库",
+      "methods": [
+        {
+          "type": "relic-reward",
+          "scope": "blueprint",
+          "partRefs": [
+            "/Lotus/Types/Recipes/Weapons/GlaivePrimeBlueprint"
+          ],
+          "relicCanonical": "Lith G16",
+          "active": true,
+          "resurgence": false,
+          "chance": 0.02,
+          "rarity": "Rare",
+          "variables": {},
+          "requirements": {
+            "type": "none"
+          },
+          "reviewStatus": "approved",
+          "provenance": {
+            "source": "DE Official Drop Tables",
+            "section": "Relics"
+          },
+          "category": "prime-relic"
+        },
+        {
+          "type": "relic-reward",
+          "scope": "component",
+          "partRefs": [
+            "/Lotus/Types/Recipes/Weapons/WeaponParts/GlaivePrimeBlade"
+          ],
+          "relicCanonical": "Neo R8",
+          "active": true,
+          "resurgence": false,
+          "chance": 0.11,
+          "rarity": "Uncommon",
+          "variables": {
+            "partName": "战刃 Prime 刀刃"
+          },
+          "requirements": {
+            "type": "none"
+          },
+          "reviewStatus": "approved",
+          "provenance": {
+            "source": "DE Official Drop Tables",
+            "section": "Relics"
+          },
+          "category": "prime-relic"
+        },
+        {
+          "type": "relic-reward",
+          "scope": "component",
+          "partRefs": [
+            "/Lotus/Types/Recipes/Weapons/WeaponParts/GlaivePrimeDisc"
+          ],
+          "relicCanonical": "Meso B14",
+          "active": true,
+          "resurgence": false,
+          "chance": 0.11,
+          "rarity": "Uncommon",
+          "variables": {
+            "partName": "战刃 Prime 圆盘"
+          },
+          "requirements": {
+            "type": "none"
+          },
+          "reviewStatus": "approved",
+          "provenance": {
+            "source": "DE Official Drop Tables",
+            "section": "Relics"
+          },
+          "category": "prime-relic"
+        }
+      ]
     },
     "routes": [
       {
@@ -78,6 +149,28 @@
             ],
             "relicCanonical": "Lith G1",
             "active": false,
+            "resurgence": false,
+            "chance": 0.02,
+            "rarity": "Rare",
+            "variables": {},
+            "requirements": {
+              "type": "none"
+            },
+            "reviewStatus": "approved",
+            "provenance": {
+              "source": "DE Official Drop Tables",
+              "section": "Relics"
+            },
+            "category": "prime-relic"
+          },
+          {
+            "type": "relic-reward",
+            "scope": "blueprint",
+            "partRefs": [
+              "/Lotus/Types/Recipes/Weapons/GlaivePrimeBlueprint"
+            ],
+            "relicCanonical": "Lith G16",
+            "active": true,
             "resurgence": false,
             "chance": 0.02,
             "rarity": "Rare",
@@ -223,6 +316,30 @@
               "section": "Relics"
             },
             "category": "prime-relic"
+          },
+          {
+            "type": "relic-reward",
+            "scope": "component",
+            "partRefs": [
+              "/Lotus/Types/Recipes/Weapons/WeaponParts/GlaivePrimeBlade"
+            ],
+            "relicCanonical": "Neo R8",
+            "active": true,
+            "resurgence": false,
+            "chance": 0.11,
+            "rarity": "Uncommon",
+            "variables": {
+              "partName": "战刃 Prime 刀刃"
+            },
+            "requirements": {
+              "type": "none"
+            },
+            "reviewStatus": "approved",
+            "provenance": {
+              "source": "DE Official Drop Tables",
+              "section": "Relics"
+            },
+            "category": "prime-relic"
           }
         ],
         "status": "complete"
@@ -248,6 +365,30 @@
             ],
             "relicCanonical": "Axi R4",
             "active": false,
+            "resurgence": false,
+            "chance": 0.11,
+            "rarity": "Uncommon",
+            "variables": {
+              "partName": "战刃 Prime 圆盘"
+            },
+            "requirements": {
+              "type": "none"
+            },
+            "reviewStatus": "approved",
+            "provenance": {
+              "source": "DE Official Drop Tables",
+              "section": "Relics"
+            },
+            "category": "prime-relic"
+          },
+          {
+            "type": "relic-reward",
+            "scope": "component",
+            "partRefs": [
+              "/Lotus/Types/Recipes/Weapons/WeaponParts/GlaivePrimeDisc"
+            ],
+            "relicCanonical": "Meso B14",
+            "active": true,
             "resurgence": false,
             "chance": 0.11,
             "rarity": "Uncommon",
@@ -382,7 +523,7 @@
         {
           "uniqueName": "/Lotus/Types/Items/MiscItems/OrokinCell",
           "canonical": "Orokin Cell",
-          "displayName": "奥罗金电池",
+          "displayName": "Orokin 电池",
           "languageKey": null,
           "localizationStatus": "official-zh",
           "quantity": 10
@@ -396,7 +537,7 @@
   ],
   "prerequisites": [],
   "methodRefs": [],
-  "summary": "战刃 Prime 在奥罗金时代是一把致命和优美的武器，其刀刃在近距离战斗时也与对远距离敌人掷出时一样有效 ",
+  "summary": "战刃 Prime 在奥罗金时代是一把致命和优美的武器，其刀刃在近距离战斗时也与对远距离敌人掷出时一样有效。",
   "sources": [
     {
       "url": "https://browse.wf/warframe-public-export-plus/ExportWeapons.json",
@@ -412,7 +553,7 @@
     }
   ],
   "gameVersion": "current",
-  "updatedAt": "2026-07-28",
+  "updatedAt": "2026-12-09",
   "reviewStatus": "approved",
   "reviewedBy": [
     "official-evidence-closure"

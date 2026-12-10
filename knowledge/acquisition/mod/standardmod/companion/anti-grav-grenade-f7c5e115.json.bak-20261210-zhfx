@@ -1,0 +1,140 @@
+[
+  {
+    "id": "knowledge.acquisition.mod.anti-grav-grenade-f7c5e115",
+    "kind": "knowledge",
+    "module": "acquisition",
+    "title": "反重力榴弹",
+    "subject": {
+      "canonical": "Anti-Grav Grenade",
+      "displayName": "反重力榴弹",
+      "category": "mod",
+      "categoryRefs": [
+        "companionmod",
+        "standardmod",
+        "roboticmod",
+        "moamod",
+        "blastareamod",
+        "damageconversionmod",
+        "damagemod"
+      ]
+    },
+    "officialUniqueName": "/Lotus/Types/Friendly/Pets/MoaPets/MoaPetPrecept/MoaLiftBombPrecept",
+    "maxRank": 3,
+    "effectDetails": [
+      "投掷手榴弹 爆炸后使 {effects.0-displayname} 范围内的敌人浮空 {effects.1-displayname}  浮空期间会记录伤害量 结束后造成累计伤害量的 {effects.2-displayname} {冲击伤害图标}伤害"
+    ],
+    "rarity": "Common",
+    "polarity": "penjaga",
+    "tradable": true,
+    "prerequisites": [],
+    "tips": [],
+    "tipKeywords": [
+      "本质机制",
+      "具体计算公式",
+      "加成层级",
+      "与同类效果的叠加方式",
+      "适用限制"
+    ],
+    "methodRefs": [],
+    "acquisitionStatus": "complete",
+    "sources": [
+      {
+        "url": "https://wiki.warframe.com/w/Anti-Grav_Grenade",
+        "label": "Warframe Wiki - Anti-Grav Grenade"
+      }
+    ],
+    "gameVersion": "warframe-items@1.1269.87",
+    "updatedAt": "2026-12-09",
+    "reviewStatus": "approved",
+    "reviewedBy": [
+      "local-wiki-cross-page-sync",
+      "structured-wiki-acquisition-audit"
+    ],
+    "tags": [
+      "acquisition",
+      "mod",
+      "standard-mod",
+      "companion-mod"
+    ],
+    "generator": {
+      "name": "sync-mods",
+      "version": 4
+    },
+    "modAcquisition": {
+      "generated": {
+        "identity": {
+          "officialUniqueName": "/Lotus/Types/Friendly/Pets/MoaPets/MoaPetPrecept/MoaLiftBombPrecept",
+          "canonical": "Anti-Grav Grenade",
+          "displayName": "反重力榴弹",
+          "maxRank": 3,
+          "variant": "standard",
+          "typeFolder": "companion"
+        },
+        "wiki": {
+          "status": "complete",
+          "methods": [
+            {
+              "type": "companion-included",
+              "sourceItemCanonical": "MOA built with the Para Model",
+              "chance": null,
+              "quantity": 1,
+              "availability": "guaranteed-when-requirements-met",
+              "reviewStatus": "approved",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "MOA (Companion)",
+                "section": "Notes",
+                "excerpt": "The Para Model comes with Anti-Grav Grenade and Whiplash Mine Precepts."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#moa-assembly",
+              "variables": {
+                "partCanonical": "Para Model"
+              }
+            }
+          ],
+          "evidence": [],
+          "mechanicsEvidence": {},
+          "unresolvedEntities": [],
+          "wiki": null
+        },
+        "officialDrops": []
+      },
+      "manual": {
+        "methods": [],
+        "methodRefs": [],
+        "overrides": {},
+        "reviewStatus": "approved",
+        "reviewedBy": [
+          "local-wiki-cross-page-sync",
+          "structured-wiki-acquisition-audit"
+        ]
+      }
+    },
+    "effectDetailsEn": [
+      "A grenade that levitates enemies in a 6m. After 6s afflicted enemies come crashing down, causing  冲击Impact Damage equal to 80% of the damage taken while floating."
+    ],
+    "effects": [
+      {
+        "stat": "blasxt-range",
+        "displayName": "爆炸范围",
+        "value": 6,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 6,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "logged-to-impact",
+        "displayName": "转换比例",
+        "value": 80,
+        "unit": "%",
+        "mode": "none"
+      }
+    ]
+  }
+]

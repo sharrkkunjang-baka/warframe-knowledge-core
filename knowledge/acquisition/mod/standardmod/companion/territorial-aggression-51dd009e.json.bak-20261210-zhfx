@@ -1,0 +1,164 @@
+[
+  {
+    "id": "knowledge.acquisition.mod.territorial-aggression-51dd009e",
+    "kind": "knowledge",
+    "module": "acquisition",
+    "title": "侵略领土",
+    "subject": {
+      "canonical": "Territorial Aggression",
+      "displayName": "侵略领土",
+      "category": "mod",
+      "categoryRefs": [
+        "companionmod",
+        "standardmod",
+        "beastmod",
+        "kavatmod",
+        "summonmod"
+      ]
+    },
+    "officialUniqueName": "/Lotus/Types/Friendly/Pets/CatbrowPetPrecepts/CatbrowMarkTerritoryPrecept",
+    "maxRank": 3,
+    "effectDetails": [
+      "生成 {effects.0-displayname}区域 区域内敌人每秒有 {effects.2}受到分身攻击 持续 {effects.1-displayname}",
+      "分身攻击与本体无异但架势对其无效"
+    ],
+    "rarity": "Uncommon",
+    "polarity": "penjaga",
+    "tradable": true,
+    "prerequisites": [],
+    "tips": [],
+    "tipKeywords": [
+      "本质机制",
+      "具体计算公式",
+      "加成层级",
+      "与同类效果的叠加方式",
+      "适用限制"
+    ],
+    "methodRefs": [],
+    "acquisitionStatus": "complete",
+    "sources": [
+      {
+        "url": "https://wiki.warframe.com/w/Territorial_Aggression",
+        "label": "Warframe Wiki - Territorial Aggression"
+      }
+    ],
+    "gameVersion": "warframe-items@1.1269.87",
+    "updatedAt": "2026-07-26",
+    "reviewStatus": "draft",
+    "reviewedBy": [],
+    "tags": [
+      "acquisition",
+      "mod",
+      "standard-mod",
+      "companion-mod"
+    ],
+    "generator": {
+      "name": "sync-mods",
+      "version": 4
+    },
+    "modAcquisition": {
+      "generated": {
+        "identity": {
+          "officialUniqueName": "/Lotus/Types/Friendly/Pets/CatbrowPetPrecepts/CatbrowMarkTerritoryPrecept",
+          "canonical": "Territorial Aggression",
+          "displayName": "侵略领土",
+          "maxRank": 3,
+          "variant": "standard",
+          "typeFolder": "companion"
+        },
+        "wiki": {
+          "wiki": {
+            "pageTitle": "Territorial Aggression",
+            "pageId": 1016774,
+            "revisionId": 2696200,
+            "pageTimestamp": "2025-09-01T14:47:17Z",
+            "compiledAt": "2026-07-26T11:07:23.431Z",
+            "sourceDatabase": {
+              "sha256": "3146B0E72AF648442064198BBDE9EB275A0601F087CFF66E8C4798A6CE183F35",
+              "size": 2337439744
+            }
+          },
+          "methods": [
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.2,
+              "itemChance": 0.3056,
+              "chance": 0.06112,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Territorial Aggression",
+                "pageId": 1016774,
+                "revisionId": 2696200,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Kavat | 20% | 30.56% | 6.112% | 16 | 1 | 0.06112"
+              },
+              "sourceCanonical": "Kavat",
+              "sourceEntityId": "enemy.kavat",
+              "sourceDisplayName": "库娃"
+            }
+          ],
+          "evidence": [],
+          "mechanicsEvidence": {
+            "status": "draft",
+            "notes": [],
+            "usage": []
+          },
+          "unresolvedEntities": [],
+          "status": "complete"
+        },
+        "officialDrops": [
+          {
+            "type": "official-drop",
+            "sourceCanonical": "Kavat",
+            "chance": 0.0611,
+            "quantity": 1,
+            "rarity": "Uncommon",
+            "reviewStatus": "draft",
+            "provenance": {
+              "source": "warframe-items",
+              "input": "Mods.json",
+              "officialUniqueName": "/Lotus/Types/Friendly/Pets/CatbrowPetPrecepts/CatbrowMarkTerritoryPrecept",
+              "itemCanonical": "Territorial Aggression"
+            }
+          }
+        ]
+      },
+      "manual": {
+        "methods": [],
+        "methodRefs": [],
+        "overrides": {},
+        "reviewStatus": "draft",
+        "reviewedBy": []
+      }
+    },
+    "effectDetailsEn": [
+      "The Kavat stakes their territory in a radius of 6m for 15s. Each second, enemies within this area have a 30% chance of being attacked by a shadow Kavat."
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 6,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 15,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "chance",
+        "displayName": "几率",
+        "value": 30,
+        "unit": "%",
+        "mode": "none"
+      }
+    ]
+  }
+]

@@ -1,0 +1,219 @@
+[
+  {
+    "id": "knowledge.acquisition.mod.paralytic-spores-ba97bd08",
+    "kind": "knowledge",
+    "module": "acquisition",
+    "title": "瘫痪孢子",
+    "subject": {
+      "canonical": "Paralytic Spores",
+      "displayName": "瘫痪孢子",
+      "category": "mod",
+      "categoryRefs": [
+        "companionmod",
+        "standardmod",
+        "beastmod",
+        "kubrowmod",
+        "predasitemod",
+        "medjaypredasitemod",
+        "exclusivemod",
+        "trackingmod",
+        "flatdamagemod",
+        "movementspeedmod",
+        "cooldownmod",
+        "durationmod"
+      ]
+    },
+    "officialUniqueName": "/Lotus/Types/Friendly/Pets/CreaturePets/CreaturePrecepts/InfestedPredatorFinisherSporesPrecept",
+    "maxRank": 3,
+    "effectDetails": [
+      "战斗时：每 {effects.5-displaynmame} 便会冲向{effects.0-displayname}米内的{effects.6-displayname}名敌人 造成 {effects.1} 并使{effects.2-displayname}内的敌人可被处决且降低 {effects.3} 持续 {effects.4-displayname}"
+    ],
+    "rarity": "Rare",
+    "polarity": "penjaga",
+    "tradable": true,
+    "prerequisites": [],
+    "tips": [],
+    "tipKeywords": [
+      "本质机制",
+      "具体计算公式",
+      "加成层级",
+      "与同类效果的叠加方式",
+      "适用限制"
+    ],
+    "methodRefs": [],
+    "acquisitionStatus": "complete",
+    "sources": [
+      {
+        "url": "https://wiki.warframe.com/w/Paralytic_Spores",
+        "label": "Warframe Wiki - Paralytic Spores"
+      }
+    ],
+    "gameVersion": "warframe-items@1.1269.87",
+    "updatedAt": "2026-12-09",
+    "reviewStatus": "draft",
+    "reviewedBy": [],
+    "tags": [
+      "acquisition",
+      "mod",
+      "standard-mod",
+      "companion-mod"
+    ],
+    "generator": {
+      "name": "sync-mods",
+      "version": 4
+    },
+    "modAcquisition": {
+      "generated": {
+        "identity": {
+          "officialUniqueName": "/Lotus/Types/Friendly/Pets/CreaturePets/CreaturePrecepts/InfestedPredatorFinisherSporesPrecept",
+          "canonical": "Paralytic Spores",
+          "displayName": "瘫痪孢子",
+          "maxRank": 3,
+          "variant": "standard",
+          "typeFolder": "companion"
+        },
+        "wiki": {
+          "wiki": {
+            "pageTitle": "Paralytic Spores",
+            "pageId": 1526223,
+            "revisionId": 2699552,
+            "pageTimestamp": "2025-10-16T20:55:48Z",
+            "compiledAt": "2026-07-26T11:07:23.139Z",
+            "sourceDatabase": {
+              "sha256": "3146B0E72AF648442064198BBDE9EB275A0601F087CFF66E8C4798A6CE183F35",
+              "size": 2337439744
+            }
+          },
+          "methods": [
+            {
+              "type": "companion-included",
+              "sourceItemCanonical": "Medjay Predasite",
+              "chance": null,
+              "quantity": 1,
+              "availability": "guaranteed-when-requirements-met",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Paralytic Spores",
+                "pageId": 1526223,
+                "revisionId": 2699552,
+                "section": "Acquisition",
+                "excerpt": "Paralytic Spores is automatically acquired upon obtaining a Medjay Predasite ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Medjay Predasite"
+              }
+            }
+          ],
+          "evidence": [
+            {
+              "type": "acquisition-prose",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Paralytic Spores",
+                "pageId": 1526223,
+                "revisionId": 2699552,
+                "section": "Acquisition",
+                "excerpt": "Paralytic Spores is automatically acquired upon obtaining a Medjay Predasite ."
+              }
+            }
+          ],
+          "mechanicsEvidence": {
+            "status": "draft",
+            "notes": [
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Paralytic Spores",
+                  "pageId": 1526223,
+                  "revisionId": 2699552,
+                  "section": "Notes",
+                  "excerpt": "Slowed enemies will be covered in spores matching the energy color of the Predasite."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Paralytic Spores",
+                  "pageId": 1526223,
+                  "revisionId": 2699552,
+                  "section": "Notes",
+                  "excerpt": "It has a ~20 seconds cooldown."
+                }
+              }
+            ],
+            "usage": []
+          },
+          "unresolvedEntities": [],
+          "status": "complete"
+        },
+        "officialDrops": []
+      },
+      "manual": {
+        "methods": [],
+        "methodRefs": [],
+        "overrides": {},
+        "reviewStatus": "draft",
+        "reviewedBy": []
+      }
+    },
+    "effectDetailsEn": [
+      "Charges at an enemy within 30m dealing 160 damage.  This releases spores that affect enemies within 15m, opening to them Melee Finishers, and slowing them by 50% for 10s"
+    ],
+    "effects": [
+      {
+        "stat": "check-range",
+        "displayName": "检测范围",
+        "value": 30,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "flat-damage",
+        "displayName": "伤害",
+        "value": 160,
+        "unit": "点",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 15,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "movespeed",
+        "displayName": "移速",
+        "value": 50,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "debuff-duration",
+        "displayName": "减益持续",
+        "value": 10,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 20,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "target-count",
+        "displayName": "目标数量",
+        "value": 1,
+        "unit": "",
+        "mode": "none"
+      }
+    ]
+  }
+]

@@ -1,0 +1,209 @@
+[
+  {
+    "id": "knowledge.acquisition.peculiar-audience",
+    "kind": "knowledge",
+    "module": "acquisition",
+    "title": "观众怪奇",
+    "subject": {
+      "canonical": "Peculiar Audience",
+      "displayName": "观众怪奇",
+      "category": "mod",
+      "categoryRefs": [
+        "peculiarmod",
+        "exilusmod",
+        "othermod",
+        "standardmod",
+        "cooldownmod",
+        "cosmeticmod"
+      ]
+    },
+    "maxRank": 5,
+    "effects": [
+      {
+        "stat": "trigger-chance",
+        "displayName": "击杀触率",
+        "value": 60,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 20,
+        "unit": "秒",
+        "mode": "none"
+      }
+    ],
+    "effectDetails": [
+      "击杀敌人时{effects.0-displayname}几率播放扎里曼小女孩的笑声；冷却{effects.1-displayname}"
+    ],
+    "prerequisites": [
+      "等待虚空商人的轮换库存出现该 Mod",
+      "准备250杜卡德金币与200000现金"
+    ],
+    "methodRefs": [
+      "gameplay.baro-ki-teer"
+    ],
+    "sources": [
+      {
+        "url": "https://wiki.warframe.com/w/Peculiar_Audience",
+        "label": "Warframe Wiki - Peculiar Audience"
+      },
+      {
+        "url": "https://wiki.warframe.com/w/Peculiar_Mods",
+        "label": "Warframe Wiki - Peculiar Mods"
+      }
+    ],
+    "gameVersion": "current",
+    "updatedAt": "2026-07-31",
+    "reviewStatus": "approved",
+    "reviewedBy": [
+      "sharrkkunjang-baka",
+      "structured-wiki-acquisition-audit"
+    ],
+    "tags": [
+      "acquisition",
+      "mod",
+      "peculiar-mod",
+      "exilus-mod",
+      "baro-ki-teer"
+    ],
+    "officialUniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Peculiars/EvilSpiritMod",
+    "tips": [],
+    "tipKeywords": [
+      "本质机制",
+      "具体计算公式",
+      "加成层级",
+      "与同类效果的叠加方式",
+      "适用限制"
+    ],
+    "modAcquisition": {
+      "generated": {
+        "wiki": {
+          "wiki": {
+            "pageTitle": "Peculiar Audience",
+            "pageId": 1568932,
+            "revisionId": 2721013,
+            "pageTimestamp": "2026-01-08T23:06:01Z",
+            "compiledAt": "2026-07-26T11:07:20.972Z",
+            "sourceDatabase": {
+              "sha256": "3146B0E72AF648442064198BBDE9EB275A0601F087CFF66E8C4798A6CE183F35",
+              "size": 2337439744
+            }
+          },
+          "methods": [
+            {
+              "type": "vendor-or-syndicate-exchange",
+              "sourceEntityId": "npc.baro-ki-teer",
+              "locationId": "hub.any-relay",
+              "requirements": {
+                "type": "currency",
+                "usage": "exchange",
+                "npcId": "npc.baro-ki-teer",
+                "locationId": "hub.any-relay",
+                "currency": [
+                  {
+                    "currencyId": "currency.credits",
+                    "amount": 200000
+                  },
+                  {
+                    "currencyId": "currency.orokin-ducats",
+                    "amount": 250
+                  }
+                ]
+              },
+              "chance": null,
+              "quantity": 1,
+              "availability": "rotating",
+              "reviewStatus": "approved",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Peculiar Audience",
+                "pageId": 1568932,
+                "revisionId": 2721013,
+                "section": "Acquisition",
+                "excerpt": "This mod can be purchased unranked from Baro Ki'Teer for 200,000 Credits 200,000 and 250 250 . Note however that Baro Ki'Teer's stock changes with each appearance, and may not have this item available at every time."
+              }
+            }
+          ],
+          "evidence": [
+            {
+              "type": "acquisition-prose",
+              "reviewStatus": "approved",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Peculiar Audience",
+                "pageId": 1568932,
+                "revisionId": 2721013,
+                "section": "Acquisition",
+                "excerpt": "This mod can be purchased unranked from Baro Ki'Teer for 200,000 Credits 200,000 and 250 250 . Note however that Baro Ki'Teer's stock changes with each appearance, and may not have this item available at every time."
+              }
+            }
+          ],
+          "mechanicsEvidence": {
+            "status": "draft",
+            "notes": [
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Peculiar Audience",
+                  "pageId": 1568932,
+                  "revisionId": 2721013,
+                  "section": "Notes",
+                  "excerpt": "See Skittergirl/Quotes for audio files of Skittergirl's laughs."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Peculiar Audience",
+                  "pageId": 1568932,
+                  "revisionId": 2721013,
+                  "section": "Notes",
+                  "excerpt": "The mod emits a sound audible for Teammates with a radius of approximately 5 meters ."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Peculiar Audience",
+                  "pageId": 1568932,
+                  "revisionId": 2721013,
+                  "section": "Notes",
+                  "excerpt": "The sound can still be heard up to 10 meters , gradually fading and becoming quieter with distance."
+                }
+              }
+            ],
+            "usage": []
+          },
+          "unresolvedEntities": [],
+          "status": "complete"
+        },
+        "identity": {
+          "officialUniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Peculiars/EvilSpiritMod",
+          "canonical": "Peculiar Audience",
+          "displayName": "观众怪奇",
+          "maxRank": 5
+        }
+      },
+      "manual": {
+        "methods": [],
+        "methodRefs": [
+          "gameplay.baro-ki-teer"
+        ],
+        "overrides": {},
+        "reviewStatus": "approved",
+        "reviewedBy": [
+          "sharrkkunjang-baka",
+          "structured-wiki-acquisition-audit"
+        ]
+      }
+    },
+    "effectDetailsEn": [
+      "Killing an enemy has a 60% chance to amuse a certain Void entity. Cooldown: 20s."
+    ]
+  }
+]

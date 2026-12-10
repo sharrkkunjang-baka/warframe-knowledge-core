@@ -1,0 +1,687 @@
+[
+  {
+    "id": "knowledge.acquisition.proton-snap",
+    "kind": "knowledge",
+    "module": "acquisition",
+    "title": "质子 猛扑",
+    "aliases": [
+      "Proton Snap"
+    ],
+    "subject": {
+      "canonical": "Proton Snap",
+      "displayName": "质子 猛扑",
+      "category": "mod",
+      "categoryRefs": [
+        "setmod",
+        "meleemod",
+        "standardmod",
+        "elementaldamagemod",
+        "toxindamagemod",
+        "statuschancemod",
+        "damagereductionmod"
+      ]
+    },
+    "maxRank": 3,
+    "officialUniqueName": "/Lotus/Upgrades/Mods/Sets/Spider/SpiderModC",
+    "setFamily": "Proton Set",
+    "tradable": true,
+    "effectDetails": [
+      "攀墙 {effects.2-displayname} 后",
+      "{effect.0} {effects.1} 持续 {effects.3-displayname}"
+    ],
+    "preferredSource": "Jupiter/Ganymede (Disruption), Rotation C",
+    "prerequisites": [],
+    "methodRefs": [
+      "gameplay.jupiter-disruption-amalgam"
+    ],
+    "sources": [
+      {
+        "url": "https://wiki.warframe.com/w/Proton_Snap",
+        "label": "Warframe Wiki - Proton Snap"
+      },
+      {
+        "url": "https://wiki.warframe.com/w/Disruption",
+        "label": "Warframe Wiki - Disruption"
+      }
+    ],
+    "gameVersion": "current",
+    "updatedAt": "2026-07-26",
+    "reviewStatus": "approved",
+    "reviewedBy": [
+      "sharrkkunjang-baka"
+    ],
+    "tags": [
+      "acquisition",
+      "mod",
+      "set-mod",
+      "proton-set"
+    ],
+    "effects": [
+      {
+        "stat": "toxin-damage",
+        "displayName": "{毒素伤害图标}伤害",
+        "value": 100,
+        "unit": "%"
+      },
+      {
+        "stat": "status-chance",
+        "displayName": "触率",
+        "value": 50,
+        "unit": "%"
+      },
+      {
+        "stat": "effect-duration",
+        "displayName": "触发所需时间",
+        "value": 2,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 20,
+        "unit": "秒",
+        "mode": "none"
+      }
+    ],
+    "tips": [],
+    "tipKeywords": [
+      "本质机制",
+      "具体计算公式",
+      "加成层级",
+      "与同类效果的叠加方式",
+      "适用限制"
+    ],
+    "modAcquisition": {
+      "generated": {
+        "wiki": {
+          "wiki": {
+            "pageTitle": "Proton Snap",
+            "pageId": 1422005,
+            "revisionId": 2722617,
+            "pageTimestamp": "2026-01-14T16:24:41Z",
+            "compiledAt": "2026-07-26T11:07:22.115Z",
+            "sourceDatabase": {
+              "sha256": "3146B0E72AF648442064198BBDE9EB275A0601F087CFF66E8C4798A6CE183F35",
+              "size": 2337439744
+            }
+          },
+          "methods": [
+            {
+              "type": "mission-reward",
+              "rotation": "C",
+              "chance": 0.1,
+              "quantity": 1,
+              "nodes": [
+                {
+                  "nodeCanonical": "Ganymede",
+                  "nodeEntityId": "node.SolNode87",
+                  "planetCanonical": "Jupiter",
+                  "planetEntityId": "planet.jupiter",
+                  "planetDisplayName": "木星"
+                }
+              ],
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Proton Snap",
+                "pageId": 1422005,
+                "revisionId": 2722617,
+                "section": "Mission Drop Tables",
+                "excerpt": "Disruption | Jupiter Disruption | C | 10% | 1 | 0.1 Ganymede , Jupiter | | Ganymede , Jupiter"
+              },
+              "missionTypeCanonical": "Disruption",
+              "missionTypeEntityId": "mission-type.disruption",
+              "missionTypeDisplayName": "中断",
+              "sourceCanonical": "Jupiter Disruption"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.15,
+              "itemChance": 0.0097,
+              "chance": 0.001455,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Proton Snap",
+                "pageId": 1422005,
+                "revisionId": 2722617,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Amalgam Alkonost | 15% | 0.97% | 0.1455% | 687 | 1 | 0.001455"
+              },
+              "sourceCanonical": "Amalgam Alkonost",
+              "sourceEntityId": "enemy.amalgam-alkonost",
+              "sourceDisplayName": "并合翠莺"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.15,
+              "itemChance": 0.0097,
+              "chance": 0.001455,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Proton Snap",
+                "pageId": 1422005,
+                "revisionId": 2722617,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Amalgam Arca Heqet | 15% | 0.97% | 0.1455% | 687 | 1 | 0.001455"
+              },
+              "sourceCanonical": "Amalgam Arca Heqet",
+              "sourceEntityId": "enemy.amalgam-arca-heqet",
+              "sourceDisplayName": "并合弧电灵蛙"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.15,
+              "itemChance": 0.0097,
+              "chance": 0.001455,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Proton Snap",
+                "pageId": 1422005,
+                "revisionId": 2722617,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Amalgam Arca Kucumatz | 15% | 0.97% | 0.1455% | 687 | 1 | 0.001455"
+              },
+              "sourceCanonical": "Amalgam Arca Kucumatz",
+              "sourceEntityId": "enemy.amalgam-arca-kucumatz",
+              "sourceDisplayName": "并合弧电羽蛇"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.15,
+              "itemChance": 0.0097,
+              "chance": 0.001455,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Proton Snap",
+                "pageId": 1422005,
+                "revisionId": 2722617,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Amalgam Cinder Machinist | 15% | 0.97% | 0.1455% | 687 | 1 | 0.001455"
+              },
+              "sourceCanonical": "Amalgam Cinder Machinist",
+              "sourceEntityId": "enemy.amalgam-cinder-machinist",
+              "sourceDisplayName": "并合熔渣机械师"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.15,
+              "itemChance": 0.0097,
+              "chance": 0.001455,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Proton Snap",
+                "pageId": 1422005,
+                "revisionId": 2722617,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Amalgam Heqet | 15% | 0.97% | 0.1455% | 687 | 1 | 0.001455"
+              },
+              "sourceCanonical": "Amalgam Heqet",
+              "sourceEntityId": "enemy.amalgam-heqet",
+              "sourceDisplayName": "并合灵蛙"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.15,
+              "itemChance": 0.0097,
+              "chance": 0.001455,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Proton Snap",
+                "pageId": 1422005,
+                "revisionId": 2722617,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Amalgam Kucumatz | 15% | 0.97% | 0.1455% | 687 | 1 | 0.001455"
+              },
+              "sourceCanonical": "Amalgam Kucumatz",
+              "sourceEntityId": "enemy.amalgam-kucumatz",
+              "sourceDisplayName": "并合羽蛇"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.15,
+              "itemChance": 0.0097,
+              "chance": 0.001455,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Proton Snap",
+                "pageId": 1422005,
+                "revisionId": 2722617,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Amalgam MOA | 15% | 0.97% | 0.1455% | 687 | 1 | 0.001455"
+              },
+              "sourceCanonical": "Amalgam MOA",
+              "sourceEntityId": "enemy.amalgam-moa",
+              "sourceDisplayName": "并合恐鸟"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.15,
+              "itemChance": 0.0097,
+              "chance": 0.001455,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Proton Snap",
+                "pageId": 1422005,
+                "revisionId": 2722617,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Amalgam Machinist | 15% | 0.97% | 0.1455% | 687 | 1 | 0.001455"
+              },
+              "sourceCanonical": "Amalgam Machinist",
+              "sourceEntityId": "enemy.amalgam-machinist",
+              "sourceDisplayName": "并合机械师"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.15,
+              "itemChance": 0.0097,
+              "chance": 0.001455,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Proton Snap",
+                "pageId": 1422005,
+                "revisionId": 2722617,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Amalgam Osprey | 15% | 0.97% | 0.1455% | 687 | 1 | 0.001455"
+              },
+              "sourceCanonical": "Amalgam Osprey",
+              "sourceEntityId": "enemy.amalgam-osprey",
+              "sourceDisplayName": "并合鱼鹰"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.15,
+              "itemChance": 0.0097,
+              "chance": 0.001455,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Proton Snap",
+                "pageId": 1422005,
+                "revisionId": 2722617,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Amalgam Phase MOA | 15% | 0.97% | 0.1455% | 687 | 1 | 0.001455"
+              },
+              "sourceCanonical": "Amalgam Phase MOA",
+              "sourceEntityId": "enemy.amalgam-phase-moa",
+              "sourceDisplayName": "并合相位恐鸟"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.15,
+              "itemChance": 0.0097,
+              "chance": 0.001455,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Proton Snap",
+                "pageId": 1422005,
+                "revisionId": 2722617,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Amalgam Satyr | 15% | 0.97% | 0.1455% | 687 | 1 | 0.001455"
+              },
+              "sourceCanonical": "Amalgam Satyr",
+              "sourceEntityId": "enemy.amalgam-satyr",
+              "sourceDisplayName": "并合半羊兽"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.15,
+              "itemChance": 0.0097,
+              "chance": 0.001455,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Proton Snap",
+                "pageId": 1422005,
+                "revisionId": 2722617,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Amalgam Swarm Satyr | 15% | 0.97% | 0.1455% | 687 | 1 | 0.001455"
+              },
+              "sourceCanonical": "Amalgam Swarm Satyr",
+              "sourceEntityId": "enemy.amalgam-swarm-satyr",
+              "sourceDisplayName": "并合群集半羊兽"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.15,
+              "itemChance": 0.0144,
+              "chance": 0.00216,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Proton Snap",
+                "pageId": 1422005,
+                "revisionId": 2722617,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Aurax Culveri MOA | 15% | 1.44% | 0.216% | 463 | 1 | 0.00216"
+              },
+              "sourceCanonical": "Aurax Culveri MOA",
+              "sourceEntityId": "enemy.aurax-culveri-moa",
+              "sourceDisplayName": "傲金重火恐鸟"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.15,
+              "itemChance": 0.0144,
+              "chance": 0.00216,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Proton Snap",
+                "pageId": 1422005,
+                "revisionId": 2722617,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Aurax Polaris MOA | 15% | 1.44% | 0.216% | 463 | 1 | 0.00216"
+              },
+              "sourceCanonical": "Aurax Polaris MOA",
+              "sourceEntityId": "enemy.aurax-polaris-moa",
+              "sourceDisplayName": "傲金极冻恐鸟"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.15,
+              "itemChance": 0.0097,
+              "chance": 0.001455,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Proton Snap",
+                "pageId": 1422005,
+                "revisionId": 2722617,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Demolyst Heqet | 15% | 0.97% | 0.1455% | 687 | 1 | 0.001455"
+              },
+              "sourceCanonical": "Demolyst Heqet",
+              "sourceEntityId": "enemy.demolyst-heqet",
+              "sourceDisplayName": "爆破使灵蛙"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.15,
+              "itemChance": 0.0097,
+              "chance": 0.001455,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Proton Snap",
+                "pageId": 1422005,
+                "revisionId": 2722617,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Demolyst MOA | 15% | 0.97% | 0.1455% | 687 | 1 | 0.001455"
+              },
+              "sourceCanonical": "Demolyst MOA",
+              "sourceEntityId": "enemy.demolyst-moa",
+              "sourceDisplayName": "爆破使恐鸟"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.15,
+              "itemChance": 0.0097,
+              "chance": 0.001455,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Proton Snap",
+                "pageId": 1422005,
+                "revisionId": 2722617,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Demolyst Machinist | 15% | 0.97% | 0.1455% | 687 | 1 | 0.001455"
+              },
+              "sourceCanonical": "Demolyst Machinist",
+              "sourceEntityId": "enemy.demolyst-machinist",
+              "sourceDisplayName": "爆破使机械师"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.15,
+              "itemChance": 0.0097,
+              "chance": 0.001455,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Proton Snap",
+                "pageId": 1422005,
+                "revisionId": 2722617,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Demolyst Osprey | 15% | 0.97% | 0.1455% | 687 | 1 | 0.001455"
+              },
+              "sourceCanonical": "Demolyst Osprey",
+              "sourceEntityId": "enemy.demolyst-osprey",
+              "sourceDisplayName": "爆破使鱼鹰"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.15,
+              "itemChance": 0.0097,
+              "chance": 0.001455,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Proton Snap",
+                "pageId": 1422005,
+                "revisionId": 2722617,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Demolyst Satyr | 15% | 0.97% | 0.1455% | 687 | 1 | 0.001455"
+              },
+              "sourceCanonical": "Demolyst Satyr",
+              "sourceEntityId": "enemy.demolyst-satyr",
+              "sourceDisplayName": "爆破使半羊兽"
+            }
+          ],
+          "evidence": [],
+          "mechanicsEvidence": {
+            "status": "draft",
+            "notes": [
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Proton Snap",
+                  "pageId": 1422005,
+                  "revisionId": 2722617,
+                  "section": "Notes",
+                  "excerpt": "Proton Snap 's Status Chance bonus is additive rather than multiplicative."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Proton Snap",
+                  "pageId": 1422005,
+                  "revisionId": 2722617,
+                  "section": "Notes",
+                  "excerpt": "Total Status Chance = Base Status Chance × (1 + Normal Status Chance Mods) + Proton Snap"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Proton Snap",
+                  "pageId": 1422005,
+                  "revisionId": 2722617,
+                  "section": "Notes",
+                  "excerpt": "For example, a Galatine with a max rank Melee Prowess , Proton Snap , and Weeping Wounds at a 2.0x combo mulitplier will have a 20% × (1 + 90% + 40% × (2.0 - 1) ) + 50% = 96% status chance."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Proton Snap",
+                  "pageId": 1422005,
+                  "revisionId": 2722617,
+                  "section": "Notes",
+                  "excerpt": "Must be equipped to Exalted Weapons to apply to them."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Proton Snap",
+                  "pageId": 1422005,
+                  "revisionId": 2722617,
+                  "section": "Notes",
+                  "excerpt": "Fully applies to pseudo-exalted melee skills including Landslide , Whipclaw , Shattered Lash , and Slash Dash ."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Proton Snap",
+                  "pageId": 1422005,
+                  "revisionId": 2722617,
+                  "section": "Notes",
+                  "excerpt": "Since the bonus is additive, this mod gives the latter two the ability to inflict status effects when they normally cannot, however the Status Chance bonus doesn't extend to detonating Mass Vitrify ."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Proton Snap",
+                  "pageId": 1422005,
+                  "revisionId": 2722617,
+                  "section": "Notes",
+                  "excerpt": "In rare cases where stances multiply modded status chance on attacks, such as Iron Phoenix 's first hit of Wings and Beak , they will not multiply Proton Snap 's bonus."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Proton Snap",
+                  "pageId": 1422005,
+                  "revisionId": 2722617,
+                  "section": "Notes",
+                  "excerpt": "Total Status Chance = Base Status Chance × (1 + Normal Status Chance Mods) × (1 + Stance Status Chance Bonus) + Proton Snap"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Proton Snap",
+                  "pageId": 1422005,
+                  "revisionId": 2722617,
+                  "section": "Notes",
+                  "excerpt": "The Toxin will combine with other elements according to Proton Snap 's mod placement. Because this only applies while Proton Snap is active, it is possible to change elements in the middle of play by activating and deactivating the effect."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Proton Snap",
+                  "pageId": 1422005,
+                  "revisionId": 2722617,
+                  "section": "Notes",
+                  "excerpt": "If equipped alongside a Toxin mod or on a weapon with innate Toxin damage, Proton Snap will not allow for changing of elements, and will instead work based on where the first Toxin mod is placed (including Proton Snap )."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Proton Snap",
+                  "pageId": 1422005,
+                  "revisionId": 2722617,
+                  "section": "Notes",
+                  "excerpt": "Proton Snap does not extend its effects to weapons or abilities it is not equipped on."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Proton Snap",
+                  "pageId": 1422005,
+                  "revisionId": 2722617,
+                  "section": "Notes",
+                  "excerpt": "Cannot be equipped on Melee Robotic Weapons ( Deconstructor ( Prime ), Akaten , Batoten , and Lacerten )."
+                }
+              }
+            ],
+            "usage": []
+          },
+          "unresolvedEntities": [],
+          "status": "complete"
+        },
+        "identity": {
+          "officialUniqueName": "/Lotus/Upgrades/Mods/Sets/Spider/SpiderModC",
+          "canonical": "Proton Snap",
+          "displayName": "质子 猛扑",
+          "maxRank": 3
+        }
+      },
+      "manual": {
+        "methods": [],
+        "methodRefs": [
+          "gameplay.jupiter-disruption-amalgam"
+        ],
+        "overrides": {},
+        "reviewStatus": "approved",
+        "reviewedBy": [
+          "sharrkkunjang-baka"
+        ]
+      }
+    },
+    "effectDetailsEn": [
+      "Hold Wall Latch for 2s to gain +100% Toxin Damage",
+      "and +50% Status Chance for 20s."
+    ],
+    "setBonusRef": "knowledge/mod-sets/proton-set.json"
+  }
+]

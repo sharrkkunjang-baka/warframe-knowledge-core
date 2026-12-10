@@ -14,7 +14,7 @@
   },
   "description": {
     "canonical": "A classic Orokin weapon, Bo Prime creates elegant fury on the battlefield.",
-    "display": "一把经典奥罗金兵器，施放它以优雅的战姿横扫战场 ",
+    "display": "一把经典奥罗金兵器，使用它以优雅的战姿横扫战场。",
     "localizationStatus": "official-zh"
   },
   "classification": {
@@ -52,8 +52,79 @@
     ],
     "prime": {
       "kind": "prime-relic",
-      "status": "已入库",
-      "methods": []
+      "status": "当前出库",
+      "methods": [
+        {
+          "type": "relic-reward",
+          "scope": "blueprint",
+          "partRefs": [
+            "/Lotus/Types/Recipes/Weapons/PrimeBoBlueprint"
+          ],
+          "relicCanonical": "Lith M11",
+          "active": true,
+          "resurgence": false,
+          "chance": 0.25329999999999997,
+          "rarity": "Common",
+          "variables": {},
+          "requirements": {
+            "type": "none"
+          },
+          "reviewStatus": "approved",
+          "provenance": {
+            "source": "DE Official Drop Tables",
+            "section": "Relics"
+          },
+          "category": "prime-relic"
+        },
+        {
+          "type": "relic-reward",
+          "scope": "component",
+          "partRefs": [
+            "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeBoOrnament"
+          ],
+          "relicCanonical": "Lith M12",
+          "active": true,
+          "resurgence": false,
+          "chance": 0.25329999999999997,
+          "rarity": "Common",
+          "variables": {
+            "partName": "玻之武杖 Prime 饰物"
+          },
+          "requirements": {
+            "type": "none"
+          },
+          "reviewStatus": "approved",
+          "provenance": {
+            "source": "DE Official Drop Tables",
+            "section": "Relics"
+          },
+          "category": "prime-relic"
+        },
+        {
+          "type": "relic-reward",
+          "scope": "component",
+          "partRefs": [
+            "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeBoHandle"
+          ],
+          "relicCanonical": "Meso E9",
+          "active": true,
+          "resurgence": false,
+          "chance": 0.11,
+          "rarity": "Uncommon",
+          "variables": {
+            "partName": "玻之武杖 Prime 握柄"
+          },
+          "requirements": {
+            "type": "none"
+          },
+          "reviewStatus": "approved",
+          "provenance": {
+            "source": "DE Official Drop Tables",
+            "section": "Relics"
+          },
+          "category": "prime-relic"
+        }
+      ]
     },
     "routes": [
       {
@@ -78,6 +149,28 @@
             ],
             "relicCanonical": "Lith G2",
             "active": false,
+            "resurgence": false,
+            "chance": 0.25329999999999997,
+            "rarity": "Common",
+            "variables": {},
+            "requirements": {
+              "type": "none"
+            },
+            "reviewStatus": "approved",
+            "provenance": {
+              "source": "DE Official Drop Tables",
+              "section": "Relics"
+            },
+            "category": "prime-relic"
+          },
+          {
+            "type": "relic-reward",
+            "scope": "blueprint",
+            "partRefs": [
+              "/Lotus/Types/Recipes/Weapons/PrimeBoBlueprint"
+            ],
+            "relicCanonical": "Lith M11",
+            "active": true,
             "resurgence": false,
             "chance": 0.25329999999999997,
             "rarity": "Common",
@@ -160,6 +253,30 @@
             "partRefs": [
               "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeBoOrnament"
             ],
+            "relicCanonical": "Lith M12",
+            "active": true,
+            "resurgence": false,
+            "chance": 0.25329999999999997,
+            "rarity": "Common",
+            "variables": {
+              "partName": "玻之武杖 Prime 饰物"
+            },
+            "requirements": {
+              "type": "none"
+            },
+            "reviewStatus": "approved",
+            "provenance": {
+              "source": "DE Official Drop Tables",
+              "section": "Relics"
+            },
+            "category": "prime-relic"
+          },
+          {
+            "type": "relic-reward",
+            "scope": "component",
+            "partRefs": [
+              "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeBoOrnament"
+            ],
             "relicCanonical": "Meso E1",
             "active": false,
             "resurgence": false,
@@ -194,6 +311,30 @@
           "type": "none"
         },
         "methods": [
+          {
+            "type": "relic-reward",
+            "scope": "component",
+            "partRefs": [
+              "/Lotus/Types/Recipes/Weapons/WeaponParts/PrimeBoHandle"
+            ],
+            "relicCanonical": "Meso E9",
+            "active": true,
+            "resurgence": false,
+            "chance": 0.11,
+            "rarity": "Uncommon",
+            "variables": {
+              "partName": "玻之武杖 Prime 握柄"
+            },
+            "requirements": {
+              "type": "none"
+            },
+            "reviewStatus": "approved",
+            "provenance": {
+              "source": "DE Official Drop Tables",
+              "section": "Relics"
+            },
+            "category": "prime-relic"
+          },
           {
             "type": "relic-reward",
             "scope": "component",
@@ -312,7 +453,7 @@
         {
           "uniqueName": "/Lotus/Types/Items/MiscItems/OrokinCell",
           "canonical": "Orokin Cell",
-          "displayName": "奥罗金电池",
+          "displayName": "Orokin 电池",
           "languageKey": null,
           "localizationStatus": "official-zh",
           "quantity": 10
@@ -326,7 +467,7 @@
   ],
   "prerequisites": [],
   "methodRefs": [],
-  "summary": "一把经典奥罗金兵器，施放它以优雅的战姿横扫战场 ",
+  "summary": "一把经典奥罗金兵器，使用它以优雅的战姿横扫战场。",
   "sources": [
     {
       "url": "https://browse.wf/warframe-public-export-plus/ExportWeapons.json",
@@ -342,7 +483,7 @@
     }
   ],
   "gameVersion": "current",
-  "updatedAt": "2026-07-28",
+  "updatedAt": "2026-12-09",
   "reviewStatus": "approved",
   "reviewedBy": [
     "official-evidence-closure"

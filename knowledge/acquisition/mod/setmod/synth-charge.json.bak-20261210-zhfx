@@ -1,0 +1,326 @@
+[
+  {
+    "id": "knowledge.acquisition.synth-charge",
+    "kind": "knowledge",
+    "module": "acquisition",
+    "title": "合成 充能",
+    "aliases": [
+      "Synth Charge"
+    ],
+    "subject": {
+      "canonical": "Synth Charge",
+      "displayName": "合成 充能",
+      "category": "mod",
+      "categoryRefs": [
+        "setmod",
+        "secondarymod",
+        "standardmod",
+        "damagemultipliermod",
+        "reloadspeedmod"
+      ]
+    },
+    "maxRank": 3,
+    "officialUniqueName": "/Lotus/Upgrades/Mods/Sets/Synth/PistolSynthChargeMod",
+    "setFamily": "Synth Set",
+    "tradable": true,
+    "effectDetails": [
+      "弹匣不少于 {effects.1-displayname}时",
+      "最后一发子弹额外造成 {effects.0.value}"
+    ],
+    "preferredSource": "Venus/Orb Vallis (Level 10 - 30 Orb Vallis Bounty), Rotation A",
+    "prerequisites": [],
+    "methodRefs": [
+      "gameplay.orb-vallis-bounty-set-mods"
+    ],
+    "sources": [
+      {
+        "url": "https://wiki.warframe.com/w/Synth_Charge",
+        "label": "Warframe Wiki - Synth Charge"
+      },
+      {
+        "url": "https://wiki.warframe.com/w/Bounty",
+        "label": "Warframe Wiki - Bounty"
+      }
+    ],
+    "gameVersion": "current",
+    "updatedAt": "2026-07-26",
+    "reviewStatus": "approved",
+    "reviewedBy": [
+      "sharrkkunjang-baka"
+    ],
+    "tags": [
+      "acquisition",
+      "mod",
+      "set-mod",
+      "synth-set"
+    ],
+    "effects": [
+      {
+        "stat": "great-damage",
+        "displayName": "伤害（额外乘区）",
+        "value": 200,
+        "unit": "%"
+      },
+      {
+        "stat": "required-magazine",
+        "displayName": "需求弹匣",
+        "value": 6,
+        "unit": "发",
+        "mode": "none"
+      }
+    ],
+    "tips": [],
+    "tipKeywords": [
+      "本质机制",
+      "具体计算公式",
+      "加成层级",
+      "与同类效果的叠加方式",
+      "适用限制"
+    ],
+    "modAcquisition": {
+      "generated": {
+        "wiki": {
+          "wiki": {
+            "pageTitle": "Synth Charge",
+            "pageId": 1362593,
+            "revisionId": 2791096,
+            "pageTimestamp": "2026-07-05T01:34:14Z",
+            "compiledAt": "2026-07-26T11:07:22.130Z",
+            "sourceDatabase": {
+              "sha256": "3146B0E72AF648442064198BBDE9EB275A0601F087CFF66E8C4798A6CE183F35",
+              "size": 2337439744
+            }
+          },
+          "methods": [
+            {
+              "type": "mission-reward",
+              "rotation": "A",
+              "chance": 0.25,
+              "quantity": 1,
+              "nodes": [
+                {
+                  "nodeCanonical": "Orb Vallis / Fortuna",
+                  "planetCanonical": "Venus",
+                  "planetEntityId": "planet.venus",
+                  "planetDisplayName": "金星",
+                  "npcId": "npc.eudico"
+                }
+              ],
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Synth Charge",
+                "pageId": 1362593,
+                "revisionId": 2791096,
+                "section": "Mission Drop Tables",
+                "excerpt": "Fortuna Bounty | Fortuna Bounty Lvl 10-30 Final Stage | A | 25% | 1 | 0.25 Orb Vallis / Fortuna , Venus ; talk to Eudico | | Orb Vallis / Fortuna , Venus ; talk to Eudico"
+              },
+              "missionTypeCanonical": "Fortuna Bounty",
+              "missionTypeEntityId": "mission-type.orb-vallis-bounty",
+              "missionTypeDisplayName": "奥布山谷赏金",
+              "sourceCanonical": "Fortuna Bounty Lvl 10-30 Final Stage",
+              "npcId": "npc.eudico"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.2,
+              "itemChance": 0.25,
+              "chance": 0.05,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Synth Charge",
+                "pageId": 1362593,
+                "revisionId": 2791096,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Corpus Sniper Target | 20% | 25% | 5% | 20 | 1 | 0.05"
+              },
+              "sourceCanonical": "Corpus Sniper Target",
+              "sourceEntityId": "enemy.corpus-sniper-target",
+              "sourceDisplayName": "Corpus 狙击手目标"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.2,
+              "itemChance": 0.25,
+              "chance": 0.05,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Synth Charge",
+                "pageId": 1362593,
+                "revisionId": 2791096,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Corpus Supra Target | 20% | 25% | 5% | 20 | 1 | 0.05"
+              },
+              "sourceCanonical": "Corpus Supra Target",
+              "sourceEntityId": "enemy.corpus-supra-target",
+              "sourceDisplayName": "Corpus 苏普拉目标"
+            }
+          ],
+          "evidence": [],
+          "mechanicsEvidence": {
+            "status": "draft",
+            "notes": [
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Synth Charge",
+                  "pageId": 1362593,
+                  "revisionId": 2791096,
+                  "section": "Notes",
+                  "excerpt": "Magazine requirement is based on the base Magazine Capacity of a gun. If the magazine is increased above 6 on a weapon that has below 6, it will still not be usable on that gun. However, if a gun has a magazine above 6 and it is reduced below that, the mod will still function."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Synth Charge",
+                  "pageId": 1362593,
+                  "revisionId": 2791096,
+                  "section": "Notes",
+                  "excerpt": "Cannot be equipped on Exalted Weapons , and has no effect on Continuous Weapons even if they meet the magazine requirements."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Synth Charge",
+                  "pageId": 1362593,
+                  "revisionId": 2791096,
+                  "section": "Notes",
+                  "excerpt": "Does not have an effect on any Incarnon fire modes, whether on the last shot in their magazine or if activated with one bullet left in the primary mode's magazine."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Synth Charge",
+                  "pageId": 1362593,
+                  "revisionId": 2791096,
+                  "section": "Notes",
+                  "excerpt": "Damage stacks multiplicatively with Hornet Strike , and any area damage the weapon may have is also affected."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Synth Charge",
+                  "pageId": 1362593,
+                  "revisionId": 2791096,
+                  "section": "Notes",
+                  "excerpt": "Synth Charge 's damage applies to the following weapons' Alternate Fires or reload mechanics:"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Synth Charge",
+                  "pageId": 1362593,
+                  "revisionId": 2791096,
+                  "section": "Notes",
+                  "excerpt": "Dual Toxocyst 's Frenzy passive if triggered on the last shot, buffing all subsequent 'free' shots until Frenzy expires."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Synth Charge",
+                  "pageId": 1362593,
+                  "revisionId": 2791096,
+                  "section": "Notes",
+                  "excerpt": "Fusilai 's Alternate Fire if used with the last three knives in the magazine, affecting all knives thrown."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Synth Charge",
+                  "pageId": 1362593,
+                  "revisionId": 2791096,
+                  "section": "Notes",
+                  "excerpt": "Catabolyst 's reload grenade, making it a partial exception to the Continuous Weapon restriction above."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Synth Charge",
+                  "pageId": 1362593,
+                  "revisionId": 2791096,
+                  "section": "Notes",
+                  "excerpt": "Cantare 's reload recall of all thrown rounds, provided all six rounds have been thrown out."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Synth Charge",
+                  "pageId": 1362593,
+                  "revisionId": 2791096,
+                  "section": "Notes",
+                  "excerpt": "Riot-848 's reload recall doesn't benefit from this mod, even though it function similarly to Cantare ."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Synth Charge",
+                  "pageId": 1362593,
+                  "revisionId": 2791096,
+                  "section": "Notes",
+                  "excerpt": "Akmagnus Prime 's Chamber Cascade passive if triggered on the last shot, buffing all subsequent 'free' shots until Chamber Cascade expires."
+                }
+              }
+            ],
+            "usage": []
+          },
+          "unresolvedEntities": [
+            {
+              "kind": "node",
+              "canonical": "Orb Vallis / Fortuna"
+            }
+          ],
+          "status": "partial"
+        },
+        "identity": {
+          "officialUniqueName": "/Lotus/Upgrades/Mods/Sets/Synth/PistolSynthChargeMod",
+          "canonical": "Synth Charge",
+          "displayName": "合成 充能",
+          "maxRank": 3
+        }
+      },
+      "manual": {
+        "methods": [],
+        "methodRefs": [
+          "gameplay.orb-vallis-bounty-set-mods"
+        ],
+        "overrides": {},
+        "reviewStatus": "approved",
+        "reviewedBy": [
+          "sharrkkunjang-baka"
+        ]
+      }
+    },
+    "effectDetailsEn": [
+      "+200% Bonus Damage on final shot. Requires Magazine 6 or higher."
+    ],
+    "setBonusRef": "knowledge/mod-sets/synth-set.json"
+  }
+]

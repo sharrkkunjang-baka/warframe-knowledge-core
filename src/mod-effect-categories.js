@@ -101,7 +101,7 @@ for(const [id,label] of Object.entries({grineer:'Grineer',corpus:'Corpus',infest
  statCategories.set(`damage-to-${id}`,['factiondamagemod',`damageto${id}mod`]);
 }
 group('elementaldamagemod','元素伤害');group('physicaldamagemod','物理伤害');
-for(const [stat,label] of Object.entries({impact:'冲击',puncture:'穿刺',slash:'切割',heat:'火焰',cold:'冰冻',electricity:'电击',toxin:'毒素',blast:'爆炸',radiation:'辐射',gas:'毒气',magnetic:'磁力',viral:'病毒',corrosive:'腐蚀',void:'虚空'})){
+for(const [stat,label] of Object.entries({impact:'冲击',puncture:'穿刺',slash:'切割',heat:'火焰',cold:'冰冻',electricity:'电击',toxin:'毒素',blast:'爆炸',radiation:'辐射',gas:'毒气',magnetic:'磁力',viral:'病毒',corrosive:'腐蚀',void:'虚空',tau:'Tau'})){
  const parent=['impact','puncture','slash'].includes(stat)?'physicaldamagemod':'elementaldamagemod';
  group(`${stat}damagemod`,`${label}伤害`,[],[label],parent);
  for(const key of [stat,`${stat}-damage`,`flat-${stat}`,`flat-${stat}-damage`,`bullet-jump-${stat}-damage`])statCategories.set(key,[parent,`${stat}damagemod`]);
@@ -194,6 +194,7 @@ function effectCategoryRefs(entry,item={}){
  if(/瞬移|\bteleport/iu.test(text))add('teleportmod');
  if([...refs].some(id=>['heavyattackefficiencymod','heavyattackspeedmod','heavydamagemod'].includes(id)))add('heavyattackmod');
  if(entry.setBonusRef || entry.setFamily || item.modSet || item.traits?.set){add('setmod');for(const id of setCategories(entry.setBonusRef,item.modSet,entry.setFamily))add(id);}
+ if(/对\s*Sentient\s*(?:的)?伤害|Damage to Sentients?/iu.test(text)){add('factiondamagemod');add('damagetosentientmod');}
  if(/\/Syndicate\//u.test(uniqueName))add('syndicatemod');
  if(/\/Powersuits\//u.test(uniqueName) && /(?:Augment|DisablePassive)/u.test(uniqueName))add('abilityaugmentmod');
  if(/^(?:Anti-V|Byteryte|Computer Cop|Drive-Duster|Keep-Clean|Soft Safe|Trojan Tracker|Worm Away)$/u.test(canonical))add('digitalmod');

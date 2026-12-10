@@ -11,13 +11,15 @@
       "categoryRefs": [
         "meleemod",
         "standardmod",
-        "armormod"
+        "armormod",
+        "damagemod",
+        "meleedamagemod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/WeaponMeleeArmorShatterMod",
     "maxRank": 5,
     "effectDetails": [
-      "{冲击伤害图标}占面板伤害达 5% 时：近战每次出伤都会减少敌人 {effects.0}",
+      "{冲击伤害图标}占面板伤害达 {effects.1-displayname} 时：近战每次出伤都会减少敌人 {effects.0}",
       "减的是基础护甲值而非成长后的护甲",
       "拿救赎者举例 其开火无法触发 因投射物面板无{冲击伤害图标}"
     ],
@@ -42,7 +44,7 @@
       }
     ],
     "gameVersion": "warframe-items@1.1269.87",
-    "updatedAt": "2026-07-26",
+    "updatedAt": "2026-12-09",
     "reviewStatus": "draft",
     "reviewedBy": [],
     "tags": [
@@ -264,6 +266,13 @@
         "displayName": "基础护甲",
         "value": 6,
         "unit": "点",
+        "mode": "none"
+      },
+      {
+        "stat": "damage",
+        "displayName": "伤害",
+        "value": 5,
+        "unit": "%",
         "mode": "none"
       }
     ]

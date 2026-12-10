@@ -1,0 +1,169 @@
+[
+  {
+    "id": "knowledge.acquisition.mod.survival-instinct-1b942cab",
+    "kind": "knowledge",
+    "module": "acquisition",
+    "title": "生存本能",
+    "subject": {
+      "canonical": "Survival Instinct",
+      "displayName": "生存本能",
+      "category": "mod",
+      "categoryRefs": [
+        "companionmod",
+        "standardmod",
+        "beastmod",
+        "vulpaphylamod",
+        "slyvulpaphylamod",
+        "exclusivemod",
+        "cooldownmod",
+        "stealthmod"
+      ]
+    },
+    "officialUniqueName": "/Lotus/Types/Friendly/Pets/CreaturePets/CreaturePrecepts/InfestedCatbrowEvasionBuffPrecept",
+    "maxRank": 3,
+    "effectDetails": [
+      "旋身飞跃时：\r\n敌人会看不见你，持续 1.5 秒。冷却时间为 <LOWER_IS_BETTER>5 秒。"
+    ],
+    "rarity": "Rare",
+    "polarity": "penjaga",
+    "tradable": true,
+    "prerequisites": [],
+    "tips": [],
+    "tipKeywords": [
+      "本质机制",
+      "具体计算公式",
+      "加成层级",
+      "与同类效果的叠加方式",
+      "适用限制"
+    ],
+    "methodRefs": [],
+    "acquisitionStatus": "complete",
+    "sources": [
+      {
+        "url": "https://wiki.warframe.com/w/Survival_Instinct",
+        "label": "Warframe Wiki - Survival Instinct"
+      }
+    ],
+    "gameVersion": "warframe-items@1.1269.87",
+    "updatedAt": "2026-07-26",
+    "reviewStatus": "draft",
+    "reviewedBy": [],
+    "tags": [
+      "acquisition",
+      "mod",
+      "standard-mod",
+      "companion-mod"
+    ],
+    "generator": {
+      "name": "sync-mods",
+      "version": 4
+    },
+    "modAcquisition": {
+      "generated": {
+        "identity": {
+          "officialUniqueName": "/Lotus/Types/Friendly/Pets/CreaturePets/CreaturePrecepts/InfestedCatbrowEvasionBuffPrecept",
+          "canonical": "Survival Instinct",
+          "displayName": "生存本能",
+          "maxRank": 3,
+          "variant": "standard",
+          "typeFolder": "companion"
+        },
+        "wiki": {
+          "wiki": {
+            "pageTitle": "Survival Instinct",
+            "pageId": 1525697,
+            "revisionId": 2789393,
+            "pageTimestamp": "2026-06-26T16:45:59Z",
+            "compiledAt": "2026-07-26T11:07:23.381Z",
+            "sourceDatabase": {
+              "sha256": "3146B0E72AF648442064198BBDE9EB275A0601F087CFF66E8C4798A6CE183F35",
+              "size": 2337439744
+            }
+          },
+          "methods": [
+            {
+              "type": "companion-included",
+              "sourceItemCanonical": "Sly Vulpaphyla and undergoing revivification",
+              "chance": null,
+              "quantity": 1,
+              "availability": "guaranteed-when-requirements-met",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Survival Instinct",
+                "pageId": 1525697,
+                "revisionId": 2789393,
+                "section": "Acquisition",
+                "excerpt": "Survival Instinct is automatically acquired upon obtaining a Sly Vulpaphyla and undergoing revivification."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#revivification",
+              "variables": {
+                "companionCanonical": "Sly Vulpaphyla"
+              }
+            }
+          ],
+          "evidence": [
+            {
+              "type": "acquisition-prose",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Survival Instinct",
+                "pageId": 1525697,
+                "revisionId": 2789393,
+                "section": "Acquisition",
+                "excerpt": "Survival Instinct is automatically acquired upon obtaining a Sly Vulpaphyla and undergoing revivification."
+              }
+            }
+          ],
+          "mechanicsEvidence": {
+            "status": "draft",
+            "notes": [
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Survival Instinct",
+                  "pageId": 1525697,
+                  "revisionId": 2789393,
+                  "section": "Notes",
+                  "excerpt": "The decoy draws attention, but enemies will still fire at the player if they are closer."
+                }
+              }
+            ],
+            "usage": []
+          },
+          "unresolvedEntities": [],
+          "status": "complete"
+        },
+        "officialDrops": []
+      },
+      "manual": {
+        "methods": [],
+        "methodRefs": [],
+        "overrides": {},
+        "reviewStatus": "draft",
+        "reviewedBy": []
+      }
+    },
+    "effectDetailsEn": [
+      "On Bullet Jump:\nEnemies lose sight of you for 1.5s. 5s cooldown."
+    ],
+    "effects": [
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 1.5,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 5,
+        "unit": "秒",
+        "mode": "none"
+      }
+    ]
+  }
+]

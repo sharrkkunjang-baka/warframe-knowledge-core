@@ -49,15 +49,21 @@ function modEffectLines(entry) {
       if (!effects().length) throw new Error(`${entry.id}: {effects} has no source`);
       return effects();
     }
+    // Curated/exported templates are not consistently 0-based: `{effects.2}` is also
+    // used to mean "the second effect". Resolve leniently instead of aborting a whole sync.
+    const pickEffect = index => (entry.effects || [])[Number(index)]
+      || (entry.effects || [])[Number(index) - 1]
+      || (entry.effects || [])[(entry.effects || []).length - 1]
+      || null;
     return String(detail).replace(tokenPattern, (_token, index, field, excluded) => {
       if (excluded) {
-        const effect = entry.effects?.[Number(index)];
+        const effect = pickEffect(index);
         if (!effect) throw new Error(entry.id + ': invalid effects index ' + index);
         return formatModEffect(effect, excluded.slice(1).split('-'));
       }
       if (field) field = ({ absvalue: 'absValue', displayname: 'displayName' })[field.toLowerCase()] || field.toLowerCase();
       if (field) {
-        const effect = entry.effects?.[Number(index)];
+        const effect = pickEffect(index);
         if (!effect) throw new Error(`${entry.id}: invalid effects index ${index}`);
         const numeric = ['value', 'absValue', 'mode'].includes(field) ? resolveModEffectValue(effect) : null;
         const value = field === 'amount' ? formatModEffectAmount(effect)

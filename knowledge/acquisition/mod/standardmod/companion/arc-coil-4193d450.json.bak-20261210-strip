@@ -1,0 +1,158 @@
+[
+  {
+    "id": "knowledge.acquisition.mod.arc-coil-4193d450",
+    "kind": "knowledge",
+    "module": "acquisition",
+    "title": "电弧线圈",
+    "subject": {
+      "canonical": "Arc Coil",
+      "displayName": "电弧线圈",
+      "category": "mod",
+      "categoryRefs": [
+        "companionmod",
+        "standardmod",
+        "roboticmod",
+        "sentinelmod",
+        "dirigamod",
+        "exclusivemod",
+        "trackingmod",
+        "elementaldamagemod",
+        "electricitydamagemod",
+        "cooldownmod",
+        "statusapplicationmod"
+      ]
+    },
+    "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/ArcTrap",
+    "maxRank": 5,
+    "effectDetails": [
+      "守护会以迅雷不及掩耳的速度攻击 10 米内的 7 名敌人，造成 100<DT_ELECTRICITY_COLOR>电击伤害，并有 10% 的几率附加负面状态。"
+    ],
+    "rarity": "Common",
+    "polarity": "penjaga",
+    "tradable": true,
+    "prerequisites": [],
+    "tips": [],
+    "tipKeywords": [
+      "本质机制",
+      "具体计算公式",
+      "加成层级",
+      "与同类效果的叠加方式",
+      "适用限制"
+    ],
+    "methodRefs": [],
+    "acquisitionStatus": "complete",
+    "sources": [
+      {
+        "url": "https://wiki.warframe.com/w/Arc_Coil",
+        "label": "Warframe Wiki - Arc Coil"
+      }
+    ],
+    "gameVersion": "warframe-items@1.1269.87",
+    "updatedAt": "2026-07-31",
+    "reviewStatus": "approved",
+    "reviewedBy": [
+      "local-wiki-cross-page-sync",
+      "structured-wiki-acquisition-audit"
+    ],
+    "tags": [
+      "acquisition",
+      "mod",
+      "standard-mod",
+      "companion-mod"
+    ],
+    "generator": {
+      "name": "sync-mods",
+      "version": 4
+    },
+    "modAcquisition": {
+      "generated": {
+        "identity": {
+          "officialUniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/ArcTrap",
+          "canonical": "Arc Coil",
+          "displayName": "电弧线圈",
+          "maxRank": 5,
+          "variant": "standard",
+          "typeFolder": "companion"
+        },
+        "wiki": {
+          "status": "complete",
+          "methods": [
+            {
+              "type": "companion-included",
+              "sourceItemCanonical": "Diriga",
+              "chance": null,
+              "quantity": 1,
+              "availability": "guaranteed-when-requirements-met",
+              "reviewStatus": "approved",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Diriga",
+                "section": "Lead",
+                "excerpt": "Diriga utilizes the Calculated Shot, Arc Coil and Electro Pulse precepts."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Diriga"
+              }
+            }
+          ],
+          "evidence": [],
+          "mechanicsEvidence": {},
+          "unresolvedEntities": [],
+          "wiki": null
+        },
+        "officialDrops": []
+      },
+      "manual": {
+        "methods": [],
+        "methodRefs": [],
+        "overrides": {},
+        "reviewStatus": "approved",
+        "reviewedBy": [
+          "local-wiki-cross-page-sync",
+          "structured-wiki-acquisition-audit"
+        ]
+      }
+    },
+    "effectDetailsEn": [
+      "Sentinel will zap up to 7 enemies within 10m, dealing 100 Electricity Damage with a 10% Status Chance."
+    ],
+    "effects": [
+      {
+        "stat": "check-range",
+        "displayName": "检测范围",
+        "value": 10,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "target-count",
+        "displayName": "目标数量",
+        "value": 7,
+        "unit": "名",
+        "mode": "none"
+      },
+      {
+        "stat": "flat-electricity-damage",
+        "displayName": "{电击伤害图标}伤害",
+        "value": 100,
+        "unit": "点",
+        "mode": "none"
+      },
+      {
+        "stat": "trigger-chance",
+        "displayName": "触发几率",
+        "value": 10,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 10,
+        "unit": "秒",
+        "mode": "none"
+      }
+    ]
+  }
+]

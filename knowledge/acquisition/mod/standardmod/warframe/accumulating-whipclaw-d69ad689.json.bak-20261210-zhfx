@@ -1,0 +1,165 @@
+[
+  {
+    "id": "knowledge.acquisition.mod.accumulating-whipclaw-d69ad689",
+    "kind": "knowledge",
+    "module": "acquisition",
+    "title": "蓄积长鞭",
+    "subject": {
+      "canonical": "Accumulating Whipclaw",
+      "displayName": "蓄积长鞭",
+      "category": "mod",
+      "categoryRefs": [
+        "syndicatemod",
+        "warframemod",
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "damagemod",
+        "strengthmod"
+      ]
+    },
+    "officialUniqueName": "/Lotus/Powersuits/Khora/KhoraCrackAugmentCard",
+    "maxRank": 3,
+    "effectDetails": [
+      "{长鞭利爪图标}：单次击中至少 {effects.0-displayname}敌人以提升此技能 {effects.1-displayname} 至多叠加至 {effects.3-displayname} 效果在 {effects.2-displayname}后衰减"
+    ],
+    "rarity": "Rare",
+    "polarity": "zenurik",
+    "tradable": true,
+    "prerequisites": [],
+    "tips": [],
+    "tipKeywords": [
+      "本质机制",
+      "具体计算公式",
+      "加成层级",
+      "与同类效果的叠加方式",
+      "适用限制"
+    ],
+    "methodRefs": [],
+    "acquisitionStatus": "complete",
+    "sources": [
+      {
+        "url": "https://wiki.warframe.com/w/Accumulating_Whipclaw",
+        "label": "Warframe Wiki - Accumulating Whipclaw"
+      }
+    ],
+    "gameVersion": "warframe-items@1.1269.87",
+    "updatedAt": "2026-12-09",
+    "reviewStatus": "approved",
+    "reviewedBy": [
+      "official-sync:syndicate-exchange",
+      "structured-wiki-acquisition-audit"
+    ],
+    "tags": [
+      "acquisition",
+      "mod",
+      "standard-mod",
+      "warframe-mod"
+    ],
+    "generator": {
+      "name": "sync-mods",
+      "version": 4
+    },
+    "modAcquisition": {
+      "generated": {
+        "identity": {
+          "officialUniqueName": "/Lotus/Powersuits/Khora/KhoraCrackAugmentCard",
+          "canonical": "Accumulating Whipclaw",
+          "displayName": "蓄积长鞭",
+          "maxRank": 3,
+          "variant": "standard",
+          "typeFolder": "warframe"
+        },
+        "wiki": {
+          "wiki": null,
+          "methods": [
+            {
+              "type": "syndicate-exchange",
+              "factionId": "faction.red-veil",
+              "standing": 25000,
+              "requiredLevel": 5,
+              "requirements": {
+                "type": "standing",
+                "factionId": "faction.red-veil",
+                "amount": 25000,
+                "rank": 5
+              },
+              "reviewStatus": "approved",
+              "provenance": {
+                "source": "DE ExportSyndicates",
+                "syndicateId": "RedVeilSyndicate",
+                "storeItem": "/Lotus/StoreItems/Powersuits/Khora/KhoraCrackAugmentCard"
+              }
+            },
+            {
+              "type": "syndicate-exchange",
+              "factionId": "faction.steel-meridian",
+              "standing": 25000,
+              "requiredLevel": 5,
+              "requirements": {
+                "type": "standing",
+                "factionId": "faction.steel-meridian",
+                "amount": 25000,
+                "rank": 5
+              },
+              "reviewStatus": "approved",
+              "provenance": {
+                "source": "DE ExportSyndicates",
+                "syndicateId": "SteelMeridianSyndicate",
+                "storeItem": "/Lotus/StoreItems/Powersuits/Khora/KhoraCrackAugmentCard"
+              }
+            }
+          ],
+          "evidence": [],
+          "mechanicsEvidence": {},
+          "unresolvedEntities": [],
+          "status": "complete"
+        },
+        "officialDrops": []
+      },
+      "manual": {
+        "methods": [],
+        "methodRefs": [],
+        "overrides": {},
+        "reviewStatus": "approved",
+        "reviewedBy": [
+          "official-sync:syndicate-exchange",
+          "structured-wiki-acquisition-audit"
+        ]
+      }
+    },
+    "effectDetailsEn": [
+      "Whipclaw Augment: Hitting 3 enemies will grant a 35% stacking Damage Bonus to subsequent Whipclaws. Bonus will decay after 10s."
+    ],
+    "effects": [
+      {
+        "stat": "enemy-count",
+        "displayName": "敌人数量",
+        "value": 3,
+        "unit": "名",
+        "mode": "none"
+      },
+      {
+        "stat": "ability-strength",
+        "displayName": "强度",
+        "value": 35,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-duration",
+        "displayName": "效果时间",
+        "value": 10,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "max-ability-strength",
+        "displayName": "最大强度",
+        "value": 350,
+        "unit": "%",
+        "mode": "none"
+      }
+    ]
+  }
+]

@@ -12,13 +12,14 @@
         "companionmod",
         "standardmod",
         "roboticmod",
-        "lootmod"
+        "lootmod",
+        "enemyradarmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Sentinel/SentinelDropChanceMod",
     "maxRank": 5,
     "effectDetails": [
-      "每 {effects.0-displayname}随机标记1名敌人 持续 {effects.1-displayname} 将其击杀会产生 {effects.2-displayname}额外掉落"
+      "同伴每 15 秒标记一个目标，持续 15 秒。目标被击杀时有额外 200% 几率掉落物品。"
     ],
     "rarity": "Uncommon",
     "polarity": "naramon",
@@ -41,7 +42,7 @@
       }
     ],
     "gameVersion": "warframe-items@1.1269.87",
-    "updatedAt": "2026-07-26",
+    "updatedAt": "2026-12-09",
     "reviewStatus": "draft",
     "reviewedBy": [],
     "tags": [
@@ -336,6 +337,13 @@
         "displayName": "额外掉落次数",
         "value": 2,
         "unit": "次",
+        "mode": "none"
+      },
+      {
+        "stat": "target-count",
+        "displayName": "目标数量",
+        "value": 1,
+        "unit": "",
         "mode": "none"
       }
     ]

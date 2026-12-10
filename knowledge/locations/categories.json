@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-08-04",
+  "generatedAt": "2026-12-09",
   "type": "locations",
   "source": {
     "generatedFrom": "warframe-items Warframes component drops"
   },
-  "count": 532,
+  "count": 538,
   "categories": [
     {
       "id": "acquisition-source",
       "displayName": "特殊获取来源",
-      "count": 142
+      "count": 143
     },
     {
       "id": "activity",
@@ -35,7 +35,7 @@
     {
       "id": "planet",
       "displayName": "星球",
-      "count": 26
+      "count": 29
     },
     {
       "id": "proxima-region",
@@ -50,7 +50,7 @@
     {
       "id": "region",
       "displayName": "区域",
-      "count": 1
+      "count": 3
     },
     {
       "id": "special-mission",
@@ -188,6 +188,17 @@
       "category": "acquisition-source",
       "file": "acquisition-source/earth-proxima-void-storm.json",
       "parentId": null,
+      "locationId": null,
+      "factionId": null
+    },
+    {
+      "id": "acquisition-source.fornax-bounty",
+      "canonical": "Fornax Bounties",
+      "displayName": "熔城赏金",
+      "kind": "acquisition-source",
+      "category": "acquisition-source",
+      "file": "acquisition-source/fornax-bounties.json",
+      "parentId": "region.tau-fornax",
       "locationId": null,
       "factionId": null
     },
@@ -617,17 +628,6 @@
       "category": "hub",
       "file": "hub/sanctum-anatomica.json",
       "parentId": "planet.deimos",
-      "locationId": null,
-      "factionId": null
-    },
-    {
-      "id": "hub.yuvan-peak",
-      "canonical": "Yuvan Peak",
-      "displayName": "青春峰顶",
-      "kind": "hub",
-      "category": "hub",
-      "file": "hub/yuvan-peak.json",
-      "parentId": "planet.earth",
       "locationId": null,
       "factionId": null
     },
@@ -1628,7 +1628,7 @@
       "kind": "mission-node",
       "category": "mission-node",
       "file": "mission-node/eris-akkad-defense.json",
-      "parentId": "planet.eris",
+      "parentId": "planet.eris-mortem",
       "locationId": null,
       "factionId": null
     },
@@ -1925,7 +1925,7 @@
       "kind": "mission-node",
       "category": "mission-node",
       "file": "mission-node/eris-brugia-rescue.json",
-      "parentId": "planet.eris",
+      "parentId": "planet.eris-mortem",
       "locationId": null,
       "factionId": null
     },
@@ -2750,7 +2750,7 @@
       "kind": "mission-node",
       "category": "mission-node",
       "file": "mission-node/eris-isos-capture.json",
-      "parentId": "planet.eris",
+      "parentId": "planet.eris-mortem",
       "locationId": null,
       "factionId": null
     },
@@ -3168,7 +3168,7 @@
       "kind": "mission-node",
       "category": "mission-node",
       "file": "mission-node/eris-naeglar-caches.json",
-      "parentId": "planet.eris",
+      "parentId": "planet.eris-mortem",
       "locationId": null,
       "factionId": null
     },
@@ -3223,7 +3223,7 @@
       "kind": "mission-node",
       "category": "mission-node",
       "file": "mission-node/eris-nimus-survival.json",
-      "parentId": "planet.eris",
+      "parentId": "planet.eris-mortem",
       "locationId": null,
       "factionId": null
     },
@@ -3322,7 +3322,7 @@
       "kind": "mission-node",
       "category": "mission-node",
       "file": "mission-node/eris-oestrus-infested-salvage.json",
-      "parentId": "planet.eris",
+      "parentId": "planet.eris-mortem",
       "locationId": null,
       "factionId": null
     },
@@ -3725,7 +3725,7 @@
     {
       "id": "mission.saya-s-visions-solnode451",
       "canonical": "Earth/Saya's Visions (Shrine Defense)",
-      "displayName": "地球/萨娅的异象（Shrine Defense）",
+      "displayName": "地球/萨娅的异象（祈运坛防御）",
       "kind": "mission-node",
       "category": "mission-node",
       "file": "mission-node/earth-saya-s-visions-shrine-defense.json",
@@ -4367,7 +4367,7 @@
       "kind": "mission-node",
       "category": "mission-node",
       "file": "mission-node/eris-xini-interception.json",
-      "parentId": "planet.eris",
+      "parentId": "planet.eris-mortem",
       "locationId": null,
       "factionId": null
     },
@@ -4411,7 +4411,7 @@
       "kind": "mission-node",
       "category": "mission-node",
       "file": "mission-node/eris-zabala-survival.json",
-      "parentId": "planet.eris",
+      "parentId": "planet.eris-mortem",
       "locationId": null,
       "factionId": null
     },
@@ -4504,6 +4504,17 @@
       "factionId": null
     },
     {
+      "id": "planet.eris-mortem",
+      "canonical": "Eris Mortem",
+      "displayName": "",
+      "kind": "planet",
+      "category": "planet",
+      "file": "planet/eris-mortem.json",
+      "parentId": null,
+      "locationId": null,
+      "factionId": null
+    },
+    {
       "id": "planet.europa",
       "canonical": "Europa",
       "displayName": "欧罗巴",
@@ -4521,6 +4532,17 @@
       "kind": "planet",
       "category": "planet",
       "file": "planet/event-mercury.json",
+      "parentId": null,
+      "locationId": null,
+      "factionId": null
+    },
+    {
+      "id": "planet.fornax",
+      "canonical": "FORNAX",
+      "displayName": "熔城",
+      "kind": "planet",
+      "category": "planet",
+      "file": "planet/fornax.json",
       "parentId": null,
       "locationId": null,
       "factionId": null
@@ -4598,6 +4620,17 @@
       "kind": "planet",
       "category": "planet",
       "file": "planet/neptune.json",
+      "parentId": null,
+      "locationId": null,
+      "factionId": null
+    },
+    {
+      "id": "planet.perita",
+      "canonical": "Perita",
+      "displayName": "佩里塔",
+      "kind": "planet",
+      "category": "planet",
+      "file": "planet/perita.json",
       "parentId": null,
       "locationId": null,
       "factionId": null
@@ -4774,6 +4807,28 @@
       "kind": "proxima-region",
       "category": "proxima-region",
       "file": "proxima-region/saturn-proxima.json",
+      "parentId": null,
+      "locationId": null,
+      "factionId": null
+    },
+    {
+      "id": "region.tau-fornax",
+      "canonical": "Fornax",
+      "displayName": "熔城",
+      "kind": "region",
+      "category": "region",
+      "file": "region/fornax.json",
+      "parentId": null,
+      "locationId": null,
+      "factionId": null
+    },
+    {
+      "id": "region.tau-perita",
+      "canonical": "Perita",
+      "displayName": "佩里塔",
+      "kind": "region",
+      "category": "region",
+      "file": "region/perita.json",
       "parentId": null,
       "locationId": null,
       "factionId": null
@@ -5793,7 +5848,7 @@
     {
       "id": "source.void-storm-neptune",
       "canonical": "Void Storm (Neptune)",
-      "displayName": "海王星比邻星域虚空风暴",
+      "displayName": "海王星比邻星域前哨战虚空风暴",
       "kind": "acquisition-source",
       "category": "acquisition-source",
       "file": "acquisition-source/void-storm-neptune.json",
@@ -5804,7 +5859,7 @@
     {
       "id": "source.void-storm-pluto",
       "canonical": "Void Storm (Pluto)",
-      "displayName": "冥王星比邻星域虚空风暴",
+      "displayName": "冥王星比邻星域前哨战虚空风暴",
       "kind": "acquisition-source",
       "category": "acquisition-source",
       "file": "acquisition-source/void-storm-pluto.json",
@@ -5815,7 +5870,7 @@
     {
       "id": "source.void-storm-veil-proxima",
       "canonical": "Void Storm (Veil Proxima)",
-      "displayName": "面纱比邻星域虚空风暴",
+      "displayName": "面纱比邻星域前哨战虚空风暴",
       "kind": "acquisition-source",
       "category": "acquisition-source",
       "file": "acquisition-source/void-storm-veil-proxima.json",
@@ -5901,20 +5956,28 @@
       "factionId": null
     },
     {
+      "id": "hub.yuvan-peak",
+      "canonical": "Yuvan Peak",
+      "displayName": "青春峰顶",
+      "kind": "hub",
+      "category": "hub",
+      "file": "hub/yuvan-peak.json",
+      "parentId": "planet.earth",
+      "locationId": null,
+      "factionId": null
+    },
+    {
       "id": "hub.hollvania-central-mall",
       "canonical": "Höllvania Central Mall",
       "displayName": "霍瓦尼亚中央商场",
       "kind": "hub",
       "category": "hub",
+      "file": "hub/hollvania-central-mall.json",
       "parentId": "planet.ho-llvania",
       "locationId": null,
       "factionId": null,
       "aliases": [],
-      "source": {
-        "url": "https://www.warframe.com/en/patch-notes/pc/38-5-0",
-        "label": "DE Update 38.5: Techrot Encore"
-      },
-      "file": "hub/hollvania-central-mall.json"
+      "missionTypeId": null
     }
   ]
 }

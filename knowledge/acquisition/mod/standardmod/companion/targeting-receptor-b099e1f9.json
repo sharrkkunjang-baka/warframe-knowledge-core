@@ -22,7 +22,7 @@
     "maxRank": 3,
     "effectDetails": [
       "守护会攻击 {effects.0-displayname}内的敌人",
-      "配备分离时则可额外攻击 {effects.1-displayname}敌人 但每多攻击1名敌人就会多消耗1发弹匣",
+      "配备分离时则可额外攻击 {effects.1-displayname}敌人 但每多攻击{effects.2-displayname}名敌人就会多消耗{effects.3-displayname}弹匣",
       "与突击模式冲突 且配备远程武器时仅射程差距",
       "未配备任何攻击指令Mod时 无法攻击"
     ],
@@ -47,7 +47,7 @@
       }
     ],
     "gameVersion": "warframe-items@1.1269.87",
-    "updatedAt": "2026-07-26",
+    "updatedAt": "2026-12-09",
     "reviewStatus": "draft",
     "reviewedBy": [],
     "tags": [
@@ -241,6 +241,20 @@
         "displayName": "检测范围",
         "value": 10,
         "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "target-count",
+        "displayName": "目标数量",
+        "value": 1,
+        "unit": "",
+        "mode": "none"
+      },
+      {
+        "stat": "hit-count",
+        "displayName": "命中次数",
+        "value": 1,
+        "unit": "发",
         "mode": "none"
       }
     ]

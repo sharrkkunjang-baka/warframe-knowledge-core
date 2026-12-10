@@ -1,0 +1,189 @@
+[
+  {
+    "id": "knowledge.acquisition.ice-storm",
+    "kind": "knowledge",
+    "module": "acquisition",
+    "title": "冰风暴",
+    "subject": {
+      "canonical": "Ice Storm",
+      "displayName": "冰风暴",
+      "category": "mod",
+      "categoryRefs": [
+        "nightmaremod",
+        "magazinemod",
+        "damagemod",
+        "secondarymod",
+        "standardmod",
+        "elementaldamagemod",
+        "colddamagemod"
+      ]
+    },
+    "maxRank": 3,
+    "rewardTier": "A",
+    "effects": [
+      {
+        "stat": "magazine",
+        "value": 40,
+        "unit": "%",
+        "displayName": "弹匣"
+      },
+      {
+        "stat": "cold-damage",
+        "value": 40,
+        "unit": "%",
+        "displayName": "{冰冻伤害图标}伤害"
+      }
+    ],
+    "prerequisites": [],
+    "methodRefs": [
+      "gameplay.nightmare-mode"
+    ],
+    "sources": [
+      {
+        "url": "https://wiki.warframe.com/w/Ice_Storm",
+        "label": "Warframe Wiki - Ice Storm"
+      },
+      {
+        "url": "https://wiki.warframe.com/w/Nightmare_Mode",
+        "label": "Warframe Wiki - Nightmare Mode"
+      }
+    ],
+    "gameVersion": "current",
+    "updatedAt": "2026-07-26",
+    "reviewStatus": "approved",
+    "reviewedBy": [
+      "sharrkkunjang-baka"
+    ],
+    "tags": [
+      "acquisition",
+      "mod",
+      "nightmare-mod"
+    ],
+    "officialUniqueName": "/Lotus/Upgrades/Mods/Pistol/DualStat/IceStormMod",
+    "tips": [],
+    "tipKeywords": [
+      "本质机制",
+      "具体计算公式",
+      "加成层级",
+      "与同类效果的叠加方式",
+      "适用限制"
+    ],
+    "modAcquisition": {
+      "generated": {
+        "wiki": {
+          "wiki": {
+            "pageTitle": "Ice Storm",
+            "pageId": 110527,
+            "revisionId": 2779674,
+            "pageTimestamp": "2026-05-24T18:19:38Z",
+            "compiledAt": "2026-07-26T11:07:20.956Z",
+            "sourceDatabase": {
+              "sha256": "3146B0E72AF648442064198BBDE9EB275A0601F087CFF66E8C4798A6CE183F35",
+              "size": 2337439744
+            }
+          },
+          "methods": [
+            {
+              "type": "mission-reward",
+              "rotation": "A",
+              "chance": 0.18969999999999998,
+              "quantity": 1,
+              "nodes": [],
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Ice Storm",
+                "pageId": 110527,
+                "revisionId": 2779674,
+                "section": "Mission Drop Tables",
+                "excerpt": "Nightmare Mode | Nightmare Mode Missions | A | 18.97% | 1 | 0.1897 See in-game World State Window for active Nightmare Mode nodes | | See in-game World State Window for active Nightmare Mode nodes"
+              },
+              "missionTypeCanonical": "Nightmare Mode",
+              "missionTypeEntityId": "mission-type.nightmare-mode",
+              "missionTypeDisplayName": "噩梦模式",
+              "sourceCanonical": "Nightmare Mode Missions"
+            },
+            {
+              "type": "mission-reward",
+              "rotation": "A",
+              "chance": 0.18969999999999998,
+              "quantity": 1,
+              "nodes": [],
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Ice Storm",
+                "pageId": 110527,
+                "revisionId": 2779674,
+                "section": "Mission Drop Tables",
+                "excerpt": "Nightmare Mode | Nightmare Mode Rescue | A | 18.97% | 1 | 0.1897 See in-game World State Window for active Nightmare Mode nodes | | See in-game World State Window for active Nightmare Mode nodes"
+              },
+              "missionTypeCanonical": "Nightmare Mode",
+              "missionTypeEntityId": "mission-type.nightmare-mode",
+              "missionTypeDisplayName": "噩梦模式",
+              "sourceCanonical": "Nightmare Mode Rescue"
+            }
+          ],
+          "evidence": [],
+          "mechanicsEvidence": {
+            "status": "draft",
+            "notes": [
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Ice Storm",
+                  "pageId": 110527,
+                  "revisionId": 2779674,
+                  "section": "Notes",
+                  "excerpt": "For any non-integer magazine values the magazine size is simply rounded to the nearest whole number. For example, a Angstrum modded with a max rank Ice Storm will have a calculated magazine size of 3 × (1 + 40%) = 4.2 , which will simply round to 4 ."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Ice Storm",
+                  "pageId": 110527,
+                  "revisionId": 2779674,
+                  "section": "Notes",
+                  "excerpt": "Ice Storm gives a higher magazine capacity increase than its counterpart Slip Magazine with an additional 10% bonus to magazine size as well as Cold damage for the same cost, the only difference being that Slip Magazine has a polarity instead of Ice Storm's polarity."
+                }
+              }
+            ],
+            "usage": []
+          },
+          "unresolvedEntities": [],
+          "status": "complete"
+        },
+        "identity": {
+          "officialUniqueName": "/Lotus/Upgrades/Mods/Pistol/DualStat/IceStormMod",
+          "canonical": "Ice Storm",
+          "displayName": "冰风暴",
+          "maxRank": 3
+        }
+      },
+      "manual": {
+        "methods": [],
+        "methodRefs": [
+          "gameplay.nightmare-mode"
+        ],
+        "overrides": {},
+        "reviewStatus": "approved",
+        "reviewedBy": [
+          "sharrkkunjang-baka"
+        ]
+      }
+    },
+    "effectDetails": [
+      "+40% 弹匣容量",
+      "+40% <DT_FREEZE_COLOR>冰冻伤害"
+    ],
+    "effectDetailsEn": [
+      "+40% Magazine Capacity",
+      "+40% Cold"
+    ]
+  }
+]

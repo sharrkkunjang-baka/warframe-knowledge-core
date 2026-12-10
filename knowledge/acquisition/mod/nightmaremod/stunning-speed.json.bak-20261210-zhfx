@@ -1,0 +1,220 @@
+[
+  {
+    "id": "knowledge.acquisition.stunning-speed",
+    "kind": "knowledge",
+    "module": "acquisition",
+    "title": "慑人神速",
+    "subject": {
+      "canonical": "Stunning Speed",
+      "displayName": "慑人神速",
+      "category": "mod",
+      "categoryRefs": [
+        "nightmaremod",
+        "reloadspeedmod",
+        "secondarymod",
+        "standardmod",
+        "statuschancemod"
+      ]
+    },
+    "maxRank": 3,
+    "rewardTier": "A",
+    "effects": [
+      {
+        "stat": "reload-speed",
+        "value": 40,
+        "unit": "%",
+        "displayName": "装填速度"
+      },
+      {
+        "stat": "status-chance",
+        "value": 30,
+        "unit": "%",
+        "displayName": "触率"
+      }
+    ],
+    "prerequisites": [],
+    "methodRefs": [
+      "gameplay.nightmare-mode"
+    ],
+    "sources": [
+      {
+        "url": "https://wiki.warframe.com/w/Stunning_Speed",
+        "label": "Warframe Wiki - Stunning Speed"
+      },
+      {
+        "url": "https://wiki.warframe.com/w/Nightmare_Mode",
+        "label": "Warframe Wiki - Nightmare Mode"
+      }
+    ],
+    "gameVersion": "current",
+    "updatedAt": "2026-07-26",
+    "reviewStatus": "approved",
+    "reviewedBy": [
+      "sharrkkunjang-baka"
+    ],
+    "tags": [
+      "acquisition",
+      "mod",
+      "nightmare-mod"
+    ],
+    "officialUniqueName": "/Lotus/Upgrades/Mods/Pistol/DualStat/StunningSpeedMod",
+    "tips": [],
+    "tipKeywords": [
+      "本质机制",
+      "具体计算公式",
+      "加成层级",
+      "与同类效果的叠加方式",
+      "适用限制"
+    ],
+    "modAcquisition": {
+      "generated": {
+        "wiki": {
+          "wiki": {
+            "pageTitle": "Stunning Speed",
+            "pageId": 110784,
+            "revisionId": 2588304,
+            "pageTimestamp": "2023-06-03T14:17:14Z",
+            "compiledAt": "2026-07-26T11:07:20.960Z",
+            "sourceDatabase": {
+              "sha256": "3146B0E72AF648442064198BBDE9EB275A0601F087CFF66E8C4798A6CE183F35",
+              "size": 2337439744
+            }
+          },
+          "methods": [
+            {
+              "type": "mission-reward",
+              "rotation": "A",
+              "chance": 0.18969999999999998,
+              "quantity": 1,
+              "nodes": [],
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Stunning Speed",
+                "pageId": 110784,
+                "revisionId": 2588304,
+                "section": "Mission Drop Tables",
+                "excerpt": "Nightmare Mode | Nightmare Mode Missions | A | 18.97% | 1 | 0.1897 See in-game World State Window for active Nightmare Mode nodes | | See in-game World State Window for active Nightmare Mode nodes"
+              },
+              "missionTypeCanonical": "Nightmare Mode",
+              "missionTypeEntityId": "mission-type.nightmare-mode",
+              "missionTypeDisplayName": "噩梦模式",
+              "sourceCanonical": "Nightmare Mode Missions"
+            },
+            {
+              "type": "mission-reward",
+              "rotation": "A",
+              "chance": 0.18969999999999998,
+              "quantity": 1,
+              "nodes": [],
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Stunning Speed",
+                "pageId": 110784,
+                "revisionId": 2588304,
+                "section": "Mission Drop Tables",
+                "excerpt": "Nightmare Mode | Nightmare Mode Rescue | A | 18.97% | 1 | 0.1897 See in-game World State Window for active Nightmare Mode nodes | | See in-game World State Window for active Nightmare Mode nodes"
+              },
+              "missionTypeCanonical": "Nightmare Mode",
+              "missionTypeEntityId": "mission-type.nightmare-mode",
+              "missionTypeDisplayName": "噩梦模式",
+              "sourceCanonical": "Nightmare Mode Rescue"
+            }
+          ],
+          "evidence": [],
+          "mechanicsEvidence": {
+            "status": "draft",
+            "notes": [
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Stunning Speed",
+                  "pageId": 110784,
+                  "revisionId": 2588304,
+                  "section": "Notes",
+                  "excerpt": "Stunning Speed is additive with similar mods. For example, a Sicarus with a max rank Stunning Speed and Sure Shot will have a 6% × (1 + 30% + 90%) = 13.2% status chance."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Stunning Speed",
+                  "pageId": 110784,
+                  "revisionId": 2588304,
+                  "section": "Notes",
+                  "excerpt": "This mod doesn't directly reduce reload times; it increases reload speed. The calculations are far different, and that can cause some confusion."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Stunning Speed",
+                  "pageId": 110784,
+                  "revisionId": 2588304,
+                  "section": "Notes",
+                  "excerpt": "The calculation of reload time using reload speed as a variable is almost the same with melee charge speed, which is Base Reload Time÷(1+ Reload Speed Bonus) ."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Stunning Speed",
+                  "pageId": 110784,
+                  "revisionId": 2588304,
+                  "section": "Notes",
+                  "excerpt": "The 40% reload speed bonus at max rank equates to a ~29% reduction to reload times. You can calculate the reduction as 1-(1÷(1+s)), where s is your total reload speed bonus."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Stunning Speed",
+                  "pageId": 110784,
+                  "revisionId": 2588304,
+                  "section": "Notes",
+                  "excerpt": "Stacking this with Quickdraw should reduce reload times by 47%."
+                }
+              }
+            ],
+            "usage": []
+          },
+          "unresolvedEntities": [],
+          "status": "complete"
+        },
+        "identity": {
+          "officialUniqueName": "/Lotus/Upgrades/Mods/Pistol/DualStat/StunningSpeedMod",
+          "canonical": "Stunning Speed",
+          "displayName": "慑人神速",
+          "maxRank": 3
+        }
+      },
+      "manual": {
+        "methods": [],
+        "methodRefs": [
+          "gameplay.nightmare-mode"
+        ],
+        "overrides": {},
+        "reviewStatus": "approved",
+        "reviewedBy": [
+          "sharrkkunjang-baka"
+        ]
+      }
+    },
+    "effectDetails": [
+      "{effects.0}",
+      "{effects.1}"
+    ],
+    "effectDetailsEn": [
+      "+40% Reload Speed",
+      "+30% Status Chance"
+    ]
+  }
+]

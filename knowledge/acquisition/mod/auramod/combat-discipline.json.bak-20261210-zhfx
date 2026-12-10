@@ -1,0 +1,467 @@
+[
+  {
+    "id": "knowledge.acquisition.combat-discipline",
+    "kind": "knowledge",
+    "module": "acquisition",
+    "title": "战斗教条",
+    "subject": {
+      "canonical": "Combat Discipline",
+      "displayName": "战斗教条",
+      "category": "mod",
+      "categoryRefs": [
+        "auramod",
+        "warframemod",
+        "standardmod",
+        "healthmod",
+        "healingmod"
+      ],
+      "officialUniqueName": "/Lotus/Upgrades/Mods/Aura/WarframeAuraBloodLetterMod"
+    },
+    "maxRank": 5,
+    "effects": [
+      {
+        "stat": "self-health-on-kill",
+        "displayName": "自身击杀后自己失去",
+        "value": 10,
+        "unit": "点生命"
+      },
+      {
+        "stat": "ally-health-on-kill",
+        "displayName": "同时为友军恢复",
+        "value": 20,
+        "unit": "点生命",
+        "mode": "none"
+      }
+    ],
+    "prerequisites": [],
+    "methodRefs": [
+      "gameplay.arbitrations"
+    ],
+    "sources": [
+      {
+        "url": "https://wiki.warframe.com/w/Combat_Discipline",
+        "label": "Warframe Wiki - Combat Discipline"
+      },
+      {
+        "url": "https://wiki.warframe.com/w/Arbitrations",
+        "label": "Warframe Wiki - 仲裁"
+      }
+    ],
+    "gameVersion": "warframe-items@1.1269.87",
+    "updatedAt": "2026-07-26",
+    "reviewStatus": "approved",
+    "reviewedBy": [
+      "sharrkkunjang-baka"
+    ],
+    "tags": [
+      "acquisition",
+      "mod",
+      "aura-mod"
+    ],
+    "tips": [],
+    "tipKeywords": [
+      "本质机制",
+      "具体计算公式",
+      "加成层级",
+      "与同类效果的叠加方式",
+      "适用限制"
+    ],
+    "modAcquisition": {
+      "generated": {
+        "wiki": {
+          "wiki": {
+            "pageTitle": "Combat Discipline",
+            "pageId": 1449742,
+            "revisionId": 2793388,
+            "pageTimestamp": "2026-07-14T19:56:48Z",
+            "compiledAt": "2026-07-26T11:07:17.876Z",
+            "sourceDatabase": {
+              "sha256": "3146B0E72AF648442064198BBDE9EB275A0601F087CFF66E8C4798A6CE183F35",
+              "size": 2337439744
+            }
+          },
+          "methods": [
+            {
+              "type": "vendor-or-syndicate-exchange",
+              "sourceEntityId": "acquisition-source.arbitration-honors",
+              "locationId": "hub.any-relay",
+              "currency": [
+                {
+                  "currencyId": "currency.vitus-essence",
+                  "amount": 20
+                }
+              ],
+              "chance": null,
+              "quantity": 1,
+              "availability": "guaranteed-when-requirements-met",
+              "reviewStatus": "approved",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Combat Discipline",
+                "pageId": 1449742,
+                "revisionId": 2793388,
+                "section": "Acquisition",
+                "excerpt": "Can be purchased from the Arbitrations vendor in the Arbiters of Hexis room in Relays for 20 Vitus Essence ."
+              }
+            },
+            {
+              "type": "mission-reward",
+              "rotation": "A",
+              "chance": 0.02,
+              "quantity": 1,
+              "nodes": [
+                {
+                  "nodeCanonical": "See alerts tab in in-game World State Window",
+                  "planetCanonical": "must unlock from Eris Junction on Pluto"
+                }
+              ],
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Combat Discipline",
+                "pageId": 1449742,
+                "revisionId": 2793388,
+                "section": "Mission Drop Tables",
+                "excerpt": "Arbitrations | Arbitrations | A | 2% | 1 | 0.02 See alerts tab in in-game World State Window , must unlock from Eris Junction on Pluto | | See alerts tab in in-game World State Window , must unlock from Eris Junction on Pluto"
+              },
+              "missionTypeCanonical": "Arbitrations",
+              "missionTypeEntityId": "mission-type.arbitrations",
+              "missionTypeDisplayName": "仲裁",
+              "sourceCanonical": "Arbitrations"
+            },
+            {
+              "type": "mission-reward",
+              "rotation": "B",
+              "chance": 0.025,
+              "quantity": 1,
+              "nodes": [
+                {
+                  "nodeCanonical": "See alerts tab in in-game World State Window",
+                  "planetCanonical": "must unlock from Eris Junction on Pluto"
+                }
+              ],
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Combat Discipline",
+                "pageId": 1449742,
+                "revisionId": 2793388,
+                "section": "Mission Drop Tables",
+                "excerpt": "Arbitrations | Arbitrations | B | 2.5% | 1 | 0.025 See alerts tab in in-game World State Window , must unlock from Eris Junction on Pluto | | See alerts tab in in-game World State Window , must unlock from Eris Junction on Pluto"
+              },
+              "missionTypeCanonical": "Arbitrations",
+              "missionTypeEntityId": "mission-type.arbitrations",
+              "missionTypeDisplayName": "仲裁",
+              "sourceCanonical": "Arbitrations"
+            },
+            {
+              "type": "mission-reward",
+              "rotation": "C",
+              "chance": 0.035,
+              "quantity": 1,
+              "nodes": [
+                {
+                  "nodeCanonical": "See alerts tab in in-game World State Window",
+                  "planetCanonical": "must unlock from Eris Junction on Pluto"
+                }
+              ],
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Combat Discipline",
+                "pageId": 1449742,
+                "revisionId": 2793388,
+                "section": "Mission Drop Tables",
+                "excerpt": "Arbitrations | Arbitrations | C | 3.5% | 1 | 0.035 See alerts tab in in-game World State Window , must unlock from Eris Junction on Pluto | | See alerts tab in in-game World State Window , must unlock from Eris Junction on Pluto"
+              },
+              "missionTypeCanonical": "Arbitrations",
+              "missionTypeEntityId": "mission-type.arbitrations",
+              "missionTypeDisplayName": "仲裁",
+              "sourceCanonical": "Arbitrations"
+            }
+          ],
+          "evidence": [
+            {
+              "type": "acquisition-prose",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Combat Discipline",
+                "pageId": 1449742,
+                "revisionId": 2793388,
+                "section": "Acquisition",
+                "excerpt": "Awarded from Arbitrations missions."
+              }
+            },
+            {
+              "type": "acquisition-prose",
+              "reviewStatus": "approved",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Combat Discipline",
+                "pageId": 1449742,
+                "revisionId": 2793388,
+                "section": "Acquisition",
+                "excerpt": "Can be purchased from the Arbitrations vendor in the Arbiters of Hexis room in Relays for 20 Vitus Essence ."
+              }
+            }
+          ],
+          "mechanicsEvidence": {
+            "status": "draft",
+            "notes": [
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Combat Discipline",
+                  "pageId": 1449742,
+                  "revisionId": 2793388,
+                  "section": "Notes",
+                  "excerpt": "The aura bearer health loss and ally health gain are separately triggered, as follows:"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Combat Discipline",
+                  "pageId": 1449742,
+                  "revisionId": 2793388,
+                  "section": "Notes",
+                  "excerpt": "When the aura bearer kills an enemy, only the aura bearer loses health."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Combat Discipline",
+                  "pageId": 1449742,
+                  "revisionId": 2793388,
+                  "section": "Notes",
+                  "excerpt": "When an ally kills an enemy, only that ally gains health."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Combat Discipline",
+                  "pageId": 1449742,
+                  "revisionId": 2793388,
+                  "section": "Notes",
+                  "excerpt": "Companion kills count as user kills."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Combat Discipline",
+                  "pageId": 1449742,
+                  "revisionId": 2793388,
+                  "section": "Notes",
+                  "excerpt": "Does not heal Companions."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Combat Discipline",
+                  "pageId": 1449742,
+                  "revisionId": 2793388,
+                  "section": "Notes",
+                  "excerpt": "Multiple instances of Combat Discipline in a squad stack in an unusual way: the formula for health gain for each squad member with the mod equipped is A+B+C-D, where A, B and C are the health gain values of ally instances of Combat Discipline, and D is the health loss value of the aura-bearer's own instance of the mod (each squad member has a different variable because this formula assumes that different players may choose to keep their Combat Discipline at different ranks) . Using this formula, if all 4 players in a squad equip max rank copies of Combat Discipline, each player will heal +50 health per kill (+20 from each ally and -10 for the player's own copy). All the damage/heal happens on the same instance, making it not do any damage to the player doing kills."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Combat Discipline",
+                  "pageId": 1449742,
+                  "revisionId": 2793388,
+                  "section": "Notes",
+                  "excerpt": "The health loss is considered damage taken which bypasses shields , as such:"
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Combat Discipline",
+                  "pageId": 1449742,
+                  "revisionId": 2793388,
+                  "section": "Notes",
+                  "excerpt": "The aura bearer can be downed with this mod."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Combat Discipline",
+                  "pageId": 1449742,
+                  "revisionId": 2793388,
+                  "section": "Notes",
+                  "excerpt": "Losing 1 health from a rank 0 aura will kill the aura bearer on 2 health."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Combat Discipline",
+                  "pageId": 1449742,
+                  "revisionId": 2793388,
+                  "section": "Notes",
+                  "excerpt": "Damage Reduction affects the amount of health lost per kill."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Combat Discipline",
+                  "pageId": 1449742,
+                  "revisionId": 2793388,
+                  "section": "Notes",
+                  "excerpt": "Invulnerability fully prevents the health loss."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Combat Discipline",
+                  "pageId": 1449742,
+                  "revisionId": 2793388,
+                  "section": "Notes",
+                  "excerpt": "Allows Arcane Enhancements that trigger on damage (i.e. Arcane Avenger ) to be maintained with regular kills."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Combat Discipline",
+                  "pageId": 1449742,
+                  "revisionId": 2793388,
+                  "section": "Notes",
+                  "excerpt": "Triggers Vex Armor 's Fury buff."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Combat Discipline",
+                  "pageId": 1449742,
+                  "revisionId": 2793388,
+                  "section": "Notes",
+                  "excerpt": "Will be redirected by Parasitic Link and Link ."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Combat Discipline",
+                  "pageId": 1449742,
+                  "revisionId": 2793388,
+                  "section": "Notes",
+                  "excerpt": "Overshields make Hildryn completely invulnerability to this damage, due to her passive."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Combat Discipline",
+                  "pageId": 1449742,
+                  "revisionId": 2793388,
+                  "section": "Notes",
+                  "excerpt": "However, it does not trigger Rage or Hunter Adrenaline 's energy conversion."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Combat Discipline",
+                  "pageId": 1449742,
+                  "revisionId": 2793388,
+                  "section": "Notes",
+                  "excerpt": "It does trigger Health Conversion , causing a stack to be lost."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Combat Discipline",
+                  "pageId": 1449742,
+                  "revisionId": 2793388,
+                  "section": "Notes",
+                  "excerpt": "Triggers the explosion effect of Nourish ."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Combat Discipline",
+                  "pageId": 1449742,
+                  "revisionId": 2793388,
+                  "section": "Notes",
+                  "excerpt": "Damage is taken from Overguard first if present - effects that trigger on damage will still function but effects that explicitly require health to be lost will not"
+                }
+              }
+            ],
+            "usage": []
+          },
+          "unresolvedEntities": [
+            {
+              "kind": "node",
+              "canonical": "See alerts tab in in-game World State Window"
+            },
+            {
+              "kind": "location",
+              "canonical": "must unlock from Eris Junction on Pluto"
+            }
+          ],
+          "status": "partial"
+        },
+        "identity": {
+          "officialUniqueName": "/Lotus/Upgrades/Mods/Aura/WarframeAuraBloodLetterMod",
+          "canonical": "Combat Discipline",
+          "displayName": "战斗教条",
+          "maxRank": 5
+        }
+      },
+      "manual": {
+        "methods": [],
+        "methodRefs": [
+          "gameplay.arbitrations"
+        ],
+        "overrides": {},
+        "reviewStatus": "approved",
+        "reviewedBy": [
+          "sharrkkunjang-baka"
+        ]
+      }
+    },
+    "effectDetails": [
+      "{effects.0.displayName} {effects.0.absValue}{effects.0.unit}",
+      "{effects.1.displayName} {effects.1-displayname}",
+      "可触发掉血赋能如复仇者"
+    ],
+    "effectDetailsEn": [
+      "You lose 10 Health on kill\nSquadmates gain 20 Health on kill"
+    ]
+  }
+]

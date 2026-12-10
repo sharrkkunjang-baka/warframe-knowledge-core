@@ -1,0 +1,157 @@
+[
+  {
+    "id": "knowledge.acquisition.mod.repelling-bastille-5a387c67",
+    "kind": "knowledge",
+    "module": "acquisition",
+    "title": "驱逐力场",
+    "subject": {
+      "canonical": "Repelling Bastille",
+      "displayName": "驱逐力场",
+      "category": "mod",
+      "categoryRefs": [
+        "syndicatemod",
+        "warframemod",
+        "standardmod",
+        "exclusivemod",
+        "abilityaugmentmod",
+        "durationmod"
+      ]
+    },
+    "officialUniqueName": "/Lotus/Powersuits/Trapper/LevTrapAugmentCard",
+    "maxRank": 3,
+    "effectDetails": [
+      "力场牢狱强化：力场牢狱内的敌人每隔 {effects.0-displayname}就有 {effects.1-displayname} 的几率被驱逐 对旋涡中心投入新的旋涡可延长技能本身 {effects.2-displayname} 的持续时间"
+    ],
+    "rarity": "Rare",
+    "polarity": "zenurik",
+    "tradable": true,
+    "prerequisites": [],
+    "tips": [],
+    "tipKeywords": [
+      "本质机制",
+      "具体计算公式",
+      "加成层级",
+      "与同类效果的叠加方式",
+      "适用限制"
+    ],
+    "methodRefs": [],
+    "acquisitionStatus": "complete",
+    "sources": [
+      {
+        "url": "https://wiki.warframe.com/w/Repelling_Bastille",
+        "label": "Warframe Wiki - Repelling Bastille"
+      }
+    ],
+    "gameVersion": "warframe-items@1.1269.87",
+    "updatedAt": "2026-07-31",
+    "reviewStatus": "approved",
+    "reviewedBy": [
+      "official-sync:syndicate-exchange",
+      "structured-wiki-acquisition-audit"
+    ],
+    "tags": [
+      "acquisition",
+      "mod",
+      "standard-mod",
+      "warframe-mod"
+    ],
+    "generator": {
+      "name": "sync-mods",
+      "version": 4
+    },
+    "modAcquisition": {
+      "generated": {
+        "identity": {
+          "officialUniqueName": "/Lotus/Powersuits/Trapper/LevTrapAugmentCard",
+          "canonical": "Repelling Bastille",
+          "displayName": "驱逐力场",
+          "maxRank": 3,
+          "variant": "standard",
+          "typeFolder": "warframe"
+        },
+        "wiki": {
+          "wiki": null,
+          "methods": [
+            {
+              "type": "syndicate-exchange",
+              "factionId": "faction.cephalon-suda",
+              "standing": 25000,
+              "requiredLevel": 5,
+              "requirements": {
+                "type": "standing",
+                "factionId": "faction.cephalon-suda",
+                "amount": 25000,
+                "rank": 5
+              },
+              "reviewStatus": "approved",
+              "provenance": {
+                "source": "DE ExportSyndicates",
+                "syndicateId": "CephalonSudaSyndicate",
+                "storeItem": "/Lotus/StoreItems/Powersuits/Trapper/LevTrapAugmentCard"
+              }
+            },
+            {
+              "type": "syndicate-exchange",
+              "factionId": "faction.the-perrin-sequence",
+              "standing": 25000,
+              "requiredLevel": 5,
+              "requirements": {
+                "type": "standing",
+                "factionId": "faction.the-perrin-sequence",
+                "amount": 25000,
+                "rank": 5
+              },
+              "reviewStatus": "approved",
+              "provenance": {
+                "source": "DE ExportSyndicates",
+                "syndicateId": "PerrinSyndicate",
+                "storeItem": "/Lotus/StoreItems/Powersuits/Trapper/LevTrapAugmentCard"
+              }
+            }
+          ],
+          "evidence": [],
+          "mechanicsEvidence": {},
+          "unresolvedEntities": [],
+          "status": "complete"
+        },
+        "officialDrops": []
+      },
+      "manual": {
+        "methods": [],
+        "methodRefs": [],
+        "overrides": {},
+        "reviewStatus": "approved",
+        "reviewedBy": [
+          "official-sync:syndicate-exchange",
+          "structured-wiki-acquisition-audit"
+        ]
+      }
+    },
+    "effectDetailsEn": [
+      "Bastille Augment: Enemies within the Bastille have a 100% chance to be repelled every 4s. Vortex's duration is increased by 70% of its Maximum Duration for each additional Vortex thrown into it."
+    ],
+    "effects": [
+      {
+        "stat": "trigger-chance",
+        "displayName": "触发几率",
+        "value": 4,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "trigger-chance",
+        "displayName": "触发几率",
+        "value": 100,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "ability-duration",
+        "displayName": "持续",
+        "value": 70,
+        "unit": "%",
+        "mode": "none"
+      }
+    ]
+  }
+]

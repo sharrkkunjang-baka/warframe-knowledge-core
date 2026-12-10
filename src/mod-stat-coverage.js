@@ -34,6 +34,7 @@ const DEFINITIONS = [
   ['impact', ['冲击伤害'], /Impact Damage/i],
   ['puncture', ['穿刺伤害'], /Puncture Damage/i],
   ['slash', ['切割伤害'], /Slash Damage/i],
+  ['tau', ['Tau伤害', 'Tau 伤害'], /Tau Damage/i],
   ['ability-strength', ['技能强度', '强度'], /Ability Strength/i],
   ['ability-duration', ['技能持续时间', '持续时间', '持续'], /Ability Duration/i],
   ['ability-range', ['技能范围', '范围'], /Ability Range/i],

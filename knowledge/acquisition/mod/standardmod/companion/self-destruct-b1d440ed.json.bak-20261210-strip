@@ -1,0 +1,190 @@
+[
+  {
+    "id": "knowledge.acquisition.mod.self-destruct-b1d440ed",
+    "kind": "knowledge",
+    "module": "acquisition",
+    "title": "自爆",
+    "subject": {
+      "canonical": "Self Destruct",
+      "displayName": "自爆",
+      "category": "mod",
+      "categoryRefs": [
+        "companionmod",
+        "standardmod",
+        "roboticmod",
+        "sentinelmod",
+        "elementaldamagemod",
+        "blastdamagemod"
+      ]
+    },
+    "officialUniqueName": "/Lotus/Upgrades/Mods/Sentinel/SentinelExplosionMod",
+    "maxRank": 5,
+    "effectDetails": [
+      "在能力丧失时爆炸，在 18 米半径内造成 600 <DT_EXPLOSION_COLOR>爆炸伤害，并击倒附近的敌人。"
+    ],
+    "rarity": "Rare",
+    "polarity": "madurai",
+    "tradable": true,
+    "prerequisites": [],
+    "tips": [],
+    "tipKeywords": [
+      "本质机制",
+      "具体计算公式",
+      "加成层级",
+      "与同类效果的叠加方式",
+      "适用限制"
+    ],
+    "methodRefs": [],
+    "acquisitionStatus": "complete",
+    "sources": [
+      {
+        "url": "https://wiki.warframe.com/w/Self_Destruct",
+        "label": "Warframe Wiki - Self Destruct"
+      }
+    ],
+    "gameVersion": "warframe-items@1.1269.87",
+    "updatedAt": "2026-07-26",
+    "reviewStatus": "draft",
+    "reviewedBy": [],
+    "tags": [
+      "acquisition",
+      "mod",
+      "standard-mod",
+      "companion-mod"
+    ],
+    "generator": {
+      "name": "sync-mods",
+      "version": 4
+    },
+    "modAcquisition": {
+      "generated": {
+        "identity": {
+          "officialUniqueName": "/Lotus/Upgrades/Mods/Sentinel/SentinelExplosionMod",
+          "canonical": "Self Destruct",
+          "displayName": "自爆",
+          "maxRank": 5,
+          "variant": "standard",
+          "typeFolder": "companion"
+        },
+        "wiki": {
+          "wiki": {
+            "pageTitle": "Self Destruct",
+            "pageId": 198943,
+            "revisionId": 2696096,
+            "pageTimestamp": "2025-09-01T14:24:21Z",
+            "compiledAt": "2026-07-26T11:07:23.319Z",
+            "sourceDatabase": {
+              "sha256": "3146B0E72AF648442064198BBDE9EB275A0601F087CFF66E8C4798A6CE183F35",
+              "size": 2337439744
+            }
+          },
+          "methods": [
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.03,
+              "itemChance": 0.0101,
+              "chance": 0.000303,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Self Destruct",
+                "pageId": 198943,
+                "revisionId": 2696096,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Fusion MOA | 3% | 1.01% | 0.0303% | 3300 | 1 | 0.000303"
+              },
+              "sourceCanonical": "Fusion MOA",
+              "sourceEntityId": "enemy.fusion-moa",
+              "sourceDisplayName": "熔岩恐鸟"
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.03,
+              "itemChance": 0.0101,
+              "chance": 0.000303,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Self Destruct",
+                "pageId": 198943,
+                "revisionId": 2696096,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Vapos Fusion MOA | 3% | 1.01% | 0.0303% | 3300 | 1 | 0.000303"
+              },
+              "sourceCanonical": "Vapos Fusion MOA",
+              "sourceEntityId": "enemy.vapos-fusion-moa",
+              "sourceDisplayName": "气雾融合恐鸟"
+            }
+          ],
+          "evidence": [],
+          "mechanicsEvidence": {
+            "status": "draft",
+            "notes": [],
+            "usage": []
+          },
+          "unresolvedEntities": [],
+          "status": "complete"
+        },
+        "officialDrops": [
+          {
+            "type": "official-drop",
+            "sourceCanonical": "Fusion Moa",
+            "chance": 0.0003,
+            "quantity": 1,
+            "rarity": "Rare",
+            "reviewStatus": "draft",
+            "provenance": {
+              "source": "warframe-items",
+              "input": "Mods.json",
+              "officialUniqueName": "/Lotus/Upgrades/Mods/Sentinel/SentinelExplosionMod",
+              "itemCanonical": "Self Destruct"
+            }
+          },
+          {
+            "type": "official-drop",
+            "sourceCanonical": "Vapos Fusion Moa",
+            "chance": 0.0003,
+            "quantity": 1,
+            "rarity": "Rare",
+            "reviewStatus": "draft",
+            "provenance": {
+              "source": "warframe-items",
+              "input": "Mods.json",
+              "officialUniqueName": "/Lotus/Upgrades/Mods/Sentinel/SentinelExplosionMod",
+              "itemCanonical": "Self Destruct"
+            }
+          }
+        ]
+      },
+      "manual": {
+        "methods": [],
+        "methodRefs": [],
+        "overrides": {},
+        "reviewStatus": "draft",
+        "reviewedBy": []
+      }
+    },
+    "effectDetailsEn": [
+      "Explodes when incapacitated, dealing 600 爆炸Blast Damage in a 18m radius and knocking down nearby enemies."
+    ],
+    "effects": [
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 18,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "blast",
+        "displayName": "{爆炸伤害图标}伤害",
+        "value": 600,
+        "unit": "点"
+      }
+    ]
+  }
+]

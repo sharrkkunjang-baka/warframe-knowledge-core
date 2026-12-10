@@ -1,4 +1,4 @@
-'use strict';
+﻿'use strict';
 
 const fs = require('node:fs');
 const path = require('node:path');
@@ -212,7 +212,8 @@ const DAMAGE_TYPE_ZH = Object.freeze({
   Gas: '毒气',
   Corrosive: '腐蚀',
   Viral: '病毒',
-  Void: '虚空'
+  Void: '虚空',
+  Tau: 'Tau'
 });
 
 // Forced procs include crowd-control effects as well as damage types.
@@ -241,6 +242,7 @@ const DAMAGE_TYPE_ALIASES = Object.freeze({
   Corrosive: 'Corrosive',
   Viral: 'Viral',
   Void: 'Void',
+  Tau: 'Tau',
   Explosion: 'Blast',
   DT_IMPACT: 'Impact',
   DT_PUNCTURE: 'Puncture',
@@ -258,7 +260,9 @@ const DAMAGE_TYPE_ALIASES = Object.freeze({
   DT_GAS: 'Gas',
   DT_CORROSIVE: 'Corrosive',
   DT_VIRAL: 'Viral',
-  DT_VOID: 'Void'
+  DT_VOID: 'Void',
+  DT_SENTIENT: 'Tau',
+  DT_TAU: 'Tau'
 });
 
 let wikiAttacksCache = null;

@@ -1,0 +1,205 @@
+[
+  {
+    "id": "knowledge.acquisition.mod.retrieve-9158a131",
+    "kind": "knowledge",
+    "module": "acquisition",
+    "title": "嗅索取物",
+    "subject": {
+      "canonical": "Retrieve",
+      "displayName": "嗅索取物",
+      "category": "mod",
+      "categoryRefs": [
+        "companionmod",
+        "standardmod",
+        "beastmod",
+        "kubrowmod",
+        "chesakubrowmod",
+        "exclusivemod",
+        "cooldownmod"
+      ]
+    },
+    "officialUniqueName": "/Lotus/Types/Friendly/Pets/KubrowPetPrecepts/KubrowLootPrecept",
+    "maxRank": 5,
+    "effectDetails": [
+      "每 {effects.2-displayname}分解 {effects.1-displayname}内的{effects.3-displayname}具尸体 有 {effects.0-displayname}几率产出额外掉落",
+      "与Nekros亵渎的机制一致"
+    ],
+    "rarity": "Common",
+    "polarity": "penjaga",
+    "tradable": true,
+    "prerequisites": [],
+    "tips": [],
+    "tipKeywords": [
+      "本质机制",
+      "具体计算公式",
+      "加成层级",
+      "与同类效果的叠加方式",
+      "适用限制"
+    ],
+    "methodRefs": [],
+    "acquisitionStatus": "complete",
+    "sources": [
+      {
+        "url": "https://wiki.warframe.com/w/Retrieve",
+        "label": "Warframe Wiki - Retrieve"
+      }
+    ],
+    "gameVersion": "warframe-items@1.1269.87",
+    "updatedAt": "2026-12-09",
+    "reviewStatus": "draft",
+    "reviewedBy": [],
+    "tags": [
+      "acquisition",
+      "mod",
+      "standard-mod",
+      "companion-mod"
+    ],
+    "generator": {
+      "name": "sync-mods",
+      "version": 4
+    },
+    "modAcquisition": {
+      "generated": {
+        "identity": {
+          "officialUniqueName": "/Lotus/Types/Friendly/Pets/KubrowPetPrecepts/KubrowLootPrecept",
+          "canonical": "Retrieve",
+          "displayName": "嗅索取物",
+          "maxRank": 5,
+          "variant": "standard",
+          "typeFolder": "companion"
+        },
+        "wiki": {
+          "wiki": {
+            "pageTitle": "Retrieve",
+            "pageId": 784056,
+            "revisionId": 2759434,
+            "pageTimestamp": "2026-04-08T04:24:34Z",
+            "compiledAt": "2026-07-26T11:07:23.295Z",
+            "sourceDatabase": {
+              "sha256": "3146B0E72AF648442064198BBDE9EB275A0601F087CFF66E8C4798A6CE183F35",
+              "size": 2337439744
+            }
+          },
+          "methods": [
+            {
+              "type": "companion-included",
+              "sourceItemCanonical": "Chesa Kubrow",
+              "chance": null,
+              "quantity": 1,
+              "availability": "guaranteed-when-requirements-met",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Retrieve",
+                "pageId": 784056,
+                "revisionId": 2759434,
+                "section": "Acquisition",
+                "excerpt": "Retrieve is automatically acquired upon obtaining a Chesa Kubrow ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Chesa Kubrow"
+              }
+            }
+          ],
+          "evidence": [
+            {
+              "type": "acquisition-prose",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Retrieve",
+                "pageId": 784056,
+                "revisionId": 2759434,
+                "section": "Acquisition",
+                "excerpt": "Retrieve is automatically acquired upon obtaining a Chesa Kubrow ."
+              }
+            }
+          ],
+          "mechanicsEvidence": {
+            "status": "draft",
+            "notes": [
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Retrieve",
+                  "pageId": 784056,
+                  "revisionId": 2759434,
+                  "section": "Notes",
+                  "excerpt": "Additional loot retrieval stacks with other loot abilities that loot while alive ( Ivara's Prowl ), loot while petrified ( Atlas's Ore Gaze ), and loot on death ( Hydroid's Pilfering Swarm , Khora's Pilfering Strangledome , and Wukong's Monkey Luck passive ). However, it does not stack with other loot corpse abilities ( Nekros's Desecrate and Chesa Kubrow's Retrieve )."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Retrieve",
+                  "pageId": 784056,
+                  "revisionId": 2759434,
+                  "section": "Notes",
+                  "excerpt": "Works on Tusk Thumpers ."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Retrieve",
+                  "pageId": 784056,
+                  "revisionId": 2759434,
+                  "section": "Notes",
+                  "excerpt": "Retrieve also works on some loot containers, potentially yielding extra ayatan stars (needs confirmation)"
+                }
+              }
+            ],
+            "usage": []
+          },
+          "unresolvedEntities": [],
+          "status": "complete"
+        },
+        "officialDrops": []
+      },
+      "manual": {
+        "methods": [],
+        "methodRefs": [],
+        "overrides": {},
+        "reviewStatus": "draft",
+        "reviewedBy": []
+      }
+    },
+    "effectDetailsEn": [
+      "Kubrow has 45% chance to scavenge additional loot from a fallen enemy or containers within 30m, every 10s."
+    ],
+    "effects": [
+      {
+        "stat": "chance",
+        "displayName": "成功几率",
+        "value": 45,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "effect-range",
+        "displayName": "效果范围",
+        "value": 30,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "cooldown",
+        "displayName": "冷却",
+        "value": 10,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "trigger-chance",
+        "displayName": "触发几率",
+        "value": 1,
+        "unit": "",
+        "mode": "none"
+      }
+    ]
+  }
+]

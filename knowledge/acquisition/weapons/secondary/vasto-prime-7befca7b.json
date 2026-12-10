@@ -14,7 +14,7 @@
   },
   "description": {
     "canonical": "This elegant rapid-fire revolver is the embodiment of superior Orokin craftsmanship.",
-    "display": "这把优雅的速射左轮手枪，正是奥罗金卓越工艺设计的体现 ",
+    "display": "这把优雅的速射左轮手枪，正是奥罗金卓越工艺设计的体现。",
     "localizationStatus": "official-zh"
   },
   "classification": {
@@ -52,8 +52,79 @@
     ],
     "prime": {
       "kind": "prime-relic",
-      "status": "已入库",
-      "methods": []
+      "status": "当前出库",
+      "methods": [
+        {
+          "type": "relic-reward",
+          "scope": "blueprint",
+          "partRefs": [
+            "/Lotus/Types/Recipes/Weapons/VastoPrimeBlueprint"
+          ],
+          "relicCanonical": "Axi S22",
+          "active": true,
+          "resurgence": false,
+          "chance": 0.11,
+          "rarity": "Uncommon",
+          "variables": {},
+          "requirements": {
+            "type": "none"
+          },
+          "reviewStatus": "approved",
+          "provenance": {
+            "source": "DE Official Drop Tables",
+            "section": "Relics"
+          },
+          "category": "prime-relic"
+        },
+        {
+          "type": "relic-reward",
+          "scope": "component",
+          "partRefs": [
+            "/Lotus/Types/Recipes/Weapons/WeaponParts/VastoPrimeBarrel"
+          ],
+          "relicCanonical": "Neo D11",
+          "active": true,
+          "resurgence": false,
+          "chance": 0.25329999999999997,
+          "rarity": "Common",
+          "variables": {
+            "partName": "瓦斯托 Prime 枪管"
+          },
+          "requirements": {
+            "type": "none"
+          },
+          "reviewStatus": "approved",
+          "provenance": {
+            "source": "DE Official Drop Tables",
+            "section": "Relics"
+          },
+          "category": "prime-relic"
+        },
+        {
+          "type": "relic-reward",
+          "scope": "component",
+          "partRefs": [
+            "/Lotus/Types/Recipes/Weapons/WeaponParts/VastoPrimeReceiver"
+          ],
+          "relicCanonical": "Axi N26",
+          "active": true,
+          "resurgence": false,
+          "chance": 0.25329999999999997,
+          "rarity": "Common",
+          "variables": {
+            "partName": "瓦斯托 Prime 枪机"
+          },
+          "requirements": {
+            "type": "none"
+          },
+          "reviewStatus": "approved",
+          "provenance": {
+            "source": "DE Official Drop Tables",
+            "section": "Relics"
+          },
+          "category": "prime-relic"
+        }
+      ]
     },
     "routes": [
       {
@@ -122,6 +193,28 @@
             ],
             "relicCanonical": "Axi S15",
             "active": false,
+            "resurgence": false,
+            "chance": 0.11,
+            "rarity": "Uncommon",
+            "variables": {},
+            "requirements": {
+              "type": "none"
+            },
+            "reviewStatus": "approved",
+            "provenance": {
+              "source": "DE Official Drop Tables",
+              "section": "Relics"
+            },
+            "category": "prime-relic"
+          },
+          {
+            "type": "relic-reward",
+            "scope": "blueprint",
+            "partRefs": [
+              "/Lotus/Types/Recipes/Weapons/VastoPrimeBlueprint"
+            ],
+            "relicCanonical": "Axi S22",
+            "active": true,
             "resurgence": false,
             "chance": 0.11,
             "rarity": "Uncommon",
@@ -530,6 +623,30 @@
             "partRefs": [
               "/Lotus/Types/Recipes/Weapons/WeaponParts/VastoPrimeBarrel"
             ],
+            "relicCanonical": "Neo D11",
+            "active": true,
+            "resurgence": false,
+            "chance": 0.25329999999999997,
+            "rarity": "Common",
+            "variables": {
+              "partName": "瓦斯托 Prime 枪管"
+            },
+            "requirements": {
+              "type": "none"
+            },
+            "reviewStatus": "approved",
+            "provenance": {
+              "source": "DE Official Drop Tables",
+              "section": "Relics"
+            },
+            "category": "prime-relic"
+          },
+          {
+            "type": "relic-reward",
+            "scope": "component",
+            "partRefs": [
+              "/Lotus/Types/Recipes/Weapons/WeaponParts/VastoPrimeBarrel"
+            ],
             "relicCanonical": "Neo N2",
             "active": false,
             "resurgence": false,
@@ -572,6 +689,30 @@
             ],
             "relicCanonical": "Axi A5",
             "active": false,
+            "resurgence": false,
+            "chance": 0.25329999999999997,
+            "rarity": "Common",
+            "variables": {
+              "partName": "瓦斯托 Prime 枪机"
+            },
+            "requirements": {
+              "type": "none"
+            },
+            "reviewStatus": "approved",
+            "provenance": {
+              "source": "DE Official Drop Tables",
+              "section": "Relics"
+            },
+            "category": "prime-relic"
+          },
+          {
+            "type": "relic-reward",
+            "scope": "component",
+            "partRefs": [
+              "/Lotus/Types/Recipes/Weapons/WeaponParts/VastoPrimeReceiver"
+            ],
+            "relicCanonical": "Axi N26",
+            "active": true,
             "resurgence": false,
             "chance": 0.25329999999999997,
             "rarity": "Common",
@@ -874,7 +1015,7 @@
         {
           "uniqueName": "/Lotus/Types/Items/MiscItems/OrokinCell",
           "canonical": "Orokin Cell",
-          "displayName": "奥罗金电池",
+          "displayName": "Orokin 电池",
           "languageKey": null,
           "localizationStatus": "official-zh",
           "quantity": 10
@@ -888,7 +1029,7 @@
   ],
   "prerequisites": [],
   "methodRefs": [],
-  "summary": "这把优雅的速射左轮手枪，正是奥罗金卓越工艺设计的体现 ",
+  "summary": "这把优雅的速射左轮手枪，正是奥罗金卓越工艺设计的体现。",
   "sources": [
     {
       "url": "https://browse.wf/warframe-public-export-plus/ExportWeapons.json",
@@ -904,7 +1045,7 @@
     }
   ],
   "gameVersion": "current",
-  "updatedAt": "2026-07-28",
+  "updatedAt": "2026-12-09",
   "reviewStatus": "approved",
   "reviewedBy": [
     "official-evidence-closure"

@@ -1,0 +1,313 @@
+[
+  {
+    "id": "knowledge.acquisition.mod.cats-eye-503ae2ba",
+    "kind": "knowledge",
+    "module": "acquisition",
+    "title": "猫眼",
+    "subject": {
+      "canonical": "Cat's Eye",
+      "displayName": "猫眼",
+      "category": "mod",
+      "categoryRefs": [
+        "companionmod",
+        "standardmod",
+        "beastmod",
+        "kavatmod",
+        "adarzakavatmod",
+        "exclusivemod",
+        "cooldownmod",
+        "trackingmod",
+        "criticalchancemod"
+      ]
+    },
+    "officialUniqueName": "/Lotus/Types/Friendly/Pets/CatbrowPetPrecepts/CatbrowCatsEyePrecept",
+    "maxRank": 3,
+    "effectDetails": [
+      "每 {effects.0-displayname} 有 {effects.4-displayname} 几率为 {effects.1-displayname}内的友军 {effects.2} 持续 {effects.3-displayname}"
+    ],
+    "rarity": "Rare",
+    "polarity": "penjaga",
+    "tradable": true,
+    "prerequisites": [],
+    "tips": [],
+    "tipKeywords": [
+      "本质机制",
+      "具体计算公式",
+      "加成层级",
+      "与同类效果的叠加方式",
+      "适用限制"
+    ],
+    "methodRefs": [],
+    "acquisitionStatus": "complete",
+    "sources": [
+      {
+        "url": "https://wiki.warframe.com/w/Cat's_Eye",
+        "label": "Warframe Wiki - Cat's Eye"
+      }
+    ],
+    "gameVersion": "warframe-items@1.1269.87",
+    "updatedAt": "2026-07-26",
+    "reviewStatus": "draft",
+    "reviewedBy": [],
+    "tags": [
+      "acquisition",
+      "mod",
+      "standard-mod",
+      "companion-mod"
+    ],
+    "generator": {
+      "name": "sync-mods",
+      "version": 4
+    },
+    "modAcquisition": {
+      "generated": {
+        "identity": {
+          "officialUniqueName": "/Lotus/Types/Friendly/Pets/CatbrowPetPrecepts/CatbrowCatsEyePrecept",
+          "canonical": "Cat's Eye",
+          "displayName": "猫眼",
+          "maxRank": 3,
+          "variant": "standard",
+          "typeFolder": "companion"
+        },
+        "wiki": {
+          "wiki": {
+            "pageTitle": "Cat's Eye",
+            "pageId": 1016527,
+            "revisionId": 2793263,
+            "pageTimestamp": "2026-07-13T14:57:16Z",
+            "compiledAt": "2026-07-26T11:07:22.735Z",
+            "sourceDatabase": {
+              "sha256": "3146B0E72AF648442064198BBDE9EB275A0601F087CFF66E8C4798A6CE183F35",
+              "size": 2337439744
+            }
+          },
+          "methods": [
+            {
+              "type": "companion-included",
+              "sourceItemCanonical": "Adarza Kavat",
+              "chance": null,
+              "quantity": 1,
+              "availability": "guaranteed-when-requirements-met",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Cat's Eye",
+                "pageId": 1016527,
+                "revisionId": 2793263,
+                "section": "Acquisition",
+                "excerpt": "Cat's Eye is automatically acquired upon obtaining a Adarza Kavat ."
+              },
+              "templateRef": "knowledge/acquisition/mod/method/companion-included.json#obtain",
+              "variables": {
+                "companionCanonical": "Adarza Kavat"
+              }
+            },
+            {
+              "type": "enemy-drop",
+              "dropTableChance": 0.2,
+              "itemChance": 0.0417,
+              "chance": 0.00834,
+              "quantity": 1,
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Cat's Eye",
+                "pageId": 1016527,
+                "revisionId": 2793263,
+                "section": "Enemy Drop Tables",
+                "excerpt": "Kavat | 20% | 4.17% | 0.834% | 120 | 1 | 0.00834"
+              },
+              "sourceCanonical": "Kavat",
+              "sourceEntityId": "enemy.kavat",
+              "sourceDisplayName": "库娃"
+            }
+          ],
+          "evidence": [
+            {
+              "type": "acquisition-prose",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Cat's Eye",
+                "pageId": 1016527,
+                "revisionId": 2793263,
+                "section": "Acquisition",
+                "excerpt": "Cat's Eye is automatically acquired upon obtaining a Adarza Kavat ."
+              }
+            }
+          ],
+          "mechanicsEvidence": {
+            "status": "draft",
+            "notes": [
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Cat's Eye",
+                  "pageId": 1016527,
+                  "revisionId": 2793263,
+                  "section": "Notes",
+                  "excerpt": "Despite its description, Cat's Eye adds 60 percentage points to a weapon's critical chance after other bonuses, similar to Arcane Avenger . This type of buff is commonly referred to as an absolute or final bonus."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Cat's Eye",
+                  "pageId": 1016527,
+                  "revisionId": 2793263,
+                  "section": "Notes",
+                  "excerpt": "Cat's Eye stacks additively with other percentage point bonuses, such as Arcane Avenger . For example, an Atterax with a max rank True Steel , Blood Rush at a 4.0x combo multiplier, Cat's Eye , and Arcane Avenger will have a 25% × (1 + 120% + 40%×(4 - 1)) + 60% + 45% = 190% critical chance."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Cat's Eye",
+                  "pageId": 1016527,
+                  "revisionId": 2793263,
+                  "section": "Notes",
+                  "excerpt": "Highly effective with weapons with high critical damage multipliers."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Cat's Eye",
+                  "pageId": 1016527,
+                  "revisionId": 2793263,
+                  "section": "Notes",
+                  "excerpt": "Emplaced turrets (i.e. the Grineer Rampart ) gain the ability to critically strike while under the effect of Cat's Eye."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Cat's Eye",
+                  "pageId": 1016527,
+                  "revisionId": 2793263,
+                  "section": "Notes",
+                  "excerpt": "While this also applies to weapons that cannot critically strike, these weapons often have a critical multiplier of 1.0x which yields no change in damage dealt."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Cat's Eye",
+                  "pageId": 1016527,
+                  "revisionId": 2793263,
+                  "section": "Notes",
+                  "excerpt": "Multiple instances of Cat's Eye do not stack."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Cat's Eye",
+                  "pageId": 1016527,
+                  "revisionId": 2793263,
+                  "section": "Notes",
+                  "excerpt": "The ability triggers when an enemy is within at least 25 meters."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Cat's Eye",
+                  "pageId": 1016527,
+                  "revisionId": 2793263,
+                  "section": "Notes",
+                  "excerpt": "The cooldown of 20 seconds starts when Cat's Eye's duration stops. This leads to an effective uptime of 10 ÷ (10 + 20) = 33.33% ."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Cat's Eye",
+                  "pageId": 1016527,
+                  "revisionId": 2793263,
+                  "section": "Notes",
+                  "excerpt": "The effective uptime with Tek Enhance will be (10 × (1+30%)) ÷ (10 × (1+30%) + 20) = 39.39% ."
+                }
+              }
+            ],
+            "usage": []
+          },
+          "unresolvedEntities": [],
+          "status": "complete"
+        },
+        "officialDrops": [
+          {
+            "type": "official-drop",
+            "sourceCanonical": "Kavat",
+            "chance": 0.0083,
+            "quantity": 1,
+            "rarity": "Rare",
+            "reviewStatus": "draft",
+            "provenance": {
+              "source": "warframe-items",
+              "input": "Mods.json",
+              "officialUniqueName": "/Lotus/Types/Friendly/Pets/CatbrowPetPrecepts/CatbrowCatsEyePrecept",
+              "itemCanonical": "Cat's Eye"
+            }
+          }
+        ]
+      },
+      "manual": {
+        "methods": [],
+        "methodRefs": [],
+        "overrides": {},
+        "reviewStatus": "draft",
+        "reviewedBy": []
+      }
+    },
+    "effectDetailsEn": [
+      "Adarza Kavat grants 60% increased critical chance for 10s to allies within 25m every 20s."
+    ],
+    "effects": [
+      {
+        "stat": "cooldown",
+        "displayName": "检测冷却",
+        "value": 20,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "check-range",
+        "displayName": "检测范围",
+        "value": 25,
+        "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "flat-critical-chance",
+        "displayName": "最终暴率",
+        "value": 60,
+        "unit": "%"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "增益持续",
+        "value": 10,
+        "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "activate-chance",
+        "displayName": "生效几率",
+        "value": 60,
+        "unit": "%",
+        "mode": "none"
+      }
+    ]
+  }
+]

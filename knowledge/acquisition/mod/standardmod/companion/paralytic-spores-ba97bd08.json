@@ -19,13 +19,14 @@
         "trackingmod",
         "flatdamagemod",
         "movementspeedmod",
-        "cooldownmod"
+        "cooldownmod",
+        "durationmod"
       ]
     },
     "officialUniqueName": "/Lotus/Types/Friendly/Pets/CreaturePets/CreaturePrecepts/InfestedPredatorFinisherSporesPrecept",
     "maxRank": 3,
     "effectDetails": [
-      "战斗时：每 {effects.5-displaynmame} 便会冲向{effects.0-displayname}米内的1名敌人 造成 {effects.1} 并使{effects.2-displayname}内的敌人可被处决且降低 {effects.3} 持续 {effects.4-displayname}"
+      "冲向 30 米内的敌人，造成 160 点伤害。这会释放出影响 15 米范围内敌人的孢子，使他们处于可处决状态，并使其减速 50%，持续 10 秒。"
     ],
     "rarity": "Rare",
     "polarity": "penjaga",
@@ -48,7 +49,7 @@
       }
     ],
     "gameVersion": "warframe-items@1.1269.87",
-    "updatedAt": "2026-07-26",
+    "updatedAt": "2026-12-09",
     "reviewStatus": "draft",
     "reviewedBy": [],
     "tags": [
@@ -204,6 +205,13 @@
         "displayName": "冷却",
         "value": 20,
         "unit": "秒",
+        "mode": "none"
+      },
+      {
+        "stat": "target-count",
+        "displayName": "目标数量",
+        "value": 1,
+        "unit": "",
         "mode": "none"
       }
     ]

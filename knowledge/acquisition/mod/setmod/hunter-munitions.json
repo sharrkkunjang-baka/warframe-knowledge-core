@@ -25,7 +25,7 @@
     "setFamily": "Hunter Set",
     "tradable": true,
     "effectDetails": [
-      "暴击有 {effects.0-displayname} 几率施加1层{切割伤害图标}异况"
+      "暴击有 {effects.0-displayname} 几率施加{effects.1-displayname}{切割伤害图标}异况"
     ],
     "preferredSource": "Earth/Cetus (Level 15 - 25 Ghoul Bounty), Rotation A",
     "prerequisites": [],
@@ -60,6 +60,13 @@
         "displayName": "施加几率",
         "value": 30,
         "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "stack-count",
+        "displayName": "层数",
+        "value": 1,
+        "unit": "层",
         "mode": "none"
       }
     ],

@@ -1,0 +1,247 @@
+[
+  {
+    "id": "knowledge.acquisition.shepherd",
+    "kind": "knowledge",
+    "module": "acquisition",
+    "title": "牧羊人",
+    "subject": {
+      "canonical": "Shepherd",
+      "displayName": "牧羊人",
+      "category": "mod",
+      "categoryRefs": [
+        "auramod",
+        "warframemod",
+        "standardmod",
+        "healthmod",
+        "armormod"
+      ],
+      "officialUniqueName": "/Lotus/Upgrades/Mods/Aura/WarframeAuraLoyalHerdMod"
+    },
+    "maxRank": 5,
+    "effects": [
+      {
+        "stat": "companion-health",
+        "displayName": "同伴最大生命",
+        "value": 300,
+        "unit": "点"
+      },
+      {
+        "stat": "companion-armor",
+        "displayName": "同伴护甲",
+        "value": 180,
+        "unit": "点"
+      }
+    ],
+    "prerequisites": [],
+    "methodRefs": [
+      "gameplay.arbitrations"
+    ],
+    "sources": [
+      {
+        "url": "https://wiki.warframe.com/w/Shepherd",
+        "label": "Warframe Wiki - Shepherd"
+      },
+      {
+        "url": "https://wiki.warframe.com/w/Arbitrations",
+        "label": "Warframe Wiki - 仲裁"
+      }
+    ],
+    "gameVersion": "warframe-items@1.1269.87",
+    "updatedAt": "2026-07-26",
+    "reviewStatus": "approved",
+    "reviewedBy": [
+      "sharrkkunjang-baka"
+    ],
+    "tags": [
+      "acquisition",
+      "mod",
+      "aura-mod"
+    ],
+    "tips": [],
+    "tipKeywords": [
+      "本质机制",
+      "具体计算公式",
+      "加成层级",
+      "与同类效果的叠加方式",
+      "适用限制"
+    ],
+    "modAcquisition": {
+      "generated": {
+        "wiki": {
+          "wiki": {
+            "pageTitle": "Shepherd",
+            "pageId": 1449734,
+            "revisionId": 2784036,
+            "pageTimestamp": "2026-06-07T18:16:29Z",
+            "compiledAt": "2026-07-26T11:07:17.955Z",
+            "sourceDatabase": {
+              "sha256": "3146B0E72AF648442064198BBDE9EB275A0601F087CFF66E8C4798A6CE183F35",
+              "size": 2337439744
+            }
+          },
+          "methods": [
+            {
+              "type": "vendor-or-syndicate-exchange",
+              "sourceEntityId": "acquisition-source.arbitration-honors",
+              "locationId": "hub.any-relay",
+              "currency": [
+                {
+                  "currencyId": "currency.vitus-essence",
+                  "amount": 30
+                }
+              ],
+              "chance": null,
+              "quantity": 1,
+              "availability": "guaranteed-when-requirements-met",
+              "reviewStatus": "approved",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Shepherd",
+                "pageId": 1449734,
+                "revisionId": 2784036,
+                "section": "Acquisition",
+                "excerpt": "Can be purchased from the Arbitrations vendor in the Arbiters of Hexis room in Relays for 30 Vitus Essence ."
+              }
+            },
+            {
+              "type": "mission-reward",
+              "rotation": "B",
+              "chance": 0.025,
+              "quantity": 1,
+              "nodes": [
+                {
+                  "nodeCanonical": "See alerts tab in in-game World State Window",
+                  "planetCanonical": "must unlock from Eris Junction on Pluto"
+                }
+              ],
+              "availability": "unknown",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Shepherd",
+                "pageId": 1449734,
+                "revisionId": 2784036,
+                "section": "Mission Drop Tables",
+                "excerpt": "Arbitrations | Arbitrations | B | 2.5% | 1 | 0.025 See alerts tab in in-game World State Window , must unlock from Eris Junction on Pluto | | See alerts tab in in-game World State Window , must unlock from Eris Junction on Pluto"
+              },
+              "missionTypeCanonical": "Arbitrations",
+              "missionTypeEntityId": "mission-type.arbitrations",
+              "missionTypeDisplayName": "仲裁",
+              "sourceCanonical": "Arbitrations"
+            }
+          ],
+          "evidence": [
+            {
+              "type": "acquisition-prose",
+              "reviewStatus": "draft",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Shepherd",
+                "pageId": 1449734,
+                "revisionId": 2784036,
+                "section": "Acquisition",
+                "excerpt": "Awarded from Arbitrations missions."
+              }
+            },
+            {
+              "type": "acquisition-prose",
+              "reviewStatus": "approved",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Shepherd",
+                "pageId": 1449734,
+                "revisionId": 2784036,
+                "section": "Acquisition",
+                "excerpt": "Can be purchased from the Arbitrations vendor in the Arbiters of Hexis room in Relays for 30 Vitus Essence ."
+              }
+            }
+          ],
+          "mechanicsEvidence": {
+            "status": "draft",
+            "notes": [
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Shepherd",
+                  "pageId": 1449734,
+                  "revisionId": 2784036,
+                  "section": "Notes",
+                  "excerpt": "Health and armor bonuses apply additively after base health and armor mods."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Shepherd",
+                  "pageId": 1449734,
+                  "revisionId": 2784036,
+                  "section": "Notes",
+                  "excerpt": "A Djinn sentinel with maxed Enhanced Vitality under the effect of Shepherd will have 200 × (1 + 2.2) + 300 = 940 health."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Shepherd",
+                  "pageId": 1449734,
+                  "revisionId": 2784036,
+                  "section": "Notes",
+                  "excerpt": "The same Djinn sentinel with maxed Metal Fiber under the effect of Shepherd will have 50 × (1 + 1.1) + 180 = 285 armor."
+                }
+              },
+              {
+                "reviewStatus": "draft",
+                "provenance": {
+                  "source": "local-wiki-sqlite",
+                  "pageTitle": "Shepherd",
+                  "pageId": 1449734,
+                  "revisionId": 2784036,
+                  "section": "Notes",
+                  "excerpt": "Also affects Venari"
+                }
+              }
+            ],
+            "usage": []
+          },
+          "unresolvedEntities": [
+            {
+              "kind": "node",
+              "canonical": "See alerts tab in in-game World State Window"
+            },
+            {
+              "kind": "location",
+              "canonical": "must unlock from Eris Junction on Pluto"
+            }
+          ],
+          "status": "partial"
+        },
+        "identity": {
+          "officialUniqueName": "/Lotus/Upgrades/Mods/Aura/WarframeAuraLoyalHerdMod",
+          "canonical": "Shepherd",
+          "displayName": "牧羊人",
+          "maxRank": 5
+        }
+      },
+      "manual": {
+        "methods": [],
+        "methodRefs": [
+          "gameplay.arbitrations"
+        ],
+        "overrides": {},
+        "reviewStatus": "approved",
+        "reviewedBy": [
+          "sharrkkunjang-baka"
+        ]
+      }
+    },
+    "effectDetails": [
+      "{effects}"
+    ],
+    "effectDetailsEn": [
+      "Squad's Companions receive +300 Health and +180 Armor"
+    ]
+  }
+]

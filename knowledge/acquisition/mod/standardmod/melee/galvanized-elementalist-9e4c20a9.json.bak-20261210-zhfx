@@ -1,0 +1,177 @@
+[
+  {
+    "id": "knowledge.acquisition.mod.galvanized-elementalist-9e4c20a9",
+    "kind": "knowledge",
+    "module": "acquisition",
+    "title": "镀层 元素师",
+    "subject": {
+      "canonical": "Galvanized Elementalist",
+      "displayName": "镀层 元素师",
+      "category": "mod",
+      "categoryRefs": [
+        "meleemod",
+        "standardmod",
+        "statusdamagemod",
+        "statuschancemod",
+        "durationmod"
+      ]
+    },
+    "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/Expert/WeaponMeleeStatusChanceSPMod",
+    "maxRank": 10,
+    "effectDetails": [
+      "{effects.0}",
+      "击杀后 {effects.1} 至多{effects.2} {effects.3-displayname}"
+    ],
+    "rarity": "Rare",
+    "polarity": "vazarin",
+    "tradable": true,
+    "prerequisites": [],
+    "tips": [],
+    "tipKeywords": [
+      "本质机制",
+      "具体计算公式",
+      "加成层级",
+      "与同类效果的叠加方式",
+      "适用限制"
+    ],
+    "methodRefs": [],
+    "modAcquisition": {
+      "generated": {
+        "identity": {
+          "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/Expert/WeaponMeleeStatusChanceSPMod",
+          "canonical": "Galvanized Elementalist",
+          "displayName": "镀层 元素师",
+          "maxRank": 10,
+          "variant": "standard",
+          "typeFolder": "melee"
+        },
+        "wiki": {
+          "wiki": {
+            "pageTitle": "Galvanized Elementalist",
+            "pageId": 1587538,
+            "revisionId": 2651943,
+            "pageTimestamp": "2024-12-27T17:39:28Z",
+            "compiledAt": "2026-07-26T11:07:23.781Z",
+            "sourceDatabase": {
+              "sha256": "3146B0E72AF648442064198BBDE9EB275A0601F087CFF66E8C4798A6CE183F35",
+              "size": 2337439744
+            }
+          },
+          "methods": [
+            {
+              "type": "vendor-or-syndicate-exchange",
+              "sourceEntityId": "acquisition-source.arbitration-honors",
+              "locationId": "hub.any-relay",
+              "currency": [
+                {
+                  "currencyId": "currency.vitus-essence",
+                  "amount": 20
+                }
+              ],
+              "chance": null,
+              "quantity": 1,
+              "availability": "guaranteed-when-requirements-met",
+              "reviewStatus": "approved",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Galvanized Elementalist",
+                "pageId": 1587538,
+                "revisionId": 2651943,
+                "section": "Acquisition",
+                "excerpt": "This mod can be bought from the Arbitrations vendor in the Arbiters of Hexis room in Relays for 20 Vitus Essence ."
+              }
+            }
+          ],
+          "evidence": [
+            {
+              "type": "acquisition-prose",
+              "reviewStatus": "approved",
+              "provenance": {
+                "source": "local-wiki-sqlite",
+                "pageTitle": "Galvanized Elementalist",
+                "pageId": 1587538,
+                "revisionId": 2651943,
+                "section": "Acquisition",
+                "excerpt": "This mod can be bought from the Arbitrations vendor in the Arbiters of Hexis room in Relays for 20 Vitus Essence ."
+              }
+            }
+          ],
+          "mechanicsEvidence": {
+            "status": "draft",
+            "notes": [],
+            "usage": []
+          },
+          "unresolvedEntities": [],
+          "status": "complete"
+        },
+        "officialDrops": []
+      },
+      "manual": {
+        "methods": [],
+        "methodRefs": [],
+        "overrides": {},
+        "reviewStatus": "approved",
+        "reviewedBy": [
+          "structured-wiki-acquisition-audit",
+          "local-wiki-cross-page-sync"
+        ]
+      }
+    },
+    "acquisitionStatus": "complete",
+    "sources": [
+      {
+        "url": "https://wiki.warframe.com/w/Galvanized_Elementalist",
+        "label": "Warframe Wiki - Galvanized Elementalist"
+      }
+    ],
+    "gameVersion": "warframe-items@1.1269.87",
+    "updatedAt": "2026-07-26",
+    "reviewStatus": "approved",
+    "reviewedBy": [
+      "structured-wiki-acquisition-audit",
+      "local-wiki-cross-page-sync"
+    ],
+    "tags": [
+      "acquisition",
+      "mod",
+      "standard-mod",
+      "melee-mod"
+    ],
+    "generator": {
+      "name": "sync-mods",
+      "version": 4
+    },
+    "effectDetailsEn": [
+      "+80% Status Damage",
+      "On Melee Kill:\n+30% Status Chance for 20s. Stacks up to 4x."
+    ],
+    "effects": [
+      {
+        "stat": "status-damage",
+        "displayName": "异况伤害",
+        "value": 80,
+        "unit": "%"
+      },
+      {
+        "stat": "status-chance",
+        "displayName": "触率",
+        "value": 30,
+        "unit": "%"
+      },
+      {
+        "stat": "ability-duration",
+        "displayName": "持续",
+        "value": 120,
+        "unit": "%",
+        "mode": "none"
+      },
+      {
+        "stat": "buff-duration",
+        "displayName": "效果持续",
+        "value": 20,
+        "unit": "秒",
+        "mode": "none"
+      }
+    ]
+  }
+]

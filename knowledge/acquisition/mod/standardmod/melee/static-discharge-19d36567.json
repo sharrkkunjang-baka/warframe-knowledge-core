@@ -15,13 +15,16 @@
         "damagemod",
         "meleedamagemod",
         "heavydamagemod",
-        "heavyattackmod"
+        "heavyattackmod",
+        "meleerangemod",
+        "flatdamagemod",
+        "statusapplicationmod"
       ]
     },
     "officialUniqueName": "/Lotus/Upgrades/Mods/Melee/Event/CorpusArena/ProvaCorpusArenaMod",
     "maxRank": 5,
     "effectDetails": [
-      "重击对  {effects.1-displayname}内的敌人造成武器基伤的 {effects.0-displayname} 的{电击伤害图标}伤害并触发异况（伤害为1）",
+      "重击对 {effects.1-displayname}内的敌人造成武器基伤的 {effects.0-displayname} 的{电击伤害图标}伤害并触发异况（伤害为{effects.2-displayname}）",
       "此效果范围固定不变 伤害享受架势重击倍率"
     ],
     "rarity": "Rare",
@@ -45,7 +48,7 @@
       }
     ],
     "gameVersion": "warframe-items@1.1269.87",
-    "updatedAt": "2026-07-26",
+    "updatedAt": "2026-12-09",
     "reviewStatus": "draft",
     "reviewedBy": [],
     "tags": [
@@ -745,11 +748,19 @@
         "value": 80,
         "unit": "%",
         "mode": "none"
-      },{
+      },
+      {
         "stat": "melee-range",
         "displayName": "近战范围",
         "value": 4,
         "unit": "米",
+        "mode": "none"
+      },
+      {
+        "stat": "damage",
+        "displayName": "伤害",
+        "value": 1,
+        "unit": "",
         "mode": "none"
       }
     ]
